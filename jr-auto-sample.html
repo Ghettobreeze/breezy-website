@@ -4,104 +4,195 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>JR Auto Repair &amp; Tires | Hazel Crest, IL (Sample)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--red:#c8102e;--dark:#15181c;--steel:#2b3138;--light:#f4f5f7;--yellow:#ffd43b}
+:root{--red:#d7192f;--red2:#a50f21;--ink:#101317;--steel:#1d232a;--mid:#2c343d;--light:#f3f4f6;--yellow:#ffcf33}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:#fff;line-height:1.5;padding-bottom:72px}
-.sample{background:#0f2a4a;color:#fff;font:600 13px/1.45 Arial,sans-serif;text-align:center;padding:9px 12px}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;padding-bottom:70px}
+h1,h2,h3,.oswald{font-family:Oswald,Impact,Arial Narrow,sans-serif;letter-spacing:.5px}
+.sample{background:#0f2a4a;color:#fff;font:600 13px/1.45 Inter,Arial,sans-serif;text-align:center;padding:9px 12px}
 .sample a{color:var(--yellow);font-weight:700;white-space:nowrap}
-header{background:linear-gradient(180deg,rgba(21,24,28,.82),rgba(21,24,28,.92)),url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2zPs4qnenxBGF0yLu6PgixxkPQYROXt7a84YDKL_4j149kaAGWcPCifMsoUgam9YNfKJ_c3RRBcLNbO7LvfVq8IIGW2PyQfElsIHgp4v_eNxs4AoIPj-91X8vIVXI3nQLvwm_yL-pe9Jh=w1200-h800-k-no') center/cover,var(--dark);color:#fff;padding:44px 20px 40px;text-align:center}
-.tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:3px}
-header h1{font-size:38px;margin:14px 0 4px;letter-spacing:.5px}
-header p{margin:6px 0;font-size:18px;opacity:.95}
-.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-.btn{padding:14px 22px;border-radius:6px;font-weight:700;text-decoration:none;font-size:17px}
-.call{background:var(--red);color:#fff}.dir{background:#fff;color:var(--dark)}
-.strip{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;background:var(--steel);color:#fff;padding:14px 10px;font-weight:700;font-size:15px}
-section{max-width:920px;margin:0 auto;padding:30px 20px}
-h2{font-size:26px;margin:0 0 14px}
-h2 span{color:var(--red)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.card{background:var(--light);border-left:4px solid var(--red);border-radius:6px;padding:16px}
-.card h3{margin:0 0 4px;font-size:17px}
-.card p{margin:0;font-size:15px;color:#444}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
-.photos img{width:100%;height:200px;object-fit:cover;border-radius:6px;background:#ddd}
-.confirm{font-size:12px;color:#8a5a00;background:#fff4d6;border-radius:4px;padding:1px 6px;white-space:nowrap}
-.review{background:var(--light);border-radius:8px;padding:18px;text-align:center}
-.stars{color:#f5a400;font-size:26px;letter-spacing:2px}
-table{width:100%;border-collapse:collapse;font-size:16px}
-td{padding:9px 4px;border-bottom:1px solid #e2e5e9}
-td:first-child{font-weight:700}
-.visit{background:var(--dark);color:#fff}
-.visit a{color:var(--yellow);font-weight:700}
-.visit h2{color:#fff}
-footer{text-align:center;font-size:13px;color:#6b7280;padding:22px}
-.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--red)}
+nav.top{position:sticky;top:0;z-index:20;background:rgba(16,19,23,.96);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-bottom:3px solid var(--red)}
+.brand{color:#fff;font-family:Oswald,Arial;font-size:20px;font-weight:700;text-decoration:none;letter-spacing:1px}
+.brand span{color:var(--red)}
+.navr{display:flex;gap:10px;align-items:center}
+.lang{background:#fff;color:var(--ink);border:0;border-radius:20px;padding:7px 14px;font-weight:700;font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.lang:hover{background:var(--yellow)}
+.navcall{background:var(--red);color:#fff;text-decoration:none;border-radius:20px;padding:7px 14px;font-weight:700;font-size:14px}
+header.hero{position:relative;color:#fff;text-align:center;padding:70px 20px 60px;background:linear-gradient(180deg,rgba(16,19,23,.70),rgba(16,19,23,.93)),url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2zPs4qnenxBGF0yLu6PgixxkPQYROXt7a84YDKL_4j149kaAGWcPCifMsoUgam9YNfKJ_c3RRBcLNbO7LvfVq8IIGW2PyQfElsIHgp4v_eNxs4AoIPj-91X8vIVXI3nQLvwm_yL-pe9Jh=w1400-h900-k-no') center/cover,var(--ink);overflow:hidden}
+header.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 18px,var(--ink) 18px 36px)}
+.tag{display:inline-block;background:var(--red);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px;border-radius:3px}
+.hero h1{font-size:clamp(40px,9vw,72px);line-height:1;margin:18px 0 6px;text-transform:uppercase}
+.hero h1 span{color:var(--red)}
+.hero p.lead{font-size:clamp(17px,3.6vw,22px);margin:10px auto 0;max-width:640px;opacity:.95}
+.rating{display:inline-flex;gap:8px;align-items:center;margin-top:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:30px;padding:6px 14px;font-weight:600}
+.rating b{color:var(--yellow);letter-spacing:2px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{padding:15px 26px;border-radius:6px;font-weight:700;text-decoration:none;font-size:17px;display:inline-flex;gap:8px;align-items:center}
+.call{background:var(--red);color:#fff;box-shadow:0 6px 18px rgba(215,25,47,.35)}.call:hover{background:var(--red2)}
+.dir{background:#fff;color:var(--ink)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));background:var(--steel);color:#fff}
+.strip div{padding:16px 10px;text-align:center;font-weight:700;font-size:15px;border-right:1px solid rgba(255,255,255,.08)}
+.strip div b{display:block;font-family:Oswald,Arial;font-size:22px;color:var(--yellow)}
+section{max-width:1000px;margin:0 auto;padding:44px 20px}
+.kicker{color:var(--red);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+h2{font-size:clamp(28px,5vw,38px);margin:4px 0 18px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.ico{width:48px;height:48px;border-radius:10px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:10px}
+.card h3{margin:0 0 6px;font-size:21px;text-transform:uppercase}
+.card p{margin:0;color:#4b5563;font-size:15px}
+.dark{background:var(--ink);color:#fff;max-width:none}
+.dark .inner{max-width:1000px;margin:0 auto}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.why div{border-left:4px solid var(--red);padding:6px 14px}
+.why h3{margin:0 0 4px;font-size:20px;text-transform:uppercase;color:var(--yellow)}
+.why p{margin:0;opacity:.85}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.brands span{border:2px solid var(--ink);border-radius:30px;padding:6px 14px;font-weight:700}
+.photos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:180px 180px;gap:10px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;background:#ddd}
+.photos img:first-child{grid-row:1/3}
+@media(max-width:600px){.photos{grid-template-columns:1fr 1fr;grid-template-rows:200px 130px}.photos img:first-child{grid-column:1/3;grid-row:auto}}
+.confirm{font:600 11px Inter,Arial;color:#8a5a00;background:#fff4d6;border-radius:4px;padding:1px 6px;white-space:nowrap;vertical-align:middle}
+.dark .confirm{background:#4a3b0f;color:#ffe08a}
+details{background:var(--light);border-radius:10px;padding:14px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{margin:8px 0 0;color:#374151}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+@media(max-width:700px){.visit{grid-template-columns:1fr}}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:10px 4px;border-bottom:1px solid #e5e7eb}
+.hours td:first-child{font-weight:700}
+.map{border:0;width:100%;height:100%;min-height:280px;border-radius:12px}
+.cta{background:linear-gradient(120deg,var(--red),var(--red2));color:#fff;text-align:center;padding:44px 20px}
+.cta h2{margin:0 0 8px}
+.cta a{display:inline-block;margin-top:14px;background:#fff;color:var(--red);font-weight:800;font-size:22px;padding:14px 28px;border-radius:8px;text-decoration:none;font-family:Oswald,Arial}
+footer{text-align:center;font-size:13px;color:#6b7280;padding:24px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--red);z-index:30}
 .bar a{flex:1;text-align:center;color:#fff;font-weight:700;padding:16px 0;text-decoration:none;font-size:16px}
 .bar a+a{border-left:1px solid rgba(255,255,255,.35)}
 </style>
 </head><body>
 <script>if(Date.now()>Date.UTC(2026,11,22,23,0)){document.write('<div style="font-family:Arial,sans-serif;max-width:520px;margin:80px auto;padding:24px;text-align:center"><h1 style="color:#0f2a4a">This sample has expired</h1><p>This preview was made for JR Auto Repair &amp; Tires by Breezy Career Services. To see it again, email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a>.</p></div><div style="display:none">');}</script>
-<div class="sample">SAMPLE made for JR Auto Repair &amp; Tires by Breezy Career Services. Details to be confirmed with you. <a href="jr-auto-offer">See what we're offering you →</a></div>
+<div class="sample" data-es="MUESTRA hecha para JR Auto Repair &amp; Tires por Breezy Career Services. Detalles por confirmar con usted. <a href=&quot;jr-auto-offer&quot;>Vea lo que le ofrecemos →</a>">SAMPLE made for JR Auto Repair &amp; Tires by Breezy Career Services. Details to be confirmed with you. <a href="jr-auto-offer">See what we're offering you →</a></div>
 
-<header>
-  <span class="tag">New in Hazel Crest</span>
-  <h1>JR Auto Repair &amp; Tires</h1>
-  <p>Tires, repairs and honest service on Kedzie Ave</p>
-  <p>17300 Kedzie Ave, Hazel Crest, IL</p>
+<nav class="top">
+  <a class="brand" href="#top">JR <span>AUTO</span> &amp; TIRES</a>
+  <div class="navr">
+    <button class="lang" id="langBtn" type="button" aria-label="Ver en español">🌐 <span id="langLabel">Español</span></button>
+    <a class="navcall" href="tel:+17082707335" data-es="Llamar">Call</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <span class="tag" data-es="Nuevo en Hazel Crest">New in Hazel Crest</span>
+  <h1>JR Auto Repair <span>&amp;</span> Tires</h1>
+  <p class="lead" data-es="Llantas, reparaciones y servicio honesto en Kedzie Ave. Entre, salga rodando.">Tires, repairs and straight-up service on Kedzie Ave. Roll in, roll out.</p>
+  <div class="rating"><b>★★★★★</b> <span data-es="5.0 en Google">5.0 on Google</span></div>
   <div class="btns">
-    <a class="btn call" href="tel:+17082707335">Call (708) 270-7335</a>
-    <a class="btn dir" href="https://maps.google.com/?q=JR+Auto+Repair+%26+Tires+17300+Kedzie+Ave+Hazel+Crest+IL">Get directions</a>
+    <a class="btn call" href="tel:+17082707335">📞 <span data-es="Llame al (708) 270-7335">Call (708) 270-7335</span></a>
+    <a class="btn dir" href="https://maps.google.com/?q=JR+Auto+Repair+%26+Tires+17300+Kedzie+Ave+Hazel+Crest+IL">📍 <span data-es="Cómo llegar">Get directions</span></a>
   </div>
 </header>
 
-<div class="strip"><span>✔ New &amp; used tires <span class="confirm">confirm</span></span><span>✔ Flat repair</span><span>✔ Auto repair</span><span>✔ Walk-ins welcome <span class="confirm">confirm</span></span></div>
+<div class="strip">
+  <div><b data-es="Llantas">Tires</b><span data-es="Nuevas y usadas">New &amp; used</span> <span class="confirm" data-es="por confirmar">confirm</span></div>
+  <div><b data-es="Ponchaduras">Flats</b><span data-es="Arreglos rápidos">Fixed fast</span></div>
+  <div><b data-es="Frenos">Brakes</b><span data-es="Pastillas y rotores">Pads &amp; rotors</span></div>
+  <div><b data-es="Español">Español</b><span data-es="Hablamos español">Se habla español</span></div>
+</div>
 
-<section>
-  <h2>What we <span>do</span></h2>
+<section id="services">
+  <div class="kicker" data-es="Lo que hacemos">What we do</div>
+  <h2 data-es="Servicios">Services</h2>
   <div class="grid">
-    <div class="card"><h3>Tires</h3><p>New and used tires, mounting and balancing. We carry Kelly tires. <span class="confirm">brands to confirm</span></p></div>
-    <div class="card"><h3>Flat repair</h3><p>Patches and plugs to get you back on the road fast. <span class="confirm">confirm</span></p></div>
-    <div class="card"><h3>Brakes</h3><p>Pads, rotors and brake checks. <span class="confirm">confirm</span></p></div>
-    <div class="card"><h3>Repairs &amp; maintenance</h3><p>Oil changes, diagnostics and general repairs. <span class="confirm">confirm</span></p></div>
+    <div class="card"><div class="ico">🛞</div><h3 data-es="Llantas">Tires</h3><p data-es="Llantas nuevas y usadas, montaje y balanceo. Manejamos llantas Kelly.">New and used tires, mounting and balancing. We carry Kelly tires.</p> <span class="confirm" data-es="marcas por confirmar">brands to confirm</span></div>
+    <div class="card"><div class="ico">🔧</div><h3 data-es="Ponchaduras">Flat repair</h3><p data-es="Parches y tapones para que vuelva a la calle rápido.">Patches and plugs to get you back on the road fast.</p></div>
+    <div class="card"><div class="ico">🛑</div><h3 data-es="Frenos">Brakes</h3><p data-es="Pastillas, rotores y revisión de frenos.">Pads, rotors and brake checks.</p> <span class="confirm" data-es="por confirmar">confirm</span></div>
+    <div class="card"><div class="ico">🛢️</div><h3 data-es="Mantenimiento">Maintenance</h3><p data-es="Cambios de aceite, diagnóstico y reparaciones generales.">Oil changes, diagnostics and general repairs.</p> <span class="confirm" data-es="por confirmar">confirm</span></div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="inner">
+    <div class="kicker" data-es="Por qué JR">Why JR</div>
+    <h2 data-es="Hecho en el barrio">Built for the neighborhood</h2>
+    <div class="why">
+      <div><h3 data-es="Negocio local">Locally owned</h3><p data-es="Un taller nuevo y local en Kedzie Ave, no una cadena.">A new, local shop on Kedzie Ave, not a chain.</p></div>
+      <div><h3 data-es="Hablamos español">We speak Spanish</h3><p data-es="Explíquenos el problema en el idioma que prefiera.">Tell us what's wrong in whichever language you prefer.</p></div>
+      <div><h3 data-es="Sin cita">Walk-ins welcome</h3><p data-es="¿Una ponchadura? Pase cuando la necesite.">Got a flat? Stop in when you need us.</p> <span class="confirm" data-es="por confirmar">confirm</span></div>
+    </div>
   </div>
 </section>
 
 <section>
-  <h2>The <span>shop</span></h2>
+  <div class="kicker" data-es="El taller">The shop</div>
+  <h2 data-es="Pase a vernos">Come see us</h2>
   <div class="photos">
-    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2zPs4qnenxBGF0yLu6PgixxkPQYROXt7a84YDKL_4j149kaAGWcPCifMsoUgam9YNfKJ_c3RRBcLNbO7LvfVq8IIGW2PyQfElsIHgp4v_eNxs4AoIPj-91X8vIVXI3nQLvwm_yL-pe9Jh=w800-h600-k-no" alt="JR Auto Repair &amp; Tires shop" loading="lazy">
-    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TogdfTbMm28F8HP2VKqi08FhZiiDEq8oNdzKd6x-sXYJzbCAbbtLbPPljg-rL9QOk2piGX55RiFEv56nl_J1PUB9qIzGJxlqRwecYMaIJ3StKgb3kqbptefI7hWrbhMoHQHN3f3RaPVjAA=w800-h600-k-no" alt="JR Auto Repair &amp; Tires" loading="lazy">
-    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRaUbyFxpY8LncpcGwpKdGzSUxpsjvnZwT7rAkhOm3kblphS22Lck-c7MtfwFtM2uPDvsZh5fNwcJ2-9lJeMRPg2LFXWICvy_tfst_Q9cotJMa_y3bUboTkxb8vwtglJBtkDyshV7Xi5Z6=w800-h600-k-no" alt="JR Auto Repair &amp; Tires" loading="lazy">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2zPs4qnenxBGF0yLu6PgixxkPQYROXt7a84YDKL_4j149kaAGWcPCifMsoUgam9YNfKJ_c3RRBcLNbO7LvfVq8IIGW2PyQfElsIHgp4v_eNxs4AoIPj-91X8vIVXI3nQLvwm_yL-pe9Jh=w1000-h750-k-no" alt="JR Auto Repair &amp; Tires" loading="lazy">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TogdfTbMm28F8HP2VKqi08FhZiiDEq8oNdzKd6x-sXYJzbCAbbtLbPPljg-rL9QOk2piGX55RiFEv56nl_J1PUB9qIzGJxlqRwecYMaIJ3StKgb3kqbptefI7hWrbhMoHQHN3f3RaPVjAA=w700-h500-k-no" alt="JR Auto Repair &amp; Tires" loading="lazy">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRaUbyFxpY8LncpcGwpKdGzSUxpsjvnZwT7rAkhOm3kblphS22Lck-c7MtfwFtM2uPDvsZh5fNwcJ2-9lJeMRPg2LFXWICvy_tfst_Q9cotJMa_y3bUboTkxb8vwtglJBtkDyshV7Xi5Z6=w700-h500-k-no" alt="JR Auto Repair &amp; Tires" loading="lazy">
   </div>
-  <p style="font-size:13px;color:#666">Photos from your Google listing.</p>
+  <p style="font-size:13px;color:#6b7280" data-es="Fotos de su perfil de Google.">Photos from your Google listing.</p>
+  <div class="kicker" style="margin-top:22px" data-es="Marcas">Brands</div>
+  <div class="brands"><span>Kelly</span><span data-es="Más marcas por confirmar">More brands to confirm</span></div>
 </section>
 
-<section>
-  <div class="review">
-    <div class="stars">★★★★★</div>
-    <p style="margin:6px 0 0;font-size:18px"><b>5.0 on Google</b></p>
-    <p style="margin:4px 0 0;color:#555">Your reviews will show here as they come in.</p>
+<section style="padding-top:10px">
+  <div class="kicker" data-es="Preguntas">Questions</div>
+  <h2 data-es="Preguntas frecuentes">FAQ</h2>
+  <details><summary data-es="¿Necesito cita?">Do I need an appointment?</summary><p data-es="Para llantas y ponchaduras puede pasar sin cita. Para reparaciones más grandes, llame primero. (Por confirmar)">Walk in for tires and flats. For bigger repairs, call ahead. (To confirm)</p></details>
+  <details><summary data-es="¿Venden llantas usadas?">Do you sell used tires?</summary><p data-es="Sí, nuevas y usadas. Llame para ver qué medidas tenemos. (Por confirmar)">Yes, new and used. Call to check sizes in stock. (To confirm)</p></details>
+  <details><summary data-es="¿Hablan español?">¿Hablan español?</summary><p data-es="¡Sí! Puede llamar o pasar y le atendemos en español.">Yes! Call or stop by and we'll help you in Spanish.</p></details>
+</section>
+
+<section id="visit">
+  <div class="kicker" data-es="Visítenos">Visit</div>
+  <h2 data-es="Horario y ubicación">Hours &amp; location</h2>
+  <div class="visit">
+    <div>
+      <table class="hours">
+        <tr><td data-es="Lunes – Viernes">Monday – Friday</td><td>8 AM – 6 PM <span class="confirm" data-es="por confirmar">confirm</span></td></tr>
+        <tr><td data-es="Sábado">Saturday</td><td><span class="confirm" data-es="por confirmar">to confirm</span></td></tr>
+        <tr><td data-es="Domingo">Sunday</td><td><span class="confirm" data-es="por confirmar">to confirm</span></td></tr>
+      </table>
+      <p style="font-size:18px;margin:18px 0 4px"><b>17300 Kedzie Ave</b><br>Hazel Crest, IL 60429</p>
+      <p style="font-size:18px;margin:4px 0"><a href="tel:+17082707335" style="color:var(--red);font-weight:700">(708) 270-7335</a></p>
+      <p style="color:#6b7280;font-size:14px" data-es="Atendemos Hazel Crest, Markham, Homewood, Country Club Hills y alrededores.">Serving Hazel Crest, Markham, Homewood, Country Club Hills and nearby.</p> <span class="confirm" data-es="ciudades por confirmar">towns to confirm</span>
+    </div>
+    <iframe class="map" loading="lazy" title="Map" src="https://maps.google.com/maps?q=JR%20Auto%20Repair%20%26%20Tires%2017300%20Kedzie%20Ave%20Hazel%20Crest%20IL&z=15&output=embed"></iframe>
   </div>
 </section>
 
-<section>
-  <h2>Hours</h2>
-  <table>
-    <tr><td>Monday – Friday</td><td>8 AM – 6 PM <span class="confirm">confirm</span></td></tr>
-    <tr><td>Saturday</td><td><span class="confirm">to confirm</span></td></tr>
-    <tr><td>Sunday</td><td><span class="confirm">to confirm</span></td></tr>
-  </table>
-</section>
+<div class="cta">
+  <h2 data-es="¿Ponchadura? ¿Ruido raro?">Flat tire? Weird noise?</h2>
+  <p data-es="Llámenos y le decimos qué necesita.">Call us and we'll tell you what you need.</p>
+  <a href="tel:+17082707335">(708) 270-7335</a>
+</div>
 
-<section class="visit">
-  <h2>Stop by or call</h2>
-  <p style="font-size:18px;margin:6px 0">17300 Kedzie Ave, Hazel Crest, IL 60429</p>
-  <p style="font-size:18px;margin:6px 0"><a href="tel:+17082707335">(708) 270-7335</a></p>
-  <p style="font-size:14px;opacity:.85">Serving Hazel Crest, Markham, Homewood, Country Club Hills and nearby. <span class="confirm">towns to confirm</span></p>
-</section>
+<footer data-es="Sitio web por Breezy Career Services · breezycareerservices.com">Website by Breezy Career Services · breezycareerservices.com</footer>
+<nav class="bar"><a href="tel:+17082707335">📞 <span data-es="Llamar ahora">Call now</span></a><a href="https://maps.google.com/?q=JR+Auto+Repair+%26+Tires+17300+Kedzie+Ave+Hazel+Crest+IL">📍 <span data-es="Cómo llegar">Directions</span></a></nav>
 
-<footer>Website by Breezy Career Services · breezycareerservices.com</footer>
-<nav class="bar"><a href="tel:+17082707335">📞 Call now</a><a href="https://maps.google.com/?q=JR+Auto+Repair+%26+Tires+17300+Kedzie+Ave+Hazel+Crest+IL">📍 Directions</a></nav>
+<script>
+(function(){
+  var els=document.querySelectorAll('[data-es]');
+  els.forEach(function(e){e.setAttribute('data-en',e.innerHTML)});
+  var btn=document.getElementById('langBtn'),lbl=document.getElementById('langLabel');
+  var titles={en:document.title,es:'JR Auto Repair & Tires | Hazel Crest, IL (Muestra)'};
+  function set(l){
+    els.forEach(function(e){e.innerHTML=e.getAttribute(l==='es'?'data-es':'data-en')});
+    document.documentElement.lang=l; document.title=titles[l];
+    lbl.textContent=l==='es'?'English':'Español';
+    btn.setAttribute('aria-label',l==='es'?'View in English':'Ver en español');
+    try{localStorage.setItem('jr-lang',l)}catch(e){}
+  }
+  var cur='en'; try{cur=localStorage.getItem('jr-lang')||(/^es/i.test(navigator.language)?'es':'en')}catch(e){}
+  if(cur==='es')set('es');
+  btn.addEventListener('click',function(){cur=cur==='es'?'en':'es';set(cur)});
+})();
+</script>
 </body></html>
