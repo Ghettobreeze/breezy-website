@@ -1,0 +1,66 @@
+{
+  "id": "business",
+  "title": "Business Intake & Free Visibility Check",
+  "tab": "Business",
+  "fallback": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+  "_source": "Live Google Form 'Breezy Career Services – Business Intake': only page 1 (Email) and the description could be read on the web. Question titles come from the form's response sheet column titles, word for word. The answer choices, help text, required flags, Agreement and Payment wording could NOT be read; they were rebuilt from business.html (service names, free visibility check, 'no one can guarantee a spot on Google, a loan or a grant') and Breezy's offer wording ('PayPal invoice ... half up front, half when it goes live'). Check _verify before switching links.",
+  "_verify": ["role", "stage", "team_size", "services", "funding", "revenue", "gbp", "reviews", "find_you", "confirm", "payment"],
+  "intro": "For business owners and people starting one. About 10 minutes. Tell us where your business is today and where you want it to go, and we'll recommend a service before you pay anything. Not sure about a number? Give your best guess or skip it. Questions? Email breezycareerservices@gmail.com.",
+  "done": {
+    "title": "Thanks! We've got it.",
+    "body": "Your free visibility check comes by email within 3 business days. We'll recommend a service before you pay anything."
+  },
+  "steps": [
+    {
+      "title": "About your business",
+      "fields": [
+        {"name": "email", "label": "Email", "type": "email", "required": true, "autocomplete": "email"},
+        {"name": "business_name", "label": "Business name (or working name if you haven't opened yet)", "type": "text", "required": true, "autocomplete": "organization"},
+        {"name": "your_name", "label": "Your name", "type": "text", "required": true, "autocomplete": "name"},
+        {"name": "role", "label": "Your role", "type": "radio", "required": true, "options": ["Owner", "Co-owner or partner", "Manager", "Starting a business"], "other": true},
+        {"name": "phone", "label": "Phone", "type": "tel", "required": true, "autocomplete": "tel"},
+        {"name": "area", "label": "City and neighborhood you serve", "type": "text", "required": true},
+        {"name": "what_you_do", "label": "What does your business do, and who are your customers?", "type": "textarea", "required": true}
+      ]
+    },
+    {
+      "title": "Where you are now",
+      "fields": [
+        {"name": "stage", "label": "Where are you right now?", "type": "radio", "required": true, "options": ["Just an idea", "Getting ready to open", "Open less than 2 years", "Open 2 years or more", "Ready to grow or expand"]},
+        {"name": "team_size", "label": "How many people work in the business, including you?", "type": "radio", "options": ["Just me", "2 to 5", "6 to 20", "More than 20"]},
+        {"name": "links", "label": "Your website and social media links", "type": "textarea", "help": "Leave blank if you don't have any yet."},
+        {"name": "services", "label": "Which services are you interested in?", "type": "checkbox", "required": true, "options": ["Free Visibility Check", "Google Listing Fix", "Review Kit", "Get Found Setup", "Monthly Visibility Service", "Website Refresh", "One-Page Site", "Small Business Site", "Leads & Tracking Setup", "Website Updates", "Business Roadmap", "Business Plan", "Not sure yet"]},
+        {"name": "one_thing", "label": "What's the one thing you most want to change in the next 6 months?", "type": "textarea", "required": true}
+      ]
+    },
+    {
+      "title": "Money (best guesses are fine)",
+      "help": "Not sure about a number? Give your best guess or skip it.",
+      "fields": [
+        {"name": "funding", "label": "Are you looking for funding?", "type": "radio", "options": ["Yes", "No", "Not sure"]},
+        {"name": "funding_amount", "label": "If yes, about how much?", "type": "text"},
+        {"name": "revenue", "label": "About how much does the business bring in per year?", "type": "radio", "options": ["Not open yet", "Under $25,000", "$25,000 to $100,000", "$100,000 to $500,000", "More than $500,000", "I'd rather not say"]},
+        {"name": "charge", "label": "What do you charge?", "type": "text", "help": "Your main prices, or a range."},
+        {"name": "monthly_cost", "label": "About how much does it cost to run the business each month?", "type": "text"},
+        {"name": "self_invest", "label": "If you're starting or expanding: how much can you put in yourself?", "type": "text"}
+      ]
+    },
+    {
+      "title": "How customers find you",
+      "fields": [
+        {"name": "gbp", "label": "Do you have a Google Business Profile (your listing on Google Maps)?", "type": "radio", "required": true, "options": ["Yes", "No", "Not sure"]},
+        {"name": "reviews", "label": "About how many Google reviews do you have?", "type": "radio", "options": ["None", "1 to 9", "10 to 49", "50 or more", "Not sure"]},
+        {"name": "find_you", "label": "How do most new customers find you today?", "type": "checkbox", "options": ["Word of mouth", "Google search or Maps", "Facebook or Instagram", "TikTok", "Walk-ins", "Yelp or other directories", "Not sure"], "other": true}
+      ]
+    },
+    {
+      "title": "Agreement",
+      "fields": [
+        {"name": "confirm", "label": "Please confirm", "type": "consent", "required": true, "options": ["Everything I provide is true.", "I understand no one can guarantee a spot on Google, a loan or a grant."]},
+        {"name": "signature", "label": "Signature (type your full name)", "type": "text", "required": true},
+        {"name": "payment", "label": "Payment", "type": "radio", "required": true, "help": "The visibility check is free. If you pick a paid service, we send a PayPal invoice from Breezy Career Services LLC: half up front, half when it goes live.", "options": ["Just the free visibility check for now", "Send me a PayPal invoice when I pick a service: half up front, half when it goes live"]},
+        {"name": "heard_from", "label": "How did you hear about us?", "type": "text"}
+      ]
+    }
+  ]
+}

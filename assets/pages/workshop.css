@@ -10,3 +10,6 @@
 .ws-frame{background:var(--white);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-2);border:1px solid var(--line)}
 .ws-frame iframe{display:block;width:100%;height:2300px;border:0}
 .ws-fine{margin-top:.75rem;font-size:.9rem;color:var(--ink-2)}
+/* on-site form (forms.js): the Google Form iframe below is the fallback until the Apps Script endpoint is set */
+.bf-fallback--bare{display:block;padding:0;background:none;border:0;box-shadow:none}
+.ws-fallback-note{margin-bottom:1rem;color:var(--ink-2)}

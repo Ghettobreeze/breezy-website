@@ -1,0 +1,96 @@
+{
+  "id": "career-launch",
+  "title": "Career Launch – Client Intake",
+  "tab": "Career Launch & Roadmap",
+  "fallback": "https://forms.gle/dCHMiCm55a9G3hGD7",
+  "_source": "Live Google Form 'Career Launch – Client Intake' (forms.gle/dCHMiCm55a9G3hGD7): page 1 (service + prices) read on the web; pages 2-8 from Shawn's build script (form.gs) and the response sheet's column titles (which include the later 'Your current resume: paste a link (optional)' and 'Upload your current resume'). The Agreement and Payment wording could not be read from the live form. The old script's sign-in lines were dropped because Breezy no longer signs in to client accounts (careers page: 'You stay logged in to your own accounts'). Check _verify before switching links.",
+  "_verify": ["confirm", "payment"],
+  "intro": "Thanks for reaching out! This takes about 10 minutes. Your answers are used only for your job search and deleted 30 days after delivery. Questions? Email breezycareerservices@gmail.com.",
+  "done": {
+    "title": "Got it!",
+    "body": "Got it! Shawn Breeze will email you within 1 business day to schedule your intake call."
+  },
+  "steps": [
+    {
+      "title": "Your service",
+      "fields": [
+        {"name": "email", "label": "Email", "type": "email", "required": true, "autocomplete": "email"},
+        {"name": "service", "label": "Which service do you want?", "type": "radio", "required": true, "options": ["Career Launch Package ($199)", "Career Launch Package + 30-second video ($349)", "Career Roadmap ($99)", "Not sure yet – help me choose"]}
+      ]
+    },
+    {
+      "title": "About you",
+      "fields": [
+        {"name": "full_name", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
+        {"name": "phone", "label": "Phone", "type": "tel", "required": true, "autocomplete": "tel"},
+        {"name": "city_state", "label": "City, state", "type": "text", "required": true, "autocomplete": "address-level2"},
+        {"name": "linkedin", "label": "LinkedIn profile link", "type": "text", "help": "Leave blank if you don't have one yet."}
+      ]
+    },
+    {
+      "title": "Your work today",
+      "fields": [
+        {"name": "job_title", "label": "Current job title", "type": "text", "required": true, "autocomplete": "organization-title"},
+        {"name": "employer", "label": "Current employer (optional)", "type": "text"},
+        {"name": "years", "label": "Years of experience", "type": "text", "required": true, "inputmode": "numeric"},
+        {"name": "current_pay", "label": "Current salary or hourly rate", "type": "text", "required": true},
+        {"name": "lowest_pay", "label": "Lowest pay you would accept", "type": "text", "required": true}
+      ]
+    },
+    {
+      "title": "What you want next",
+      "fields": [
+        {"name": "titles_wanted", "label": "Job titles you want", "type": "text", "required": true},
+        {"name": "areas", "label": "Cities or areas", "type": "text", "required": true},
+        {"name": "work_setting", "label": "Work setting", "type": "checkbox", "required": true, "options": ["On-site", "Hybrid", "Remote"]},
+        {"name": "commute", "label": "How far will you commute?", "type": "text"},
+        {"name": "avoid", "label": "Companies to avoid, including your current employer", "type": "textarea"}
+      ]
+    },
+    {
+      "title": "Your background",
+      "fields": [
+        {"name": "resume_link", "label": "Your current resume: paste a link (optional)", "type": "text", "help": "A Google Drive, Dropbox or OneDrive link works."},
+        {"name": "resume", "label": "Upload your current resume", "type": "files", "paste": "resume_text"},
+        {"name": "resume_text", "label": "Paste your resume", "type": "textarea", "pasteOnly": true},
+        {"name": "licenses", "label": "Licenses and certifications, with dates", "type": "textarea"},
+        {"name": "education", "label": "Education (school, degree, year)", "type": "textarea"},
+        {"name": "wins", "label": "Your 3 biggest wins, with numbers if you can", "type": "textarea", "required": true, "help": "For example: \"kept occupancy above 95%\", \"cut costs 10%\", \"managed a team of 6\"."}
+      ]
+    },
+    {
+      "title": "Common application questions",
+      "fields": [
+        {"name": "authorized", "label": "Are you authorized to work in the U.S.?", "type": "radio", "required": true, "options": ["Yes", "No"]},
+        {"name": "sponsorship", "label": "Will you need visa sponsorship?", "type": "radio", "required": true, "options": ["Yes", "No"]},
+        {"name": "noncompete", "label": "Are you under a non-compete or non-solicit?", "type": "radio", "required": true, "options": ["Yes", "No", "Not sure"]},
+        {"name": "relocate", "label": "Open to relocating?", "type": "radio", "required": true, "options": ["Yes", "No"]},
+        {"name": "start_date", "label": "Earliest start date", "type": "text", "required": true},
+        {"name": "languages", "label": "Languages you speak besides English", "type": "text"},
+        {"name": "limits", "label": "Anything that limits jobs you can take (shifts, travel, driving)?", "type": "text"},
+        {"name": "reach", "label": "Best way and time to reach you", "type": "text", "required": true},
+        {"name": "heard_from", "label": "How did you hear about us?", "type": "text"}
+      ]
+    },
+    {
+      "title": "Equal opportunity questions (optional)",
+      "help": "Most job applications ask these. Answering is voluntary, hiring managers don't see your answers, and it never affects your application. We use them only to fill out these questions on your applications. These answers are stored separately from the rest of your form.",
+      "fields": [
+        {"name": "eeo_gender", "label": "Gender", "type": "radio", "sensitive": true, "options": ["Female", "Male", "Non-binary", "Decline to answer"]},
+        {"name": "eeo_hispanic", "label": "Are you Hispanic or Latino?", "type": "radio", "sensitive": true, "options": ["Yes", "No", "Decline to answer"]},
+        {"name": "eeo_race", "label": "Race (check all that apply)", "type": "checkbox", "sensitive": true, "options": ["American Indian or Alaska Native", "Asian", "Black or African American", "Native Hawaiian or Other Pacific Islander", "White", "Two or more races", "Decline to answer"]},
+        {"name": "eeo_veteran", "label": "Veteran status", "type": "radio", "sensitive": true, "options": ["I am a protected veteran", "I am not a protected veteran", "Decline to answer"]},
+        {"name": "eeo_disability", "label": "Disability", "type": "radio", "sensitive": true, "options": ["Yes, I have a disability (or had one in the past)", "No, I don't have a disability", "Decline to answer"]},
+        {"name": "eeo_pronouns", "label": "Pronouns (optional)", "type": "text", "sensitive": true}
+      ]
+    },
+    {
+      "title": "Agreement",
+      "fields": [
+        {"name": "confirm", "label": "Please confirm", "type": "consent", "required": true, "options": ["Everything I provide is true. I understand results like interviews or offers are not guaranteed.", "I'll post my own LinkedIn content and submit my own applications. Breezy never asks for my passwords."]},
+        {"name": "signature", "label": "Signature (type your full name)", "type": "text", "required": true},
+        {"name": "payment", "label": "Payment", "type": "radio", "required": true, "help": "Prices are launch prices through Jan 31, 2027. We send a PayPal invoice: pay with PayPal, Venmo or any card.", "options": ["Send me a PayPal invoice: half up front, half when everything is delivered", "I chose \"Not sure yet\", so I'll decide after my free pre-screen", "I'm asking for financial hardship help (we'll send you a short form)"]}
+      ]
+    }
+  ]
+}

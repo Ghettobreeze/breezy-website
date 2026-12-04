@@ -1,0 +1,42 @@
+{
+  "id": "workshop",
+  "title": "Breezy Workshop Sign-Up",
+  "tab": "Workshop",
+  "fallback": "https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform",
+  "_source": "Live Google Form 'Breezy Workshop Sign-Up', read in full on the web (single page). Titles, choices and the consent line copied word for word. Added: an optional resume upload next to 'Your work experience' (either one satisfies that question).",
+  "_verify": [],
+  "intro": "Thanks for coming to a Breezy Career Services workshop! Fill this out for free job matches by email and 50% off resume services. It takes about 3 minutes.",
+  "done": {
+    "title": "You're signed up!",
+    "body": "Watch your email for job matches. If you checked the attendee discount, your discount details are on the way too. Questions? Email breezycareerservices@gmail.com."
+  },
+  "steps": [
+    {
+      "title": "You and your workshop",
+      "fields": [
+        {"name": "workshop", "label": "Which workshop did you attend?", "type": "radio", "required": true, "options": ["Resumes That Get Calls", "LinkedIn and the Job Search", "Interview Ready", "Your First Resume", "Get Your Business Found on Google", "Starting a Business: First Steps", "Understanding Your Credit Report"]},
+        {"name": "full_name", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
+        {"name": "email", "label": "Email address", "type": "email", "required": true, "autocomplete": "email"},
+        {"name": "phone", "label": "Phone number (optional)", "type": "tel", "autocomplete": "tel"}
+      ]
+    },
+    {
+      "title": "Your job search",
+      "fields": [
+        {"name": "jobs_wanted", "label": "What kind of jobs are you looking for?", "type": "text", "required": true},
+        {"name": "city_zip", "label": "Your city or ZIP code", "type": "text", "required": true, "autocomplete": "postal-code"},
+        {"name": "lowest_pay", "label": "Lowest hourly pay or salary you would accept (optional)", "type": "text"},
+        {"name": "experience", "label": "Your work experience: paste your resume, or list your recent jobs, schooling and any certifications", "type": "textarea", "required": true, "requiredUnlessFiles": true, "help": "Or upload your resume below instead."},
+        {"name": "resume", "label": "Upload your resume (optional)", "type": "files"},
+        {"name": "travel", "label": "How far will you travel for work?", "type": "radio", "required": true, "options": ["Up to 10 miles", "Up to 25 miles", "Up to 50 miles", "Remote or work-from-home only"]}
+      ]
+    },
+    {
+      "title": "What you'd like",
+      "fields": [
+        {"name": "wants", "label": "What would you like from Breezy?", "type": "checkbox", "options": ["Free job matches by email", "50% off resume services (attendee discount)"]},
+        {"name": "consent", "label": "Yes, Breezy Career Services may email me job matches and offers. I can unsubscribe anytime.", "type": "consent", "required": true, "options": ["I agree."]}
+      ]
+    }
+  ]
+}

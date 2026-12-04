@@ -25,6 +25,9 @@
     "community.html": {"section": "community", "temperature": "t-warm"},
     "about.html": {"section": "about", "fonts": "t-warm", "_note": "Gold Hour hero; the body below it sits in a <div class=\"t-warm\"> wrapper (CONTRACT 1), so it loads the Front Porch fonts (Fraunces)."},
     "pay.html": {"robots": "noindex", "sitemap": false},
+    "start.html": {"section": "careers", "temperature": "t-warm", "robots": "noindex", "sitemap": false, "_note": "On-site career intake (forms.js). noindex until the site's buttons are switched to it; then drop robots/sitemap here and raise qa.py's indexable-page count."},
+    "visibility-check.html": {"section": "business", "temperature": "t-signal", "robots": "noindex", "sitemap": false, "_note": "On-site business intake (forms.js). noindex until links are switched, like start.html."},
+    "hardship.html": {"section": "careers", "temperature": "t-warm", "robots": "noindex", "sitemap": false, "_note": "On-site hardship request (forms.js). Keep noindex."},
     "workshop.html": {"robots": "noindex, nofollow", "sitemap": false, "temperature": "t-warm"},
     "404.html": {"robots": "noindex", "sitemap": false},
     "resources.html": {
