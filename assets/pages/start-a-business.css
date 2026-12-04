@@ -1,0 +1,2 @@
+/* page: start-a-business. The pricing formula box. Loaded after guide.css. */
+.formula{max-width:52rem;margin:var(--s-4) 0;padding:1rem 1.2rem;border-radius:var(--r-md);background:var(--white);border:2px solid var(--gold-500);font:700 1.06rem/1.45 var(--font-head);color:var(--navy-800)}
