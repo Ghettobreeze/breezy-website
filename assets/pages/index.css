@@ -1,0 +1,86 @@
+/* page: home (index.html). Shared components live in /assets/breezy.css; this file is home-only. */
+
+/* hero art: gentle float, sun glow */
+.home-hero .hero__art{max-width:460px}
+@media (max-width:55.99em){.home-hero .hero__art{max-width:300px;order:-1;margin-bottom:-1rem}}
+@media (max-width:39.99em){.home-hero .hero__art{max-width:210px}}
+.home-hero .pathfinder{margin-top:var(--s-2)}
+@media (prefers-reduced-motion:no-preference){
+  html:not([data-motion=off]) .home-hero__float{animation:home-float 7s ease-in-out infinite;transform-box:fill-box}
+  html:not([data-motion=off]) .home-hero__float--b{animation-delay:-2.3s}
+  html:not([data-motion=off]) .home-hero__float--c{animation-delay:-4.6s}
+  html:not([data-motion=off]) .home-hero__sun{animation:home-rise 1.4s var(--ease) both}
+}
+@keyframes home-float{50%{translate:0 -8px}}
+@keyframes home-rise{from{translate:0 40px;opacity:.4}}
+
+/* doors */
+.home-doors .door-card ul{flex:1}
+
+/* built by Breezy */
+.home-built{position:relative;overflow:hidden;isolation:isolate}
+.home-built::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgb(201 162 74/.08) 1px,transparent 1px),linear-gradient(90deg,rgb(201 162 74/.08) 1px,transparent 1px);background-size:44px 44px;-webkit-mask:radial-gradient(60% 70% at 80% 50%,#000,transparent);mask:radial-gradient(60% 70% at 80% 50%,#000,transparent)}
+.home-built__split{--split:1.15fr .85fr}
+.home-built__copy{--gap:var(--s-5)}
+.home-built__title{font-size:var(--step-4);max-width:14ch}
+.home-stretch{display:grid;gap:var(--s-3);padding:var(--s-5);border:1px solid var(--rule);border-radius:var(--r-lg);background:rgb(255 255 255/.03)}
+.home-stretch__word{--w:100%;font:800 clamp(3rem,2rem + 6vw,6rem)/.9 var(--font-head);font-stretch:var(--w);letter-spacing:-.03em;color:var(--gold-500);white-space:nowrap;overflow:hidden;transition:font-stretch var(--dur-2) var(--ease)}
+.home-stretch__control{display:grid;gap:.4rem;font:600 .92rem var(--font-body);color:var(--fg)}
+.home-stretch__control input{width:100%;accent-color:var(--gold-500);min-height:44px}
+.home-stretch__note{color:var(--fg-2)}
+.no-js .home-stretch__control{display:none}
+.home-specs{list-style:none;padding:0;display:grid;gap:var(--s-3);grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-specs li{display:grid;gap:.2rem;padding-top:var(--s-3);border-top:1px solid var(--rule)}
+.home-specs b{font-size:var(--step-2);line-height:1;color:var(--gold-500)}
+.home-specs span{font-size:.88rem;line-height:1.35;color:var(--fg-2)}
+@media (max-width:39.99em){.home-specs span{font-size:.8rem}}
+.home-built__devices{position:relative;display:grid;place-items:center;padding-block:var(--s-5)}
+.home-built__phone{position:relative;rotate:3deg}
+.home-built__badge{position:relative;z-index:1;justify-self:start;margin:-3.5rem 0 0 4%;display:grid;padding:.9rem 1.2rem;border-radius:var(--r-md);background:var(--gold-500);color:var(--navy-900);box-shadow:var(--shadow-3);rotate:-4deg;font:600 .82rem/1.2 var(--font-body)}
+.home-built__badge strong{font:800 1.6rem/1 var(--font-head);font-stretch:118%;letter-spacing:-.02em}
+@media (max-width:55.99em){.home-built__phone{width:min(100%,250px)}.home-built__badge{justify-self:center;margin:-2.5rem 0 0 -6rem}}
+
+/* sample phone site (made-up business) */
+.mini-site{display:grid;gap:.6rem;padding:2.6rem .9rem 1rem;font-size:.8rem;color:var(--ink)}
+.mini-site__bar{display:flex;justify-content:space-between;align-items:center;gap:.4rem;font:800 .95rem/1.1 var(--font-head);color:var(--navy-800)}
+.mini-site__bar .tag{font-size:.6rem;padding:.2rem .45rem}
+.mini-site__hero{border-radius:14px;padding:1rem;background:linear-gradient(135deg,var(--terracotta),#7E2F1E);color:#fff;display:grid;gap:.4rem}
+.mini-site__hero b{font:800 1.15rem/1.15 var(--font-head)}
+.mini-site__call{justify-self:start;background:var(--gold-500);color:var(--navy-900);border-radius:999px;padding:.35rem .8rem;font-weight:800}
+.mini-site__call--wide{justify-self:stretch;text-align:center;padding:.6rem;background:var(--navy-800);color:#fff}
+.mini-site__map{height:64px;border-radius:12px;background:radial-gradient(circle at 60% 45%,var(--terracotta) 0 5px,transparent 6px),repeating-linear-gradient(0deg,#E9EEF4 0 1px,transparent 1px 16px),repeating-linear-gradient(90deg,#E9EEF4 0 1px,transparent 1px 16px),#F7F9FB}
+.mini-site__row{display:flex;justify-content:space-between;padding:.4rem .1rem;border-bottom:1px solid var(--line)}
+.mini-site__fine{text-align:center;color:var(--ink-2);font-size:.72rem}
+
+/* free stuff */
+.home-free__card{gap:var(--s-4)}
+.home-free__card>.btn:last-child{margin-top:auto}
+.home-free__card--guides{border-top:4px solid var(--acc-guides)}
+.home-free__card--workshops{border-top:4px solid var(--sage)}
+.home-free__card--check{border-top:4px solid var(--gold-500)}
+.home-free__list{list-style:none;padding:0;display:grid}
+.home-free__list a{display:flex;align-items:center;justify-content:space-between;min-height:44px;border-bottom:1px solid var(--line);color:var(--navy-800);font-weight:600;text-decoration:none}
+.home-free__list a::after{content:"→";color:var(--gold-700)}
+.home-free__list a:hover{color:var(--terracotta)}
+.home-free__topics{list-style:none;padding:0;--gap:.4rem}
+.home-free__topics li{padding:.3rem .7rem;border-radius:var(--r-pill);background:var(--sage-100);color:#2F4733;font-size:.84rem;font-weight:600}
+.home-check{display:grid;gap:.45rem;padding:var(--s-4);border-radius:var(--r-md);background:var(--navy-100)}
+.home-check__row{display:flex;align-items:center;gap:.6rem;font-size:.9rem;font-weight:600;color:var(--navy-800)}
+.home-check__row i{width:1rem;height:1rem;border-radius:50%;flex:none}
+.home-check__row i.is-ok{background:var(--ok)}
+.home-check__row i.is-bad{background:var(--warn)}
+
+/* results + steps */
+.home-steps__title{font-size:var(--step-2)}
+
+/* meet Shawn */
+.home-shawn__split{--split:.75fr 1.25fr}
+.home-shawn__photo{display:grid;gap:var(--s-3);max-width:360px;margin-inline:auto;width:100%}
+.home-shawn__frame svg,.home-shawn__img{width:100%;height:auto;border-radius:28px;box-shadow:var(--shadow-2);rotate:-2deg}
+.home-shawn__caption{text-align:center;font:600 .9rem var(--font-body);color:var(--ink-2)}
+.home-shawn__copy{--gap:var(--s-5)}
+
+/* hardship band: Front Porch serif, but eyebrow stays gold on navy */
+.home-care .care-band--navy .eyebrow{color:var(--gold-500)}
+.home-care .care-band--navy h2{margin-top:var(--s-2)}
+@media (max-width:55.99em){.home-built .mini-site__map,.home-built .mini-site__row--extra{display:none}}

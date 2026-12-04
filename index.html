@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,74 +16,345 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://breezycareerservices.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#13263F">
+<!-- @head-common -->
+<meta name="theme-color" content="#0B1726">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Breezy Career Services", "url": "https://breezycareerservices.com/", "email": "breezycareerservices@gmail.com", "image": "https://breezycareerservices.com/og.png", "logo": "https://breezycareerservices.com/breezy-logo.png", "sameAs": ["https://www.facebook.com/BreezyCareerServices/"], "description": "Resumes, job applications and career plans for job seekers, plus business plans and Google visibility for small businesses.", "founder": {"@type": "Person", "name": "Shawn Breeze"}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/breezy.css?v=20261204">
+<script>document.documentElement.classList.replace('no-js','js');try{if(localStorage.getItem('breezy:motion')==='"off"')document.documentElement.dataset.motion='off'}catch(e){}</script>
+<script src="/assets/breezy.js?v=20261204" defer></script>
+<!-- /@head-common -->
+<link rel="stylesheet" href="/assets/pages/index.css?v=20261204">
+<script src="/assets/pages/index.js?v=20261204" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Breezy Career Services", "url": "https://breezycareerservices.com/", "email": "breezycareerservices@gmail.com", "image": "https://breezycareerservices.com/og.png", "logo": "https://breezycareerservices.com/breezy-logo.png", "sameAs": ["https://www.facebook.com/BreezyCareerServices/"], "description": "Resumes, job applications and career plans for job seekers, plus business plans and Google visibility for small businesses.", "founder": {"@type": "Person", "name": "Shawn Breeze"}, "address": {"@type": "PostalAddress", "addressLocality": "Homewood", "addressRegion": "IL", "addressCountry": "US"}, "areaServed": [{"@type": "Place", "name": "Chicago Southland"}, {"@type": "Place", "name": "Chicago, IL"}]}</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<nav class="nav" aria-label="Main">
-<a class="brand" href="/"><img src="/logo-white.svg" alt="Breezy Career Services" width="157" height="48"></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
-<div class="links" id="links"><a href="/" aria-current="page">Home</a><a href="/careers">Career Services</a><a href="/business">Business Services</a><a href="/community">Community</a><a href="/resources">Free Resources</a><a href="/about">About</a><a class="cta" href="/#start">Get started</a></div>
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+<div class="wrap site-header__inner">
+<a class="site-header__logo" href="/"><img src="/logo-white.svg" alt="Breezy Career Services home" width="144" height="44"></a>
+<button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="site-header__burger" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
+<nav class="site-nav" id="site-menu" aria-label="Main">
+<ul class="site-nav__list">
+<li><a class="site-nav__link site-nav__link--careers" href="/careers"><span class="site-nav__label">For Job Seekers</span><span class="site-nav__desc">Resumes, LinkedIn and job search help</span></a></li>
+<li><a class="site-nav__link site-nav__link--business" href="/business"><span class="site-nav__label">For Businesses</span><span class="site-nav__desc">Get found on Google, websites and plans</span></a></li>
+<li><a class="site-nav__link site-nav__link--community" href="/community"><span class="site-nav__label">For Communities</span><span class="site-nav__desc">Free workshops with banks, libraries and churches</span></a></li>
+<li><a class="site-nav__link site-nav__link--resources" href="/resources"><span class="site-nav__label">Free Resources</span><span class="site-nav__desc">11 free guides. No sign-up, no catch.</span></a></li>
+<li><a class="site-nav__link site-nav__link--about" href="/about"><span class="site-nav__label">About</span><span class="site-nav__desc">Meet Shawn and why Breezy exists</span></a></li>
+</ul>
+<a class="btn btn--primary btn--sm site-nav__cta" href="/#path" data-open-pathfinder>Find my path</a>
+<p class="site-nav__extra"><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay">Pay online</a></p>
 </nav>
+</div>
 </header>
+<!-- /@header -->
 <main id="main">
-<div class="top" style="position:static"><div class="wrap hero">
-<div class="eyebrow">Career help for every stage</div>
-<h1>Your next step, done with you and for you.</h1>
-<p>Finishing high school, stuck in a job that underpays you, or running a business customers can't find? We build the resume, the plan and the listing, and we help you take the next step.</p>
-<div class="btns"><a class="btn gold" href="/careers">Career services</a><a class="btn ghost" href="/business">Business services</a><a class="btn ghost" href="/community">Community programs</a></div>
-</div></div><section id="start"><div class="wrap">
-<div class="head"><h2>Where are you headed?</h2><p>Pick your path. Every client starts with a free pre-screen or a free visibility check.</p></div>
-<div class="grid">
-<a class="path" href="/careers"><span class="eyebrow dark">For job seekers</span><h3>Career Services</h3>
-<ul><li>First Step for new graduates, from $79</li><li>Career Launch Package for underpaid professionals, $199</li><li>Career Roadmap when you need a plan first, $99</li></ul>
-<span class="go">See career services →</span></a>
-<a class="path" href="/business"><span class="eyebrow dark">For business owners</span><h3>Business Services</h3>
-<ul><li>Free Visibility Check</li><li>Business Roadmap and Business Plan</li><li>Get Found Setup and Monthly Visibility</li><li>Websites, from $350</li></ul>
-<span class="go">See business services →</span></a>
-<a class="path" href="/community"><span class="eyebrow dark">For banks, nonprofits and schools</span><h3>Community Programs</h3>
-<ul><li>Free-to-attend career and small business workshops</li><li>Sponsored sessions and workshop series</li><li>Referral partnerships for the people you serve</li></ul>
-<span class="go">See community programs →</span></a>
-</div>
-<p class="note" style="margin-top:16px">Launch prices through Jan 31, 2027.</p>
-</div></section>
-<section class="tight"><div class="wrap"><div class="band cream">
-<div><h2>Why we cost less</h2><p>You work directly with the founder, not a sales team or a room of account managers. With no agency overhead, more of what you pay goes into your work. Prices shown are launch prices through Jan 31, 2027.</p></div>
-</div></div></section>
-<section class="tight"><div class="wrap">
-<div class="head"><span class="eyebrow dark">Real results</span><h2>What happens when it's done right</h2></div>
-<div class="grid two">
-<div class="quote"><div class="big">2 recruiters. Under 24 hours.</div><p>A Chicago staff accountant heard from two recruiters for interviews in less than 24 hours after her resume and LinkedIn makeover.</p></div>
-<div class="quote"><div class="big">5 applications. One day.</div><p>A Chicago property manager earning $65K sent five highly competitive applications for roles paying $80K–$100K, all in a single day.</p></div>
-</div>
-<p style="margin-top:20px"><a href="/about">More about us →</a></p>
-</div></section>
-<section><div class="wrap"><div class="head"><h2>How it works</h2></div><div class="steps"><div class="step"><b>1</b><strong>Fill out your form</strong><span>About 10 minutes, right from your phone.</span></div><div class="step"><b>2</b><strong>Free pre-screen</strong><span>We confirm the service fits you before you pay.</span></div><div class="step"><b>3</b><strong>Intake call</strong><span>We go over your goals and get set up together.</span></div><div class="step"><b>4</b><strong>We do the work</strong><span>Resume, plan and applications, delivered to your own folder.</span></div></div></div></section>
-<section class="tight" id="hardship"><div class="wrap"><div class="band cream">
-<div><h2>Money tight? We'll work with you.</h2><p>Price shouldn't keep anyone from a better job. Tell us what you can pay, from nothing to a payment plan. No proof needed, and every request is reviewed personally.</p></div>
-<a class="btn navy" href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Ask for hardship help</a>
-</div></div></section>
 
-</main>
-<footer>
-<div class="foot">
-<div><img src="/logo-white.svg" alt="Breezy Career Services" width="144" height="44" style="display:block;margin-bottom:10px"><p>Career help for every stage, and visibility for small businesses. Run by Shawn Breeze.</p></div>
-<div><h4>Contact</h4><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay" style="margin-top:8px">Pay online: PayPal, Venmo or card →</a><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener" style="margin-top:8px">Follow us on Facebook →</a></div>
-<div><h4>Start a form</h4><a href="https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform" target="_blank" rel="noopener">First Step (graduates)</a><a href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Career Launch &amp; Roadmap</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform" target="_blank" rel="noopener">Business intake &amp; free visibility check</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Hardship help</a></div>
+<section class="hero hero--split home-hero">
+<div class="wrap hero__inner">
+<div class="hero__copy">
+<p class="eyebrow">Homewood · Chicago Southland</p>
+<h1 class="hero__title kinetic">Your next step, done with you and <span class="kinetic__word">for you.</span></h1>
+<p class="hero__lede">Resumes and job help for families, Google visibility and websites for local businesses, and free workshops for the whole neighborhood. Tell us who you are and we'll point the way.</p>
+<nav class="pathfinder" id="path" data-pathfinder aria-label="Find my path">
+<p class="pathfinder__q">I'm...</p>
+<ul class="pathfinder__options" data-pf-options>
+<li><a class="pathfinder__opt" href="/careers" data-pf-next="jobs"><span class="pathfinder__dot" style="--dot:#E07A5F" aria-hidden="true"></span>looking for a better job</a></li>
+<li><a class="pathfinder__opt" href="/careers" data-pf-result="first-step"><span class="pathfinder__dot" style="--dot:#E07A5F" aria-hidden="true"></span>helping my teen get a first job</a></li>
+<li><a class="pathfinder__opt" href="/business" data-pf-next="biz"><span class="pathfinder__dot" aria-hidden="true"></span>running or starting a business</a></li>
+<li><a class="pathfinder__opt" href="/community" data-pf-result="community"><span class="pathfinder__dot" style="--dot:#8DB596" aria-hidden="true"></span>running a program, bank, library or church</a></li>
+<li><a class="pathfinder__opt" href="/resources" data-pf-next="free"><span class="pathfinder__dot" style="--dot:#AFBDD0" aria-hidden="true"></span>just looking for free help</a></li>
+</ul>
+<div data-pf-stage aria-live="polite"></div>
+</nav>
+<ul class="hero__trust">
+<li>Free first look for everyone</li>
+<li>Money tight? No proof needed</li>
+<li>You own everything we make</li>
+</ul>
 </div>
-<div class="fine">© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.</div>
+<div class="hero__art" aria-hidden="true">
+<svg viewBox="0 0 480 460" fill="none">
+<defs>
+<linearGradient id="hh-sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0DDA6"/><stop offset="1" stop-color="#C9A24A"/></linearGradient>
+<clipPath id="hh-sky"><rect x="0" y="40" width="480" height="230"/></clipPath>
+</defs>
+<g clip-path="url(#hh-sky)">
+<circle class="home-hero__sun" cx="300" cy="262" r="128" fill="url(#hh-sun)"/>
+<g fill="#0B1726"><rect x="150" y="206" width="330" height="4"/><rect x="150" y="222" width="330" height="6"/><rect x="150" y="240" width="330" height="9"/></g>
+</g>
+<!-- Southland skyline: homes, a church, a storefront, a water tower -->
+<g fill="#13263F" stroke="#2B4C75" stroke-width="1">
+<path d="M20 270v-34l22-18 22 18v34z"/>
+<path d="M70 270v-52h34v52z"/>
+<path d="M112 270v-40l14-30 14 30v40z"/><rect x="124" y="180" width="4" height="22"/><rect x="120" y="186" width="12" height="4"/>
+<path d="M148 270v-26l18-14 18 14v26z"/>
+<path d="M352 270v-44h58v44z"/><rect x="352" y="222" width="58" height="8" fill="#A8452E" stroke="none"/>
+<path d="M418 270v-30l20-16 20 16v30z"/>
+<g transform="translate(196 186)"><ellipse cx="22" cy="12" rx="22" ry="12"/><rect x="8" y="22" width="3" height="62"/><rect x="33" y="22" width="3" height="62"/><rect x="20" y="22" width="3" height="62"/></g>
+</g>
+<g fill="#E8D08F" opacity=".85"><rect x="78" y="228" width="6" height="8" rx="1"/><rect x="90" y="228" width="6" height="8" rx="1"/><rect x="78" y="246" width="6" height="8" rx="1"/><rect x="362" y="240" width="10" height="10" rx="1"/><rect x="380" y="240" width="10" height="10" rx="1"/><rect x="34" y="246" width="7" height="9" rx="1"/><rect x="432" y="248" width="7" height="9" rx="1"/></g>
+<path d="M0 270H480" stroke="#C9A24A" stroke-opacity=".6" stroke-width="1.5"/>
+<path class="draw" pathLength="1" d="M48 460C140 400 250 330 292 272" stroke="#E07A5F" stroke-width="5" stroke-linecap="round" style="--d:.2s"/>
+<path class="draw" pathLength="1" d="M248 460C268 390 290 320 300 272" stroke="#C9A24A" stroke-width="5" stroke-linecap="round" style="--d:.45s"/>
+<path class="draw" pathLength="1" d="M462 460C392 390 340 320 308 272" stroke="#8DB596" stroke-width="5" stroke-linecap="round" style="--d:.7s"/>
+<g class="home-hero__float home-hero__float--a" transform="translate(28 76) rotate(-6)"><rect width="112" height="140" rx="12" fill="#FFFDF8"/><rect x="16" y="18" width="50" height="8" rx="4" fill="#13263F"/><rect x="16" y="34" width="80" height="5" rx="2.5" fill="#AFBDD0"/><rect x="16" y="46" width="64" height="5" rx="2.5" fill="#AFBDD0"/><rect x="16" y="64" width="38" height="6" rx="3" fill="#A8452E"/><rect x="16" y="78" width="80" height="5" rx="2.5" fill="#DCE4EE"/><rect x="16" y="90" width="74" height="5" rx="2.5" fill="#DCE4EE"/><rect x="16" y="102" width="58" height="5" rx="2.5" fill="#DCE4EE"/><circle cx="88" cy="120" r="12" fill="#C9A24A"/><path d="M82 120l4 4 8-8" stroke="#0B1726" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="home-hero__float home-hero__float--b" transform="translate(350 64) rotate(5)"><rect width="112" height="86" rx="12" fill="#FFFDF8"/><path d="M30 22c0 14-12 26-12 26S6 36 6 22a12 12 0 0124 0z" transform="translate(6 4)" fill="#A8452E"/><circle cx="24" cy="26" r="4.5" fill="#FFFDF8"/><rect x="48" y="18" width="48" height="7" rx="3.5" fill="#13263F"/><text x="48" y="44" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#8A6A1F">★★★★★</text><rect x="14" y="60" width="84" height="12" rx="6" fill="#C9A24A"/></g>
+<g class="home-hero__float home-hero__float--c" transform="translate(330 330)"><rect width="128" height="74" rx="14" fill="#1E3A5F" stroke="#2B4C75"/><circle cx="30" cy="30" r="10" fill="#8DB596"/><circle cx="56" cy="26" r="10" fill="#E8D08F"/><circle cx="82" cy="30" r="10" fill="#E07A5F"/><circle cx="106" cy="27" r="8" fill="#AFBDD0"/><rect x="18" y="50" width="92" height="8" rx="4" fill="#2B4C75"/></g>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="section" id="start">
+<div class="wrap">
+<div class="section-head section-head--center">
+<p class="eyebrow">Three doors, one neighbor</p>
+<h2>Where are you headed?</h2>
+<p>Pick your door. Every client starts with a free pre-screen or a free visibility check, so you know it fits before you pay a thing.</p>
+</div>
+<div class="grid-auto home-doors" style="--min:270px">
+<a class="door-card door-card--careers" href="/careers" data-reveal><span class="door-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span class="door-card__who">For job seekers and families</span><h3>Career Services</h3><ul><li>First Step for new graduates and first jobs</li><li>Career Launch Package for underpaid professionals</li><li>Career Roadmap when you need a plan first</li></ul><p class="door-card__from"><small>from</small>$79</p><span class="door-card__go">See career services <span class="btn__arrow" aria-hidden="true">→</span></span></a>
+<a class="door-card door-card--business" href="/business" data-reveal style="--d:.1s"><span class="door-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l1.5-5h13L20 10M4 10v10h16V10M4 10h16"/><path d="M10 20v-5h4v5"/></svg></span><span class="door-card__who">For business owners</span><h3>Business Services</h3><ul><li>Free Visibility Check</li><li>Get Found Setup and Monthly Visibility</li><li>Business Roadmap and Business Plan</li><li>Websites, from $350</li></ul><p class="door-card__from"><small>start</small>Free</p><span class="door-card__go">See business services <span class="btn__arrow" aria-hidden="true">→</span></span></a>
+<a class="door-card door-card--community" href="/community" data-reveal style="--d:.2s"><span class="door-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><span class="door-card__who">For banks, nonprofits, libraries and schools</span><h3>Community Programs</h3><ul><li>Free-to-attend career and small business workshops</li><li>Sponsored sessions and workshop series</li><li>Referral partnerships for the people you serve</li></ul><p class="door-card__from"><small>attendees pay</small>$0</p><span class="door-card__go">See community programs <span class="btn__arrow" aria-hidden="true">→</span></span></a>
+</div>
+<p class="u-center u-small u-muted u-mt-5">Launch prices through Jan 31, 2027.</p>
+</div>
+</section>
+
+<section class="section section--deep home-built" aria-labelledby="built-title">
+<div class="wrap split home-built__split">
+<div class="stack home-built__copy">
+<p class="eyebrow">Proof we build</p>
+<h2 id="built-title" class="home-built__title">You're looking at our&nbsp;work.</h2>
+<p class="lede">This site was designed and built by Breezy, by hand, for phones first. In newer browsers the headline up top stretches as you scroll, and the paths draw themselves in. The "Find my path" tool answers you right in your browser. Your business can have a site that feels this alive.</p>
+<div class="home-stretch" data-stretch>
+<p class="home-stretch__word" data-stretch-word aria-hidden="true">Breezy</p>
+<label class="home-stretch__control"><span>Try it: stretch our font</span><input type="range" min="62" max="125" value="100" data-stretch-input></label>
+<p class="u-small home-stretch__note">One font, many shapes. We pick type that fits your brand, not a template.</p>
+</div>
+<ul class="home-specs">
+<li><b class="u-num">0</b><span>trackers or ads on this site</span></li>
+<li><b class="u-num">1</b><span>"Pause motion" button in the footer</span></li>
+<li><b class="u-num">100%</b><span>usable with a keyboard or with JavaScript off</span></li>
+</ul>
+<div class="cluster">
+<a class="btn btn--primary btn--lg" href="/business#websites">See website packages <span class="btn__arrow" aria-hidden="true">→</span></a>
+<a class="btn btn--ghost" href="/business#check">Free visibility check first</a>
+</div>
+</div>
+<div class="home-built__devices" aria-hidden="true">
+<div class="device device--phone home-built__phone"><div class="device__screen"><div class="mini-site">
+<p class="mini-site__bar">Ridge Road Bakery <span class="tag tag--business">Sample</span></p>
+<div class="mini-site__hero"><b>Warm bread by 7 AM.</b><span>Order ahead, pick up on your way.</span><span class="mini-site__call">Tap to call</span></div>
+<div class="mini-site__map"></div>
+<p class="mini-site__row"><span>Hours</span><span>Tue–Sun · 7–3</span></p>
+<p class="mini-site__row"><span>★★★★★</span><span>Reviews</span></p>
+<p class="mini-site__row mini-site__row--extra"><span>Cakes</span><span>Order online</span></p>
+<span class="mini-site__call mini-site__call--wide">Order ahead</span>
+<p class="mini-site__fine">Made-up sample business</p>
+</div></div></div>
+<div class="home-built__badge"><span>This site was built by</span><strong>Breezy.</strong></div>
+</div>
+</div>
+</section>
+
+<section class="section section--cream" aria-labelledby="free-title">
+<div class="wrap stack" style="--gap:var(--s-7)">
+<div class="section-head">
+<p class="eyebrow">Free, for real</p>
+<h2 id="free-title">Help that costs <span class="u-scribble">nothing.</span></h2>
+<p>No sign-up walls and no catch. We'd rather you leave with something useful than leave empty-handed.</p>
+</div>
+<div class="grid-auto home-free" style="--min:280px">
+<article class="card home-free__card home-free__card--guides" data-reveal>
+<span class="tag tag--guides">Free resources</span>
+<h3>11 free guides you can use tonight</h3>
+<p>Plain-language guides with templates and checklists you can download. Written for real people, checked December 2026.</p>
+<ul class="home-free__list">
+<li><a href="/resume-templates">Free resume templates</a></li>
+<li><a href="/credit">Free credit help</a></li>
+<li><a href="/job-scams">How to spot a job scam</a></li>
+<li><a href="/first-job">Your first job</a></li>
+<li><a href="/budget">Budget basics</a></li>
+</ul>
+<a class="btn btn--line" href="/resources">All 11 free guides <span class="btn__arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="card home-free__card home-free__card--workshops" data-reveal style="--d:.1s">
+<span class="tag tag--community">Free workshops</span>
+<h3>Workshops that come to you</h3>
+<p>Free to attend. We teach them with banks, libraries, churches and nonprofits across the Chicago Southland.</p>
+<ul class="cluster home-free__topics">
+<li>Resumes That Get Calls</li><li>LinkedIn and the Job Search</li><li>Interview Ready</li><li>Your First Resume</li><li>Get Your Business Found on Google</li><li>Starting a Business: First Steps</li><li>Understanding Your Credit Report</li>
+</ul>
+<a class="btn btn--line" href="/community#workshops">Plan a workshop <span class="btn__arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="card home-free__card home-free__card--check" data-reveal style="--d:.2s">
+<span class="tag tag--business">Free visibility check</span>
+<h3>Can customers find your business?</h3>
+<p>We check your website, Google listing, reviews and directories, then email you a short list of what's costing you calls within 3 business days. No cost, no obligation.</p>
+<div class="home-check" aria-hidden="true">
+<div class="home-check__row"><i class="is-ok"></i><span>Google listing claimed</span></div>
+<div class="home-check__row"><i class="is-bad"></i><span>Hours missing</span></div>
+<div class="home-check__row"><i class="is-ok"></i><span>Tap-to-call works</span></div>
+<div class="home-check__row"><i class="is-bad"></i><span>Only 3 reviews</span></div>
+</div>
+<a class="btn btn--dark" href="https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform" target="_blank" rel="noopener">Get your free check<span class="u-visually-hidden"> (opens in a new tab)</span></a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="packages-title">
+<div class="wrap stack" style="--gap:var(--s-7)">
+<div class="section-head">
+<p class="eyebrow">Career packages</p>
+<h2 id="packages-title">Which one sounds like you?</h2>
+<p>Launch prices through Jan 31, 2027. Not sure? Choose "Not sure yet" on the form and we'll help you decide.</p>
+</div>
+<div class="pricing">
+<article class="price-card">
+<p class="price-card__for">Just finished high school</p><h3 class="price-card__name">First Step</h3>
+<p class="price"><s class="price__was"><span class="u-visually-hidden">Regular price </span>$99</s><span class="price__now"><span class="u-visually-hidden">Launch price </span>$79</span></p>
+<p class="price__note">Launch price through Jan 31, 2027</p>
+<ul class="checklist"><li>Your first resume. We'll find experience you didn't know counts.</li><li>A plan comparing jobs, trades, certifications and school</li><li>5 entry jobs with room to grow, picked for you</li><li>Interview prep and a first-job checklist</li></ul>
+<p class="price-card__fine">Under 18? A parent or guardian signs off before we start.</p>
+<a class="btn btn--dark btn--block price-card__cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform" target="_blank" rel="noopener">Start the graduate form<span class="u-visually-hidden"> (opens in a new tab)</span></a>
+<p class="price-card__care"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2 0 3.4 1.1 4.4 2.6 1-1.5 2.4-2.6 4.4-2.6 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21Z"/></svg><span>Money tight? <a href="#hardship">Ask about hardship help</a>. No proof needed.</span></p>
+</article>
+<article class="price-card price-card--featured">
+<p class="price-card__ribbon">Most popular</p>
+<p class="price-card__for">Underpaid and ready to move up</p><h3 class="price-card__name">Career Launch Package</h3>
+<p class="price"><s class="price__was"><span class="u-visually-hidden">Regular price </span>$249</s><span class="price__now"><span class="u-visually-hidden">Launch price </span>$199</span><span class="price__extra">+$150 for a video intro</span></p>
+<p class="price__note">Launch price through Jan 31, 2027</p>
+<ul class="checklist"><li>New resume and a cover letter for every job</li><li>LinkedIn makeover: ready-to-paste content and a custom banner</li><li>5 jobs paying more than you make now, ready to submit</li><li>Interview prep, salary script and follow-up emails</li></ul>
+<p class="price-card__fine">Done in about 7 days. For professionals with 3+ years of experience.</p>
+<a class="btn btn--primary btn--block price-card__cta" href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Start the Career Launch form<span class="u-visually-hidden"> (opens in a new tab)</span></a>
+<p class="price-card__care"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2 0 3.4 1.1 4.4 2.6 1-1.5 2.4-2.6 4.4-2.6 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21Z"/></svg><span>Money tight? <a href="#hardship">Ask about hardship help</a>.</span></p>
+</article>
+<article class="price-card">
+<p class="price-card__for">Need a plan first</p><h3 class="price-card__name">Career Roadmap</h3>
+<p class="price"><s class="price__was"><span class="u-visually-hidden">Regular price </span>$129</s><span class="price__now"><span class="u-visually-hidden">Launch price </span>$99</span></p>
+<p class="price__note">Launch price through Jan 31, 2027</p>
+<ul class="checklist"><li>A check of what your field pays and what it asks for</li><li>A 45-minute strategy call</li><li>A written plan to close the gap</li><li>A raise script and a 30-day check-in</li></ul>
+<p class="price-card__fine">The $99 counts toward the Career Launch Package within 6 months.</p>
+<a class="btn btn--dark btn--block price-card__cta" href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Start the Roadmap form<span class="u-visually-hidden"> (opens in a new tab)</span></a>
+<p class="price-card__care"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2 0 3.4 1.1 4.4 2.6 1-1.5 2.4-2.6 4.4-2.6 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21Z"/></svg><span>Money tight? <a href="#hardship">Ask about hardship help</a>.</span></p>
+</article>
+</div>
+<p class="u-center"><a class="btn btn--text" href="/careers#services">Compare everything, including add-ons <span class="btn__arrow" aria-hidden="true">→</span></a></p>
+</div>
+</section>
+
+<section class="section section--cream" aria-labelledby="results-title">
+<div class="wrap stack" style="--gap:var(--s-7)">
+<div class="section-head">
+<p class="eyebrow">Real results</p>
+<h2 id="results-title">What happens when it's done right</h2>
+</div>
+<div class="grid-auto" style="--min:300px">
+<div class="result" data-reveal><p class="result__big"><span data-countup>2</span> recruiters. Under <span data-countup>24</span> hours.</p><p>A Chicago staff accountant heard from two recruiters for interviews in less than 24 hours after her resume and LinkedIn makeover.</p></div>
+<div class="result result--dark" data-reveal style="--d:.1s"><p class="result__big"><span data-countup>5</span> applications. One day.</p><p>A Chicago property manager earning $65K sent five highly competitive applications for roles paying $80K–$100K, all in a single day.</p></div>
+</div>
+<div>
+<h3 class="home-steps__title">How it works</h3>
+<ol class="steps u-mt-5" data-reveal="line">
+<li><h3 class="steps__title">Fill out your form</h3><p>About 10 minutes, right from your phone.</p></li>
+<li><h3 class="steps__title">Free pre-screen</h3><p>We confirm the service fits you before you pay.</p></li>
+<li><h3 class="steps__title">Intake call</h3><p>We go over your goals. We never ask for your passwords.</p></li>
+<li><h3 class="steps__title">We do the work</h3><p>Resume, plan and applications, delivered to your own folder.</p></li>
+</ol>
+<p class="u-small u-muted u-mt-4">Business owners start with the free visibility check instead.</p>
+</div>
+</div>
+</section>
+
+<section class="section t-warm home-shawn" aria-labelledby="shawn-title">
+<div class="wrap split home-shawn__split">
+<figure class="home-shawn__photo">
+<!-- PHOTO SLOT: Shawn's portrait. When the real photo is ready, replace the <div class="home-shawn__frame">…</div> below with:
+     <img src="/assets/img/home/shawn.jpg" alt="" width="640" height="800" loading="lazy" decoding="async" class="home-shawn__img">
+     Keep alt="" (his name is right beside it). A warm, natural-light shot works best, ideally in Homewood or at a workshop. Portrait, 4:5. -->
+<div class="home-shawn__frame" aria-hidden="true">
+<svg viewBox="0 0 320 400" fill="none"><rect width="320" height="400" rx="28" fill="#F4EAD2"/><circle cx="250" cy="90" r="54" fill="#E8D08F" opacity=".7"/><path class="draw" pathLength="1" d="M40 320c40-30 80-40 120-30s80 10 120-20" stroke="#A8452E" stroke-width="3" stroke-linecap="round"/><text x="50%" y="56%" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="120" font-weight="600" fill="#13263F">SB</text></svg>
+</div>
+<figcaption class="home-shawn__caption">Shawn Breeze · Founder</figcaption>
+</figure>
+<div class="stack home-shawn__copy">
+<p class="eyebrow">Meet Shawn</p>
+<h2 id="shawn-title">Everyone deserves someone in their corner.</h2>
+<p class="lede">I've watched too many good, hardworking people get passed over. Not for lack of talent, but because nobody showed them how to tell their story. When you work with Breezy, you work with me.</p>
+<figure class="quote"><blockquote><p>When you win, your family wins and your community wins. That's the whole point.</p></blockquote><figcaption><span class="quote__avatar" aria-hidden="true">SB</span><span><strong>Shawn Breeze</strong>Based in Homewood, serving the Chicago Southland</span></figcaption></figure>
+<p><a class="btn btn--line" href="/about">Read Shawn's story <span class="btn__arrow" aria-hidden="true">→</span></a></p>
+</div>
+</div>
+</section>
+
+<section class="section section--tight t-warm home-care" id="hardship">
+<div class="wrap">
+<div class="care-band care-band--navy">
+<div><p class="eyebrow">Money tight?</p><h2>We'll work with you.</h2><p class="u-mt-4">Price shouldn't keep anyone from a better job. Tell us what you can pay, from nothing to a payment plan. No proof needed, and every request is reviewed personally.</p>
+<ul class="care-band__options"><li>Pay in full</li><li>A payment plan</li><li>What you can, even nothing</li></ul></div>
+<div class="care-band__side"><p class="care-band__sign">"Price shouldn't be the thing that stops anyone." Shawn</p><a class="btn btn--primary btn--lg" href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Ask for hardship help<span class="u-visually-hidden"> (opens in a new tab)</span></a></div>
+</div>
+</div>
+</section>
+
+<section class="section section--tight">
+<div class="wrap">
+<div class="cta-band"><div class="cta-band__copy"><h2>Not sure where to start?</h2><p>Take the 20-second pathfinder. Nothing you tap leaves your device.</p></div><a class="btn btn--primary btn--lg" href="/#path" data-open-pathfinder>Find my path <span class="btn__arrow" aria-hidden="true">→</span></a></div>
+</div>
+</section>
+
+<!-- @actionbar --><!-- /@actionbar -->
+</main>
+<!-- @footer -->
+<footer class="site-footer">
+<div class="wrap site-footer__grid">
+<div class="site-footer__brand">
+<img src="/logo-white.svg" alt="Breezy Career Services" width="151" height="46" loading="lazy">
+<p>Career help for every stage, and visibility for small businesses. Run by Shawn Breeze.</p>
+<p class="site-footer__place"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22s7-6.6 7-12.5A7 7 0 0 0 5 9.5C5 15.4 12 22 12 22Zm0-10a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span>Based in Homewood, serving the Chicago Southland. Free guides for everyone, everywhere.</span></p>
+</div>
+<div>
+<h2>Start here</h2>
+<ul>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform" target="_blank" rel="noopener">First Step (graduates)<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Career Launch &amp; Roadmap<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform" target="_blank" rel="noopener">Business intake &amp; free visibility check<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Hardship help<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/community#workshops">Plan a workshop</a></li>
+</ul>
+</div>
+<div>
+<h2>Free resources</h2>
+<ul>
+<li><a href="/resume-templates">Free resume templates</a></li>
+<li><a href="/credit">Free credit help</a></li>
+<li><a href="/job-scams">Spot a job scam</a></li>
+<li><a href="/get-found-on-google">Get found on Google</a></li>
+<li><a href="/resources">All 11 free guides →</a></li>
+</ul>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></li>
+<li><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener">Follow us on Facebook<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/pay">Pay online: PayPal, Venmo or card →</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap site-footer__bottom">
+<p class="site-footer__fine" data-disclaimer>© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.</p>
+<div class="site-footer__tools"><button type="button" data-motion-toggle aria-pressed="false">Pause motion</button><button type="button" data-forget>Forget me on this device</button></div>
+</div>
 </footer>
-<script>
-(function(){var b=document.querySelector('.menu-btn'),l=document.getElementById('links');b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});})();
-</script>
+<!-- /@footer -->
 </body>
 </html>

@@ -1,0 +1,7 @@
+/* page: second-chances. Legacy pieces breezy.css doesn't cover. Loaded after guide.css. */
+.two-up{display:grid;gap:var(--s-4);grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));margin:var(--s-4) 0}
+.two-up>div{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:clamp(1.1rem,1rem + .5vw,1.4rem);box-shadow:var(--shadow-1);display:grid;gap:var(--s-2);align-content:start}
+.two-up ul{padding-left:1.25rem;display:grid;gap:.3rem}
+.say{max-width:52rem;margin:var(--s-4) 0;padding:1rem 1.2rem;border-radius:var(--r-md);background:var(--white);border:1.5px dashed var(--gold-500);font-style:italic;color:var(--ink)}
+.say b{display:block;margin-bottom:.35rem;font-style:normal;font-family:var(--font-head);color:var(--navy-800)}
+.help-grid .card p{overflow-wrap:anywhere}

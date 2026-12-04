@@ -1,0 +1,38 @@
+/* page: resources. The plan card, loaded on first use by resources.js. */
+.plan{display:grid;gap:.85rem}
+.plan:focus{outline:none}
+.plan__kicker{font:700 .76rem var(--font-head);letter-spacing:.12em;text-transform:uppercase;color:var(--terracotta)}
+.plan__name{font:600 var(--step-3)/1.05 var(--font-warm);color:var(--navy-800)}
+.plan__intro{color:var(--ink-2)}
+.plan__steps{list-style:none;padding:0;margin:.25rem 0 0;display:grid;gap:.6rem;counter-reset:plan}
+.plan__step{display:grid;grid-template-columns:auto 1fr;gap:.9rem;padding:1rem;border-radius:var(--r-md);background:var(--cream-50);border:1px solid var(--line)}
+.plan__step h4{font:700 1.08rem/1.25 var(--font-head);color:var(--navy-800);margin:.1rem 0 .2rem}
+.plan__step p{font-size:.93rem;color:var(--ink-2)}
+.plan__step a{display:inline-flex;align-items:center;gap:.3rem;min-height:40px;font-weight:700;color:var(--navy-700)}
+.plan__when{font:700 .72rem var(--font-head)!important;letter-spacing:.1em;text-transform:uppercase;color:var(--terracotta)!important}
+.plan__check{position:relative;display:grid;place-items:center;width:2.6rem;height:2.6rem;cursor:pointer}
+.plan__check input{appearance:none;-webkit-appearance:none;margin:0;width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid var(--navy-600);background:var(--white);cursor:pointer;transition:background-color var(--dur-1),border-color var(--dur-1)}
+.plan__check input:checked{background:var(--sage) var(--i-check-white) center/60% no-repeat;border-color:var(--sage)}
+.plan__check input:focus-visible{box-shadow:var(--focus-ring)}
+.plan__step:has(input:checked) h4{text-decoration:line-through;text-decoration-color:var(--sage);text-decoration-thickness:2px}
+.plan__actions{display:flex;flex-wrap:wrap;gap:.45rem}
+.plan__actions .btn[disabled]{opacity:1;cursor:default;--b-bg:var(--sage-100);--b-fg:var(--sage);box-shadow:none}
+.no-touch .plan__sms{display:none}
+@media (hover:hover) and (pointer:fine){.plan__sms{display:none}}
+.plan__privacy{font-size:.85rem;color:var(--ink-2)}
+.plan__printhead,.plan__url{display:none}
+.plan__privacy button{min-height:40px;padding:.2rem .15rem;border:0;background:none;color:var(--navy-700);font:600 .86rem var(--font-body);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+/* print: just the plan */
+@media print{
+  #print-root .plan{gap:8pt;font-size:11pt}
+  #print-root .plan__printhead{display:block;font-size:9pt;color:#333;border-bottom:1px solid #999;padding-bottom:4pt}
+  #print-root .plan__url{display:block;font-size:9pt;color:#333}
+  #print-root .plan__step{background:#fff;border:1px solid #999;break-inside:avoid}
+  #print-root .plan__step a{display:none}
+  #print-root .plan__check input{border:2px solid #000;background:#fff}
+}
+#print-root{display:none}
+@media print{
+  html.is-print-root body>*:not(#print-root){display:none!important}
+  html.is-print-root #print-root{display:block}
+}

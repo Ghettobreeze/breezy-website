@@ -1,0 +1,75 @@
+/* page: credit. The in-browser dispute letter builder (#letter-builder). Loaded after guide.css. */
+.lb{margin-top:var(--s-5);border-radius:var(--r-xl);background:linear-gradient(180deg,var(--cream-50),var(--paper) 40%);border:1px solid var(--line);padding:clamp(1.25rem,.75rem + 2.5vw,2.5rem);display:grid;gap:var(--s-5);scroll-margin-top:calc(var(--header-h) + 4.5rem);box-shadow:var(--shadow-1)}
+.lb__intro{display:grid;gap:.6rem;max-width:44rem}
+.t-warm .lb__title{font:600 var(--step-2)/1.1 var(--font-warm);color:var(--navy-800)}
+.lb__intro>p:not(.eyebrow){color:var(--ink-2)}
+.lb__privacy{display:flex;gap:.5rem;align-items:flex-start;font-size:.9rem;font-weight:600;color:var(--sage)!important}
+.lb__privacy::before{content:"";flex:none;width:1.05rem;height:1.05rem;margin-top:.15rem;background:currentColor;-webkit-mask:var(--i-lock) center/contain no-repeat;mask:var(--i-lock) center/contain no-repeat}
+.lb__nojs{display:none;padding:1rem 1.25rem;border-radius:var(--r-md);background:var(--white);border:1px dashed var(--line)}
+.no-js .lb__nojs{display:block}
+.no-js .lb__grid{display:none}
+.lb__grid{display:grid;gap:var(--s-5);align-items:start}
+@media (min-width:62em){.lb__grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.lb__out{position:sticky;top:calc(var(--header-h) + 1rem)}}
+
+/* form */
+.lb__form{display:grid;gap:var(--s-4);min-width:0}
+.lb__form fieldset{margin:0;min-width:0;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);padding:1rem 1.1rem 1.15rem;display:grid;gap:.75rem}
+.lb__form legend{float:left;width:100%;padding:0;margin-bottom:.2rem;font:700 1.02rem var(--font-head);color:var(--navy-800)}
+.lb__form legend+*{clear:both}
+.lb__row{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr))}
+.lb__f{display:grid;gap:.3rem;font-weight:600;font-size:.92rem;color:var(--ink)}
+.lb__f small,.lb__label small{font-weight:500;color:var(--ink-2)}
+.lb__f input,.lb__f textarea{width:100%;min-height:48px;padding:.65rem .8rem;border:1.5px solid #CFC6B2;border-radius:var(--r-sm);background:var(--paper);font:400 1rem/1.4 var(--font-body);color:var(--ink)}
+.lb__f textarea{resize:vertical;min-height:4.2rem}
+.lb__f input::placeholder,.lb__f textarea::placeholder{color:#7A7F88}
+.lb__f input:focus-visible,.lb__f textarea:focus-visible{border-color:var(--navy-800);box-shadow:var(--focus-ring)}
+.lb__label{font-weight:600;font-size:.92rem;margin-bottom:.35rem}
+.lb__hint{font-size:.86rem;color:var(--ink-2)}
+.lb__kind{background:transparent!important;border:0!important;padding:0!important}
+.lb__kind{grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr))}
+.lb__choice{position:relative;display:block;cursor:pointer}
+.lb__choice input,.lb__pill input{position:absolute;opacity:0;width:1px;height:1px}
+.lb__choice span{display:grid;gap:.15rem;min-height:64px;padding:.85rem 1rem .85rem 3rem;border-radius:var(--r-md);border:1.5px solid var(--line);background:var(--white);transition:border-color var(--dur-1),box-shadow var(--dur-1)}
+.lb__choice span::before{content:"";position:absolute;left:1rem;top:1.05rem;width:1.25rem;height:1.25rem;border-radius:50%;border:2px solid var(--navy-600);background:var(--white)}
+.lb__choice small{font-size:.85rem;color:var(--ink-2)}
+.lb__choice input:checked+span{border-color:var(--navy-800);box-shadow:inset 0 0 0 1px var(--navy-800)}
+.lb__choice input:checked+span::before{border-color:var(--navy-800);background:radial-gradient(circle,var(--gold-500) 0 42%,var(--navy-800) 46%)}
+.lb__choice input:focus-visible+span,.lb__pill input:focus-visible+span{box-shadow:var(--focus-ring)}
+.lb__pills{display:flex;flex-wrap:wrap;gap:.5rem}
+.lb__pill{position:relative;cursor:pointer}
+.lb__pill span{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.45rem 1rem;border-radius:var(--r-pill);border:1.5px solid #CFC6B2;background:var(--white);font:600 .93rem var(--font-body);color:var(--ink);transition:background-color var(--dur-1),border-color var(--dur-1)}
+.lb__pill input:checked+span{background:var(--navy-800);border-color:var(--navy-800);color:var(--white)}
+.lb__pill input[type=checkbox]:checked+span::before{content:"";width:.9rem;height:.9rem;background:var(--i-check-white) center/contain no-repeat}
+.lb__more{border-top:1px dashed var(--line);padding-top:.75rem;display:grid;gap:.75rem}
+.lb__more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--navy-700)}
+.lb__more[open]{display:grid}
+.lb__more[open]>*+*{margin-top:.75rem}
+[data-lb-kind=bureau] [data-lb-for=company],[data-lb-kind=company] [data-lb-for=bureau]{display:none}
+.lb__jump{display:flex}
+@media (min-width:62em){.lb__jump{display:none}}
+
+/* output */
+.lb__out{display:grid;gap:var(--s-3);min-width:0}
+.lb__bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1rem}
+.lb__status{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.lb__status.is-ready{color:var(--sage)}
+.lb__actions{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.lb__reset{min-height:40px;padding:.3rem .5rem;border:0;background:none;color:var(--ink-2);font:600 .88rem var(--font-body);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.lb__paper{position:relative;background:var(--white);color:#1d1d1f;border-radius:4px;padding:clamp(1.25rem,.75rem + 2.5vw,2.75rem) clamp(1.1rem,.5rem + 2.5vw,2.5rem);box-shadow:0 1px 0 var(--line),0 18px 40px -18px rgb(19 38 63/.35),0 2px 6px rgb(19 38 63/.06);font:400 .95rem/1.55 var(--font-body);display:grid;gap:.9rem;overflow-wrap:anywhere}
+.lb__paper::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--gold-500),var(--terracotta));border-radius:4px 4px 0 0}
+.lb__paper p{margin:0;white-space:pre-wrap}
+.lb__paper:focus-visible{box-shadow:var(--focus-ring)}
+.lb-block{white-space:pre-line}
+.lb-blank{background:#FFF3C4;color:#6B5A1E;border-radius:3px;padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font-style:normal}
+.lb-sign{height:2.6rem;border-bottom:1px solid #555;width:min(16rem,70%)}
+.lb-re{font-weight:700}
+.lb__tips{display:grid;gap:.5rem;padding:1rem 1.1rem;border-radius:var(--r-md);background:var(--white);border:1px solid var(--line);font-size:.9rem;color:var(--ink-2)}
+.lb__tips strong{color:var(--navy-800)}
+
+/* printing just the letter (credit.js clones it into #print-root) */
+@media print{
+  #print-root .lb__paper{box-shadow:none;padding:0;font:400 11.5pt/1.5 Georgia,"Times New Roman",serif;color:#000;gap:10pt}
+  #print-root .lb__paper::before{display:none}
+  #print-root .lb-blank{background:none;color:transparent;border-bottom:1px solid #000;padding:0 2.5em}
+  #print-root .lb-blank.is-long{display:inline-block;min-width:60%}
+}

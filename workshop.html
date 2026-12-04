@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Workshop Sign-Up | Breezy Career Services</title>
 <meta name="description" content="Attended a Breezy workshop? Sign up for free job matches by email and 50% off our resume services.">
@@ -17,57 +16,150 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://breezycareerservices.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#13263F">
+<!-- @head-common -->
+<meta name="theme-color" content="#0B1726">
+<meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/breezy.css?v=20261204">
+<script>document.documentElement.classList.replace('no-js','js');try{if(localStorage.getItem('breezy:motion')==='"off"')document.documentElement.dataset.motion='off'}catch(e){}</script>
+<script src="/assets/breezy.js?v=20261204" defer></script>
+<!-- /@head-common -->
+<link rel="stylesheet" href="/assets/pages/workshop.css?v=1">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<nav class="nav" aria-label="Main">
-<a class="brand" href="/"><img src="/logo-white.svg" alt="Breezy Career Services" width="157" height="48"></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
-<div class="links" id="links"><a href="/">Home</a><a href="/careers">Career Services</a><a href="/business">Business Services</a><a href="/community">Community</a><a href="/resources">Free Resources</a><a href="/about">About</a><a class="cta" href="/#start">Get started</a></div>
+<body class="t-warm">
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+<div class="wrap site-header__inner">
+<a class="site-header__logo" href="/"><img src="/logo-white.svg" alt="Breezy Career Services home" width="144" height="44"></a>
+<button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="site-header__burger" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
+<nav class="site-nav" id="site-menu" aria-label="Main">
+<ul class="site-nav__list">
+<li><a class="site-nav__link site-nav__link--careers" href="/careers"><span class="site-nav__label">For Job Seekers</span><span class="site-nav__desc">Resumes, LinkedIn and job search help</span></a></li>
+<li><a class="site-nav__link site-nav__link--business" href="/business"><span class="site-nav__label">For Businesses</span><span class="site-nav__desc">Get found on Google, websites and plans</span></a></li>
+<li><a class="site-nav__link site-nav__link--community" href="/community"><span class="site-nav__label">For Communities</span><span class="site-nav__desc">Free workshops with banks, libraries and churches</span></a></li>
+<li><a class="site-nav__link site-nav__link--resources" href="/resources"><span class="site-nav__label">Free Resources</span><span class="site-nav__desc">11 free guides. No sign-up, no catch.</span></a></li>
+<li><a class="site-nav__link site-nav__link--about" href="/about"><span class="site-nav__label">About</span><span class="site-nav__desc">Meet Shawn and why Breezy exists</span></a></li>
+</ul>
+<a class="btn btn--primary btn--sm site-nav__cta" href="/#path" data-open-pathfinder>Find my path</a>
+<p class="site-nav__extra"><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay">Pay online</a></p>
 </nav>
+</div>
 </header>
+<!-- /@header -->
+<!-- Attendee-only page: reached by the QR code or link handed out at a live session. noindex, not in the sitemap, not linked from nav or guides. -->
 <main id="main">
-<div class="top" style="position:static"><div class="wrap hero">
-<div class="eyebrow">Thanks for coming to a Breezy workshop</div>
-<h1>Your next step takes about 3 minutes.</h1>
-<p>Fill out the form below and we'll email you current job openings that fit your experience, plus your attendee discount on resume help.</p>
-<div class="btns"><a class="btn gold" href="#signup">Fill out the form</a><a class="btn ghost" href="/careers">See our career services</a></div>
-</div></div>
 
-<section class="tight"><div class="wrap">
-<div class="grid two">
-<div class="card"><div class="eyebrow dark">Free</div><h3>Job matches by email</h3><ul><li>Current openings near you that fit your experience and pay range</li><li>We skip postings that look like scams</li><li>Sent to the email you give us</li></ul></div>
-<div class="card feature"><div class="eyebrow dark">Workshop attendees only</div><h3>50% off resume services</h3><ul><li>Half off First Step, the Career Launch Package or the Career Roadmap</li><li>Good for 30 days after your workshop</li><li>Check the box on the form and we'll send your discount details</li><li>Questions? Email breezycareerservices@gmail.com</li></ul></div>
+<section class="hero hero--split ws-hero">
+<div class="wrap hero__inner">
+<div class="hero__copy">
+<p class="eyebrow">Thanks for coming to a Breezy workshop</p>
+<h1 class="hero__title">Your next step takes about 3 minutes.</h1>
+<p class="hero__lede">Fill out the form below and we'll email you current job openings that fit your experience, plus your attendee discount on resume help.</p>
+<div class="hero__actions">
+<a class="btn btn--warm btn--lg" href="#signup">Fill out the form <span class="btn__arrow" aria-hidden="true">↓</span></a>
+<a class="btn btn--line btn--lg" href="/careers">See our career services</a>
 </div>
-</div></section>
+</div>
+<div class="hero__art ws-art" aria-hidden="true">
+<svg viewBox="0 0 420 360" fill="none">
+<circle cx="250" cy="170" r="130" fill="#F4EAD2"/>
+<g transform="translate(70 60) rotate(-5)"><rect width="180" height="230" rx="16" fill="#FFFDF8" stroke="#E6DFCF" stroke-width="2"/><rect x="22" y="26" width="80" height="12" rx="6" fill="#13263F"/><rect x="22" y="50" width="130" height="7" rx="3.5" fill="#DCE4EE"/><rect x="22" y="64" width="110" height="7" rx="3.5" fill="#DCE4EE"/>
+<g><rect x="22" y="94" width="20" height="20" rx="5" fill="#E2EBE0"/><path class="draw" pathLength="1" d="M27 104l4 4 7-8" stroke="#4A6B50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--d:.4s"/><rect x="52" y="100" width="100" height="7" rx="3.5" fill="#AFBDD0"/></g>
+<g><rect x="22" y="128" width="20" height="20" rx="5" fill="#E2EBE0"/><path class="draw" pathLength="1" d="M27 138l4 4 7-8" stroke="#4A6B50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--d:.8s"/><rect x="52" y="134" width="84" height="7" rx="3.5" fill="#AFBDD0"/></g>
+<g><rect x="22" y="162" width="20" height="20" rx="5" fill="#E2EBE0"/><path class="draw" pathLength="1" d="M27 172l4 4 7-8" stroke="#4A6B50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--d:1.2s"/><rect x="52" y="168" width="94" height="7" rx="3.5" fill="#AFBDD0"/></g>
+<rect x="22" y="198" width="70" height="16" rx="8" fill="#A8452E"/></g>
+<g transform="translate(232 170) rotate(6)"><rect width="150" height="96" rx="16" fill="#13263F"/><text x="20" y="48" font-family="Archivo,Inter,system-ui,sans-serif" font-size="38" font-weight="800" fill="#C9A24A">50%</text><text x="20" y="74" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#DCE4EE">off · 30 days</text></g>
+<g transform="translate(300 54)"><rect width="88" height="64" rx="12" fill="#FFFDF8" stroke="#E6DFCF" stroke-width="2"/><path d="M16 20h56v30H16z" fill="#F6E3DA"/><path d="M16 20l28 18 28-18" stroke="#A8452E" stroke-width="3" stroke-linejoin="round"/></g>
+</svg>
+</div>
+</div>
+</section>
 
-<section id="signup" style="padding-top:0"><div class="wrap">
-<div class="head"><h2>Workshop sign-up</h2><p>Paste your resume or list your recent jobs so we can match you well. If the form doesn't load, <a href="https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform" target="_blank" rel="noopener">open it in a new tab</a>.</p></div>
-<div style="background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(19,38,63,.08)">
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform?embedded=true" title="Breezy Workshop Sign-Up form" style="width:100%;height:2300px;border:0;display:block" loading="lazy">Loading…</iframe>
+<section class="section section--tight ws-perks" aria-label="What you get">
+<div class="wrap">
+<div class="ws-grid">
+<div class="card ws-card">
+<p class="eyebrow eyebrow--plain ws-card__k"><span class="chip chip--free">Free</span></p>
+<h3>Job matches by email</h3>
+<ul class="checklist"><li>Current openings near you that fit your experience and pay range</li><li>We skip postings that look like scams</li><li>Sent to the email you give us</li></ul>
 </div>
-<p class="fine" style="margin-top:12px">We only use your information to send job matches and Breezy offers. You can unsubscribe anytime. No one can guarantee a job offer.</p>
-</div></section>
+<div class="card card--feature ws-card ws-card--offer">
+<p class="eyebrow ws-card__k">Workshop attendees only</p>
+<h3>50% off resume services</h3>
+<ul class="checklist"><li>Half off First Step, the Career Launch Package or the Career Roadmap</li><li>Good for 30 days after your workshop</li><li>Check the box on the form and we'll send your discount details</li><li>Questions? Email breezycareerservices@gmail.com</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--cream" id="signup" aria-labelledby="signup-h">
+<div class="wrap wrap--narrow">
+<div class="section-head">
+<p class="eyebrow">About 3 minutes</p>
+<h2 id="signup-h">Workshop sign-up</h2>
+<p>Paste your resume or list your recent jobs so we can match you well. If the form doesn't load, <a href="https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform" target="_blank" rel="noopener">open it in a new tab<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</p>
+</div>
+<div class="ws-open">
+<p>On a phone? The form is easier full screen.</p>
+<a class="btn btn--dark" href="https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform" target="_blank" rel="noopener">Open the sign-up form <span class="btn__arrow" aria-hidden="true">↗</span><span class="u-visually-hidden"> (opens in a new tab)</span></a>
+</div>
+<div class="ws-frame">
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform?embedded=true" title="Breezy Workshop Sign-Up form" loading="lazy">Loading…</iframe>
+</div>
+<p class="fine ws-fine">We only use your information to send job matches and Breezy offers. You can unsubscribe anytime. No one can guarantee a job offer.</p>
+</div>
+</section>
+
+<!-- @actionbar --><!-- /@actionbar -->
 </main>
-<footer>
-<div class="foot">
-<div><img src="/logo-white.svg" alt="Breezy Career Services" width="144" height="44" style="display:block;margin-bottom:10px"><p>Career help for every stage, and visibility for small businesses. Run by Shawn Breeze.</p></div>
-<div><h4>Contact</h4><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay" style="margin-top:8px">Pay online: PayPal, Venmo or card →</a><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener" style="margin-top:8px">Follow us on Facebook →</a></div>
-<div><h4>Start a form</h4><a href="https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform" target="_blank" rel="noopener">First Step (graduates)</a><a href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Career Launch &amp; Roadmap</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform" target="_blank" rel="noopener">Business intake &amp; free visibility check</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Hardship help</a></div>
+<!-- @footer -->
+<footer class="site-footer">
+<div class="wrap site-footer__grid">
+<div class="site-footer__brand">
+<img src="/logo-white.svg" alt="Breezy Career Services" width="151" height="46" loading="lazy">
+<p>Career help for every stage, and visibility for small businesses. Run by Shawn Breeze.</p>
+<p class="site-footer__place"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22s7-6.6 7-12.5A7 7 0 0 0 5 9.5C5 15.4 12 22 12 22Zm0-10a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span>Based in Homewood, serving the Chicago Southland. Free guides for everyone, everywhere.</span></p>
 </div>
-<div class="fine">© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.</div>
+<div>
+<h2>Start here</h2>
+<ul>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform" target="_blank" rel="noopener">First Step (graduates)<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Career Launch &amp; Roadmap<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform" target="_blank" rel="noopener">Business intake &amp; free visibility check<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Hardship help<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/community#workshops">Plan a workshop</a></li>
+</ul>
+</div>
+<div>
+<h2>Free resources</h2>
+<ul>
+<li><a href="/resume-templates">Free resume templates</a></li>
+<li><a href="/credit">Free credit help</a></li>
+<li><a href="/job-scams">Spot a job scam</a></li>
+<li><a href="/get-found-on-google">Get found on Google</a></li>
+<li><a href="/resources">All 11 free guides →</a></li>
+</ul>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></li>
+<li><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener">Follow us on Facebook<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/pay">Pay online: PayPal, Venmo or card →</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap site-footer__bottom">
+<p class="site-footer__fine" data-disclaimer>© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.</p>
+<div class="site-footer__tools"><button type="button" data-motion-toggle aria-pressed="false">Pause motion</button><button type="button" data-forget>Forget me on this device</button></div>
+</div>
 </footer>
-<script>
-(function(){var b=document.querySelector('.menu-btn'),l=document.getElementById('links');b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});})();
-</script>
+<!-- /@footer -->
 </body>
 </html>

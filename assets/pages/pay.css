@@ -1,0 +1,28 @@
+/* page: pay (Gold Hour). Loaded only by /pay. */
+.pay-hero{padding-block:clamp(2.5rem,1.5rem + 5vw,5.5rem) clamp(3rem,2rem + 5vw,6rem)}
+.pay-hero__inner{display:grid;gap:clamp(2rem,4vw,4rem);align-items:center}
+@media (min-width:56em){.pay-hero__inner{grid-template-columns:minmax(0,1fr) minmax(0,26rem)}}
+.pay-hero .hero__title{font-size:var(--step-4);max-width:12ch}
+.pay-card{display:grid;gap:1.25rem;padding:clamp(1.5rem,1rem + 2vw,2.25rem);border-radius:var(--r-xl);background:var(--paper);color:var(--ink);box-shadow:var(--shadow-3),0 0 0 1px rgb(201 162 74/.35);--focus-ring:0 0 0 3px var(--paper),0 0 0 6px var(--navy-800)}
+.pay-card__top{display:flex;gap:.9rem;align-items:center}
+.pay-card__lock{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--sage-100);color:var(--sage)}
+.pay-card__lock svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pay-card__k{font:800 1.2rem/1.2 var(--font-head);color:var(--navy-800)}
+.pay-card__sub{font-size:.92rem;color:var(--ink-2)}
+.pay-card__btn{min-height:60px;font-size:1.15rem}
+.pay-card__btn:focus-visible{box-shadow:var(--focus-ring)}
+.pay-methods{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.pay-methods li{display:flex;align-items:center;gap:.5rem;padding:.6rem .7rem;border-radius:var(--r-md);background:var(--cream-50);border:1px solid var(--line);font:600 .9rem/1.2 var(--font-body);color:var(--navy-800)}
+.pay-methods svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--gold-700);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pay-card__note{font-size:.92rem;color:var(--ink-2);padding-top:1rem;border-top:1px dashed var(--line)}
+.pay-how__h{font-size:var(--step-3);margin-bottom:var(--s-6)}
+.pay-steps{margin-bottom:var(--s-7)}
+.pay-help{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.pay-help__item{display:flex;gap:1rem;align-items:flex-start;padding:1.35rem;border-radius:var(--r-lg);background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow-1);color:var(--ink)}
+.pay-help__item h3{font-size:1.15rem;margin-bottom:.3rem}
+.pay-help__item p{color:var(--ink-2)}
+.pay-help__item--care{background:var(--cream-50)}
+.pay-help__icon{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--navy-100);color:var(--navy-800)}
+.pay-help__item--care .pay-help__icon{background:var(--terracotta-100);color:var(--terracotta)}
+.pay-help__icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pay-help__item--care .pay-help__icon svg{fill:currentColor;stroke:none}

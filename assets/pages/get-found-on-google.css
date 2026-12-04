@@ -1,0 +1,12 @@
+/* page: get-found-on-google. Before/after examples and copy-and-change scripts. Loaded after guide.css. */
+.ba{display:grid;gap:var(--s-3);grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));margin:var(--s-4) 0}
+.ba>div{padding:1rem 1.1rem;border-radius:var(--r-md);border:1px solid var(--line);background:var(--white);display:grid;gap:.4rem;align-content:start}
+.ba .bad{border-top:5px solid var(--warn)}
+.ba .good{border-top:5px solid var(--ok)}
+.ba h4{font:700 .8rem/1.2 var(--font-head);letter-spacing:.1em;text-transform:uppercase;color:var(--navy-800)}
+.ba .bad h4{color:var(--warn)}
+.ba .good h4{color:var(--ok)}
+.ba p{font-size:.95rem;overflow-wrap:anywhere}
+.script{max-width:52rem;margin:var(--s-3) 0;padding:.9rem 1.1rem;border-radius:var(--r-md);background:var(--white);border:1.5px dashed var(--gold-500);font-size:.97rem}
+.script b{display:block;margin-bottom:.25rem;font-family:var(--font-head);color:var(--navy-800)}
+.guide-sec>ol{max-width:52rem;padding-left:1.4rem;display:grid;gap:.5rem}

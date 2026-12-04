@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,47 +16,21 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://breezycareerservices.com/og/budget.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#13263F">
+<!-- @head-common -->
+<meta name="theme-color" content="#0B1726">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
-<style>
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.toc a{background:rgba(255,255,255,.1);color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600}
-.toc a:hover{background:var(--gold);color:var(--navy)}
-.callout{background:var(--cream);border-left:5px solid var(--gold);padding:16px 18px;border-radius:10px;margin:18px 0;color:var(--ink)}
-.callout.warn{background:#FDECEC;border-color:#C0392B}
-.callout strong{color:var(--navy)}
-.big3{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
-.big3 div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
-.big3 b{display:block;font-family:Archivo,Arial,sans-serif;font-size:30px;color:var(--navy)}
-.big3 span{font-size:14px;color:var(--muted)}
-.dstep{display:grid;grid-template-columns:54px 1fr;gap:16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:14px}
-.dstep .n{width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-family:Archivo,Arial,sans-serif;font-weight:800;font-size:20px}
-.dstep>div{min-width:0}.dstep h3{margin-bottom:8px}
-.dstep p,.dstep li{color:var(--ink)}
-.dstep ul{margin:8px 0 0;padding-left:20px}
-.dstep li{margin-bottom:4px}
-table.t{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;margin:12px 0;font-size:15px}
-table.t th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px}
-table.t td{border-top:1px solid var(--line);padding:10px 12px;vertical-align:top}
-.bureaus{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}.bureaus div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}.bureaus h4{margin:0 0 6px;font-family:Archivo,Arial,sans-serif;color:var(--navy);font-size:18px}.bureaus a{font-weight:700}.bureaus p{margin-top:8px;font-size:15px}
-.dl{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.dl .card a.btn{margin:6px 6px 0 0}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
-details summary{cursor:pointer;font-weight:700;color:var(--navy)}
-details p{margin-top:10px}
-.cp p{margin-bottom:12px;max-width:820px}.cp ul{max-width:860px;padding-left:20px}.cp li{margin-bottom:8px}
-.sources li{margin-bottom:6px;font-size:14px}
-.big3.three{grid-template-columns:repeat(3,1fr)}
-.stub td.amt,.stub th.amt{text-align:right;white-space:nowrap}
-.stub tr.tot td{font-weight:700;background:var(--cream)}
-@media(max-width:760px){.big3.three{grid-template-columns:repeat(3,1fr)}.big3.three b{font-size:24px}.big3.three span{font-size:13px}.bureaus{grid-template-columns:1fr}.big3{grid-template-columns:repeat(2,1fr)}.dl{grid-template-columns:1fr}.dstep{grid-template-columns:1fr}table.t{font-size:14px;display:block;overflow-x:auto}.dstep{padding:16px}table.t.stub{display:table}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/breezy.css?v=20261204">
+<script>document.documentElement.classList.replace('no-js','js');try{if(localStorage.getItem('breezy:motion')==='"off"')document.documentElement.dataset.motion='off'}catch(e){}</script>
+<script src="/assets/breezy.js?v=20261204" defer></script>
+<!-- /@head-common -->
+<link rel="stylesheet" href="/assets/pages/guide.css?v=20261204">
+<link rel="stylesheet" href="/assets/pages/budget.css?v=20261204">
+<script src="/assets/pages/guide.js?v=20261204" defer></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"How much of my paycheck goes to Social Security and Medicare?","acceptedAnswer":{"@type":"Answer","text":"For most employees, 7.65%: 6.2% for Social Security and 1.45% for Medicare. Social Security tax stops once your wages for the year pass the yearly limit ($184,500 in 2026). Medicare has no limit."}},
@@ -67,79 +41,135 @@ details p{margin-top:10px}
 ]}
 </script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<nav class="nav" aria-label="Main">
-<a class="brand" href="/"><img src="/logo-white.svg" alt="Breezy Career Services" width="157" height="48"></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
-<div class="links" id="links"><a href="/">Home</a><a href="/careers">Career Services</a><a href="/business">Business Services</a><a href="/community">Community</a><a href="/resources">Free Resources</a><a href="/about">About</a><a class="cta" href="/#start">Get started</a></div>
+<body class="t-warm">
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+<div class="wrap site-header__inner">
+<a class="site-header__logo" href="/"><img src="/logo-white.svg" alt="Breezy Career Services home" width="144" height="44"></a>
+<button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="site-header__burger" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
+<nav class="site-nav" id="site-menu" aria-label="Main">
+<ul class="site-nav__list">
+<li><a class="site-nav__link site-nav__link--careers" href="/careers"><span class="site-nav__label">For Job Seekers</span><span class="site-nav__desc">Resumes, LinkedIn and job search help</span></a></li>
+<li><a class="site-nav__link site-nav__link--business" href="/business"><span class="site-nav__label">For Businesses</span><span class="site-nav__desc">Get found on Google, websites and plans</span></a></li>
+<li><a class="site-nav__link site-nav__link--community" href="/community"><span class="site-nav__label">For Communities</span><span class="site-nav__desc">Free workshops with banks, libraries and churches</span></a></li>
+<li><a class="site-nav__link site-nav__link--resources" href="/resources" aria-current="page"><span class="site-nav__label">Free Resources</span><span class="site-nav__desc">11 free guides. No sign-up, no catch.</span></a></li>
+<li><a class="site-nav__link site-nav__link--about" href="/about"><span class="site-nav__label">About</span><span class="site-nav__desc">Meet Shawn and why Breezy exists</span></a></li>
+</ul>
+<a class="btn btn--primary btn--sm site-nav__cta" href="/#path" data-open-pathfinder>Find my path</a>
+<p class="site-nav__extra"><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay">Pay online</a></p>
 </nav>
-</header>
-<main id="main">
-<div class="top" style="position:static"><div class="wrap hero">
-<div class="eyebrow">Free community resource</div>
-<h1>Understand your paycheck, make a simple budget, and find free money help.</h1>
-<p>A plain-English guide for working people: what comes out of your check, a few simple ways to plan your money, how to dodge costly fees, where to find your state's rules, and how to file your taxes for free. Includes a free budget spreadsheet.</p>
-<div class="toc">
-<a href="#stub">Read your pay stub</a><a href="#net">Gross vs. net</a><a href="#budget">Build a budget</a><a href="#emergency">Emergency fund</a><a href="#fees">Avoid fees</a><a href="#taxes">File taxes free</a><a href="#state">Your state's rules</a><a href="#download">Free spreadsheet</a><a href="#help">Free help</a>
 </div>
-</div></div>
+</header>
+<!-- /@header -->
+<main id="main">
+<div class="progress" data-progress aria-hidden="true"></div>
 
-<section class="tight"><div class="wrap">
+<section class="hero hero--guide" data-guide-title="Budget Basics">
+<div class="wrap guide-hero">
+<div class="guide-hero__copy">
+<p class="print-only guide-print-head">breezycareerservices.com/budget · Budget Basics · Checked Dec 2026 by Shawn Breeze</p>
+<ol class="crumbs"><li><a href="/resources">Free Resources</a></li><li><a href="/resources#guides">Money</a></li><li aria-current="page">Budget basics</li></ol>
+<p class="eyebrow">Free community resource</p>
+<h1 class="hero__title">Understand your paycheck, make a simple budget, and find free money help.</h1>
+<p class="hero__lede">A plain-English guide for working people: what comes out of your check, a few simple ways to plan your money, how to dodge costly fees, where to find your state's rules, and how to file your taxes for free. Includes a free budget spreadsheet.</p>
+<div class="byline">
+<!-- PHOTO SLOT (Shawn): swap the initials for <img src="/assets/img/guides/shawn-128.jpg" alt="" width="44" height="44">: a friendly head-and-shoulders photo, square, at least 128x128. Keep alt empty: the name sits right next to it. -->
+<span class="byline__avatar" aria-hidden="true">SB</span>
+<ul class="guide-meta"><li class="guide-meta__by">Checked Dec 2026 by Shawn Breeze</li><li>13 min read</li><li class="guide-meta__free">Free, no sign-up</li></ul>
+</div>
+<div class="guide-tools">
+<a class="guide-tool" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5l5 5 5-5M5 20h14"/></svg>Free budget spreadsheet</a>
+<button class="guide-tool" type="button" data-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-6a2 2 0 012-2h12a2 2 0 012 2v6h-3"/><path d="M7 14h10v7H7z"/></svg>Print or save as PDF</button>
+</div>
+</div>
+<aside class="start-here" aria-labelledby="start-here-title">
+<h2 class="start-here__title" id="start-here-title">Start here if…</h2>
+<p class="start-here__sub">Tap the one that sounds like you. We'll take you straight there.</p>
+<ul>
+<li><a href="#budget"><span>Money runs out before the month does</span><span class="start-here__go">Section 3</span></a></li>
+<li><a href="#stub"><span>You can't read your pay stub</span><span class="start-here__go">Section 1</span></a></li>
+<li><a href="#fees"><span>Fees keep eating your paycheck</span><span class="start-here__go">Section 5</span></a></li>
+<li><a href="#taxes"><span>You want to file your taxes free</span><span class="start-here__go">Section 6</span></a></li>
+</ul>
+</aside>
+</div>
+</section>
+
+<div class="wrap rail-layout guide-body">
+<nav class="toc-rail" data-scrollspy aria-label="On this page"><p class="toc-rail__title">On this page</p><ol>
+<li><a href="#stub">Read your pay stub</a></li><li><a href="#net">Gross vs. net</a></li><li><a href="#budget">Build a budget</a></li><li><a href="#emergency">Emergency fund</a></li><li><a href="#fees">Avoid fees</a></li><li><a href="#taxes">File taxes free</a></li><li><a href="#state">Your state's rules</a></li><li><a href="#download">Free spreadsheet</a></li><li><a href="#help">Free help</a></li><li><a href="#faq">Common questions</a></li><li><a href="#next">Your next step</a></li>
+</ol></nav>
+
+<div class="guide-main">
+<details class="toc-mobile"><summary>On this page <span data-toc-current>Read your pay stub</span></summary><ol>
+<li><a href="#stub">Read your pay stub</a></li><li><a href="#net">Gross vs. net</a></li><li><a href="#budget">Build a budget</a></li><li><a href="#emergency">Emergency fund</a></li><li><a href="#fees">Avoid fees</a></li><li><a href="#taxes">File taxes free</a></li><li><a href="#state">Your state's rules</a></li><li><a href="#download">Free spreadsheet</a></li><li><a href="#help">Free help</a></li><li><a href="#faq">Common questions</a></li><li><a href="#next">Your next step</a></li>
+</ol></details>
+
 <div class="callout"><strong>This is general education, not advice.</strong> This page is not legal, tax or financial advice for your situation. Tax rules and limits change every year, so check the official links before you act. For advice about your own money, talk to a nonprofit counselor or a free tax site listed below. We aren't connected to the IRS, any state tax agency or any bank, credit union or lender. Information checked December 2026.</div>
-</div></section>
 
-<section id="stub" class="tight"><div class="wrap cp">
+<section id="stub" class="guide-sec cp">
 <div class="head"><h2>1. How to read your pay stub</h2><p>Your pay stub (also called an earnings statement) shows what you earned and everything taken out before the money reaches you.</p></div>
 <p>Here's what most stubs take out, at a high level:</p>
-<div class="big3 three"><div><b>6.2%</b><span>Social Security</span></div><div><b>1.45%</b><span>Medicare</span></div><div><b>Varies</b><span>State income tax (depends on your state)</span></div></div>
-<table class="t"><tr><th>Line on your stub</th><th>What it means</th></tr>
-<tr><td>Federal income tax (often "FIT" or "Fed W/H")</td><td>Money held back toward your federal income tax for the year. The amount depends on your pay and the <strong>Form W-4</strong> you gave your employer. It's a prepayment: at tax time you either get back what was overpaid or owe the rest.</td></tr>
-<tr><td>Social Security (often "OASDI" or "FICA-SS")</td><td>6.2% of your wages. It stops for the year once your wages pass the yearly limit ($184,500 in 2026). Your employer pays a matching 6.2%.</td></tr>
-<tr><td>Medicare (often "FICA-Med")</td><td>1.45% of all your wages, with no limit. Together with Social Security, that's <strong>7.65%</strong>. Above $200,000 in wages for the year, an extra 0.9% Medicare tax is withheld.</td></tr>
-<tr><td>State income tax (often "SIT" or your state's initials plus "W/H")</td><td>Depends on where you live and work. Most states tax wages, and rates differ from state to state. A few states (nine, according to AARP) don't tax wages at all. Many states have their own withholding form, like a state version of the W-4. See <a href="#state">Find your state's rules</a>.</td></tr>
-<tr><td>Pre-tax deductions</td><td>Things like health insurance and 401(k) contributions. They come out before income tax is figured, which lowers your taxable pay.</td></tr>
-<tr><td>YTD (year to date)</td><td>Your running totals from January 1 through this paycheck. Handy for checking your W-2 later.</td></tr></table>
+<div class="stat-row"><div><b>6.2%</b><span>Social Security</span></div><div><b>1.45%</b><span>Medicare</span></div><div><b>Varies</b><span>State income tax (depends on your state)</span></div></div>
+<table class="t t--stack"><thead><tr><th>Line on your stub</th><th>What it means</th></tr></thead><tbody>
+<tr><td data-label="Line on your stub">Federal income tax (often "FIT" or "Fed W/H")</td><td data-label="What it means">Money held back toward your federal income tax for the year. The amount depends on your pay and the <strong>Form W-4</strong> you gave your employer. It's a prepayment: at tax time you either get back what was overpaid or owe the rest.</td></tr>
+<tr><td data-label="Line on your stub">Social Security (often "OASDI" or "FICA-SS")</td><td data-label="What it means">6.2% of your wages. It stops for the year once your wages pass the yearly limit ($184,500 in 2026). Your employer pays a matching 6.2%.</td></tr>
+<tr><td data-label="Line on your stub">Medicare (often "FICA-Med")</td><td data-label="What it means">1.45% of all your wages, with no limit. Together with Social Security, that's <strong>7.65%</strong>. Above $200,000 in wages for the year, an extra 0.9% Medicare tax is withheld.</td></tr>
+<tr><td data-label="Line on your stub">State income tax (often "SIT" or your state's initials plus "W/H")</td><td data-label="What it means">Depends on where you live and work. Most states tax wages, and rates differ from state to state. A few states (nine, according to AARP) don't tax wages at all. Many states have their own withholding form, like a state version of the W-4. See <a href="#state">Find your state's rules</a>.</td></tr>
+<tr><td data-label="Line on your stub">Pre-tax deductions</td><td data-label="What it means">Things like health insurance and 401(k) contributions. They come out before income tax is figured, which lowers your taxable pay.</td></tr>
+<tr><td data-label="Line on your stub">YTD (year to date)</td><td data-label="What it means">Your running totals from January 1 through this paycheck. Handy for checking your W-2 later.</td></tr></tbody></table>
 <div class="callout"><strong>Starting a new job?</strong> Fill out your federal Form W-4, and your state's withholding form if it has one, on or before your first day.</div>
-<p><strong>Getting a big bill or a huge refund every year?</strong> Your withholding may be off. The free <a href="https://www.irs.gov/individuals/tax-withholding-estimator" target="_blank" rel="noopener">IRS Tax Withholding Estimator</a> uses your most recent pay stubs and can fill out a new W-4 for you. You give the new W-4 to your employer, not the IRS. The IRS suggests checking after big life changes, like a new job, a second job, marriage, divorce or a new child.</p>
-</div></section>
+<p><strong>Getting a big bill or a huge refund every year?</strong> Your withholding may be off. The free <a href="https://www.irs.gov/individuals/tax-withholding-estimator" target="_blank" rel="noopener">IRS Tax Withholding Estimator<span class="u-visually-hidden"> (opens in a new tab)</span></a> uses your most recent pay stubs and can fill out a new W-4 for you. You give the new W-4 to your employer, not the IRS. The IRS suggests checking after big life changes, like a new job, a second job, marriage, divorce or a new child.</p>
+</section>
 
-<section id="net" class="tight"><div class="wrap cp">
+<section id="net" class="guide-sec cp">
 <div class="head"><h2>2. Gross pay vs. net pay</h2></div>
 <p><strong>Gross pay</strong> is what you earned before anything was taken out. <strong>Net pay</strong> is your take-home pay: gross pay minus taxes and deductions. <strong>Build your budget on net pay</strong>, because that's the money you can actually spend.</p>
 <p>Here's a made-up example of one paycheck. The federal and state amounts depend on each person's forms, so those two are examples only.</p>
-<table class="t stub"><tr><th>Example stub (fictional)</th><th class="amt">Amount</th></tr>
-<tr><td>Gross pay</td><td class="amt">$1,000.00</td></tr>
-<tr><td>Federal income tax (example)</td><td class="amt">−$58.00</td></tr>
-<tr><td>Social Security (6.2%)</td><td class="amt">−$62.00</td></tr>
-<tr><td>Medicare (1.45%)</td><td class="amt">−$14.50</td></tr>
-<tr><td>State income tax (example)</td><td class="amt">−$44.00</td></tr>
-<tr class="tot"><td>Net pay (take-home)</td><td class="amt">$821.50</td></tr></table>
+<table class="t stub"><thead><tr><th>Example stub (fictional)</th><th class="amt">Amount</th></tr></thead><tbody>
+<tr><td data-label="Example stub (fictional)">Gross pay</td><td data-label="Amount" class="amt">$1,000.00</td></tr>
+<tr><td data-label="Example stub (fictional)">Federal income tax (example)</td><td data-label="Amount" class="amt">−$58.00</td></tr>
+<tr><td data-label="Example stub (fictional)">Social Security (6.2%)</td><td data-label="Amount" class="amt">−$62.00</td></tr>
+<tr><td data-label="Example stub (fictional)">Medicare (1.45%)</td><td data-label="Amount" class="amt">−$14.50</td></tr>
+<tr><td data-label="Example stub (fictional)">State income tax (example)</td><td data-label="Amount" class="amt">−$44.00</td></tr>
+<tr class="tot"><td data-label="Example stub (fictional)">Net pay (take-home)</td><td data-label="Amount" class="amt">$821.50</td></tr></tbody></table>
 <p><strong>Paid every two weeks?</strong> To get a monthly number, multiply one check by 26 (paychecks a year), then divide by 12. Most months you'll get 2 checks, and a couple of months you'll get 3.</p>
 <p><strong>Tip:</strong> Check every stub. Compare your hours, rate and deductions to what you expected, and keep your stubs until you get your W-2.</p>
-</div></section>
+</section>
 
-<section id="budget" class="tight"><div class="wrap">
+<section id="budget" class="guide-sec cp">
 <div class="head"><h2>3. Build a simple budget</h2><p>A budget is just a plan for your money before the month starts. There's no single right way. Here are five steps and a few common methods. Pick what feels doable.</p></div>
 
 <div class="dstep"><div class="n">1</div><div><h3>Write down your monthly take-home pay</h3><p>Use your net pay from every source: paychecks, side work, child support received, benefits. If your hours change, use a lower, "safe" month to plan.</p></div></div>
 
-<div class="dstep"><div class="n">2</div><div><h3>Track where your money goes now</h3><p>Look back at a month of bank statements, card statements and receipts. Sort each charge into groups like housing, food, getting around and debt. The CFPB has a free <a href="https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_spending_tracker_2018-11_ADA.pdf" target="_blank" rel="noopener">spending tracker</a> if you like paper.</p></div></div>
+<div class="dstep"><div class="n">2</div><div><h3>Track where your money goes now</h3><p>Look back at a month of bank statements, card statements and receipts. Sort each charge into groups like housing, food, getting around and debt. The CFPB has a free <a href="https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_spending_tracker_2018-11_ADA.pdf" target="_blank" rel="noopener">spending tracker<span class="u-visually-hidden"> (opens in a new tab)</span></a> if you like paper.</p></div></div>
 
 <div class="dstep"><div class="n">3</div><div><h3>Pick a method</h3>
-<table class="t"><tr><th>Method</th><th>How it works</th><th>Some people like it because</th></tr>
-<tr><td>50/30/20</td><td>Aim for about 50% of take-home pay on needs, 30% on wants and 20% on savings.</td><td>It's quick to set up and gives a rough check on balance.</td></tr>
-<tr><td>Zero-based ("every dollar has a job")</td><td>Income minus planned spending and saving equals $0. Every dollar is assigned somewhere, including savings.</td><td>It's detailed and leaves no money unplanned.</td></tr>
-<tr><td>Pay yourself first</td><td>Set up an automatic transfer to savings on payday, then budget what's left.</td><td>Saving happens before spending, without having to remember.</td></tr></table>
+<table class="t t--stack"><thead><tr><th>Method</th><th>How it works</th><th>Some people like it because</th></tr></thead><tbody>
+<tr><td data-label="Method">50/30/20</td><td data-label="How it works">Aim for about 50% of take-home pay on needs, 30% on wants and 20% on savings.</td><td data-label="Some people like it because">It's quick to set up and gives a rough check on balance.</td></tr>
+<tr><td data-label="Method">Zero-based ("every dollar has a job")</td><td data-label="How it works">Income minus planned spending and saving equals $0. Every dollar is assigned somewhere, including savings.</td><td data-label="Some people like it because">It's detailed and leaves no money unplanned.</td></tr>
+<tr><td data-label="Method">Pay yourself first</td><td data-label="How it works">Set up an automatic transfer to savings on payday, then budget what's left.</td><td data-label="Some people like it because">Saving happens before spending, without having to remember.</td></tr></tbody></table>
 <p>These are general methods, not advice for your situation. In high-cost areas or on a tight income, "needs" can easily take more than 50%. That's common, and a starting point is still useful.</p></div></div>
 
-<div class="dstep"><div class="n">4</div><div><h3>Line up bills with paydays</h3><p>Write down each bill's due date and which paycheck will cover it. The CFPB's free <a href="https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf" target="_blank" rel="noopener">bill calendar</a> helps.</p></div></div>
+<div class="dstep"><div class="n">4</div><div><h3>Line up bills with paydays</h3><p>Write down each bill's due date and which paycheck will cover it. The CFPB's free <a href="https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf" target="_blank" rel="noopener">bill calendar<span class="u-visually-hidden"> (opens in a new tab)</span></a> helps.</p></div></div>
 
 <div class="dstep"><div class="n">5</div><div><h3>Check in each month</h3><p>Compare what you planned with what really happened. Adjust one or two lines, not everything. Our <a href="#download">free spreadsheet</a> does the math and shows the difference for you.</p></div></div>
-</div></section>
+<div class="tasklist">
+<div class="tasklist__head"><h3>Your budget checklist</h3><p class="tasklist__progress" data-checklist-progress>0 of 5 done<span class="tasklist__meter" aria-hidden="true"></span></p></div>
+<ul data-checklist="budget">
+<li><label><input type="checkbox"><span>Write down your monthly take-home pay</span></label></li>
+<li><label><input type="checkbox"><span>Track where your money goes now</span></label></li>
+<li><label><input type="checkbox"><span>Pick a method</span></label></li>
+<li><label><input type="checkbox"><span>Line up bills with paydays</span></label></li>
+<li><label><input type="checkbox"><span>Check in each month</span></label></li>
+</ul>
+<p class="tasklist__done">All five done. You have a plan for your money, and you made it yourself.</p>
+<p class="guide-privacy u-mt-4" data-no-print>Your ticks are saved on this device only, so you can come back later. <button type="button" data-forget>Forget me on this device</button></p>
+</div>
+</section>
 
-<section id="emergency" class="tight"><div class="wrap cp">
+<section id="emergency" class="guide-sec cp">
 <div class="head"><h2>4. Emergency fund basics</h2></div>
 <p>An emergency fund is cash set aside only for surprises: a car repair, a medical bill, or a drop in hours. It can keep one bad week from turning into new debt or fees.</p>
 <ul>
@@ -148,88 +178,95 @@ details p{margin-top:10px}
 <li><strong>Use extra money.</strong> Saving some or all of a tax refund can build the fund fast.</li>
 <li><strong>Keep it safe but separate.</strong> A savings account at a bank or credit union works for many people: easy to reach in an emergency, but not mixed in with everyday spending.</li>
 </ul>
-</div></section>
+</section>
 
-<section id="fees" class="tight"><div class="wrap cp">
+<section id="fees" class="guide-sec cp">
 <div class="head"><h2>5. Avoid fees that eat your paycheck</h2></div>
-<h3 style="margin:6px 0 8px">Overdraft fees</h3>
+<h3>Overdraft fees</h3>
 <ul>
 <li>For <strong>one-time debit card purchases and ATM withdrawals</strong>, banks can't charge you an overdraft fee unless you opted in. If you don't want that coverage, tell your bank. You can change your mind any time.</li>
 <li>Checks and automatic recurring payments are different: a bank can charge overdraft or "NSF" (insufficient funds) fees on those even if you didn't opt in, and a returned payment can bring a fee from the company too.</li>
-<li><strong>Look for a "Bank On" certified account.</strong> Under the Bank On national standards, these accounts have <strong>no overdraft or NSF fees</strong>, an opening deposit of $25 or less, a free debit card, and a low monthly fee ($5 or less, or up to $10 if it can be waived). Find participating banks and credit unions at <a href="https://joinbankon.org/accounts/" target="_blank" rel="noopener">joinbankon.org</a>.</li>
+<li><strong>Look for a "Bank On" certified account.</strong> Under the Bank On national standards, these accounts have <strong>no overdraft or NSF fees</strong>, an opening deposit of $25 or less, a free debit card, and a low monthly fee ($5 or less, or up to $10 if it can be waived). Find participating banks and credit unions at <a href="https://joinbankon.org/accounts/" target="_blank" rel="noopener">joinbankon.org<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</li>
 </ul>
-<h3 style="margin:18px 0 8px">Payday loans: the rules depend on your state</h3>
+<h3 class="u-mt-4">Payday loans: the rules depend on your state</h3>
 <p>A typical payday loan charges about $15 for every $100 borrowed. According to the CFPB, that works out to an APR of almost 400% for a two-week loan.</p>
-<div class="callout"><strong>Your state sets the limits.</strong> According to the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/" target="_blank" rel="noopener">CFPB</a>, some states don't allow payday lending at all. Many states that do allow it cap the fees, often somewhere between $10 and $30 for every $100 borrowed, and limit how much you can borrow ($500 is a common limit).</div>
+<div class="callout"><strong>Your state sets the limits.</strong> According to the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/" target="_blank" rel="noopener">CFPB<span class="u-visually-hidden"> (opens in a new tab)</span></a>, some states don't allow payday lending at all. Many states that do allow it cap the fees, often somewhere between $10 and $30 for every $100 borrowed, and limit how much you can borrow ($500 is a common limit).</div>
 <ul>
 <li>Before you sign any loan, find the APR on the paperwork and compare it with other options, like a small loan from a credit union.</li>
-<li>Think a lender broke the law? File a free complaint with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or your state attorney general. Find yours in the <a href="https://www.naag.org/find-my-ag/" target="_blank" rel="noopener">National Association of Attorneys General directory</a>.</li>
+<li>Think a lender broke the law? File a free complaint with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB<span class="u-visually-hidden"> (opens in a new tab)</span></a> or your state attorney general. Find yours in the <a href="https://www.naag.org/find-my-ag/" target="_blank" rel="noopener">National Association of Attorneys General directory<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</li>
 <li>Short on cash? A nonprofit counselor can go over your options for free or at low cost. See <a href="#help">Free help</a>.</li>
 </ul>
-</div></section>
+</section>
 
-<section id="taxes" class="tight"><div class="wrap">
+<section id="taxes" class="guide-sec cp">
 <div class="head"><h2>6. File your taxes for free</h2><p>Paying a preparer can take a big bite out of your refund. Many people can file for free. Tax season usually opens in late January.</p></div>
 <div class="grid two">
-<div class="card"><h3>IRS Free File</h3><p>Free guided tax software from IRS partners. For the 2026 season, it was open to people with an adjusted gross income of $89,000 or less. As of December 2026, <a href="https://www.irs.gov/freefile" target="_blank" rel="noopener">IRS.gov/FreeFile</a> lists a limit of $95,000 or less and says Free File reopens in January 2027. Some partners include a free state return. Free File Fillable Forms is open at any income, but has no state filing. Start only from IRS.gov/FreeFile.</p></div>
-<div class="card"><h3>Free volunteer help (VITA and TCE)</h3><p>Volunteers prepare basic returns for free, generally for people who make about $70,000 or less, people with disabilities and people who speak limited English. TCE focuses on people 60 and older. Sites change every year, so search your ZIP code with the <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">IRS VITA/TCE site locator</a> or call 800-906-9887. The locator is updated regularly from February through April.</p></div>
+<div class="card"><h3>IRS Free File</h3><p>Free guided tax software from IRS partners. For the 2026 season, it was open to people with an adjusted gross income of $89,000 or less. As of December 2026, <a href="https://www.irs.gov/freefile" target="_blank" rel="noopener">IRS.gov/FreeFile<span class="u-visually-hidden"> (opens in a new tab)</span></a> lists a limit of $95,000 or less and says Free File reopens in January 2027. Some partners include a free state return. Free File Fillable Forms is open at any income, but has no state filing. Start only from IRS.gov/FreeFile.</p></div>
+<div class="card"><h3>Free volunteer help (VITA and TCE)</h3><p>Volunteers prepare basic returns for free, generally for people who make about $70,000 or less, people with disabilities and people who speak limited English. TCE focuses on people 60 and older. Sites change every year, so search your ZIP code with the <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">IRS VITA/TCE site locator<span class="u-visually-hidden"> (opens in a new tab)</span></a> or call 800-906-9887. The locator is updated regularly from February through April.</p></div>
 <div class="card"><h3>More free options</h3><p><strong>AARP Foundation Tax-Aide</strong> (no membership needed; most TCE sites are run through it): 888-227-7669. <strong>GetYourRefund</strong> (Code for America) offers free virtual help through VITA partners. Some states also let you file your state return free on the state tax agency's website.</p></div>
 <div class="card"><h3>What about IRS Direct File?</h3><p>Not available right now. The Treasury Department suspended Direct File in October 2025, and it wasn't offered for 2025 tax returns. As of September 2026 it was still suspended, and bills to bring it back had been introduced in Congress. Check IRS.gov when tax season opens.</p></div>
 </div>
-<div class="cp" style="margin-top:18px">
-<h3 style="margin-bottom:8px">Don't miss your state's Earned Income Tax Credit</h3>
-<p>If you qualify for the federal EITC, check whether your state has one too. For tax year 2025, the IRS lists <strong>32 states plus the District of Columbia</strong> with their own EITC, most often figured as a percentage of your federal credit. You have to file a return to get it, even if you don't owe tax. See the IRS list of <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit" target="_blank" rel="noopener">states and local governments with an EITC</a>.</p>
+<div class="cp u-mt-5">
+<h3>Don't miss your state's Earned Income Tax Credit</h3>
+<p>If you qualify for the federal EITC, check whether your state has one too. For tax year 2025, the IRS lists <strong>32 states plus the District of Columbia</strong> with their own EITC, most often figured as a percentage of your federal credit. You have to file a return to get it, even if you don't owe tax. See the IRS list of <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit" target="_blank" rel="noopener">states and local governments with an EITC<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</p>
 </div>
-</div></section>
+</section>
 
-<section id="state" class="tight"><div class="wrap">
+<section id="state" class="guide-sec cp">
 <div class="head"><h2>7. Find your state's rules</h2><p>Some money rules are the same everywhere. Others depend on your state. Here's where to look them up.</p></div>
-<div class="dstep"><div class="n">1</div><div><h3>Find your state tax agency</h3><p>Your state tax agency's website has its income tax rate, its withholding form and any free state filing. Start from the IRS list of <a href="https://www.irs.gov/businesses/small-businesses-self-employed/state-government-websites" target="_blank" rel="noopener">state government websites</a> and pick your state.</p></div></div>
-<div class="dstep"><div class="n">2</div><div><h3>Check for a state EITC</h3><p>Look for your state on the IRS list of <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit" target="_blank" rel="noopener">states with an EITC</a>. It shows each state's percentage and whether the credit is refundable.</p></div></div>
-<div class="dstep"><div class="n">3</div><div><h3>Know your state's loan limits</h3><p>Payday and small-loan rules are set by each state. Your state attorney general's office can tell you the rules and take complaints. Find it in the <a href="https://www.naag.org/find-my-ag/" target="_blank" rel="noopener">NAAG directory</a>.</p></div></div>
-<div class="callout"><strong>If you live in Illinois</strong>
-<ul style="margin:8px 0 0;padding-left:20px">
-<li>Income tax is a flat <strong>4.95%</strong> of net income. Turn in your Form IL-W-4 on or before your first day, or your employer has to withhold on your full pay with no allowances. See <a href="https://tax.illinois.gov/research/taxrates/income.html" target="_blank" rel="noopener">tax.illinois.gov</a>.</li>
-<li>The <a href="https://tax.illinois.gov/programs/eitc.html" target="_blank" rel="noopener">Illinois EITC</a> is <strong>20% of your federal EITC</strong>. For tax year 2025, it ranged up to $130 with no children and $1,609 with 3 or more. With a child under 12, you may also get the Illinois Child Tax Credit (40% of your Illinois EITC).</li>
+<div class="dstep"><div class="n">1</div><div><h3>Find your state tax agency</h3><p>Your state tax agency's website has its income tax rate, its withholding form and any free state filing. Start from the IRS list of <a href="https://www.irs.gov/businesses/small-businesses-self-employed/state-government-websites" target="_blank" rel="noopener">state government websites<span class="u-visually-hidden"> (opens in a new tab)</span></a> and pick your state.</p></div></div>
+<div class="dstep"><div class="n">2</div><div><h3>Check for a state EITC</h3><p>Look for your state on the IRS list of <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit" target="_blank" rel="noopener">states with an EITC<span class="u-visually-hidden"> (opens in a new tab)</span></a>. It shows each state's percentage and whether the credit is refundable.</p></div></div>
+<div class="dstep"><div class="n">3</div><div><h3>Know your state's loan limits</h3><p>Payday and small-loan rules are set by each state. Your state attorney general's office can tell you the rules and take complaints. Find it in the <a href="https://www.naag.org/find-my-ag/" target="_blank" rel="noopener">NAAG directory<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</p></div></div>
+<div class="callout callout--state"><strong>If you live in Illinois</strong>
+<ul>
+<li>Income tax is a flat <strong>4.95%</strong> of net income. Turn in your Form IL-W-4 on or before your first day, or your employer has to withhold on your full pay with no allowances. See <a href="https://tax.illinois.gov/research/taxrates/income.html" target="_blank" rel="noopener">tax.illinois.gov<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</li>
+<li>The <a href="https://tax.illinois.gov/programs/eitc.html" target="_blank" rel="noopener">Illinois EITC<span class="u-visually-hidden"> (opens in a new tab)</span></a> is <strong>20% of your federal EITC</strong>. For tax year 2025, it ranged up to $130 with no children and $1,609 with 3 or more. With a child under 12, you may also get the Illinois Child Tax Credit (40% of your Illinois EITC).</li>
 <li>Most consumer loans, including payday, car title and installment loans, are capped at <strong>36% APR</strong>, fees included, under the Predatory Loan Prevention Act (since March 2021). A loan that breaks the Act is null and void.</li>
-<li>Complaints: <a href="https://illinoisattorneygeneral.gov/consumer-protection/finance-and-credit" target="_blank" rel="noopener">Illinois Attorney General</a>, Chicago hotline 1-800-386-5438 (Spanish 1-866-310-8398).</li>
-<li>Many full-year residents can file the IL-1040 free through <a href="https://tax.illinois.gov/programs/mytax/il-1040.html" target="_blank" rel="noopener">MyTax Illinois</a>. Illinois Department of Revenue: 800-732-8866.</li>
+<li>Complaints: <a href="https://illinoisattorneygeneral.gov/consumer-protection/finance-and-credit" target="_blank" rel="noopener">Illinois Attorney General<span class="u-visually-hidden"> (opens in a new tab)</span></a>, Chicago hotline 1-800-386-5438 (Spanish 1-866-310-8398).</li>
+<li>Many full-year residents can file the IL-1040 free through <a href="https://tax.illinois.gov/programs/mytax/il-1040.html" target="_blank" rel="noopener">MyTax Illinois<span class="u-visually-hidden"> (opens in a new tab)</span></a>. Illinois Department of Revenue: 800-732-8866.</li>
 </ul></div>
-</div></section>
+</section>
 
-<section id="download" class="tight"><div class="wrap">
+<section id="download" class="guide-sec cp">
 <div class="head"><h2>8. Free download: Simple Monthly Budget</h2><p>Type your numbers into the spreadsheet and it adds everything up, shows what's left over, and compares what you planned with what you spent. Prefer paper? Print the PDF and fill it in by hand.</p></div>
 <div class="dl">
-<div class="card"><h3>Simple Monthly Budget spreadsheet</h3><p>Works in Excel, Google Sheets and free spreadsheet apps. Includes a filled-in example tab with made-up numbers.</p><a class="btn navy" href="/downloads/Simple-Monthly-Budget.xlsx" download>Spreadsheet (.xlsx)</a></div>
-<div class="card"><h3>Printable budget sheet</h3><p>The same layout on two pages, with room to write your planned and actual amounts.</p><a class="btn line" href="/downloads/Simple-Monthly-Budget.pdf" download>PDF</a></div>
+<div class="dl-card"><span class="dl-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg></span><h3>Simple Monthly Budget spreadsheet</h3><p>Works in Excel, Google Sheets and free spreadsheet apps. Includes a filled-in example tab with made-up numbers.</p><div class="dl-card__formats"><a class="fmt-link" href="/downloads/Simple-Monthly-Budget.xlsx" download>Spreadsheet (.xlsx)</a></div></div>
+<div class="dl-card"><span class="dl-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><h3>Printable budget sheet</h3><p>The same layout on two pages, with room to write your planned and actual amounts.</p><div class="dl-card__formats"><a class="fmt-link" href="/downloads/Simple-Monthly-Budget.pdf" download>PDF</a></div></div>
 </div>
-</div></section>
+</section>
 
-<section id="help" class="tight"><div class="wrap">
+<section id="help" class="guide-sec cp">
 <div class="head"><h2>9. Free, real help</h2></div>
 <div class="grid two">
-<div class="card"><h3>CFPB money tools</h3><p>Free worksheets for budgeting, bills, saving and debt from the <a href="https://www.consumerfinance.gov/your-money-your-goals/tools" target="_blank" rel="noopener">CFPB's Your Money, Your Goals</a> toolkit. Questions or complaints: 855-411-2372.</p></div>
-<div class="card"><h3>Nonprofit credit counseling</h3><p>Budgeting and debt help from an NFCC-certified counselor. <a href="https://www.nfcc.org" target="_blank" rel="noopener">nfcc.org</a>, 800-388-2227. Ask about any fees up front, in writing.</p></div>
-<div class="card"><h3>Your bank or credit union</h3><p>Credit unions often list member education and financial counseling among their services. It never hurts to ask your bank or credit union what free help it offers. Find a credit union near you with the <a href="https://mycreditunion.gov" target="_blank" rel="noopener">NCUA's locator at MyCreditUnion.gov</a>.</p></div>
+<div class="card"><h3>CFPB money tools</h3><p>Free worksheets for budgeting, bills, saving and debt from the <a href="https://www.consumerfinance.gov/your-money-your-goals/tools" target="_blank" rel="noopener">CFPB's Your Money, Your Goals<span class="u-visually-hidden"> (opens in a new tab)</span></a> toolkit. Questions or complaints: 855-411-2372.</p></div>
+<div class="card"><h3>Nonprofit credit counseling</h3><p>Budgeting and debt help from an NFCC-certified counselor. <a href="https://www.nfcc.org" target="_blank" rel="noopener">nfcc.org<span class="u-visually-hidden"> (opens in a new tab)</span></a>, 800-388-2227. Ask about any fees up front, in writing.</p></div>
+<div class="card"><h3>Your bank or credit union</h3><p>Credit unions often list member education and financial counseling among their services. It never hurts to ask your bank or credit union what free help it offers. Find a credit union near you with the <a href="https://mycreditunion.gov" target="_blank" rel="noopener">NCUA's locator at MyCreditUnion.gov<span class="u-visually-hidden"> (opens in a new tab)</span></a>.</p></div>
 <div class="card"><h3>Working on your credit?</h3><p>Our free guide shows how to check your credit reports, dispute errors yourself and start building good credit. <a href="/credit">Read the free credit guide →</a></p></div>
 </div>
-</div></section>
+</section>
 
-<section class="tight"><div class="wrap">
+<section id="faq" class="guide-sec">
 <div class="head"><h2>Common questions</h2></div>
-<details><summary>How much of my paycheck goes to Social Security and Medicare?</summary><p>For most employees, 7.65%: 6.2% for Social Security and 1.45% for Medicare. Social Security stops for the year once your wages pass $184,500 (the 2026 limit). Medicare has no limit.</p></details>
-<details><summary>Will state income tax come out of my paycheck?</summary><p>It depends on your state. Most states tax wages, and rates and withholding forms differ. A few states (nine, according to AARP) don't tax wages at all. See <a href="#state">Find your state's rules</a>.</p></details>
-<details><summary>Why is my net pay so much lower than my hourly rate times my hours?</summary><p>That number is your gross pay. Federal and state income tax, Social Security, Medicare and any benefits you signed up for come out first. What's left is your net pay.</p></details>
-<details><summary>Are payday loans legal?</summary><p>It depends on your state. According to the CFPB, some states don't allow payday lending, and many that do cap the fees and the loan size. A typical two-week payday loan costs about $15 per $100, an APR of almost 400%.</p></details>
-<details><summary>Can I file my taxes for free?</summary><p>Many people can, through IRS Free File, VITA and TCE volunteer sites and AARP Foundation Tax-Aide. Some states offer free state filing too. IRS Direct File has been suspended since October 2025. See <a href="#taxes">File taxes free</a>.</p></details>
-<details><summary>Does Breezy give financial advice?</summary><p>No. This page is free general education. For advice about your own situation, contact a nonprofit counselor or a free tax site listed above.</p></details>
-</div></section>
+<div class="faq" data-faq="single">
+<details class="faq__item"><summary>How much of my paycheck goes to Social Security and Medicare?</summary><div class="faq__a"><p>For most employees, 7.65%: 6.2% for Social Security and 1.45% for Medicare. Social Security stops for the year once your wages pass $184,500 (the 2026 limit). Medicare has no limit.</p></div></details>
+<details class="faq__item"><summary>Will state income tax come out of my paycheck?</summary><div class="faq__a"><p>It depends on your state. Most states tax wages, and rates and withholding forms differ. A few states (nine, according to AARP) don't tax wages at all. See <a href="#state">Find your state's rules</a>.</p></div></details>
+<details class="faq__item"><summary>Why is my net pay so much lower than my hourly rate times my hours?</summary><div class="faq__a"><p>That number is your gross pay. Federal and state income tax, Social Security, Medicare and any benefits you signed up for come out first. What's left is your net pay.</p></div></details>
+<details class="faq__item"><summary>Are payday loans legal?</summary><div class="faq__a"><p>It depends on your state. According to the CFPB, some states don't allow payday lending, and many that do cap the fees and the loan size. A typical two-week payday loan costs about $15 per $100, an APR of almost 400%.</p></div></details>
+<details class="faq__item"><summary>Can I file my taxes for free?</summary><div class="faq__a"><p>Many people can, through IRS Free File, VITA and TCE volunteer sites and AARP Foundation Tax-Aide. Some states offer free state filing too. IRS Direct File has been suspended since October 2025. See <a href="#taxes">File taxes free</a>.</p></div></details>
+<details class="faq__item"><summary>Does Breezy give financial advice?</summary><div class="faq__a"><p>No. This page is free general education. For advice about your own situation, contact a nonprofit counselor or a free tax site listed above.</p></div></details>
+</div>
+</section>
 
-<section class="tight"><div class="wrap"><div class="band">
-<div><h2>Want to learn this in person?</h2><p>We bring free workshops to libraries, churches, banks and community groups in the Chicago Southland.</p></div>
-<a class="btn gold" href="/community">See community workshops →</a></div></div></section>
+<section id="next" class="guide-sec guide-next">
+<div class="head"><p class="eyebrow">Your next step</p><h2>You don't have to do this alone</h2></div>
+<div class="next-step">
+<div class="next-step__card"><p class="next-step__label">Learn it in person · free</p><h3>Want to learn this in person?</h3><p>We bring free workshops to libraries, churches, banks and community groups in the Chicago Southland.</p><a class="btn btn--primary btn--sm" href="/community">See community workshops →</a></div>
+<div class="next-step__card"><p class="next-step__label">Money tight?</p><h3>Help that fits your budget</h3><p>We don't give financial advice or sell money services. If money is holding back your job search, our career help has hardship pricing. Price shouldn't keep anyone from a better job.</p><a class="btn btn--line btn--sm" href="/careers#hardship">Ask about hardship help</a></div>
+<div class="next-step__card"><p class="next-step__label">Related free guides</p><h3>Keep going</h3><ul><li><a href="/credit">Free Credit Help →</a></li><li><a href="/job-seekers-toolkit">Job Seeker Toolkit →</a></li><li><a href="/resources">All 11 free guides →</a></li></ul></div>
+</div>
+</section>
 
-<section class="tight"><div class="wrap">
+<section id="sources" class="guide-sec">
 <details><summary>Sources</summary>
 <ul class="sources">
 <li>IRS, "Topic no. 751, Social Security and Medicare withholding rates," irs.gov</li>
@@ -262,19 +299,59 @@ details p{margin-top:10px}
 <li>NFCC, "Contact Us," nfcc.org</li>
 <li>NCUA, "Is a Credit Union Right for Me?" mycreditunion.gov</li>
 </ul>
-<p style="margin-top:10px;font-size:14px">Information checked December 2026.</p></details>
-</div></section>
-</main>
-<footer>
-<div class="foot">
-<div><img src="/logo-white.svg" alt="Breezy Career Services" width="144" height="44" style="display:block;margin-bottom:10px"><p>Career help for every stage, and visibility for small businesses. Run by Shawn Breeze.</p></div>
-<div><h4>Contact</h4><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/community" style="margin-top:8px">Free community workshops →</a><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener" style="margin-top:8px">Follow us on Facebook →</a></div>
-<div><h4>Free resources</h4><a href="/resources">All free guides →</a><a href="/credit">Free credit help</a><a href="/resume-templates">Free resume templates</a><a href="/job-scams">Spot a job scam</a><a href="/start-a-business">Start a business</a><a href="/job-seekers-toolkit">Job seeker toolkit</a></div>
+<p class="u-small">Information checked December 2026.</p></details>
+</section>
 </div>
-<div class="fine">© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender.</div>
+</div>
+<!-- @actionbar -->
+<div class="action-bar" data-action-bar>
+<p class="action-bar__note">Free to attend</p>
+<a class="btn btn--primary" href="/community#workshops">See free workshops</a>
+</div>
+<!-- /@actionbar -->
+</main>
+<!-- @footer -->
+<footer class="site-footer">
+<div class="wrap site-footer__grid">
+<div class="site-footer__brand">
+<img src="/logo-white.svg" alt="Breezy Career Services" width="151" height="46" loading="lazy">
+<p>Career help for every stage, and visibility for small businesses. Run by Shawn Breeze.</p>
+<p class="site-footer__place"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22s7-6.6 7-12.5A7 7 0 0 0 5 9.5C5 15.4 12 22 12 22Zm0-10a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span>Based in Homewood, serving the Chicago Southland. Free guides for everyone, everywhere.</span></p>
+</div>
+<div>
+<h2>Start here</h2>
+<ul>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform" target="_blank" rel="noopener">First Step (graduates)<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://forms.gle/dCHMiCm55a9G3hGD7" target="_blank" rel="noopener">Career Launch &amp; Roadmap<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform" target="_blank" rel="noopener">Business intake &amp; free visibility check<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform" target="_blank" rel="noopener">Hardship help<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/community#workshops">Plan a workshop</a></li>
+</ul>
+</div>
+<div>
+<h2>Free resources</h2>
+<ul>
+<li><a href="/resume-templates">Free resume templates</a></li>
+<li><a href="/credit">Free credit help</a></li>
+<li><a href="/job-scams">Spot a job scam</a></li>
+<li><a href="/get-found-on-google">Get found on Google</a></li>
+<li><a href="/resources">All 11 free guides →</a></li>
+</ul>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></li>
+<li><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener">Follow us on Facebook<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/pay">Pay online: PayPal, Venmo or card →</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap site-footer__bottom">
+<p class="site-footer__fine" data-disclaimer>© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender.</p>
+<div class="site-footer__tools"><button type="button" data-motion-toggle aria-pressed="false">Pause motion</button><button type="button" data-forget>Forget me on this device</button></div>
+</div>
 </footer>
-<script>
-(function(){var b=document.querySelector('.menu-btn'),l=document.getElementById('links');b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});})();
-</script>
+<!-- /@footer -->
 </body>
 </html>

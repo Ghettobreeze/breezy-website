@@ -1,0 +1,33 @@
+/* page: resume-templates. Format picker, bullet formula, myth/fact rows and before/after rows. Loaded after guide.css. */
+.fmt{display:grid;gap:var(--s-3);grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr))}
+.fmt>div{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:1.1rem 1.2rem;display:grid;gap:.4rem;align-content:start}
+.fmt>div.pick{border:2px solid var(--gold-500);box-shadow:var(--shadow-1)}
+.fmt h3{font-size:1.15rem}
+.fmt p{font-size:.95rem}
+.fmt .who{font-weight:700;color:var(--navy-800)}
+
+.formula{display:grid;gap:.6rem;grid-template-columns:repeat(4,minmax(0,1fr))}
+.formula>div{background:var(--navy-800);color:var(--white);border-radius:var(--r-md);padding:1rem .8rem;text-align:center;display:grid;gap:.3rem}
+.formula b{font:800 var(--step-1)/1.1 var(--font-head);color:var(--gold-500)}
+.formula span{font-size:.88rem;color:var(--mist)}
+
+.mf,.ba{display:grid;grid-template-columns:1fr 1fr;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.mf+.mf,.ba+.ba{margin-top:-.4rem}
+.mf>div,.ba>div{padding:.85rem 1rem;min-width:0}
+.mf .m{background:var(--warn-bg)}
+.mf .m b{color:var(--warn)}
+.mf .f b{color:var(--ok)}
+
+.ba-group{font-size:1.2rem;color:var(--navy-800)}
+.ba .job{grid-column:1/-1;background:var(--cream-100);padding:.5rem 1rem;font-weight:700;color:var(--navy-800);font-size:.95rem}
+.ba .b{background:var(--cream-50);color:var(--ink-2)}
+.ba .a{border-left:4px solid var(--gold-500)}
+.ba small{display:block;font:700 .72rem var(--font-head);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.25rem}
+.ba .b small{color:var(--ink-2)}
+.ba .a small{color:var(--gold-700)}
+
+@media (max-width:47.99em){
+  .formula{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mf,.ba{grid-template-columns:1fr}
+  .ba .a{border-left:0;border-top:4px solid var(--gold-500)}
+}
