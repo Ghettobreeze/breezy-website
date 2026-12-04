@@ -6,7 +6,7 @@
 
   var CONFIG = {
     // Paste the Apps Script web app URL here after deploying (it ends in /exec). Until then the Google Forms are used.
-    endpoint: 'APPS_SCRIPT_URL',
+    endpoint: 'https://script.google.com/macros/s/AKfycbx1NorBYwlucEPixH4q09ukvkH1poic-uRQXD4cLrbqmnrAYJBmTOR3At0yNUYi5qEK/exec',
     turnstileSiteKey: '0x4AAAAAAGgMYpIOObWiHVRg',
     maxFiles: 3,
     maxBytes: 10 * 1024 * 1024,
