@@ -1,0 +1,15 @@
+/* page: interview-questions. Question cards with formula and fictional sample, and "say it like this" boxes. Loaded after guide.css. */
+.qgrp{font-size:var(--step-1);color:var(--navy-800);margin-top:var(--s-3)}
+.qa{display:grid;gap:var(--s-3);grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+.q{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:1.15rem 1.25rem;min-width:0;display:grid;gap:.55rem;align-content:start;box-shadow:var(--shadow-1)}
+.q h3{font-size:1.1rem}
+.q h3 span{color:var(--gold-700);margin-right:.35rem}
+.q .f{font-size:.95rem}
+.q .f b{color:var(--navy-800)}
+.q .s{background:var(--cream-50);border-left:4px solid var(--gold-500);border-radius:var(--r-sm);padding:.65rem .8rem;font-size:.95rem;font-style:italic;color:var(--ink)}
+.q .s::before{content:"Sample (fictional): ";font-style:normal;font-weight:700;color:var(--gold-700)}
+.q .tip{font-size:.88rem;color:var(--ink-2)}
+.say-title{font-size:var(--step-1)}
+.say{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:.9rem 1.1rem;font-size:.97rem;max-width:52rem}
+.say b{color:var(--navy-800)}
+.guide-sec .compare{margin:0;display:block}

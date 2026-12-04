@@ -1,0 +1,7 @@
+/* page: budget. The fictional pay stub table (#net). Loaded after guide.css. */
+table.t.stub{max-width:30rem}
+.stub :is(td,th).amt{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stub tr.tot td{font-weight:700;color:var(--navy-800);background:var(--cream-100);border-top:2px solid var(--navy-800)}
+/* the three paycheck deductions stay side by side, as on the old page */
+#stub .stat-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:39.99em){#stub .stat-row>div{padding:.8rem .4rem}#stub .stat-row b{font-size:1.45rem}#stub .stat-row span{font-size:.8rem}}

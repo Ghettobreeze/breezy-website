@@ -1,0 +1,3 @@
+/* page: job-seekers-toolkit. Loaded after guide.css. */
+/* keep the tracker card packed to the top when the "How to use it" card beside it is taller */
+#tracker .dl-card{align-content:start}
