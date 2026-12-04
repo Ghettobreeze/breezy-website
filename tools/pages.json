@@ -1,0 +1,94 @@
+{
+  "_readme": "Pages that tools/sync_chrome.py may touch and tools/qa.py checks. Only files listed here are ever rewritten. *-offer, *-sample, maryanns*, madebykodak* and gopi* pages are refused even if listed. temperature: '' (Gold Hour), 't-warm' (Front Porch) or 't-signal' (Signal). section sets aria-current in the nav. cta = header button (pathfinder:true opens the Find my path dialog). actionbar = mobile sticky bar (null = none). robots = meta robots (null = indexable). sitemap:false keeps a page out of sitemap.xml.",
+  "version": "20261204",
+  "defaults": {
+    "temperature": "",
+    "section": "",
+    "cta": {"label": "Find my path", "href": "/#path", "pathfinder": true},
+    "actionbar": null,
+    "robots": null,
+    "sitemap": true,
+    "disclaimer": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant."
+  },
+  "pages": {
+    "index.html": {"section": "home"},
+    "careers.html": {
+      "section": "careers", "temperature": "t-warm",
+      "cta": {"label": "Start free pre-screen", "href": "/careers#match"},
+      "actionbar": {"label": "Start free pre-screen", "href": "/careers#match", "note": "Free 10-minute pre-screen first"}
+    },
+    "business.html": {
+      "section": "business", "temperature": "t-signal",
+      "cta": {"label": "Free visibility check", "href": "/business#check"},
+      "actionbar": {"label": "Get your free visibility check", "href": "/business#check", "note": "Free, by email in 3 business days"}
+    },
+    "community.html": {"section": "community", "temperature": "t-warm"},
+    "about.html": {"section": "about"},
+    "pay.html": {"robots": "noindex", "sitemap": false},
+    "workshop.html": {"robots": "noindex, nofollow", "sitemap": false, "temperature": "t-warm"},
+    "404.html": {"robots": "noindex", "sitemap": false},
+    "resources.html": {
+      "section": "resources", "temperature": "t-warm",
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
+    },
+    "resume-templates.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "jobs",
+      "actionbar": {"label": "Get help with this", "href": "/careers#match", "note": "First Step from $79"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. No resume or service can guarantee an interview or a job. Not affiliated with any job board or hiring software company named on this page."
+    },
+    "interview-questions.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "jobs",
+      "actionbar": {"label": "Get help with this", "href": "/careers#match", "note": "Interview prep is in every package"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. All example people and answers on this page are fictional. Not affiliated with any employer, agency or hiring platform named on this page."
+    },
+    "job-seekers-toolkit.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "jobs",
+      "actionbar": {"label": "Get help with this", "href": "/careers#match", "note": "Free 10-minute pre-screen first"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the U.S. Department of Labor, any state agency or any job center. No one can guarantee a job offer."
+    },
+    "job-scams.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "jobs",
+      "actionbar": {"label": "Get help with this", "href": "/careers#match", "note": "Free 10-minute pre-screen first"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. No one can guarantee a job offer. Not affiliated with the FTC, the FBI, any state attorney general, the BBB or any job site."
+    },
+    "first-job.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "teens",
+      "actionbar": {"label": "Get help with this", "href": "/careers#match", "note": "First Step from $79"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with any government agency or youth program listed on this page."
+    },
+    "second-chances.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "teens",
+      "actionbar": {"label": "Get help with this", "href": "/careers#match", "note": "Hardship help available"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. Breezy is not a law firm, does not file expungement or sealing requests, and is not connected to any court, clerk or government agency."
+    },
+    "credit.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "money",
+      "actionbar": {"label": "See free workshops", "href": "/community#workshops", "note": "We never sell credit repair"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
+    },
+    "budget.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "money",
+      "actionbar": {"label": "See free workshops", "href": "/community#workshops", "note": "Free to attend"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender."
+    },
+    "start-a-business.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "business",
+      "actionbar": {"label": "Free visibility check", "href": "/business#check", "note": "Business Roadmap from $250"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, the SBA, any state or any government agency."
+    },
+    "get-found-on-google.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "business",
+      "actionbar": {"label": "Free visibility check", "href": "/business#check", "note": "Free, by email in 3 business days"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. Not affiliated with Google, Apple, Microsoft or Yelp. No one can guarantee a spot on Google."
+    },
+    "small-business-help.html": {
+      "section": "resources", "temperature": "t-warm", "guide": "business",
+      "actionbar": {"label": "Free visibility check", "href": "/business#check", "note": "Free, by email in 3 business days"},
+      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't make loans or grants and don't charge to find funding. Not affiliated with the SBA, any government agency or any lender."
+    },
+    "components.html": {
+      "robots": "noindex, nofollow", "sitemap": false, "fonts": "all", "styleguide": true,
+      "actionbar": {"label": "Start free pre-screen", "href": "#pricing", "note": "Sample sticky bar (mobile only)"}
+    }
+  }
+}

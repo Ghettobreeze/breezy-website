@@ -1,0 +1,1175 @@
+{
+ "_readme": "Content baseline taken from git ref 'main' before the revamp. Do not edit by hand; re-run `python3 tools/qa.py snapshot` only if Shawn changes live content on main.",
+ "ref": "main",
+ "pages": {
+  "index.html": {
+   "title": "Breezy Career Services | Resumes, Job Applications & Business Visibility",
+   "description": "Resumes, LinkedIn makeovers, job applications and career plans, plus business plans and Google visibility for small businesses. Launch prices through Jan 31, 2027.",
+   "canonical": "https://breezycareerservices.com/",
+   "og": {
+    "og:title": "Breezy Career Services | Resumes, Job Applications & Business Visibility",
+    "og:description": "Resumes, LinkedIn makeovers, job applications and career plans, plus business plans and Google visibility for small businesses. Launch prices through Jan 31, 2027.",
+    "og:url": "https://breezycareerservices.com/",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$100K",
+    "$199",
+    "$350",
+    "$65K",
+    "$79",
+    "$80K",
+    "$99"
+   ],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "hardship",
+    "start"
+   ],
+   "facts": [
+    "Jan 31, 2027",
+    "No proof needed",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "careers.html": {
+   "title": "Career Services | Breezy Career Services",
+   "description": "First Step for graduates ($79), Career Launch Package ($199) and Career Roadmap ($99). New resume, LinkedIn makeover, applications and interview prep.",
+   "canonical": "https://breezycareerservices.com/careers",
+   "og": {
+    "og:title": "Career Services | Breezy Career Services",
+    "og:description": "First Step for graduates ($79), Career Launch Package ($199) and Career Roadmap ($99). New resume, LinkedIn makeover, applications and interview prep.",
+    "og:url": "https://breezycareerservices.com/careers",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$100",
+    "$100K",
+    "$129",
+    "$150",
+    "$199",
+    "$249",
+    "$59",
+    "$65K",
+    "$79",
+    "$80K",
+    "$99"
+   ],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "hardship",
+    "services"
+   ],
+   "facts": [
+    "Jan 31, 2027",
+    "never ask for your passwords",
+    "One round of revisions",
+    "counts toward",
+    "No proof needed",
+    "within 14 days",
+    "Under 18",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "business.html": {
+   "title": "Business Services | Breezy Career Services",
+   "description": "Free visibility check, Business Roadmap, Business Plan, Google Business Profile setup and monthly visibility for small businesses.",
+   "canonical": "https://breezycareerservices.com/business",
+   "og": {
+    "og:title": "Business Services | Breezy Career Services",
+    "og:description": "Free visibility check, Business Roadmap, Business Plan, Google Business Profile setup and monthly visibility for small businesses.",
+    "og:url": "https://breezycareerservices.com/business",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$1,000",
+    "$1,100",
+    "$1,200",
+    "$1,500",
+    "$1,800",
+    "$10",
+    "$100",
+    "$2,500",
+    "$20",
+    "$200",
+    "$250",
+    "$300",
+    "$350",
+    "$375",
+    "$4,500",
+    "$450",
+    "$5,000",
+    "$50",
+    "$500",
+    "$6,500",
+    "$600",
+    "$75",
+    "$750"
+   ],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "websites"
+   ],
+   "facts": [
+    "Jan 31, 2027",
+    "No guarantees",
+    "One round of revisions",
+    "Two rounds of revisions",
+    "3-month minimum",
+    "Counts toward",
+    "within 3 business days",
+    "within 14 days",
+    "not legal",
+    "You own"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "community.html": {
+   "title": "Community Programs | Breezy Career Services",
+   "description": "Career and small business workshops for banks, credit unions, nonprofits, schools, libraries and churches in the Chicago Southland.",
+   "canonical": "https://breezycareerservices.com/community",
+   "og": {
+    "og:title": "Community Programs | Breezy Career Services",
+    "og:description": "Career and small business workshops for banks, credit unions, nonprofits, schools, libraries and churches in the Chicago Southland.",
+    "og:url": "https://breezycareerservices.com/community",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com",
+    "mailto:breezycareerservices@gmail.com?subject=Community%20partnership"
+   ],
+   "anchors": [
+    "workshops"
+   ],
+   "facts": [
+    "within 3 business days",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "about.html": {
+   "title": "About | Breezy Career Services",
+   "description": "Breezy Career Services is run by Shawn Breeze, helping job seekers land better-paying work and small businesses get found.",
+   "canonical": "https://breezycareerservices.com/about",
+   "og": {
+    "og:title": "About | Breezy Career Services",
+    "og:description": "Breezy Career Services is run by Shawn Breeze, helping job seekers land better-paying work and small businesses get found.",
+    "og:url": "https://breezycareerservices.com/about",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$100K",
+    "$65K",
+    "$80K"
+   ],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "hardship"
+   ],
+   "facts": [
+    "No guarantees",
+    "No proof needed",
+    "not legal",
+    "You own"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "pay.html": {
+   "title": "Pay | Breezy Career Services",
+   "description": "Pay Breezy Career Services online with PayPal, Venmo or card.",
+   "canonical": "https://breezycareerservices.com/pay",
+   "og": {
+    "og:title": "Pay | Breezy Career Services",
+    "og:description": "Pay Breezy Career Services online with PayPal, Venmo or card.",
+    "og:url": "https://breezycareerservices.com/pay",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "noindex",
+   "h1": 1,
+   "prices": [],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "https://www.paypal.com/ncp/payment/PYKQGLCFAHM7L",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [],
+   "facts": [
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "workshop.html": {
+   "title": "Workshop Sign-Up | Breezy Career Services",
+   "description": "Attended a Breezy workshop? Sign up for free job matches by email and 50% off our resume services.",
+   "canonical": "https://breezycareerservices.com/workshop",
+   "og": {
+    "og:title": "Workshop Sign-Up | Breezy Career Services",
+    "og:description": "Attended a Breezy workshop? Sign up for free job matches by email and 50% off our resume services.",
+    "og:url": "https://breezycareerservices.com/workshop",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "noindex, nofollow",
+   "h1": 1,
+   "prices": [],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSekbf9fgFWn-eJQkKnxMF3Yl_wkJFk5_QpvFq5yoManDwlVNA/viewform?embedded=true",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "signup"
+   ],
+   "facts": [
+    "Workshop attendees only",
+    "not legal"
+   ],
+   "fine_print": "We only use your information to send job matches and Breezy offers. You can unsubscribe anytime. No one can guarantee a job offer.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "404.html": {
+   "title": "Page not found | Breezy Career Services",
+   "description": "This page could not be found.",
+   "canonical": "https://breezycareerservices.com/404.html",
+   "og": {
+    "og:title": "Page not found | Breezy Career Services",
+    "og:description": "This page could not be found.",
+    "og:url": "https://breezycareerservices.com/404.html",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "noindex",
+   "h1": 1,
+   "prices": [],
+   "critical_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+    "https://forms.gle/dCHMiCm55a9G3hGD7",
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [],
+   "facts": [
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "resources.html": {
+   "title": "Free Resources: Career, Money and Small Business Guides | Breezy Career Services",
+   "description": "Free, plain-English guides with downloadable templates: resumes, interviews, job scams, first jobs, record clearing, credit, budgeting, starting a business and getting found on Google.",
+   "canonical": "https://breezycareerservices.com/resources",
+   "og": {
+    "og:title": "Free Resources from Breezy Career Services",
+    "og:description": "Free guides and templates for job seekers, families and small business owners.",
+    "og:url": "https://breezycareerservices.com/resources",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [],
+   "facts": [
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender.",
+   "faq": [],
+   "faq_not_visible": []
+  },
+  "resume-templates.html": {
+   "title": "Free Resume Templates and a Before-and-After Bullet Guide | Breezy Career Services",
+   "description": "Free ATS-friendly resume templates in Word and PDF, plus a plain-language guide: pick a format, ATS myths vs facts, a simple bullet formula with before-and-after examples, and 10-minute tailoring.",
+   "canonical": "https://breezycareerservices.com/resume-templates",
+   "og": {
+    "og:title": "Free Resume Templates and a Before-and-After Bullet Guide",
+    "og:description": "Two free ATS-friendly resume templates, a Bullet Builder worksheet, and before-and-after examples for hourly and office jobs.",
+    "og:url": "https://breezycareerservices.com/resume-templates",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$1,200",
+    "$40,000"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "ats",
+    "bullets",
+    "examples",
+    "format",
+    "mistakes",
+    "rules",
+    "tailor",
+    "templates"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal advice. No resume or service can guarantee an interview or a job. Not affiliated with any job board or hiring software company named on this page.",
+   "faq": [
+    [
+     "Do applicant tracking systems automatically reject resumes?",
+     "Usually not for formatting alone. In a 2025 interview study, 23 of 25 recruiters said their system does not auto-reject resumes for formatting, content or design. Yes-or-no screening questions and the number of applicants are the bigger filters. Formatting still matters, because tables, columns and headers can scramble what the recruiter sees."
+    ],
+    [
+     "Should I send my resume as a PDF or a Word file?",
+     "Follow the job posting. If it doesn't say, a PDF exported from Word or Google Docs is a safe choice. Never send a scanned PDF or a photo of a paper resume. Keep both versions saved."
+    ],
+    [
+     "What is a good formula for resume bullets?",
+     "Action verb + the task + a number + the result. For example: Handled 200+ transactions a shift with zero drawer shortages in 18 months."
+    ],
+    [
+     "Which resume format is best for career changers?",
+     "A combination or skills-first format. It opens with your skills grouped around the new job, then still lists your jobs with dates. Employers tend to distrust resumes that leave out employers and dates."
+    ]
+   ],
+   "faq_not_visible": [
+    "Do applicant tracking systems automatically reject resumes?",
+    "Should I send my resume as a PDF or a Word file?",
+    "What is a good formula for resume bullets?",
+    "Which resume format is best for career changers?"
+   ]
+  },
+  "interview-questions.html": {
+   "title": "Interview Questions and Answer Formulas (Hourly and Office Jobs) | Breezy Career Services",
+   "description": "The 18 interview questions you'll most likely hear, with a simple answer formula and sample for each. STAR made easy, phone and video tips, pay rules by state, illegal questions and a free thank-you note template.",
+   "canonical": "https://breezycareerservices.com/interview-questions",
+   "og": {
+    "og:title": "Interview Questions and Answer Formulas (Hourly and Office Jobs)",
+    "og:description": "Answer formulas and samples for the most common interview questions, plus pay rules by state, illegal questions and free STAR and thank-you templates.",
+    "og:url": "https://breezycareerservices.com/interview-questions",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$17",
+    "$19",
+    "$20",
+    "$20,",
+    "$21",
+    "$21,"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "after",
+    "ask",
+    "before",
+    "downloads",
+    "illegal",
+    "pay",
+    "questions",
+    "remote",
+    "star"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal advice. All example people and answers on this page are fictional. Not affiliated with any employer, agency or hiring platform named on this page.",
+   "faq": [
+    [
+     "Can an employer ask what I made at my last job?",
+     "It depends on your state. Some states bar employers from asking about your pay history. Everywhere, an employer can ask what pay you are looking for. Check the U.S. Department of Labor Women's Bureau map of equal pay and pay transparency protections, or ask your state labor office."
+    ],
+    [
+     "Do job postings have to show the pay?",
+     "It depends on your state. Some states require employers to list a pay range in job postings. Check the U.S. Department of Labor Women's Bureau map of equal pay and pay transparency protections, or ask your state labor office."
+    ],
+    [
+     "What is the STAR method?",
+     "STAR stands for Situation, Task, Action and Result. It's a way to answer questions that start with 'Tell me about a time when.' Keep the setup short and spend most of the answer, about 60%, on what you did."
+    ],
+    [
+     "When should I send a thank-you note after an interview?",
+     "Within 24 hours. Email works well. If you haven't heard back about a week after they said they would decide, one polite check-in is fine."
+    ]
+   ],
+   "faq_not_visible": [
+    "Can an employer ask what I made at my last job?",
+    "Do job postings have to show the pay?",
+    "What is the STAR method?",
+    "When should I send a thank-you note after an interview?"
+   ]
+  },
+  "job-seekers-toolkit.html": {
+   "title": "Job Seeker Toolkit: Free Help, Training and Your Rights | Breezy Career Services",
+   "description": "Free job help anywhere in the U.S.: American Job Centers, WIOA-paid training, how unemployment works, your federal pay rights, how to file a wage claim, and help with phone and child care costs. Free job search tracker.",
+   "canonical": "https://breezycareerservices.com/job-seekers-toolkit",
+   "og": {
+    "og:title": "Job Seeker Toolkit: Free Help, Training and Your Rights",
+    "og:description": "Free job centers, paid-for training, unemployment basics, your pay rights, and a free job search tracker for job seekers anywhere in the U.S.",
+    "og:url": "https://breezycareerservices.com/job-seekers-toolkit",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$15.00",
+    "$15.40",
+    "$17.05",
+    "$2.13",
+    "$34.25",
+    "$7.25",
+    "$9.00",
+    "$9.25"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "centers",
+    "claim",
+    "faq",
+    "pay",
+    "state",
+    "support",
+    "tracker",
+    "training",
+    "ui"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the U.S. Department of Labor, any state agency or any job center. No one can guarantee a job offer.",
+   "faq": [
+    [
+     "What is the federal minimum wage?",
+     "The federal minimum wage is $7.25 an hour. Many states set a higher rate, and where both apply, you get the higher one. Employers can pay tipped workers as little as $2.13 an hour in cash wages under federal law, but tips plus wages must reach at least $7.25, or the employer must make up the difference."
+    ],
+    [
+     "Which state do I file for unemployment in?",
+     "In most cases, file in the state where you worked, not the state where you live. Each state runs its own unemployment program. CareerOneStop's Unemployment Benefits Finder links to every state's program."
+    ],
+    [
+     "How long do I have to appeal an unemployment denial?",
+     "It depends on your state. First-level appeal deadlines range from about 5 to 30 days. Your denial letter gives the exact deadline and where to send the appeal, so read it the day it arrives."
+    ],
+    [
+     "Can an employer ask about my salary history?",
+     "It depends on where you live. Some states and cities ban salary history questions or require pay ranges in job postings, and others don't. The U.S. Department of Labor Women's Bureau keeps a map of state equal pay and pay transparency protections."
+    ],
+    [
+     "When do I get my final paycheck?",
+     "Federal law doesn't require employers to pay your final paycheck right away. Some states do. If your regular payday has passed and you haven't been paid, contact the U.S. Department of Labor's Wage and Hour Division at 1-866-487-9243 or your state labor department."
+    ],
+    [
+     "How do I file a wage complaint?",
+     "Call the Wage and Hour Division at 1-866-487-9243 for federal minimum wage or overtime problems. Filing is free and confidential, and the division enforces the law regardless of immigration status. For state wage rules, contact your state labor office. File soon, because back wages are generally limited to two years (three for willful violations)."
+    ]
+   ],
+   "faq_not_visible": [
+    "What is the federal minimum wage?",
+    "Which state do I file for unemployment in?",
+    "How long do I have to appeal an unemployment denial?",
+    "Can an employer ask about my salary history?",
+    "When do I get my final paycheck?",
+    "How do I file a wage complaint?"
+   ]
+  },
+  "job-scams.html": {
+   "title": "How to Spot a Job Scam (and What to Do If You Got Hit) | Breezy Career Services",
+   "description": "Free guide to today's most common job scams: fake checks, task scams, fake recruiters on text, Telegram and WhatsApp, upfront fees and reshipping. Red flags, how to check a job, and what to do if you got scammed.",
+   "canonical": "https://breezycareerservices.com/job-scams",
+   "og": {
+    "og:title": "How to Spot a Job Scam (and What to Do If You Got Hit)",
+    "og:description": "The job scams hitting people now, the red flags, how to check a recruiter, and exactly who to call if you got scammed. Free one-page checklist.",
+    "og:url": "https://breezycareerservices.com/job-scams",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$1,000",
+    "$16",
+    "$2,400",
+    "$2,800",
+    "$3.5",
+    "$363",
+    "$45",
+    "$501",
+    "$90"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "common",
+    "download",
+    "flags",
+    "hit",
+    "legit",
+    "numbers",
+    "report",
+    "verify"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "within 3 business days",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. No one can guarantee a job offer. Not affiliated with the FTC, the FBI, any state attorney general, the BBB or any job site.",
+   "faq": [
+    [
+     "Do real employers ever make you pay for training or equipment?",
+     "No. The FTC says not to pay for the promise of a job, and the BBB says legitimate job offers don't come with upfront fees. If a job asks you to pay for training, a starter kit, certification or equipment, treat it as a scam."
+    ],
+    [
+     "When will a real employer ask for my Social Security number?",
+     "Usually after you've accepted a job offer, when you fill out new-hire forms like the I-9 and W-4. USCIS says the I-9 can only be filled out after you accept an offer. Be very careful with anyone who wants your Social Security number, bank account or ID photo before an interview or offer."
+    ],
+    [
+     "Can a recruiter contact me by text, WhatsApp or Telegram?",
+     "Unexpected job texts and chat-app messages are a top warning sign. The FTC says to ignore unexpected job offers by text, WhatsApp or Telegram, because real employers don't recruit that way."
+    ],
+    [
+     "What should I do first if I sent money to a job scammer?",
+     "Stop contact, then call your bank, card company, payment app, wire service or crypto exchange right away and ask them to stop or reverse the payment. Then report it at ReportFraud.ftc.gov and ic3.gov, and to your state attorney general."
+    ],
+    [
+     "I deposited a check from a new job and the money showed up. Is it safe to spend?",
+     "Not necessarily. The FTC says it can take weeks for a bank to find out a check is fake, even after the money shows in your account. If it bounces, you have to pay the bank back. Never send part of a check back to an employer."
+    ]
+   ],
+   "faq_not_visible": [
+    "Do real employers ever make you pay for training or equipment?",
+    "When will a real employer ask for my Social Security number?",
+    "Can a recruiter contact me by text, WhatsApp or Telegram?",
+    "What should I do first if I sent money to a job scammer?",
+    "I deposited a check from a new job and the money showed up. Is it safe to spend?"
+   ]
+  },
+  "first-job.html": {
+   "title": "Your First Job: A Guide for Teens and Parents | Breezy Career Services",
+   "description": "Federal teen work rules, work permits, minimum wage, a first resume with no experience, first-paycheck basics, summer youth jobs and your rights. Free worksheet and parent checklist.",
+   "canonical": "https://breezycareerservices.com/first-job",
+   "og": {
+    "og:title": "Your First Job: A Guide for Teens and Parents",
+    "og:description": "Work permits, hours, minimum wage, a first resume, the first paycheck and your rights. Free resume worksheet and parents' checklist.",
+    "og:url": "https://breezycareerservices.com/first-job",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$13",
+    "$15",
+    "$17.05",
+    "$20",
+    "$4.25",
+    "$7.25"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "apply",
+    "downloads",
+    "jobs",
+    "pay",
+    "paycheck",
+    "permit",
+    "programs",
+    "resume",
+    "rights",
+    "rules"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "Under 18",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with any government agency or youth program listed on this page.",
+   "faq": [
+    [
+     "Does my teen need a work permit?",
+     "Federal law doesn't require one, but many states do, usually for workers under 16 and in some states for everyone under 18. Check the U.S. Department of Labor's state table of employment certificates, or ask your school counselor."
+    ],
+    [
+     "How late can a 14 or 15-year-old work?",
+     "Under federal law, from 7 a.m. to 7 p.m., or until 9 p.m. from June 1 through Labor Day. No more than 3 hours on a school day and 18 hours in a school week. If your state's rule is stricter, the stricter rule applies."
+    ],
+    [
+     "Can 16 and 17-year-olds work as many hours as they want?",
+     "Federal law doesn't limit their hours, but they can't do jobs the Department of Labor calls hazardous until they turn 18. Many states do limit hours for this age group, so check your state's rules."
+    ],
+    [
+     "What is the minimum wage for a teen?",
+     "The federal minimum is $7.25 an hour. Employers may pay workers under 20 a youth wage of $4.25 for their first 90 calendar days, but if your state or city has a higher minimum, that higher rate applies. Look up your state on the Department of Labor's state minimum wage map."
+    ],
+    [
+     "What ID does a teen need for a first job?",
+     "For Form I-9: a U.S. passport alone, or a photo ID (a school ID with a photo counts) plus a Social Security card or certified birth certificate. If they're under 18 with no photo ID, a school record or report card can be used for the ID part."
+    ],
+    [
+     "Can a teen with no experience really get hired?",
+     "Yes. Babysitting, sports, volunteering, faith groups and family responsibilities all show reliability. Put them on the resume with numbers, and list your availability."
+    ]
+   ],
+   "faq_not_visible": []
+  },
+  "second-chances.html": {
+   "title": "Second Chances: Clearing Your Record and Your Hiring Rights | Breezy Career Services",
+   "description": "A free, plain-language guide to expungement, sealing and Clean Slate laws, how to find your state's process and free legal help, your federal hiring rights with a record, and how to talk about it in an interview.",
+   "canonical": "https://breezycareerservices.com/second-chances",
+   "og": {
+    "og:title": "Second Chances: Clearing Your Record and Your Hiring Rights",
+    "og:description": "Expungement, sealing and Clean Slate laws, cannabis records, your rights when an employer checks your record, and where to find free help in your state.",
+    "og:url": "https://breezycareerservices.com/second-chances",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$18,",
+    "$2,400",
+    "$5,000"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "basics",
+    "box",
+    "cannabis",
+    "cleanslate",
+    "downloads",
+    "help",
+    "illinois",
+    "interview",
+    "programs",
+    "rights",
+    "steps"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal advice. Breezy is not a law firm, does not file expungement or sealing requests, and is not connected to any court, clerk or government agency.",
+   "faq": [
+    [
+     "What is the difference between expungement, sealing and a set-aside?",
+     "It depends on your state, because each state uses these words its own way. In general, expungement means the records are destroyed, sealing means they still exist but are hidden from the public, and a set-aside changes the outcome of a conviction but may not hide it. Check your own state's rules in the Restoration of Rights Project or with free legal aid."
+    ],
+    [
+     "Will my record be cleared automatically?",
+     "Maybe. As of December 2026, the Clean Slate Initiative counts 14 states plus Washington, D.C. with Clean Slate laws that seal eligible records automatically. Eligibility varies by state, and many records still need a petition. Check your state's rules or ask legal aid."
+    ],
+    [
+     "Where can I get free help clearing my record?",
+     "Start at LawHelp.org, pick your state, and look for criminal record or expungement help. Legal aid groups, some public defender offices and expungement clinics also help for free. The Restoration of Rights Project explains each state's laws."
+    ],
+    [
+     "Can an employer reject me just because I was arrested?",
+     "The EEOC says an arrest is not proof that someone committed a crime, and an employer can't refuse to hire someone simply because they were arrested. For convictions, the EEOC says employers should look at how serious the offense was, how much time has passed and the nature of the job. A policy that rejects everyone with a conviction is likely discriminatory."
+    ],
+    [
+     "What are my rights when an employer runs a background check?",
+     "Under the Fair Credit Reporting Act, the employer needs your written permission first. Before rejecting you because of the report, it must give you a copy of the report and a Summary of Rights. You can dispute errors with the background check company."
+    ],
+    [
+     "Does Breezy Career Services help file expungement petitions?",
+     "No. Breezy is not a law firm and does not give legal advice or eligibility opinions. This page is free general education that points you to official and free legal help."
+    ]
+   ],
+   "faq_not_visible": [
+    "What is the difference between expungement, sealing and a set-aside?",
+    "Will my record be cleared automatically?",
+    "Where can I get free help clearing my record?",
+    "Can an employer reject me just because I was arrested?",
+    "What are my rights when an employer runs a background check?",
+    "Does Breezy Career Services help file expungement petitions?"
+   ]
+  },
+  "credit.html": {
+   "title": "Free Credit Help: Dispute Errors Yourself and Build Credit | Breezy Career Services",
+   "description": "A free, step-by-step guide to checking your credit reports, disputing errors yourself, and building good credit. Free dispute letter templates. No credit repair fees, ever.",
+   "canonical": "https://breezycareerservices.com/credit",
+   "og": {
+    "og:title": "Free Credit Help: Dispute Errors Yourself and Build Credit",
+    "og:description": "Step-by-step dispute guide, your rights, free letter templates, and how to start building good credit today.",
+    "og:url": "https://breezycareerservices.com/credit",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$1,000",
+    "$100",
+    "$300",
+    "$500,"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "build",
+    "collectors",
+    "dispute",
+    "help",
+    "how",
+    "letters",
+    "protect",
+    "reports",
+    "rights",
+    "scams"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender.",
+   "faq": [
+    [
+     "Is it free to dispute an error on my credit report?",
+     "Yes. Disputing errors with Equifax, Experian, TransUnion and the company that reported the information is free. You can do it online, by mail or by phone."
+    ],
+    [
+     "How long does a credit report dispute take?",
+     "Credit bureaus generally have 30 days to investigate, and up to 45 days in some cases, such as when you send more information during the investigation."
+    ],
+    [
+     "Can anyone remove accurate negative information from my credit report?",
+     "No. Accurate information can generally stay for about seven years (bankruptcies up to ten). Companies that promise to remove accurate information are a red flag."
+    ],
+    [
+     "Does Breezy Career Services offer credit repair?",
+     "No. This is free education. Breezy does not sell credit repair services and does not charge to dispute anything."
+    ]
+   ],
+   "faq_not_visible": [
+    "Is it free to dispute an error on my credit report?",
+    "How long does a credit report dispute take?",
+    "Can anyone remove accurate negative information from my credit report?",
+    "Does Breezy Career Services offer credit repair?"
+   ]
+  },
+  "budget.html": {
+   "title": "Budget Basics: Your Paycheck, a Simple Budget and Free Money Help | Breezy Career Services",
+   "description": "A free, plain-English guide to reading your pay stub, building a simple budget, starting an emergency fund, avoiding fees, finding your state's rules and filing taxes for free. Free budget spreadsheet.",
+   "canonical": "https://breezycareerservices.com/budget",
+   "og": {
+    "og:title": "Budget Basics: Your Paycheck, a Simple Budget and Free Money Help",
+    "og:description": "Read your pay stub, build a simple budget, avoid fees, file taxes for free, and download a free monthly budget spreadsheet.",
+    "og:url": "https://breezycareerservices.com/budget",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$0",
+    "$1,000.00",
+    "$1,609",
+    "$10",
+    "$100",
+    "$100,",
+    "$130",
+    "$14.50",
+    "$15",
+    "$184,500",
+    "$200,000",
+    "$25",
+    "$30",
+    "$44.00",
+    "$5",
+    "$500",
+    "$58.00",
+    "$62.00",
+    "$70,000",
+    "$821.50",
+    "$89,000",
+    "$95,000"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "budget",
+    "download",
+    "emergency",
+    "fees",
+    "help",
+    "net",
+    "state",
+    "stub",
+    "taxes"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender.",
+   "faq": [
+    [
+     "How much of my paycheck goes to Social Security and Medicare?",
+     "For most employees, 7.65%: 6.2% for Social Security and 1.45% for Medicare. Social Security tax stops once your wages for the year pass the yearly limit ($184,500 in 2026). Medicare has no limit."
+    ],
+    [
+     "Will state income tax come out of my paycheck?",
+     "It depends on your state. Most states tax wages, and rates and withholding forms differ from state to state. A few states, nine according to AARP, don't tax wages at all. Check your state tax agency's website."
+    ],
+    [
+     "Are payday loans legal?",
+     "It depends on your state. According to the CFPB, some states don't allow payday lending, and many states that do cap the fees, often between $10 and $30 for every $100 borrowed, and limit the loan size. A typical two-week payday loan with a $15 per $100 fee works out to an APR of almost 400%."
+    ],
+    [
+     "Can I file my taxes for free?",
+     "Many people can. Options include IRS Free File, free volunteer help through the IRS VITA and TCE programs, and AARP Foundation Tax-Aide. Some states also offer free state filing. IRS Direct File was suspended in October 2025."
+    ],
+    [
+     "Does Breezy Career Services give financial advice?",
+     "No. This page is free general education, not legal, tax or financial advice. For advice about your own situation, contact a nonprofit counselor or a free tax site."
+    ]
+   ],
+   "faq_not_visible": [
+    "How much of my paycheck goes to Social Security and Medicare?",
+    "Will state income tax come out of my paycheck?",
+    "Are payday loans legal?",
+    "Can I file my taxes for free?",
+    "Does Breezy Career Services give financial advice?"
+   ]
+  },
+  "start-a-business.html": {
+   "title": "How to Start a Business, Step by Step | Breezy Career Services",
+   "description": "A free, plain-English guide to starting a small business anywhere in the U.S.: sole prop vs. LLC, business names, a free EIN, sales tax, licenses, taxes, pricing and free help. Free checklist and pricing calculator.",
+   "canonical": "https://breezycareerservices.com/start-a-business",
+   "og": {
+    "og:title": "How to Start a Business, Step by Step",
+    "og:description": "The official sites to use, how to find your state's rules, the licenses people miss, the scam letters new LLCs get, and a free startup checklist and pricing calculator.",
+    "og:url": "https://breezycareerservices.com/start-a-business",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$0",
+    "$1,000",
+    "$10",
+    "$100",
+    "$100,",
+    "$12,",
+    "$130",
+    "$150",
+    "$156",
+    "$160",
+    "$199",
+    "$2,000",
+    "$20,000",
+    "$20,000,",
+    "$200",
+    "$25",
+    "$26",
+    "$300",
+    "$300,",
+    "$400",
+    "$50,",
+    "$600",
+    "$75",
+    "$8,"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "downloads",
+    "ein",
+    "help",
+    "licenses",
+    "llc",
+    "money",
+    "name",
+    "pricing",
+    "salestax",
+    "scams",
+    "state",
+    "structure",
+    "taxes"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, the SBA, any state or any government agency.",
+   "faq": [
+    [
+     "How much does it cost to start an LLC?",
+     "It depends on your state. The U.S. Small Business Administration says that in most cases the total cost to register a business is less than $300, but fees vary by state and business structure. Many states also charge a fee for a yearly or periodic report. Check your Secretary of State or state business filing office for the exact amounts. Paid filing services are optional."
+    ],
+    [
+     "Do I need an LLC to start a business?",
+     "No. The SBA says you are automatically a sole proprietor if you do business but don't register as any other kind of business. You may still need a DBA (assumed name) registration, a state sales tax registration and local licenses."
+    ],
+    [
+     "How much does an EIN cost?",
+     "Nothing. The IRS gives EINs for free on IRS.gov and warns: \"Beware of websites that charge for an EIN. You never have to pay a fee for an EIN.\""
+    ],
+    [
+     "Do I have to pay quarterly taxes when I work for myself?",
+     "Often, yes. The IRS says sole proprietors generally must make estimated tax payments if they expect to owe $1,000 or more when they file. Use the worksheet in Form 1040-ES. Your state may have its own estimated payments too."
+    ],
+    [
+     "Do I have to pay taxes if I don't get a 1099?",
+     "Yes. The IRS says that even if you don't get a Form 1099-K, if you received payments for goods, services or property, you must report your income."
+    ]
+   ],
+   "faq_not_visible": [
+    "How much does it cost to start an LLC?",
+    "Do I need an LLC to start a business?",
+    "How much does an EIN cost?",
+    "Do I have to pay quarterly taxes when I work for myself?",
+    "Do I have to pay taxes if I don't get a 1099?"
+   ]
+  },
+  "get-found-on-google.html": {
+   "title": "Get Your Business Found on Google: A Free Step-by-Step Guide | Breezy Career Services",
+   "description": "A free, plain-English guide to setting up your Google Business Profile, picking the right category, getting reviews the right way, and spotting the scam calls that target owners. Free scorecard and review card templates.",
+   "canonical": "https://breezycareerservices.com/get-found-on-google",
+   "og": {
+    "og:title": "Get Your Business Found on Google: A Free Step-by-Step Guide",
+    "og:description": "Set up and fix your free Google Business Profile, get more reviews without breaking the rules, and hang up on the fake \"Google\" calls. Free scorecard and review card templates.",
+    "og:url": "https://breezycareerservices.com/get-found-on-google",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$299",
+    "$53,088"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "address",
+    "ai",
+    "apple",
+    "category",
+    "downloads",
+    "fill",
+    "name",
+    "nap",
+    "rank",
+    "reply",
+    "reviews",
+    "scams",
+    "setup",
+    "website"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal advice. Not affiliated with Google, Apple, Microsoft or Yelp. No one can guarantee a spot on Google.",
+   "faq": [
+    [
+     "Does a Google Business Profile cost money?",
+     "No. Google says you can add or claim your business at no charge. Google does not charge to create, verify, keep or reinstate a profile."
+    ],
+    [
+     "Can I pay Google to rank higher on Google Maps?",
+     "No. Google says there is no way to request or pay for a better local ranking. Ads are separate and are labeled as sponsored."
+    ],
+    [
+     "Can I offer a discount for a Google review?",
+     "No. Google's policy bans incentives such as payment, discounts or free goods or services in exchange for reviews. Ask every customer the same way and offer nothing in return."
+    ],
+    [
+     "Should I put keywords in my business name on Google?",
+     "No. Google's guidelines say to use the name customers know from your sign, website and paperwork. Adding extra keywords breaks the rules and can get your profile suspended."
+    ],
+    [
+     "Is Google really calling about my listing?",
+     "Maybe, but Google says it will never ask for payment over the phone or promise you a special spot. If a caller wants money, a code or a password, hang up and check your profile yourself."
+    ]
+   ],
+   "faq_not_visible": [
+    "Does a Google Business Profile cost money?",
+    "Can I pay Google to rank higher on Google Maps?",
+    "Can I offer a discount for a Google review?",
+    "Should I put keywords in my business name on Google?",
+    "Is Google really calling about my listing?"
+   ]
+  },
+  "small-business-help.html": {
+   "title": "Free Help and Real Funding for Small Businesses (and the Scams to Avoid) | Breezy Career Services",
+   "description": "The truth about small business grants, loans that fit small owners (SBA microloans, CDFIs, credit unions), free mentoring near you, and the grant and loan scams to avoid. Free funding checklist.",
+   "canonical": "https://breezycareerservices.com/small-business-help",
+   "og": {
+    "og:title": "Free Help and Real Funding for Small Businesses (and the Scams to Avoid)",
+    "og:description": "Where real grants and small loans come from, free mentoring near you, merchant cash advances explained, and scam red flags. Free Funding Readiness Checklist.",
+    "og:url": "https://breezycareerservices.com/small-business-help",
+    "og:image": "https://breezycareerservices.com/og.png"
+   },
+   "robots": "",
+   "h1": 1,
+   "prices": [
+    "$0",
+    "$10,000",
+    "$13,000",
+    "$13,000,",
+    "$13,500",
+    "$50,000"
+   ],
+   "critical_links": [
+    "https://www.facebook.com/BreezyCareerServices/",
+    "mailto:breezycareerservices@gmail.com"
+   ],
+   "anchors": [
+    "download",
+    "find",
+    "grants",
+    "illinois",
+    "loans",
+    "mca",
+    "mentors",
+    "ready",
+    "report",
+    "scams"
+   ],
+   "facts": [
+    "Information checked December 2026",
+    "not legal"
+   ],
+   "fine_print": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't make loans or grants and don't charge to find funding. Not affiliated with the SBA, any government agency or any lender.",
+   "faq": [
+    [
+     "Does the SBA give grants to start a business?",
+     "No. The SBA says it does not provide grants for starting and expanding a business. Its grants go mostly to nonprofits and organizations that train and advise owners, plus research grants (SBIR and STTR) for businesses doing scientific research and development."
+    ],
+    [
+     "Does it cost money to apply for a government grant?",
+     "No. The government doesn't charge a fee to apply for a federal grant, and there is no cost to use SAM.gov. Anyone who asks for a fee to get you a government grant is a red flag."
+    ],
+    [
+     "How much can I borrow with an SBA microloan?",
+     "Up to $50,000. The SBA says the average is about $13,000, the longest term is 7 years, and rates are generally between 8% and 13%. Microloans are made by nonprofit, community-based intermediary lenders, not by the SBA itself."
+    ],
+    [
+     "Is a merchant cash advance a loan?",
+     "It is usually set up as a purchase of your future sales, not a traditional loan. You get cash now and repay it plus a fixed fee, often 20% to 50% of the amount advanced according to FTC staff, through daily or weekly payments taken from your sales. Read the total payback amount before you sign."
+    ],
+    [
+     "Where can I get free small business advice?",
+     "SCORE mentors, Small Business Development Centers (SBDCs) and Women's Business Centers offer no-cost or low-cost advising. Search by ZIP code on the SBA's Find local assistance page at sba.gov/local-assistance/find."
+    ]
+   ],
+   "faq_not_visible": [
+    "Does the SBA give grants to start a business?",
+    "Does it cost money to apply for a government grant?",
+    "How much can I borrow with an SBA microloan?",
+    "Is a merchant cash advance a loan?",
+    "Where can I get free small business advice?"
+   ]
+  }
+ },
+ "commit": "60a6de2",
+ "sitemap": [
+  "https://breezycareerservices.com/",
+  "https://breezycareerservices.com/careers",
+  "https://breezycareerservices.com/business",
+  "https://breezycareerservices.com/community",
+  "https://breezycareerservices.com/about",
+  "https://breezycareerservices.com/credit",
+  "https://breezycareerservices.com/resources",
+  "https://breezycareerservices.com/budget",
+  "https://breezycareerservices.com/resume-templates",
+  "https://breezycareerservices.com/interview-questions",
+  "https://breezycareerservices.com/job-seekers-toolkit",
+  "https://breezycareerservices.com/job-scams",
+  "https://breezycareerservices.com/first-job",
+  "https://breezycareerservices.com/second-chances",
+  "https://breezycareerservices.com/get-found-on-google",
+  "https://breezycareerservices.com/start-a-business",
+  "https://breezycareerservices.com/small-business-help"
+ ]
+}

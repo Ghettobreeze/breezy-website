@@ -1,0 +1,1 @@
+{"_readme":"Per-page exceptions for qa.py. Keys: prices_added, prices_removed, links_removed, facts_removed, anchors_removed, meta_changed. Every entry needs a reason in _why.","_why":{}}
