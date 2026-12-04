@@ -1,0 +1,840 @@
+{
+ "_readme": "Words for /resources: situations (sits), the 30-second plan questions (q1-q3) and plans. Every href must point at a real section id in a guide. Plan keys are q1.q2 answers; the 4th item of each plan names the help step used when someone picks \"I would like a person to help\".",
+ "sits": {
+  "lost-job": {
+   "say": "Losing a job knocks the wind out of anybody. First protect your income this week, then start the search.",
+   "go": [
+    "/job-seekers-toolkit#ui",
+    "How unemployment works",
+    "Job Seeker Toolkit"
+   ],
+   "then": [
+    [
+     "/budget#budget",
+     "Build a bare-bones budget"
+    ],
+    [
+     "/job-seekers-toolkit#centers",
+     "Free help at an American Job Center"
+    ]
+   ]
+  },
+  "no-calls": {
+   "say": "Silence usually isn't about you. It's often the top third of your resume. Small fixes change a lot.",
+   "go": [
+    "/resume-templates#bullets",
+    "The bullet formula",
+    "Free Resume Templates"
+   ],
+   "then": [
+    [
+     "/resume-templates#tailor",
+     "Tailor your resume in 10 minutes"
+    ],
+    [
+     "/resume-templates#ats",
+     "ATS myths vs facts"
+    ]
+   ]
+  },
+  "interview": {
+   "say": "Nerves mean you care. Thirty minutes of the right prep beats hours of worrying.",
+   "go": [
+    "/interview-questions#before",
+    "Thirty minutes of prep",
+    "Interview Questions"
+   ],
+   "then": [
+    [
+     "/interview-questions#questions",
+     "The 18 most common questions"
+    ],
+    [
+     "/interview-questions#after",
+     "The thank-you note"
+    ]
+   ]
+  },
+  "scam": {
+   "say": "Good instinct to check. If this already got you, you're not careless: these scams are built to fool smart people.",
+   "go": [
+    "/job-scams#flags",
+    "Red flags to walk away from",
+    "How to Spot a Job Scam"
+   ],
+   "then": [
+    [
+     "/job-scams#verify",
+     "Check a company in 5 minutes"
+    ],
+    [
+     "/job-scams#hit",
+     "Think you got scammed? Do this now"
+    ]
+   ]
+  },
+  "record": {
+   "say": "A record is part of your story, not the whole thing. You have more rights than most people are told.",
+   "go": [
+    "/second-chances#rights",
+    "Your hiring rights with a record",
+    "Second Chances"
+   ],
+   "then": [
+    [
+     "/second-chances#steps",
+     "Clearing your record, step by step"
+    ],
+    [
+     "/second-chances#interview",
+     "How to talk about it in an interview"
+    ]
+   ]
+  },
+  "teen": {
+   "say": "A first job is a big deal for the whole family. Start with the rules on age and hours, then the fun part.",
+   "go": [
+    "/first-job#rules",
+    "How old, and how many hours?",
+    "Your First Job"
+   ],
+   "then": [
+    [
+     "/first-job#permit",
+     "Work permits by state"
+    ],
+    [
+     "/first-job#resume",
+     "A first resume with no experience"
+    ]
+   ]
+  },
+  "credit": {
+   "say": "You can do everything a credit repair company does, for free. It starts with seeing what's actually on your reports.",
+   "go": [
+    "/credit#reports",
+    "Get your free credit reports",
+    "Free Credit Help"
+   ],
+   "then": [
+    [
+     "/credit#dispute",
+     "Dispute an error, step by step"
+    ],
+    [
+     "/credit#letter-builder",
+     "Fill in a dispute letter online"
+    ]
+   ]
+  },
+  "collector": {
+   "say": "You have real rights here, and you don't have to pay anything today. Ask them to prove it first.",
+   "go": [
+    "/credit#collectors",
+    "Debt collectors and old debts",
+    "Free Credit Help"
+   ],
+   "then": [
+    [
+     "/credit#letters",
+     "Free validation request letter"
+    ],
+    [
+     "/credit#help",
+     "Free legal aid and counseling"
+    ]
+   ]
+  },
+  "tight": {
+   "say": "Tight months happen to good, careful people. A simple plan on paper takes a lot of the panic out.",
+   "go": [
+    "/budget#budget",
+    "Build a simple budget",
+    "Budget Basics"
+   ],
+   "then": [
+    [
+     "/budget#fees",
+     "Stop fees eating your paycheck"
+    ],
+    [
+     "/job-seekers-toolkit#support",
+     "Help with phone, internet and child care"
+    ]
+   ]
+  },
+  "paid-wrong": {
+   "say": "You earned every dollar. Here's how to read the stub, know your rights and get it fixed.",
+   "go": [
+    "/job-seekers-toolkit#pay",
+    "Your pay rights",
+    "Job Seeker Toolkit"
+   ],
+   "then": [
+    [
+     "/budget#stub",
+     "How to read your pay stub"
+    ],
+    [
+     "/job-seekers-toolkit#claim",
+     "File a free wage claim"
+    ]
+   ]
+  },
+  "start": {
+   "say": "Love this. Most of the first steps are free or cheap, and you can do them in order this month.",
+   "go": [
+    "/start-a-business#structure",
+    "Sole proprietor or LLC?",
+    "How to Start a Business"
+   ],
+   "then": [
+    [
+     "/start-a-business#ein",
+     "Get your EIN for free"
+    ],
+    [
+     "/start-a-business#pricing",
+     "Price your service"
+    ]
+   ]
+  },
+  "found": {
+   "say": "Your customers are searching right now. A complete Google profile is the most powerful free fix there is.",
+   "go": [
+    "/get-found-on-google#setup",
+    "Set up and verify your profile",
+    "Get Found on Google"
+   ],
+   "then": [
+    [
+     "/get-found-on-google#reviews",
+     "Get more reviews the right way"
+    ],
+    [
+     "/business#check",
+     "Free visibility check from Breezy"
+    ]
+   ]
+  },
+  "funding": {
+   "say": "Real money exists, and so do a lot of scams. Let's find the real stuff and keep you safe.",
+   "go": [
+    "/small-business-help#grants",
+    "The truth about grants",
+    "Free Help and Real Funding"
+   ],
+   "then": [
+    [
+     "/small-business-help#loans",
+     "Loans that fit small owners"
+    ],
+    [
+     "/small-business-help#scams",
+     "Grant and loan scam red flags"
+    ]
+   ]
+  }
+ },
+ "q1": {
+  "q": "What's on your mind most?",
+  "opts": [
+   [
+    "work",
+    "Work and finding a job",
+    "work"
+   ],
+   [
+    "money",
+    "Money, bills or credit",
+    "money"
+   ],
+   [
+    "biz",
+    "My business",
+    "biz"
+   ],
+   [
+    "care",
+    "Someone I care about",
+    "family"
+   ]
+  ]
+ },
+ "q2": {
+  "work": {
+   "q": "Where are you in the search?",
+   "opts": [
+    [
+     "lost",
+     "I just lost my job"
+    ],
+    [
+     "nocalls",
+     "I'm applying, but nobody calls back"
+    ],
+    [
+     "interviews",
+     "I'm getting interviews"
+    ],
+    [
+     "off",
+     "A job offer feels off"
+    ],
+    [
+     "record",
+     "I have a record"
+    ]
+   ]
+  },
+  "money": {
+   "q": "What's weighing on you?",
+   "opts": [
+    [
+     "credit",
+     "My credit report or score"
+    ],
+    [
+     "bills",
+     "Bills and the budget"
+    ],
+    [
+     "collector",
+     "A debt collector"
+    ],
+    [
+     "pay",
+     "My paycheck doesn't look right"
+    ]
+   ]
+  },
+  "biz": {
+   "q": "Where's your business at?",
+   "opts": [
+    [
+     "idea",
+     "It's still an idea"
+    ],
+    [
+     "found",
+     "Open, but customers can't find me"
+    ],
+    [
+     "funding",
+     "I need funding"
+    ],
+    [
+     "scary",
+     "I got a scary letter or call"
+    ]
+   ]
+  },
+  "care": {
+   "q": "Who are you helping?",
+   "opts": [
+    [
+     "teen",
+     "A teen getting a first job"
+    ],
+    [
+     "record",
+     "Someone with a record"
+    ],
+    [
+     "search",
+     "Someone looking for work"
+    ],
+    [
+     "bills",
+     "Someone with money stress"
+    ]
+   ]
+  }
+ },
+ "q3": {
+  "q": "How much time do you have right now?",
+  "opts": [
+   [
+    "5",
+    "About 5 minutes"
+   ],
+   [
+    "eve",
+    "An evening"
+   ],
+   [
+    "help",
+    "I'd like a person to help"
+   ]
+  ]
+ },
+ "help": {
+  "jobs": [
+   "Talk it through with a person",
+   "Start with a free 10-minute pre-screen. If money is tight, ask about hardship help: no proof needed.",
+   "/careers#match",
+   "Career help"
+  ],
+  "money": [
+   "Learn it in person, free",
+   "We teach this at free community workshops. We never sell credit repair or charge to dispute anything.",
+   "/community#workshops",
+   "Free workshops"
+  ],
+  "biz": [
+   "Get a free visibility check",
+   "We'll look at how your business shows up and tell you what we'd fix first.",
+   "/business#check",
+   "Business help"
+  ]
+ },
+ "plans": {
+  "work.lost": [
+   "Back on your feet",
+   "Protect your income first, then the search.",
+   [
+    [
+     "Check if you can get unemployment",
+     "File the week you lose the job. Waiting can cost you weeks of benefits.",
+     "/job-seekers-toolkit#ui",
+     "Job Seeker Toolkit"
+    ],
+    [
+     "Make a bare-bones budget",
+     "Just the must-pays for the next 4 weeks. It takes the panic down a notch.",
+     "/budget#budget",
+     "Budget Basics"
+    ],
+    [
+     "Visit a free American Job Center",
+     "Free help, free training money, free computers. Most people never use it.",
+     "/job-seekers-toolkit#centers",
+     "Job Seeker Toolkit"
+    ]
+   ],
+   "jobs"
+  ],
+  "work.nocalls": [
+   "Get the calls",
+   "Small resume fixes change a lot.",
+   [
+    [
+     "Rewrite three bullets",
+     "Use the bullet formula on your three most recent bullets.",
+     "/resume-templates#bullets",
+     "Free Resume Templates"
+    ],
+    [
+     "Tailor it to one posting",
+     "Ten minutes per posting beats sending fifty generic ones.",
+     "/resume-templates#tailor",
+     "Free Resume Templates"
+    ],
+    [
+     "Track every application",
+     "Write down where, when and who. Follow up after a week.",
+     "/job-seekers-toolkit#tracker",
+     "Job Seeker Toolkit"
+    ]
+   ],
+   "jobs"
+  ],
+  "work.interviews": [
+   "Walk in ready",
+   "You're already getting noticed. Now close it.",
+   [
+    [
+     "Do the 30-minute prep",
+     "Research, outfit, route and three stories, the night before.",
+     "/interview-questions#before",
+     "Interview Questions"
+    ],
+    [
+     "Practice three answers out loud",
+     "Use STAR for \"tell me about a time\" questions.",
+     "/interview-questions#star",
+     "Interview Questions"
+    ],
+    [
+     "Send the thank-you note",
+     "Same day. Almost nobody does it, which is why it works.",
+     "/interview-questions#after",
+     "Interview Questions"
+    ]
+   ],
+   "jobs"
+  ],
+  "work.off": [
+   "Stay safe",
+   "Trust that feeling and check before you share anything.",
+   [
+    [
+     "Check the red flags",
+     "Any one of these is a reason to walk away.",
+     "/job-scams#flags",
+     "How to Spot a Job Scam"
+    ],
+    [
+     "Check the company in 5 minutes",
+     "Call the real company using a number you found yourself.",
+     "/job-scams#verify",
+     "How to Spot a Job Scam"
+    ],
+    [
+     "Already sent money or info? Act now",
+     "It's not your fault. Here's the order to do things in.",
+     "/job-scams#hit",
+     "How to Spot a Job Scam"
+    ]
+   ],
+   "jobs"
+  ],
+  "work.record": [
+   "A real second chance",
+   "You have more rights than most people are told.",
+   [
+    [
+     "Know your hiring rights",
+     "What employers can and can't ask, and when.",
+     "/second-chances#rights",
+     "Second Chances"
+    ],
+    [
+     "See if your record can be cleared",
+     "The steps work in any state. Many people qualify and never know.",
+     "/second-chances#steps",
+     "Second Chances"
+    ],
+    [
+     "Practice how you'll talk about it",
+     "Short, honest, forward-looking. There's a simple formula.",
+     "/second-chances#interview",
+     "Second Chances"
+    ]
+   ],
+   "jobs"
+  ],
+  "money.credit": [
+   "Take back your credit",
+   "You can do this yourself, for free.",
+   [
+    [
+     "Pull your three free reports",
+     "From AnnualCreditReport.com only. No card number needed, ever.",
+     "/credit#reports",
+     "Free Credit Help"
+    ],
+    [
+     "Mark errors and dispute them",
+     "Use the checklist, or fill in a dispute letter right on the page.",
+     "/credit#dispute",
+     "Free Credit Help"
+    ],
+    [
+     "Start one credit-building habit",
+     "Autopay the minimum. Pay before the statement date.",
+     "/credit#build",
+     "Free Credit Help"
+    ]
+   ],
+   "money"
+  ],
+  "money.bills": [
+   "Breathing room",
+   "A plan on paper takes a lot of the panic out.",
+   [
+    [
+     "Build a simple budget",
+     "Must-pays first, then everything else.",
+     "/budget#budget",
+     "Budget Basics"
+    ],
+    [
+     "Cut the fees eating your paycheck",
+     "Overdraft, check-cashing and late fees add up fast.",
+     "/budget#fees",
+     "Budget Basics"
+    ],
+    [
+     "Get help with phone, internet and child care",
+     "Programs exist for these. Here's where to look.",
+     "/job-seekers-toolkit#support",
+     "Job Seeker Toolkit"
+    ]
+   ],
+   "money"
+  ],
+  "money.collector": [
+   "Handle the collector",
+   "You don't have to pay anything today.",
+   [
+    [
+     "Ask them to prove the debt",
+     "Send a validation request within 30 days and they must pause.",
+     "/credit#collectors",
+     "Free Credit Help"
+    ],
+    [
+     "Check it against your credit reports",
+     "Wrong amount, wrong person or too old? Dispute it.",
+     "/credit#dispute",
+     "Free Credit Help"
+    ],
+    [
+     "Get free legal or counseling help",
+     "Especially before paying anything on an old debt.",
+     "/credit#help",
+     "Free Credit Help"
+    ]
+   ],
+   "money"
+  ],
+  "money.pay": [
+   "Get paid right",
+   "You earned every dollar.",
+   [
+    [
+     "Read your pay stub line by line",
+     "Gross, taxes, deductions, net. Know what each line means.",
+     "/budget#stub",
+     "Budget Basics"
+    ],
+    [
+     "Know your pay rights",
+     "Minimum wage, overtime and final pay rules.",
+     "/job-seekers-toolkit#pay",
+     "Job Seeker Toolkit"
+    ],
+    [
+     "File a free wage claim",
+     "If talking to your boss doesn't fix it.",
+     "/job-seekers-toolkit#claim",
+     "Job Seeker Toolkit"
+    ]
+   ],
+   "jobs"
+  ],
+  "biz.idea": [
+   "From idea to open",
+   "Most first steps are free or cheap.",
+   [
+    [
+     "Pick sole proprietor or LLC",
+     "The simple version of a big-sounding choice.",
+     "/start-a-business#structure",
+     "How to Start a Business"
+    ],
+    [
+     "Get your EIN for free",
+     "Straight from the IRS. Never pay a site for it.",
+     "/start-a-business#ein",
+     "How to Start a Business"
+    ],
+    [
+     "Price your service",
+     "Work backward from what you need to earn.",
+     "/start-a-business#pricing",
+     "How to Start a Business"
+    ]
+   ],
+   "biz"
+  ],
+  "biz.found": [
+   "Get found",
+   "Your customers are searching right now.",
+   [
+    [
+     "Claim and verify your Google profile",
+     "The most powerful free fix there is.",
+     "/get-found-on-google#setup",
+     "Get Found on Google"
+    ],
+    [
+     "Fill out everything",
+     "Hours, services, photos. The parts owners skip.",
+     "/get-found-on-google#fill",
+     "Get Found on Google"
+    ],
+    [
+     "Ask for reviews the right way",
+     "Simple, honest and allowed by Google.",
+     "/get-found-on-google#reviews",
+     "Get Found on Google"
+    ]
+   ],
+   "biz"
+  ],
+  "biz.funding": [
+   "Real money, no scams",
+   "Real funding exists. So do a lot of fakes.",
+   [
+    [
+     "Learn the truth about grants",
+     "What's real, who gets them and what to skip.",
+     "/small-business-help#grants",
+     "Free Help and Real Funding"
+    ],
+    [
+     "Look at loans that fit small owners",
+     "Microloans, CDFIs and SBA programs.",
+     "/small-business-help#loans",
+     "Free Help and Real Funding"
+    ],
+    [
+     "Get ready before you apply",
+     "The papers lenders ask for, in one checklist.",
+     "/small-business-help#ready",
+     "Free Help and Real Funding"
+    ]
+   ],
+   "biz"
+  ],
+  "biz.scary": [
+   "Don't get played",
+   "Official-looking doesn't mean official.",
+   [
+    [
+     "Check the scam mailers list",
+     "The \"compliance\" letters new owners get.",
+     "/start-a-business#scams",
+     "How to Start a Business"
+    ],
+    [
+     "Know the \"Google is calling\" scams",
+     "Google doesn't cold-call to fix your listing.",
+     "/get-found-on-google#scams",
+     "Get Found on Google"
+    ],
+    [
+     "Grant and loan scam red flags",
+     "Upfront fees and guarantees are the big tells.",
+     "/small-business-help#scams",
+     "Free Help and Real Funding"
+    ]
+   ],
+   "biz"
+  ],
+  "care.teen": [
+   "Their first job",
+   "A big deal for the whole family.",
+   [
+    [
+     "How old, and how many hours?",
+     "The rules on age and hours, in plain words.",
+     "/first-job#rules",
+     "Your First Job"
+    ],
+    [
+     "Find your state's work permit rules",
+     "Some states need one, some don't.",
+     "/first-job#permit",
+     "Your First Job"
+    ],
+    [
+     "Build a first resume with no experience",
+     "School, sports, babysitting and church all count.",
+     "/first-job#resume",
+     "Your First Job"
+    ]
+   ],
+   "jobs"
+  ],
+  "care.search": [
+   "Help them get hired",
+   "Being in someone's corner matters more than you know.",
+   [
+    [
+     "Start at a free American Job Center",
+     "Free help, free training money, free computers.",
+     "/job-seekers-toolkit#centers",
+     "Job Seeker Toolkit"
+    ],
+    [
+     "Fix three resume bullets together",
+     "Use the bullet formula side by side.",
+     "/resume-templates#bullets",
+     "Free Resume Templates"
+    ],
+    [
+     "Learn the job scam red flags",
+     "People searching hard are scammers' favorite targets.",
+     "/job-scams#flags",
+     "How to Spot a Job Scam"
+    ]
+   ],
+   "jobs"
+  ],
+  "care.record": [
+   "A real second chance",
+   "You have more rights than most people are told.",
+   [
+    [
+     "Know your hiring rights",
+     "What employers can and can't ask, and when.",
+     "/second-chances#rights",
+     "Second Chances"
+    ],
+    [
+     "See if your record can be cleared",
+     "The steps work in any state. Many people qualify and never know.",
+     "/second-chances#steps",
+     "Second Chances"
+    ],
+    [
+     "Practice how you'll talk about it",
+     "Short, honest, forward-looking. There's a simple formula.",
+     "/second-chances#interview",
+     "Second Chances"
+    ]
+   ],
+   "jobs"
+  ],
+  "care.bills": [
+   "Breathing room",
+   "A plan on paper takes a lot of the panic out.",
+   [
+    [
+     "Build a simple budget",
+     "Must-pays first, then everything else.",
+     "/budget#budget",
+     "Budget Basics"
+    ],
+    [
+     "Cut the fees eating your paycheck",
+     "Overdraft, check-cashing and late fees add up fast.",
+     "/budget#fees",
+     "Budget Basics"
+    ],
+    [
+     "Get help with phone, internet and child care",
+     "Programs exist for these. Here's where to look.",
+     "/job-seekers-toolkit#support",
+     "Job Seeker Toolkit"
+    ]
+   ],
+   "money"
+  ]
+ },
+ "when": {
+  "5": [
+   "Right now · 5 min",
+   "This week",
+   "When you're ready"
+  ],
+  "eve": [
+   "Tonight",
+   "Tonight, if there's time",
+   "This week"
+  ],
+  "help": [
+   "Right now · 5 min",
+   "This week",
+   "With a person"
+  ]
+ },
+ "time": {
+  "5": "Short on time? Step 1 fits in five minutes.",
+  "eve": "You have an evening: steps 1 and 2 fit tonight.",
+  "help": "You'd like a hand, so step 3 is a real person."
+ }
+}

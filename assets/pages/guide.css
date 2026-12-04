@@ -1,0 +1,94 @@
+/* Guide template: shared by the 11 free guides (t-warm). Loaded after breezy.css.
+   How to use it: /home/claude/work/redesign/GUIDE-TEMPLATE.md. Pilot page: /credit.
+   Candidate to fold into breezy.css (guide pieces) once all 11 guides are migrated. */
+
+/* --- hero: copy + "Start here if..." box --- */
+.guide-hero{display:grid;gap:clamp(1.75rem,4vw,3.5rem);align-items:start}
+@media (min-width:64em){.guide-hero{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}
+.guide-hero__copy{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
+.guide-hero .hero__title{max-width:24ch}
+.guide-hero .hero__lede{max-width:46ch}
+
+/* byline strip: "Checked Dec 2026 by Shawn Breeze · 13 min read · Free, no sign-up" */
+.byline{display:flex;align-items:center;gap:.85rem;margin-top:var(--s-2)}
+.byline .guide-meta{flex:1;min-width:0;gap:.2rem 1.1rem}
+@media (max-width:39.99em){.byline .guide-meta li+li::before{display:none}.byline .guide-meta li:first-child{flex-basis:100%}}
+.byline__avatar{flex:none;width:2.75rem;height:2.75rem;border-radius:50%;display:grid;place-items:center;background:var(--navy-800);color:var(--gold-500);font:800 .95rem var(--font-head);letter-spacing:.02em;box-shadow:0 0 0 3px var(--cream-50),0 0 0 4.5px var(--gold-500);overflow:hidden}
+.byline__avatar img{width:100%;height:100%;object-fit:cover}
+.byline .guide-meta{font-size:.92rem;color:var(--ink-2)}
+.guide-meta__by{font-weight:650;color:var(--navy-800)}
+.guide-meta__free{color:var(--sage);font-weight:650}
+.guide-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:var(--s-2)}
+.guide-tool{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.4rem .95rem;border-radius:var(--r-pill);border:1.5px solid var(--line);background:var(--white);color:var(--navy-800);font:650 .9rem var(--font-body);text-decoration:none;cursor:pointer}
+.guide-tool:hover{border-color:var(--navy-800)}
+.guide-tool svg{width:1.05rem;height:1.05rem}
+.no-js .guide-tool[data-print]{display:none}
+@media (max-width:39.99em){.guide-tool{min-height:44px;padding:.35rem .8rem;font-size:.84rem}.guide-tools{gap:.4rem}}
+
+/* "Start here if..." jump box */
+.start-here{position:relative;padding:clamp(1.25rem,1rem + 1vw,1.75rem);border-radius:var(--r-lg);background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow-2);color:var(--ink)}
+.start-here::before{content:"";position:absolute;inset:-1px -1px auto;height:5px;border-radius:var(--r-lg) var(--r-lg) 0 0;background:linear-gradient(90deg,var(--terracotta),var(--gold-500))}
+.t-warm .start-here__title{font:600 var(--step-2)/1.1 var(--font-warm);color:var(--navy-800);margin-bottom:.35rem}
+.start-here__sub{font-size:.92rem;color:var(--ink-2);margin-bottom:var(--s-3)}
+.start-here ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.start-here a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.25rem .75rem;min-height:52px;padding:.6rem .85rem;border-radius:var(--r-md);background:var(--cream-50);border:1px solid transparent;color:var(--ink);text-decoration:none;font-weight:600;line-height:1.3;transition:border-color var(--dur-1),background-color var(--dur-1),transform var(--dur-2) var(--ease)}
+.start-here a:hover{border-color:var(--terracotta);background:var(--white);transform:translateX(3px)}
+.start-here__go{font:700 .74rem var(--font-head);letter-spacing:.08em;text-transform:uppercase;color:var(--terracotta);white-space:nowrap}
+.start-here__go::after{content:" →"}
+
+/* --- body: rail + content --- */
+.guide-body{padding-block:clamp(1.5rem,1rem + 2vw,3rem) var(--section-y)}
+.guide-main{display:flex;flex-direction:column;gap:clamp(2.75rem,2rem + 3vw,4.5rem);min-width:0}
+.guide-main>.callout:first-of-type{margin:0}
+.guide-sec{scroll-margin-top:calc(var(--header-h) + 4.5rem)}
+.guide-sec>.head{margin-bottom:var(--s-2)}
+.guide-sec .head h2{font-size:var(--step-3)}
+.guide-sec>.dstep:last-child,.guide-sec>.callout:last-child{margin-bottom:0}
+.guide-sec .tasklist{margin-top:var(--s-4)}
+.guide-sec h2 .guide-num{color:var(--terracotta)}
+
+/* mobile "On this page" pill: sticks under the header while you read */
+@media (max-width:71.99em){
+  .guide-main>.toc-mobile{position:sticky;top:calc(var(--header-h) + .5rem);z-index:30;margin:0;box-shadow:var(--shadow-2);background:rgb(255 253 248/.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .guide-main>.toc-mobile[open]{max-height:calc(100dvh - var(--header-h) - 2rem);overflow:auto}
+  .toc-mobile summary{flex-wrap:nowrap}
+  .toc-mobile [data-toc-current]{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;max-width:60%}
+}
+
+/* privacy line under checklists */
+.guide-privacy{display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;font-size:.85rem;color:var(--ink-2)}
+.guide-privacy button{min-height:40px;padding:.2rem .1rem;border:0;background:none;color:var(--navy-700);font:600 .85rem var(--font-body);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+
+/* next step module heading spacing */
+.guide-next .head{margin-bottom:var(--s-5)}
+
+.print-only{display:none}
+
+/* --- print: a clean handout for libraries and workshops --- */
+@media print{
+  @page{margin:16mm 14mm}
+  html{font-size:11pt}
+  .t-warm .hero:not(.hero--navy){background:#fff!important;padding:0 0 1rem!important}
+  .hero::after,.hero::before{display:none!important}
+  .print-only{display:block}
+  .guide-print-head{font:600 9pt var(--font-body);color:#333;border-bottom:1px solid #999;padding-bottom:.4rem;margin-bottom:.8rem}
+  .crumbs,.guide-tools,.start-here,.toc-mobile,.guide-privacy,.next-step .btn,.skip-link,[data-no-print]{display:none!important}
+  .guide-hero{display:block}
+  .guide-body{padding:0}
+  .rail-layout{display:block}
+  .guide-main{gap:1.5rem}
+  .dstep,.callout,.tasklist,.card,.dl-card,.next-step__card,table.t,.bureaus>div{box-shadow:none!important;break-inside:avoid}
+  .next-step__card:first-child{background:#fff!important;color:#000!important;border:1px solid #999!important;--heading:#000;--fg:#000;--fg-2:#333;--accent-text:#000}
+  .tasklist input{appearance:none;-webkit-appearance:none}
+  .tasklist__meter,.tasklist__progress,.tasklist__done{display:none!important}
+  details>*{display:block}
+  .faq__item::details-content{block-size:auto}
+  h2,h3{break-after:avoid}
+}
+
+/* print-root: pages print a single block (a letter or a plan) by cloning it here */
+#print-root{display:none}
+@media print{
+  html.is-print-root body>*:not(#print-root){display:none!important}
+  html.is-print-root #print-root{display:block}
+}
