@@ -1,0 +1,12 @@
+/* page: workshop (Front Porch, attendee-only). Loaded only by /workshop. */
+.ws-art{max-width:380px}
+.ws-perks{padding-top:clamp(2rem,1.5rem + 2vw,3rem)}
+.ws-grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.ws-card h3{font-family:var(--font-warm);font-weight:600;font-stretch:normal;font-size:var(--step-2)}
+.ws-card__k{margin:0}
+.ws-card--offer{position:relative;background:linear-gradient(160deg,var(--gold-100),var(--white) 55%)}
+.ws-open{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1rem;margin-bottom:1.25rem;padding:1rem 1.25rem;border-radius:var(--r-lg);background:var(--white);border:1px solid var(--line);color:var(--ink)}
+.ws-open p{font-weight:600;color:var(--navy-800)}
+.ws-frame{background:var(--white);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-2);border:1px solid var(--line)}
+.ws-frame iframe{display:block;width:100%;height:2300px;border:0}
+.ws-fine{margin-top:.75rem;font-size:.9rem;color:var(--ink-2)}
