@@ -3,8 +3,8 @@
   "title": "Financial Hardship Request",
   "tab": "Hardship",
   "fallback": "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-  "_source": "Live Google Form 'Breezy Career Services – Financial Hardship Request', read in full on the web (single page). Copied word for word, including its service prices, which are the OLD prices ($99/$150/$300) while careers.html shows $79/$99/$199. Check _verify before switching links.",
-  "_verify": ["service"],
+  "_source": "Live Google Form 'Breezy Career Services – Financial Hardship Request', read in full on the web (single page). Copied word for word, including its service prices, which are the OLD prices ($99/$150/$300) while careers.html shows $79/$99/$199. Check _verify before switching links. Prices updated Dec 4 2026 to the current site prices ($79/$99/$199).",
+  "_verify": [],
   "intro": "Money shouldn't keep anyone from a better job. If our price is a barrier, tell us what works for you. You don't need to send proof or explain anything you're not comfortable sharing. Shawn Breeze reviews every request personally.",
   "done": {
     "title": "Thank you for reaching out.",
@@ -14,18 +14,69 @@
     {
       "title": "About you",
       "fields": [
-        {"name": "email", "label": "Email", "type": "email", "required": true, "autocomplete": "email"},
-        {"name": "full_name", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
-        {"name": "phone", "label": "Phone", "type": "tel", "required": true, "autocomplete": "tel"}
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        {
+          "name": "full_name",
+          "label": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel"
+        }
       ]
     },
     {
       "title": "What works for you",
       "fields": [
-        {"name": "service", "label": "Which service do you need?", "type": "radio", "required": true, "options": ["First Step (graduates, $99)", "Career Roadmap ($150)", "Career Launch Package ($300)", "Not sure"]},
-        {"name": "can_pay", "label": "What can you pay right now?", "type": "radio", "required": true, "options": ["Nothing right now", "Up to $25", "Up to $50", "About half the price", "The full price, split into payments"]},
-        {"name": "anything", "label": "Anything you'd like us to know? (optional)", "type": "textarea", "help": "A sentence is plenty. For example: between jobs, single income, a student paying my own way."},
-        {"name": "referred_by", "label": "Who referred you? (optional)", "type": "text", "help": "A school counselor, church, community group or a past client."}
+        {
+          "name": "service",
+          "label": "Which service do you need?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "First Step (graduates, $79)",
+            "Career Roadmap ($99)",
+            "Career Launch Package ($199)",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "can_pay",
+          "label": "What can you pay right now?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Nothing right now",
+            "Up to $25",
+            "Up to $50",
+            "About half the price",
+            "The full price, split into payments"
+          ]
+        },
+        {
+          "name": "anything",
+          "label": "Anything you'd like us to know? (optional)",
+          "type": "textarea",
+          "help": "A sentence is plenty. For example: between jobs, single income, a student paying my own way."
+        },
+        {
+          "name": "referred_by",
+          "label": "Who referred you? (optional)",
+          "type": "text",
+          "help": "A school counselor, church, community group or a past client."
+        }
       ]
     }
   ]

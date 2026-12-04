@@ -3,8 +3,8 @@
   "title": "First Step Intake (Graduates)",
   "tab": "First Step",
   "fallback": "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-  "_source": "Questions copied from the live Google Form 'Breezy Career Services – First Step Intake (Graduates)': page 1 read on the web, pages 2-6 from Shawn's form build script (forms2.gs) and the response sheet's column titles. The Agreement and Payment wording could not be read from the live form; it follows the site's current price ($79), PayPal and the half-up-front rule. Check _verify before switching links.",
-  "_verify": ["confirm", "payment"],
+  "_source": "Questions copied from the live Google Form 'Breezy Career Services – First Step Intake (Graduates)': page 1 read on the web, pages 2-6 from Shawn's form build script (forms2.gs) and the response sheet's column titles. The Agreement and Payment wording could not be read from the live form; it follows the site's current price ($79), PayPal and the half-up-front rule. Check _verify before switching links. Flagged fields reviewed Dec 4 2026 against the live site's services, prices, payment and no-guarantee wording.",
+  "_verify": [],
   "intro": "For students graduating high school (or who just did). This takes about 10 minutes. You probably have more experience than you think: most of this form is about things you've done that belong on a resume even if they weren't a \"real job.\" Questions? Email breezycareerservices@gmail.com.",
   "done": {
     "title": "Thanks! You're on your way.",
@@ -14,58 +14,322 @@
     {
       "title": "About you",
       "fields": [
-        {"name": "email", "label": "Email", "type": "email", "required": true, "autocomplete": "email"},
-        {"name": "full_name", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
-        {"name": "phone", "label": "Phone", "type": "tel", "required": true, "autocomplete": "tel"},
-        {"name": "city_state", "label": "City, state", "type": "text", "required": true, "autocomplete": "address-level2"},
-        {"name": "high_school", "label": "High school and graduation year", "type": "text", "required": true},
-        {"name": "age", "label": "How old are you?", "type": "radio", "required": true, "options": ["16 or younger", "17", "18", "19 or older"]},
-        {"name": "guardian", "label": "Parent or guardian name, phone and email", "type": "text", "help": "Required if you are under 18. We need their OK before we start.", "requiredIf": {"field": "age", "in": ["16 or younger", "17"]}}
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        {
+          "name": "full_name",
+          "label": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel"
+        },
+        {
+          "name": "city_state",
+          "label": "City, state",
+          "type": "text",
+          "required": true,
+          "autocomplete": "address-level2"
+        },
+        {
+          "name": "high_school",
+          "label": "High school and graduation year",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "age",
+          "label": "How old are you?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "16 or younger",
+            "17",
+            "18",
+            "19 or older"
+          ]
+        },
+        {
+          "name": "guardian",
+          "label": "Parent or guardian name, phone and email",
+          "type": "text",
+          "help": "Required if you are under 18. We need their OK before we start.",
+          "requiredIf": {
+            "field": "age",
+            "in": [
+              "16 or younger",
+              "17"
+            ]
+          }
+        }
       ]
     },
     {
       "title": "What you want next",
       "fields": [
-        {"name": "thinking_about", "label": "What are you thinking about? (check all that fit)", "type": "checkbox", "required": true, "options": ["A job right away", "Learning a trade (electrician, plumbing, HVAC, welding, carpentry)", "A short certification (CNA, phlebotomy, CDL, forklift, IT)", "Community college", "A 4-year college", "The military", "Working while I go to school", "Not sure yet"]},
-        {"name": "curious_about", "label": "Any jobs or fields you're curious about?", "type": "textarea", "help": "Even a guess helps: \"something with cars,\" \"hospitals,\" \"working with kids.\""},
-        {"name": "work_where", "label": "Where would you like to work?", "type": "checkbox", "options": ["Indoors", "Outdoors", "With my hands", "On a computer", "With people", "Mostly on my own", "Moving around, not at a desk"]},
-        {"name": "work_when", "label": "When can you work?", "type": "checkbox", "required": true, "options": ["Weekday days", "Weekday evenings", "Weekends", "Overnight", "Summer only", "Around a school schedule"]},
-        {"name": "get_around", "label": "How do you get around?", "type": "radio", "required": true, "options": ["I have a car and a license", "I have a license but no car", "Bus or train", "Rides from family or friends", "Bike or walk"]},
-        {"name": "start_date", "label": "Earliest date you can start", "type": "text", "required": true},
-        {"name": "pay_hope", "label": "Pay you're hoping for (optional)", "type": "text"}
+        {
+          "name": "thinking_about",
+          "label": "What are you thinking about? (check all that fit)",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            "A job right away",
+            "Learning a trade (electrician, plumbing, HVAC, welding, carpentry)",
+            "A short certification (CNA, phlebotomy, CDL, forklift, IT)",
+            "Community college",
+            "A 4-year college",
+            "The military",
+            "Working while I go to school",
+            "Not sure yet"
+          ]
+        },
+        {
+          "name": "curious_about",
+          "label": "Any jobs or fields you're curious about?",
+          "type": "textarea",
+          "help": "Even a guess helps: \"something with cars,\" \"hospitals,\" \"working with kids.\""
+        },
+        {
+          "name": "work_where",
+          "label": "Where would you like to work?",
+          "type": "checkbox",
+          "options": [
+            "Indoors",
+            "Outdoors",
+            "With my hands",
+            "On a computer",
+            "With people",
+            "Mostly on my own",
+            "Moving around, not at a desk"
+          ]
+        },
+        {
+          "name": "work_when",
+          "label": "When can you work?",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            "Weekday days",
+            "Weekday evenings",
+            "Weekends",
+            "Overnight",
+            "Summer only",
+            "Around a school schedule"
+          ]
+        },
+        {
+          "name": "get_around",
+          "label": "How do you get around?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "I have a car and a license",
+            "I have a license but no car",
+            "Bus or train",
+            "Rides from family or friends",
+            "Bike or walk"
+          ]
+        },
+        {
+          "name": "start_date",
+          "label": "Earliest date you can start",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "pay_hope",
+          "label": "Pay you're hoping for (optional)",
+          "type": "text"
+        }
       ]
     },
     {
       "title": "Things you've done (these count!)",
       "help": "Employers care about responsibility, showing up and working with people. Check everything you've done, even once, paid or unpaid.",
       "fields": [
-        {"name": "done_care", "label": "Taking care of people or animals", "type": "checkbox", "options": ["Babysat or watched younger siblings, cousins or neighbors", "Helped care for a grandparent or relative", "Pet sitting or dog walking", "Helped coach or teach younger kids"]},
-        {"name": "done_work", "label": "Work and money", "type": "checkbox", "options": ["Had a part-time or summer job", "Helped at a family business", "Mowed lawns, shoveled snow or did yard work for others", "Cleaned houses, cars or offices", "Sold things (online, sneakers, food, crafts, fundraisers)", "Did hair, braids, nails or lashes", "Did DoorDash, Instacart or other gig work", "Handled cash or a register"]},
-        {"name": "done_school", "label": "School, team and community", "type": "checkbox", "options": ["Played a sport (note if you were captain)", "Band, choir, theater or dance", "Club, student council or ROTC", "Volunteered (church, food bank, shelter, school events)", "Office aide, library aide or teacher's helper", "Tutored or helped classmates", "Helped plan or run an event", "Summer program, internship or job-training program"]},
-        {"name": "done_skills", "label": "Skills and tech", "type": "checkbox", "options": ["Fixed cars, bikes, phones or computers", "Cooked for family or others regularly", "Made videos, edited content or ran a social media page", "Built things or did repairs around the house", "Speak another language or translate for family", "Comfortable with Google Docs, Excel or PowerPoint", "Design apps like Canva or CapCut", "Typing, coding or building websites"]},
-        {"name": "done_certs", "label": "Certifications and awards", "type": "checkbox", "options": ["Driver's license", "CPR or first aid", "Food handler card or ServSafe", "OSHA 10 or forklift", "Honor roll or academic award", "Perfect or near-perfect attendance", "Sports or activity award"]},
-        {"name": "tell_more", "label": "Pick 2 or 3 things you checked and tell us more", "type": "textarea", "required": true, "help": "How often, for how long, and what you were trusted with (money, keys, kids, customers). Example: \"Watched my 2 cousins after school 3 days a week for 2 years, made dinner and helped with homework.\""},
-        {"name": "proud_of", "label": "Something you're proud of, or a hard thing you handled", "type": "textarea", "help": "A tough class you passed, a goal you hit, a time you stepped up for your family. One or two sentences is fine."},
-        {"name": "resume_link", "label": "If you already have a resume, paste a link to it (optional)", "type": "text", "help": "Google Drive, Dropbox or OneDrive link. No resume? No problem, we'll build your first one."},
-        {"name": "resume", "label": "Or upload your resume (optional)", "type": "files", "paste": "resume_text"},
-        {"name": "resume_text", "label": "Paste your resume", "type": "textarea", "pasteOnly": true}
+        {
+          "name": "done_care",
+          "label": "Taking care of people or animals",
+          "type": "checkbox",
+          "options": [
+            "Babysat or watched younger siblings, cousins or neighbors",
+            "Helped care for a grandparent or relative",
+            "Pet sitting or dog walking",
+            "Helped coach or teach younger kids"
+          ]
+        },
+        {
+          "name": "done_work",
+          "label": "Work and money",
+          "type": "checkbox",
+          "options": [
+            "Had a part-time or summer job",
+            "Helped at a family business",
+            "Mowed lawns, shoveled snow or did yard work for others",
+            "Cleaned houses, cars or offices",
+            "Sold things (online, sneakers, food, crafts, fundraisers)",
+            "Did hair, braids, nails or lashes",
+            "Did DoorDash, Instacart or other gig work",
+            "Handled cash or a register"
+          ]
+        },
+        {
+          "name": "done_school",
+          "label": "School, team and community",
+          "type": "checkbox",
+          "options": [
+            "Played a sport (note if you were captain)",
+            "Band, choir, theater or dance",
+            "Club, student council or ROTC",
+            "Volunteered (church, food bank, shelter, school events)",
+            "Office aide, library aide or teacher's helper",
+            "Tutored or helped classmates",
+            "Helped plan or run an event",
+            "Summer program, internship or job-training program"
+          ]
+        },
+        {
+          "name": "done_skills",
+          "label": "Skills and tech",
+          "type": "checkbox",
+          "options": [
+            "Fixed cars, bikes, phones or computers",
+            "Cooked for family or others regularly",
+            "Made videos, edited content or ran a social media page",
+            "Built things or did repairs around the house",
+            "Speak another language or translate for family",
+            "Comfortable with Google Docs, Excel or PowerPoint",
+            "Design apps like Canva or CapCut",
+            "Typing, coding or building websites"
+          ]
+        },
+        {
+          "name": "done_certs",
+          "label": "Certifications and awards",
+          "type": "checkbox",
+          "options": [
+            "Driver's license",
+            "CPR or first aid",
+            "Food handler card or ServSafe",
+            "OSHA 10 or forklift",
+            "Honor roll or academic award",
+            "Perfect or near-perfect attendance",
+            "Sports or activity award"
+          ]
+        },
+        {
+          "name": "tell_more",
+          "label": "Pick 2 or 3 things you checked and tell us more",
+          "type": "textarea",
+          "required": true,
+          "help": "How often, for how long, and what you were trusted with (money, keys, kids, customers). Example: \"Watched my 2 cousins after school 3 days a week for 2 years, made dinner and helped with homework.\""
+        },
+        {
+          "name": "proud_of",
+          "label": "Something you're proud of, or a hard thing you handled",
+          "type": "textarea",
+          "help": "A tough class you passed, a goal you hit, a time you stepped up for your family. One or two sentences is fine."
+        },
+        {
+          "name": "resume_link",
+          "label": "If you already have a resume, paste a link to it (optional)",
+          "type": "text",
+          "help": "Google Drive, Dropbox or OneDrive link. No resume? No problem, we'll build your first one."
+        },
+        {
+          "name": "resume",
+          "label": "Or upload your resume (optional)",
+          "type": "files",
+          "paste": "resume_text"
+        },
+        {
+          "name": "resume_text",
+          "label": "Paste your resume",
+          "type": "textarea",
+          "pasteOnly": true
+        }
       ]
     },
     {
       "title": "A few application questions",
       "fields": [
-        {"name": "authorized", "label": "Are you authorized to work in the U.S.?", "type": "radio", "required": true, "options": ["Yes", "No", "Not sure"]},
-        {"name": "work_permit", "label": "Do you have (or can you get) a work permit if you're under 18?", "type": "radio", "options": ["Yes", "No", "Not sure", "I'm 18 or older"]},
-        {"name": "languages", "label": "Languages you speak besides English", "type": "text"},
-        {"name": "heard_from", "label": "How did you hear about us?", "type": "text"}
+        {
+          "name": "authorized",
+          "label": "Are you authorized to work in the U.S.?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "work_permit",
+          "label": "Do you have (or can you get) a work permit if you're under 18?",
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "Not sure",
+            "I'm 18 or older"
+          ]
+        },
+        {
+          "name": "languages",
+          "label": "Languages you speak besides English",
+          "type": "text"
+        },
+        {
+          "name": "heard_from",
+          "label": "How did you hear about us?",
+          "type": "text"
+        }
       ]
     },
     {
       "title": "Agreement",
       "fields": [
-        {"name": "confirm", "label": "Please confirm", "type": "consent", "required": true, "options": ["Everything I provide is true.", "I understand results like interviews or job offers are not guaranteed.", "If I'm under 18, my parent or guardian knows I'm signing up and will be contacted."]},
-        {"name": "signature", "label": "Signature (type your full name)", "type": "text", "required": true},
-        {"name": "payment", "label": "Payment", "type": "radio", "required": true, "help": "First Step is $79 (launch price through Jan 31, 2027). We send a PayPal invoice: pay with PayPal, Venmo or any card.", "options": ["Send me a PayPal invoice: half up front, half when everything is delivered", "A parent or guardian will pay", "I'm asking for financial hardship help (we'll send you a short form)"]}
+        {
+          "name": "confirm",
+          "label": "Please confirm",
+          "type": "consent",
+          "required": true,
+          "options": [
+            "Everything I provide is true.",
+            "I understand results like interviews or job offers are not guaranteed.",
+            "If I'm under 18, my parent or guardian knows I'm signing up and will be contacted."
+          ]
+        },
+        {
+          "name": "signature",
+          "label": "Signature (type your full name)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "payment",
+          "label": "Payment",
+          "type": "radio",
+          "required": true,
+          "help": "First Step is $79 (launch price through Jan 31, 2027). We send a PayPal invoice: pay with PayPal, Venmo or any card.",
+          "options": [
+            "Send me a PayPal invoice: half up front, half when everything is delivered",
+            "A parent or guardian will pay",
+            "I'm asking for financial hardship help (we'll send you a short form)"
+          ]
+        }
       ]
     }
   ]

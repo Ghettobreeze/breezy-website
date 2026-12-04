@@ -59,17 +59,11 @@
     },
     "start.html": {
       "section": "careers",
-      "temperature": "t-warm",
-      "robots": "noindex",
-      "sitemap": false,
-      "_note": "On-site career intake (forms.js). noindex until the site's buttons are switched to it; then drop robots/sitemap here and raise qa.py's indexable-page count."
+      "temperature": "t-warm"
     },
     "visibility-check.html": {
       "section": "business",
-      "temperature": "t-signal",
-      "robots": "noindex",
-      "sitemap": false,
-      "_note": "On-site business intake (forms.js). noindex until links are switched, like start.html."
+      "temperature": "t-signal"
     },
     "hardship.html": {
       "section": "careers",
