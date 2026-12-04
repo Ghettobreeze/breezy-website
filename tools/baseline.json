@@ -10,7 +10,7 @@
     "og:title": "Breezy Career Services | Resumes, Job Applications & Business Visibility",
     "og:description": "Resumes, LinkedIn makeovers, job applications and career plans, plus business plans and Google visibility for small businesses. Launch prices through Jan 31, 2027.",
     "og:url": "https://breezycareerservices.com/",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "",
    "h1": 1,
@@ -52,7 +52,7 @@
     "og:title": "Career Services | Breezy Career Services",
     "og:description": "First Step for graduates ($79), Career Launch Package ($199) and Career Roadmap ($99). New resume, LinkedIn makeover, applications and interview prep.",
     "og:url": "https://breezycareerservices.com/careers",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "",
    "h1": 1,
@@ -103,7 +103,7 @@
     "og:title": "Business Services | Breezy Career Services",
     "og:description": "Free visibility check, Business Roadmap, Business Plan, Google Business Profile setup and monthly visibility for small businesses.",
     "og:url": "https://breezycareerservices.com/business",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "",
    "h1": 1,
@@ -167,7 +167,7 @@
     "og:title": "Community Programs | Breezy Career Services",
     "og:description": "Career and small business workshops for banks, credit unions, nonprofits, schools, libraries and churches in the Chicago Southland.",
     "og:url": "https://breezycareerservices.com/community",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "",
    "h1": 1,
@@ -200,7 +200,7 @@
     "og:title": "About | Breezy Career Services",
     "og:description": "Breezy Career Services is run by Shawn Breeze, helping job seekers land better-paying work and small businesses get found.",
     "og:url": "https://breezycareerservices.com/about",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "",
    "h1": 1,
@@ -238,7 +238,7 @@
     "og:title": "Pay | Breezy Career Services",
     "og:description": "Pay Breezy Career Services online with PayPal, Venmo or card.",
     "og:url": "https://breezycareerservices.com/pay",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "noindex",
    "h1": 1,
@@ -268,7 +268,7 @@
     "og:title": "Workshop Sign-Up | Breezy Career Services",
     "og:description": "Attended a Breezy workshop? Sign up for free job matches by email and 50% off our resume services.",
     "og:url": "https://breezycareerservices.com/workshop",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "noindex, nofollow",
    "h1": 1,
@@ -302,7 +302,7 @@
     "og:title": "Page not found | Breezy Career Services",
     "og:description": "This page could not be found.",
     "og:url": "https://breezycareerservices.com/404.html",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/default.png"
    },
    "robots": "noindex",
    "h1": 1,
@@ -331,7 +331,7 @@
     "og:title": "Free Resources from Breezy Career Services",
     "og:description": "Free guides and templates for job seekers, families and small business owners.",
     "og:url": "https://breezycareerservices.com/resources",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/resources.png"
    },
    "robots": "",
    "h1": 1,
@@ -356,7 +356,7 @@
     "og:title": "Free Resume Templates and a Before-and-After Bullet Guide",
     "og:description": "Two free ATS-friendly resume templates, a Bullet Builder worksheet, and before-and-after examples for hourly and office jobs.",
     "og:url": "https://breezycareerservices.com/resume-templates",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/resume-templates.png"
    },
    "robots": "",
    "h1": 1,
@@ -416,7 +416,7 @@
     "og:title": "Interview Questions and Answer Formulas (Hourly and Office Jobs)",
     "og:description": "Answer formulas and samples for the most common interview questions, plus pay rules by state, illegal questions and free STAR and thank-you templates.",
     "og:url": "https://breezycareerservices.com/interview-questions",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/interview-questions.png"
    },
    "robots": "",
    "h1": 1,
@@ -481,7 +481,7 @@
     "og:title": "Job Seeker Toolkit: Free Help, Training and Your Rights",
     "og:description": "Free job centers, paid-for training, unemployment basics, your pay rights, and a free job search tracker for job seekers anywhere in the U.S.",
     "og:url": "https://breezycareerservices.com/job-seekers-toolkit",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/job-seekers-toolkit.png"
    },
    "robots": "",
    "h1": 1,
@@ -558,7 +558,7 @@
     "og:title": "How to Spot a Job Scam (and What to Do If You Got Hit)",
     "og:description": "The job scams hitting people now, the red flags, how to check a recruiter, and exactly who to call if you got scammed. Free one-page checklist.",
     "og:url": "https://breezycareerservices.com/job-scams",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/job-scams.png"
    },
    "robots": "",
    "h1": 1,
@@ -631,7 +631,7 @@
     "og:title": "Your First Job: A Guide for Teens and Parents",
     "og:description": "Work permits, hours, minimum wage, a first resume, the first paycheck and your rights. Free resume worksheet and parents' checklist.",
     "og:url": "https://breezycareerservices.com/first-job",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/first-job.png"
    },
    "robots": "",
    "h1": 1,
@@ -701,7 +701,7 @@
     "og:title": "Second Chances: Clearing Your Record and Your Hiring Rights",
     "og:description": "Expungement, sealing and Clean Slate laws, cannabis records, your rights when an employer checks your record, and where to find free help in your state.",
     "og:url": "https://breezycareerservices.com/second-chances",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/second-chances.png"
    },
    "robots": "",
    "h1": 1,
@@ -775,7 +775,7 @@
     "og:title": "Free Credit Help: Dispute Errors Yourself and Build Credit",
     "og:description": "Step-by-step dispute guide, your rights, free letter templates, and how to start building good credit today.",
     "og:url": "https://breezycareerservices.com/credit",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/credit.png"
    },
    "robots": "",
    "h1": 1,
@@ -839,7 +839,7 @@
     "og:title": "Budget Basics: Your Paycheck, a Simple Budget and Free Money Help",
     "og:description": "Read your pay stub, build a simple budget, avoid fees, file taxes for free, and download a free monthly budget spreadsheet.",
     "og:url": "https://breezycareerservices.com/budget",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/budget.png"
    },
    "robots": "",
    "h1": 1,
@@ -925,7 +925,7 @@
     "og:title": "How to Start a Business, Step by Step",
     "og:description": "The official sites to use, how to find your state's rules, the licenses people miss, the scam letters new LLCs get, and a free startup checklist and pricing calculator.",
     "og:url": "https://breezycareerservices.com/start-a-business",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/start-a-business.png"
    },
    "robots": "",
    "h1": 1,
@@ -1017,7 +1017,7 @@
     "og:title": "Get Your Business Found on Google: A Free Step-by-Step Guide",
     "og:description": "Set up and fix your free Google Business Profile, get more reviews without breaking the rules, and hang up on the fake \"Google\" calls. Free scorecard and review card templates.",
     "og:url": "https://breezycareerservices.com/get-found-on-google",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/get-found-on-google.png"
    },
    "robots": "",
    "h1": 1,
@@ -1088,7 +1088,7 @@
     "og:title": "Free Help and Real Funding for Small Businesses (and the Scams to Avoid)",
     "og:description": "Where real grants and small loans come from, free mentoring near you, merchant cash advances explained, and scam red flags. Free Funding Readiness Checklist.",
     "og:url": "https://breezycareerservices.com/small-business-help",
-    "og:image": "https://breezycareerservices.com/og.png"
+    "og:image": "https://breezycareerservices.com/og/small-business-help.png"
    },
    "robots": "",
    "h1": 1,
@@ -1152,7 +1152,7 @@
    ]
   }
  },
- "commit": "60a6de2",
+ "commit": "26777df",
  "sitemap": [
   "https://breezycareerservices.com/",
   "https://breezycareerservices.com/careers",

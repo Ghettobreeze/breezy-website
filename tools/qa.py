@@ -6,6 +6,11 @@
     python3 tools/qa.py --pages careers,business # only some pages
     python3 tools/qa.py --browser                # also check horizontal scroll at 390/1280 (Playwright + Chrome)
     python3 tools/qa.py --only prices,links      # run a subset of checks
+    python3 tools/qa.py --only budgets --weights # print each page's gzipped weight
+
+Page-weight budget (see WEIGHT_* below): first visit <= 75 KB gzipped and HTML + page-only assets <= 35 KB
+gzipped, excluding Google Fonts, favicons and the apple-touch-icon. Plus HTML <= 60 KB raw per page, shared
+breezy.css <= 16 KB gz and breezy.js <= 8 KB gz.
 
 Checks: prices, links, facts, anchors, faq, refs, meta, sitemap, a11y, contrast, budgets, [browser].
 Exit code 1 if anything fails. Allowed exceptions live in tools/qa_allow.json.
@@ -54,7 +59,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.text, self.ids, self.hrefs, self.srcs = [], [], [], []
         self.meta, self.title, self.h1 = {}, "", 0
-        self.jsonld, self.imgs, self.blank_links = [], [], []
+        self.jsonld, self.imgs, self.blank_links, self.icons = [], [], [], set()
         self._skip = 0
         self._in_title = False
         self._script = None
@@ -83,6 +88,8 @@ class Page(HTMLParser):
             self.meta["canonical"] = a.get("href", "")
         if tag == "link" and a.get("href"):
             self.srcs.append(a["href"])
+            if "icon" in (a.get("rel") or "").split() or "apple-touch-icon" in (a.get("rel") or ""):
+                self.icons.add(a["href"])
         if tag == "a" and a.get("href"):
             self.hrefs.append(a["href"])
             if a.get("target") == "_blank":
@@ -226,6 +233,45 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
+# ---------------------------------------------------------------- page weight
+# Budget = bytes over the wire on a first visit, gzipped like GitHub Pages serves them (text types gzip -9,
+# images as-is). Fonts (Google, cached cross-site), favicons and the apple-touch-icon are excluded: browsers
+# fetch icons once per site, off the critical path. "Own" = the HTML plus files only this page uses; shared
+# files (breezy.css/js, guide.css/js, logo...) are cached after the first page, so a second page costs only "own".
+WEIGHT_FIRST_GZ = 75_000   # first visit, everything local except fonts/icons
+WEIGHT_OWN_GZ = 35_000     # HTML + page-only assets (what each later page view costs)
+TEXT_TYPES = (".html", ".css", ".js", ".svg", ".json", ".txt", ".xml")
+_gz_cache = {}
+
+
+def wire_size(path):
+    import gzip
+    if path not in _gz_cache:
+        data = path.read_bytes()
+        _gz_cache[path] = len(gzip.compress(data, 9)) if path.suffix in TEXT_TYPES else len(data)
+    return _gz_cache[path]
+
+
+def page_assets(p):
+    out = set()
+    for u in set(p.srcs) - p.icons:
+        if u.startswith(("http", "//", "data:", "#")):
+            continue
+        t = resolve(u.split("?")[0].split("#")[0])
+        if t and t.suffix in (".css", ".js", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif", ".json"):
+            out.add(t)
+    return out
+
+
+def page_weight(f, p, shared):
+    """(first-visit gz bytes, own gz bytes) for one page."""
+    assets = page_assets(p)
+    html = wire_size(f)
+    first = html + sum(wire_size(t) for t in assets)
+    own = html + sum(wire_size(t) for t in assets if t not in shared)
+    return first, own
+
+
 # Every token pair used as TEXT in breezy.css (foreground, background, min ratio).
 CONTRAST_PAIRS = [
     ("--ink", "--paper", 4.5), ("--ink", "--cream-50", 4.5), ("--ink-2", "--paper", 4.5), ("--ink-2", "--cream-50", 4.5),
@@ -244,12 +290,21 @@ CONTRAST_PAIRS = [
 ]
 
 
+WEIGHTS = {}
+
+
 def run_checks(names, only, browser):
     rep = Report()
     base = json.loads(BASELINE.read_text()) if BASELINE.exists() else {"pages": {}}
     allow = json.loads(ALLOW.read_text()) if ALLOW.exists() else {}
     want = (lambda k: (not only) or k in only)
     css_path, js_path = ROOT / "assets/breezy.css", ROOT / "assets/breezy.js"
+    use = {}
+    for n in page_list():
+        if (ROOT / n).exists():
+            for t in page_assets(parse((ROOT / n).read_text())):
+                use[t] = use.get(t, 0) + 1
+    shared = {t for t, k in use.items() if k > 1}
 
     for name in names:
         f = ROOT / name
@@ -329,20 +384,18 @@ def run_checks(names, only, browser):
         if want("budgets"):
             size = f.stat().st_size
             rep.check(size <= 60_000, "budgets", name, f"HTML {size/1000:.1f} KB > 60 KB")
-            total = size
-            for u in set(p.srcs):
-                if u.startswith(("http", "//", "data:")):
-                    continue
-                t = resolve(u.split("?")[0])
-                if t and t.suffix in (".css", ".js", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif"):
-                    total += t.stat().st_size
+            first, own = page_weight(f, p, shared)
             for img in p.imgs:
                 t = resolve((img.get("src") or "").split("?")[0]) if (img.get("src") or "").startswith("/") else None
                 if t and t.stat().st_size > 150_000:
                     rep.check(img.get("loading") == "lazy" and img.get("width") and img.get("height"), "budgets", name,
                               f"big image needs loading=lazy + width/height: {img.get('src')}")
-            if not c.get("guide") and not c.get("styleguide"):
-                rep.check(total <= 150_000, "budgets", name, f"page weight {total/1000:.0f} KB > 150 KB (excl. fonts)")
+            if not c.get("styleguide"):
+                rep.check(first <= WEIGHT_FIRST_GZ, "budgets", name,
+                          f"first-visit weight {first/1000:.1f} KB gz > {WEIGHT_FIRST_GZ/1000:.0f} KB (excl. fonts, icons)")
+                rep.check(own <= WEIGHT_OWN_GZ, "budgets", name,
+                          f"page-own weight {own/1000:.1f} KB gz > {WEIGHT_OWN_GZ/1000:.0f} KB (HTML + page-only assets)")
+            WEIGHTS[name] = (first, own)
 
     if want("budgets"):
         # CSS: one shared, cached file for all 20 pages. The 40 KB raw target in 5.3 predates the
@@ -431,6 +484,11 @@ def main():
         print(f"\nWARN ({len(rep.warns)})")
         for chk, page, msg in rep.warns:
             print(f"  [{chk}] {page}: {msg}")
+    if WEIGHTS and "--weights" in args:
+        print("\nPage weight, gzipped (first visit / this page only), budgets %d / %d KB:"
+              % (WEIGHT_FIRST_GZ // 1000, WEIGHT_OWN_GZ // 1000))
+        for n, (a, b) in WEIGHTS.items():
+            print(f"  {n:28} {a/1000:5.1f} KB / {b/1000:5.1f} KB")
     print(f"\n{rep.passes} passed, {len(rep.fails)} failed, {len(rep.warns)} warnings across {len(names)} pages.")
     return 1 if rep.fails else 0
 

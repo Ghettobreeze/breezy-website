@@ -12,4 +12,4 @@
 .say-title{font-size:var(--step-1)}
 .say{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:.9rem 1.1rem;font-size:.97rem;max-width:52rem}
 .say b{color:var(--navy-800)}
-.guide-sec .compare{margin:0;display:block}
+.guide-sec .compare{margin:0}
