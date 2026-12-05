@@ -214,6 +214,13 @@
     "terms.html": {
       "robots": null,
       "sitemap": true
+    },
+    "parent-consent.html": {
+      "section": "careers",
+      "temperature": "t-warm",
+      "robots": "noindex",
+      "sitemap": false,
+      "_note": "On-site hardship request (forms.js). Keep noindex."
     }
   }
 }

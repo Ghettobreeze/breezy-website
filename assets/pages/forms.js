@@ -10,7 +10,7 @@
     turnstileSiteKey: '0x4AAAAAAGgMYpIOObWiHVRg',
     maxFiles: 3,
     maxBytes: 10 * 1024 * 1024,
-    version: '2'
+    version: '3'
   };
 
   var EXT = { pdf: 'pdf', docx: 'docx', jpg: 'jpg', jpeg: 'jpg', png: 'png' };
@@ -344,7 +344,7 @@
           'error-callback': function () { st.token = ''; }
         });
       }).catch(function () {
-        ts.appendChild(el('p', { 'class': 'bf-err' }, ['The security check could not load (an ad blocker can cause this). You can ', el('a', { href: def.fallback, target: '_blank', rel: 'noopener' }, ['use our Google Form instead', el('span', { 'class': 'u-visually-hidden', text: ' (opens in a new tab)' })]), '.']));
+        ts.appendChild(el('p', { 'class': 'bf-err' }, ['The security check could not load (an ad blocker can cause this). You can ', el('a', { href: def.fallback, target: '_blank', rel: 'noopener' }, [def.fallback.indexOf('mailto:') === 0 ? 'email us instead' : 'use our Google Form instead', el('span', { 'class': 'u-visually-hidden', text: def.fallback.indexOf('mailto:') === 0 ? '' : ' (opens in a new tab)' })]), '.']));
       });
     }
 
@@ -470,7 +470,7 @@
       if (SERVER[code]) p.textContent = SERVER[code];
       else {
         p.appendChild(document.createTextNode('Something went wrong and your form was not sent. Your answers are still here, so please try again. If it keeps happening, '));
-        p.appendChild(el('a', { href: def.fallback, target: '_blank', rel: 'noopener' }, ['use our Google Form instead', el('span', { 'class': 'u-visually-hidden', text: ' (opens in a new tab)' })]));
+        p.appendChild(el('a', { href: def.fallback, target: '_blank', rel: 'noopener' }, [def.fallback.indexOf('mailto:') === 0 ? 'email us instead' : 'use our Google Form instead', el('span', { 'class': 'u-visually-hidden', text: def.fallback.indexOf('mailto:') === 0 ? '' : ' (opens in a new tab)' })]));
         p.appendChild(document.createTextNode('.'));
       }
       status.appendChild(p);

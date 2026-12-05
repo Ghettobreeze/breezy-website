@@ -54,32 +54,32 @@
     "first-step": {
       "kicker": "Your best fit", "title": "First Step", "was": "$99", "price": "$79", "note": "Launch price through Jan 31, 2027",
       "text": "Your first resume, a plan comparing jobs, trades, certifications and school, and 5 entry jobs picked for you. Under 18? A parent or guardian signs off before we start.",
-      "cta": {"label": "Start the graduate form", "href": "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform"},
+      "cta": {"label": "Start the graduate form", "href": "/start?for=first-step"},
       "also": [{"label": "Free guide: Your First Job", "href": "/first-job"}, {"label": "Compare all career services", "href": "/careers"}]
     },
     "career-launch": {
       "kicker": "Your best fit", "title": "Career Launch Package", "was": "$249", "price": "$199", "note": "Launch price through Jan 31, 2027. +$150 for a video intro.",
       "text": "A new resume and cover letters, a LinkedIn makeover, and 5 jobs paying more than you make now, each ready to submit. Done in about 7 days. For professionals with 3+ years of experience.",
-      "cta": {"label": "Start the Career Launch form", "href": "https://forms.gle/dCHMiCm55a9G3hGD7"},
+      "cta": {"label": "Start the Career Launch form", "href": "/start"},
       "also": [{"label": "Compare all career services", "href": "/careers"}, {"label": "Free guide: Interview Questions", "href": "/interview-questions"}]
     },
     "roadmap": {
       "kicker": "Your best fit", "title": "Career Roadmap", "was": "$129", "price": "$99", "note": "Launch price through Jan 31, 2027",
       "text": "A check of what your field pays and asks for, a 45-minute strategy call, a written plan to close the gap, a raise script and a 30-day check-in. The $99 counts toward the Career Launch Package within 6 months.",
-      "cta": {"label": "Start the Roadmap form", "href": "https://forms.gle/dCHMiCm55a9G3hGD7"},
+      "cta": {"label": "Start the Roadmap form", "href": "/start"},
       "also": [{"label": "Compare all career services", "href": "/careers"}]
     },
     "hardship": {
       "kicker": "We'll work with you", "title": "Hardship help",
       "text": "Price shouldn't keep anyone from a better job. Tell us what you can pay, from nothing to a payment plan. No proof needed, and every request is reviewed personally.",
-      "cta": {"label": "Ask for hardship help", "href": "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform"},
+      "cta": {"label": "Ask for hardship help", "href": "/hardship"},
       "also": [{"label": "Free guide: Budget Basics", "href": "/budget"}, {"label": "Free guide: Job Seeker Toolkit", "href": "/job-seekers-toolkit"}]
     },
     "not-sure": {
       "kicker": "Let's figure it out together", "title": "Start with a free pre-screen",
       "text": "Every client starts with a free 10-minute pre-screen, so you know the service fits before you pay. Not sure which one? Choose \"Not sure yet\" on the form and we'll help you decide.",
       "cta": {"label": "See the three options", "href": "/careers", "internal": true},
-      "also": [{"label": "Money tight? Ask about hardship help", "href": "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform"}]
+      "also": [{"label": "Money tight? Ask about hardship help", "href": "/hardship"}]
     },
     "community": {
       "kicker": "Let's plan something", "title": "Free community workshops",
@@ -90,25 +90,25 @@
     "free-check": {
       "kicker": "Start here, free", "title": "Free Visibility Check", "price": "Free", "note": "No cost, no obligation",
       "text": "We check your website, Google listing, reviews and directories, and email you a short list of what's costing you calls within 3 business days.",
-      "cta": {"label": "Get your free visibility check", "href": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform"},
+      "cta": {"label": "Get your free visibility check", "href": "/visibility-check"},
       "also": [{"label": "Free guide: Get Found on Google", "href": "/get-found-on-google"}, {"label": "See Get Found prices", "href": "/business"}]
     },
     "websites": {
       "kicker": "Your best fit", "title": "Websites", "price": "From $350", "note": "Launch prices through Jan 31, 2027",
       "text": "Website Refresh $350 for the site you have, a One-Page Site $500, or a Small Business Site $1,200. Built for phones first, and the domain and hosting are in your name.",
-      "cta": {"label": "Start the business intake", "href": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform"},
+      "cta": {"label": "Start the business intake", "href": "/visibility-check"},
       "also": [{"label": "Compare website options", "href": "/business"}]
     },
     "get-found": {
       "kicker": "Your best fit", "title": "Get Found Setup + Monthly Visibility", "price": "$750 setup", "note": "Launch prices through Jan 31, 2027",
       "text": "We fully set up your Google Business Profile and listings, then keep you visible: posts, review help and a monthly report for $450 a month (3-month minimum, then month to month).",
-      "cta": {"label": "Start with a free visibility check", "href": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform"},
+      "cta": {"label": "Start with a free visibility check", "href": "/visibility-check"},
       "also": [{"label": "See everything in Get Found", "href": "/business"}]
     },
     "biz-plan": {
       "kicker": "Your best fit", "title": "Business Roadmap or Business Plan", "price": "From $250", "note": "Launch prices through Jan 31, 2027",
       "text": "The Business Roadmap ($250) covers licenses, your local market and a 90-day plan. The full Business Plan ($1,000) is shaped around what your lender or grant program asks for.",
-      "cta": {"label": "Start the business intake", "href": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform"},
+      "cta": {"label": "Start the business intake", "href": "/visibility-check"},
       "also": [{"label": "Free guide: How to Start a Business", "href": "/start-a-business"}, {"label": "Free guide: Free Help and Real Funding", "href": "/small-business-help"}]
     },
     "g-resume": {"kicker": "Free guide", "title": "Free Resume Templates", "text": "Two ATS-friendly templates and a before-and-after bullet guide.", "cta": {"label": "Read the guide", "href": "/resume-templates", "internal": true}, "also": [{"label": "Next: Interview Questions", "href": "/interview-questions"}, {"label": "Want us to write it? First Step from $79", "href": "/careers"}]},
@@ -116,11 +116,11 @@
     "g-toolkit": {"kicker": "Free guide", "title": "Job Seeker Toolkit", "text": "Free job centers, training, unemployment basics and your pay rights.", "cta": {"label": "Read the guide", "href": "/job-seekers-toolkit", "internal": true}, "also": [{"label": "Next: Budget Basics", "href": "/budget"}, {"label": "Next: Free Resume Templates", "href": "/resume-templates"}]},
     "g-scams": {"kicker": "Free guide", "title": "How to Spot a Job Scam", "text": "Red flags, how to check a job, and what to do if you got hit.", "cta": {"label": "Read the guide", "href": "/job-scams", "internal": true}, "also": [{"label": "Next: Job Seeker Toolkit", "href": "/job-seekers-toolkit"}]},
     "g-first-job": {"kicker": "Free guide", "title": "Your First Job", "text": "Work permits, hours, first resume and first paycheck basics.", "cta": {"label": "Read the guide", "href": "/first-job", "internal": true}, "also": [{"label": "Next: Free Resume Templates", "href": "/resume-templates"}, {"label": "Want help? First Step from $79", "href": "/careers"}]},
-    "g-second": {"kicker": "Free guide", "title": "Clearing Your Record and Your Hiring Rights", "text": "How record clearing works and your rights when you apply.", "cta": {"label": "Read the guide", "href": "/second-chances", "internal": true}, "also": [{"label": "Next: Interview Questions", "href": "/interview-questions"}, {"label": "Money tight? Ask about hardship help", "href": "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform"}]},
+    "g-second": {"kicker": "Free guide", "title": "Clearing Your Record and Your Hiring Rights", "text": "How record clearing works and your rights when you apply.", "cta": {"label": "Read the guide", "href": "/second-chances", "internal": true}, "also": [{"label": "Next: Interview Questions", "href": "/interview-questions"}, {"label": "Money tight? Ask about hardship help", "href": "/hardship"}]},
     "g-credit": {"kicker": "Free guide", "title": "Free Credit Help", "text": "Check your reports, dispute errors yourself and build credit. Free letters. We don't sell credit repair.", "cta": {"label": "Read the guide", "href": "/credit", "internal": true}, "also": [{"label": "Next: Budget Basics", "href": "/budget"}, {"label": "Learn it in person: free workshops", "href": "/community"}]},
     "g-budget": {"kicker": "Free guide", "title": "Budget Basics", "text": "Read your pay stub, build a simple budget and file taxes free.", "cta": {"label": "Read the guide", "href": "/budget", "internal": true}, "also": [{"label": "Next: Job Seeker Toolkit", "href": "/job-seekers-toolkit"}, {"label": "Next: Free Credit Help", "href": "/credit"}]},
     "g-start": {"kicker": "Free guide", "title": "How to Start a Business", "text": "Step by step: structure, registration, taxes, licenses and pricing.", "cta": {"label": "Read the guide", "href": "/start-a-business", "internal": true}, "also": [{"label": "Next: Free Help and Real Funding", "href": "/small-business-help"}, {"label": "Want a plan? Business Roadmap from $250", "href": "/business"}]},
-    "g-google": {"kicker": "Free guide", "title": "Get Found on Google", "text": "Set up your Google Business Profile and get reviews the right way.", "cta": {"label": "Read the guide", "href": "/get-found-on-google", "internal": true}, "also": [{"label": "Or get a free visibility check", "href": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform"}]},
+    "g-google": {"kicker": "Free guide", "title": "Get Found on Google", "text": "Set up your Google Business Profile and get reviews the right way.", "cta": {"label": "Read the guide", "href": "/get-found-on-google", "internal": true}, "also": [{"label": "Or get a free visibility check", "href": "/visibility-check"}]},
     "g-sbhelp": {"kicker": "Free guide", "title": "Free Help and Real Funding", "text": "Real grants and loans, free mentoring, and the scams to avoid.", "cta": {"label": "Read the guide", "href": "/small-business-help", "internal": true}, "also": [{"label": "Next: How to Start a Business", "href": "/start-a-business"}]}
   }
 }

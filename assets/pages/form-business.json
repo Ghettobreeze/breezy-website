@@ -2,7 +2,7 @@
   "id": "business",
   "title": "Business Intake & Free Visibility Check",
   "tab": "Business",
-  "fallback": "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Business%20intake",
   "_source": "Live Google Form 'Breezy Career Services – Business Intake': only page 1 (Email) and the description could be read on the web. Question titles come from the form's response sheet column titles, word for word. The answer choices, help text, required flags, Agreement and Payment wording could NOT be read; they were rebuilt from business.html (service names, free visibility check, 'no one can guarantee a spot on Google, a loan or a grant') and Breezy's offer wording ('PayPal invoice ... half up front, half when it goes live'). Check _verify before switching links. Flagged fields reviewed Dec 4 2026 against the live site's services, prices, payment and no-guarantee wording.",
   "_verify": [],
   "intro": "For business owners and people starting one. About 10 minutes. Tell us where your business is today and where you want it to go, and we'll recommend a service before you pay anything. Not sure about a number? Give your best guess or skip it. Questions? Email breezycareerservices@gmail.com.",

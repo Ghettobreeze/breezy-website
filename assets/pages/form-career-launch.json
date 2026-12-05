@@ -2,7 +2,7 @@
   "id": "career-launch",
   "title": "Career Launch – Client Intake",
   "tab": "Career Launch & Roadmap",
-  "fallback": "https://forms.gle/dCHMiCm55a9G3hGD7",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Career%20Launch",
   "_source": "Live Google Form 'Career Launch – Client Intake' (forms.gle/dCHMiCm55a9G3hGD7): page 1 (service + prices) read on the web; pages 2-8 from Shawn's build script (form.gs) and the response sheet's column titles (which include the later 'Your current resume: paste a link (optional)' and 'Upload your current resume'). The Agreement and Payment wording could not be read from the live form. The old script's sign-in lines were dropped because Breezy no longer signs in to client accounts (careers page: 'You stay logged in to your own accounts'). Check _verify before switching links. Flagged fields reviewed Dec 4 2026 against the live site's services, prices, payment and no-guarantee wording.",
   "_verify": [],
   "intro": "Thanks for reaching out! This takes about 10 minutes. Your answers are used only for your job search, never sold, and deleted 12 months after your last service (sooner if you ask). Questions? Email breezycareerservices@gmail.com.",

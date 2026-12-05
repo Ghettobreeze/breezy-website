@@ -2,13 +2,13 @@
   "id": "first-step",
   "title": "First Step Intake (Graduates)",
   "tab": "First Step",
-  "fallback": "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=First%20Step",
   "_source": "Questions copied from the live Google Form 'Breezy Career Services – First Step Intake (Graduates)': page 1 read on the web, pages 2-6 from Shawn's form build script (forms2.gs) and the response sheet's column titles. The Agreement and Payment wording could not be read from the live form; it follows the site's current price ($79), PayPal and the half-up-front rule. Check _verify before switching links. Flagged fields reviewed Dec 4 2026 against the live site's services, prices, payment and no-guarantee wording.",
   "_verify": [],
   "intro": "For students graduating high school (or who just did). This takes about 10 minutes. You probably have more experience than you think: most of this form is about things you've done that belong on a resume even if they weren't a \"real job.\" Questions? Email breezycareerservices@gmail.com.",
   "done": {
     "title": "Thanks! You're on your way.",
-    "body": "Thanks! Shawn Breeze will reach out within 1 business day. If you're under 18, we'll also contact the parent or guardian you listed before we start."
+    "body": "Thanks! Shawn Breeze will reach out within 1 business day. If you're under 18, we'll email your parent or guardian a short consent form, and we'll start as soon as they sign it."
   },
   "steps": [
     {
@@ -54,21 +54,46 @@
           "type": "radio",
           "required": true,
           "options": [
-            "16 or younger",
+            "13 to 16",
             "17",
             "18",
             "19 or older"
-          ]
+          ],
+          "help": "First Step is for ages 13 and up."
         },
         {
-          "name": "guardian",
-          "label": "Parent or guardian name, phone and email",
+          "name": "guardian_name",
+          "label": "Parent or guardian's full name",
           "type": "text",
-          "help": "Required if you are under 18. We need their OK before we start.",
           "requiredIf": {
             "field": "age",
             "in": [
-              "16 or younger",
+              "13 to 16",
+              "17"
+            ]
+          },
+          "help": "Required if you're under 18. We'll email them a short consent form, and we don't start until they sign it."
+        },
+        {
+          "name": "guardian_email",
+          "label": "Parent or guardian's email",
+          "type": "email",
+          "requiredIf": {
+            "field": "age",
+            "in": [
+              "13 to 16",
+              "17"
+            ]
+          }
+        },
+        {
+          "name": "guardian_phone",
+          "label": "Parent or guardian's phone",
+          "type": "tel",
+          "requiredIf": {
+            "field": "age",
+            "in": [
+              "13 to 16",
               "17"
             ]
           }
@@ -309,7 +334,7 @@
           "options": [
             "Everything I provide is true.",
             "I understand results like interviews or job offers are not guaranteed.",
-            "If I'm under 18, my parent or guardian knows I'm signing up and will be contacted."
+            "If I'm under 18, I understand Breezy won't start until my parent or guardian signs the consent form."
           ]
         },
         {
@@ -323,7 +348,7 @@
           "label": "Payment",
           "type": "radio",
           "required": true,
-          "help": "First Step is $79 (launch price through Jan 31, 2027). We send a PayPal invoice: pay with PayPal, Venmo or any card.",
+          "help": "First Step is $79 (launch price through Jan 31, 2027). We send a PayPal invoice: pay with PayPal, Venmo or any card. If you're under 18, the invoice goes to your parent or guardian.",
           "options": [
             "Send me a PayPal invoice: half up front, half when everything is delivered",
             "A parent or guardian will pay",

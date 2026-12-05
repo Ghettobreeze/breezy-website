@@ -1,0 +1,96 @@
+{
+  "id": "parent-consent",
+  "title": "Parent or Guardian Consent",
+  "tab": "Parent Consent",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Parent%20consent",
+  "intro": "Your student asked Breezy Career Services for help with First Step: a first resume and a list of local jobs and training options that fit them. Because they're under 18, we need your OK before we start. This takes about 2 minutes.",
+  "done": {
+    "title": "Thank you!",
+    "body": "We've got your consent. Shawn Breeze will email you within 1 business day, and any invoice comes to you, not your student."
+  },
+  "steps": [
+    {
+      "title": "About you and your student",
+      "fields": [
+        {
+          "name": "guardian_name",
+          "label": "Your full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "guardian_email",
+          "label": "Your email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        {
+          "name": "guardian_phone",
+          "label": "Your phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel"
+        },
+        {
+          "name": "relationship",
+          "label": "You are the student's",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Parent",
+            "Legal guardian"
+          ]
+        },
+        {
+          "name": "student_name",
+          "label": "Student's full name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "student_email",
+          "label": "Student's email (the one they used on our form)",
+          "type": "email",
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Your consent",
+      "fields": [
+        {
+          "name": "consent",
+          "label": "Please confirm",
+          "type": "consent",
+          "required": true,
+          "options": [
+            "I'm this student's parent or legal guardian.",
+            "I agree to Breezy Career Services helping my student with First Step, using the information they shared on the intake form.",
+            "I understand Breezy uses an AI assistant (Claude, by Anthropic) to help draft and research, and Shawn Breeze reviews the work before it's sent.",
+            "I understand no one can guarantee interviews or job offers.",
+            "I've read the privacy policy (breezycareerservices.com/privacy) and terms (breezycareerservices.com/terms)."
+          ]
+        },
+        {
+          "name": "payment",
+          "label": "Payment",
+          "type": "radio",
+          "required": true,
+          "help": "First Step is $79 (launch price through Jan 31, 2027). The PayPal invoice comes to you: half up front, half when everything is delivered.",
+          "options": [
+            "Send the invoice to me",
+            "We'd like to ask about hardship help"
+          ]
+        },
+        {
+          "name": "signature",
+          "label": "Signature (type your full name)",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ]
+}
