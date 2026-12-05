@@ -1,102 +1,115 @@
 {
- "_readme": "Per-page exceptions for qa.py. Keys: prices_added, prices_removed, links_removed, facts_removed, anchors_removed, meta_changed. Every entry needs a reason in _why.",
- "_why": {
-  "index.html prices_added": "Home now shows the career packages with launch prices. $249/$129 are the regular prices and +$150 the video intro, copied exactly from careers.html; $0 is 'attendees pay $0' for the already free-to-attend workshops.",
-  "first-job.html prices_added": "$79 is in the shared mobile action bar note ('First Step from $79'), set in tools/pages.json; same price as careers.html.",
-  "start-a-business.html prices_added": "$250 is in the shared mobile action bar note ('Business Roadmap from $250'), set in tools/pages.json; same price as business.html.",
-  "resume-templates.html prices_added": "$79 is in the shared mobile action bar note ('First Step from $79'), set in tools/pages.json; same price as careers.html.",
-  "index.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "careers.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "business.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "community.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "about.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "pay.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "workshop.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
-  "404.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages."
- },
- "index.html": {
-  "prices_added": [
-   "$0",
-   "$129",
-   "$150",
-   "$249"
-  ],
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "first-job.html": {
-  "prices_added": [
-   "$79"
-  ]
- },
- "start-a-business.html": {
-  "prices_added": [
-   "$250"
-  ]
- },
- "resume-templates.html": {
-  "prices_added": [
-   "$79"
-  ]
- },
- "careers.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "business.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "community.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "about.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "pay.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "workshop.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- },
- "404.html": {
-  "links_removed": [
-   "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
-   "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
-   "https://forms.gle/dCHMiCm55a9G3hGD7"
-  ]
- }
+  "_readme": "Per-page exceptions for qa.py. Keys: prices_added, prices_removed, links_removed, facts_removed, anchors_removed, meta_changed. Every entry needs a reason in _why.",
+  "_why": {
+    "index.html prices_added": "Home now shows the career packages with launch prices. $249/$129 are the regular prices and +$150 the video intro, copied exactly from careers.html; $0 is 'attendees pay $0' for the already free-to-attend workshops.",
+    "first-job.html prices_added": "$79 is in the shared mobile action bar note ('First Step from $79'), set in tools/pages.json; same price as careers.html.",
+    "start-a-business.html prices_added": "$250 is in the shared mobile action bar note ('Business Roadmap from $250'), set in tools/pages.json; same price as business.html.",
+    "resume-templates.html prices_added": "$79 is in the shared mobile action bar note ('First Step from $79'), set in tools/pages.json; same price as careers.html.",
+    "index.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "careers.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "business.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "community.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "about.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "pay.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "workshop.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "404.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
+    "small-business-help.html prices_added": "Funding guide expansion (Dec 2026): Kiva U.S. loans $1,000 to $15,000 and SBA 7(a)/Reg CF '$5 million' amounts, from kiva.org and sba.gov/sec.gov. Not Breezy prices.",
+    "small-business-help.html meta_changed": "Descriptions updated to cover the new business credit, bigger loans and crowdfunding sections."
+  },
+  "index.html": {
+    "prices_added": [
+      "$0",
+      "$129",
+      "$150",
+      "$249"
+    ],
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "first-job.html": {
+    "prices_added": [
+      "$79"
+    ]
+  },
+  "start-a-business.html": {
+    "prices_added": [
+      "$250"
+    ]
+  },
+  "resume-templates.html": {
+    "prices_added": [
+      "$79"
+    ]
+  },
+  "careers.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "business.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "community.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "about.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "pay.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "workshop.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "404.html": {
+    "links_removed": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSciqgcHTuW3zHQllyTIRfaKVuhfgAynHcWUvABjqPjZ1_M93Q/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
+      "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ]
+  },
+  "small-business-help.html": {
+    "prices_added": [
+      "$1,000",
+      "$15,000",
+      "$5"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description"
+    ]
+  }
 }
