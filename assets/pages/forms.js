@@ -10,12 +10,12 @@
     turnstileSiteKey: '0x4AAAAAAGgMYpIOObWiHVRg',
     maxFiles: 3,
     maxBytes: 10 * 1024 * 1024,
-    version: '1'
+    version: '2'
   };
 
   var EXT = { pdf: 'pdf', docx: 'docx', jpg: 'jpg', jpeg: 'jpg', png: 'png' };
   var SIG = { pdf: [0x25, 0x50, 0x44, 0x46, 0x2D], docx: [0x50, 0x4B, 0x03, 0x04], jpg: [0xFF, 0xD8, 0xFF], png: [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A] };
-  var PRIVACY = 'Files go to a private folder only Breezy can see. Only PDF, Word, JPG, PNG up to 10 MB.';
+  var PRIVACY = 'Files are stored privately, used only for your service and never sold. PDF, Word, JPG or PNG, up to 10 MB.';
   var MSG = {
     required: 'Please answer this question.',
     pick: 'Please choose an answer.',
@@ -300,7 +300,7 @@
     var nav = el('div', { 'class': 'bf-nav' }, [back, next]);
     form.appendChild(nav);
     form.appendChild(status);
-    var fine = el('p', { 'class': 'bf-fine' }, ['Your answers go only to Breezy Career Services. Questions? Email ', el('a', { href: 'mailto:breezycareerservices@gmail.com', text: 'breezycareerservices@gmail.com' }), '.']);
+    var fine = el('p', { 'class': 'bf-fine' }, ['By sending this, you agree to our ', el('a', { href: '/terms', text: 'terms' }), ' and ', el('a', { href: '/privacy', text: 'privacy policy' }), '. We never sell your answers. Questions? Email ', el('a', { href: 'mailto:breezycareerservices@gmail.com', text: 'breezycareerservices@gmail.com' }), '.']);
     root.appendChild(head); root.appendChild(form); root.appendChild(fine);
 
     if (preset) Object.keys(preset).forEach(function (k) {
