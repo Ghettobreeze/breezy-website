@@ -12,7 +12,7 @@
     "actionbar": null,
     "robots": null,
     "sitemap": true,
-    "disclaimer": "© 2026 Breezy Career Services. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant."
+    "disclaimer": "© 2026 Breezy Career Services LLC. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant."
   },
   "pages": {
     "index.html": {
@@ -84,7 +84,7 @@
     "resources.html": {
       "section": "resources",
       "temperature": "t-warm",
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
     },
     "resume-templates.html": {
       "section": "resources",
@@ -95,7 +95,7 @@
         "href": "/careers#match",
         "note": "First Step from $79"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. No resume or service can guarantee an interview or a job. Not affiliated with any job board or hiring software company named on this page."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. No resume or service can guarantee an interview or a job. Not affiliated with any job board or hiring software company named on this page."
     },
     "interview-questions.html": {
       "section": "resources",
@@ -106,7 +106,7 @@
         "href": "/careers#match",
         "note": "Interview prep is in every package"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. All example people and answers on this page are fictional. Not affiliated with any employer, agency or hiring platform named on this page."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. All example people and answers on this page are fictional. Not affiliated with any employer, agency or hiring platform named on this page."
     },
     "job-seekers-toolkit.html": {
       "section": "resources",
@@ -117,7 +117,7 @@
         "href": "/careers#match",
         "note": "Free 10-minute pre-screen first"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the U.S. Department of Labor, any state agency or any job center. No one can guarantee a job offer."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Not affiliated with the U.S. Department of Labor, any state agency or any job center. No one can guarantee a job offer."
     },
     "job-scams.html": {
       "section": "resources",
@@ -128,7 +128,7 @@
         "href": "/careers#match",
         "note": "Free 10-minute pre-screen first"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. No one can guarantee a job offer. Not affiliated with the FTC, the FBI, any state attorney general, the BBB or any job site."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. No one can guarantee a job offer. Not affiliated with the FTC, the FBI, any state attorney general, the BBB or any job site."
     },
     "first-job.html": {
       "section": "resources",
@@ -139,7 +139,7 @@
         "href": "/careers#match",
         "note": "First Step from $79"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with any government agency or youth program listed on this page."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Not affiliated with any government agency or youth program listed on this page."
     },
     "second-chances.html": {
       "section": "resources",
@@ -150,7 +150,7 @@
         "href": "/careers#match",
         "note": "Hardship help available"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. Breezy is not a law firm, does not file expungement or sealing requests, and is not connected to any court, clerk or government agency."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Breezy is not a law firm, does not file expungement or sealing requests, and is not connected to any court, clerk or government agency."
     },
     "credit.html": {
       "section": "resources",
@@ -161,7 +161,7 @@
         "href": "/community#workshops",
         "note": "We never sell credit repair"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
     },
     "budget.html": {
       "section": "resources",
@@ -172,7 +172,7 @@
         "href": "/community#workshops",
         "note": "Free to attend"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender."
     },
     "start-a-business.html": {
       "section": "resources",
@@ -183,7 +183,7 @@
         "href": "/business#check",
         "note": "Business Roadmap from $250"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. Not affiliated with the IRS, the SBA, any state or any government agency."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Not affiliated with the IRS, the SBA, any state or any government agency."
     },
     "get-found-on-google.html": {
       "section": "resources",
@@ -194,7 +194,7 @@
         "href": "/business#check",
         "note": "Free, by email in 3 business days"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal advice. Not affiliated with Google, Apple, Microsoft or Yelp. No one can guarantee a spot on Google."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Not affiliated with Google, Apple, Microsoft or Yelp. No one can guarantee a spot on Google."
     },
     "small-business-help.html": {
       "section": "resources",
@@ -205,7 +205,7 @@
         "href": "/business#check",
         "note": "Free, by email in 3 business days"
       },
-      "disclaimer": "© 2026 Breezy Career Services. General education, not legal, tax or financial advice. We don't make loans or grants and don't charge to find funding. Not affiliated with the SBA, any government agency or any lender."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't make loans or grants and don't charge to find funding. Not affiliated with the SBA, any government agency or any lender."
     },
     "privacy.html": {
       "robots": null,
