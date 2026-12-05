@@ -14,7 +14,8 @@
     "workshop.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
     "404.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
     "small-business-help.html prices_added": "Funding guide expansion (Dec 2026): Kiva U.S. loans $1,000 to $15,000 and SBA 7(a)/Reg CF '$5 million' amounts, from kiva.org and sba.gov/sec.gov. Not Breezy prices.",
-    "small-business-help.html meta_changed": "Descriptions updated to cover the new business credit, bigger loans and crowdfunding sections."
+    "small-business-help.html meta_changed": "Descriptions updated to cover the new business credit, bigger loans and crowdfunding sections.",
+    "business.html prices_added Listing Care": "Listing Care $199/month tier approved by Shawn Dec 5, 2026 (strategy review)."
   },
   "index.html": {
     "prices_added": [
@@ -59,6 +60,9 @@
       "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
       "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
       "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ],
+    "prices_added": [
+      "$199"
     ]
   },
   "community.html": {
