@@ -106,5 +106,5 @@ function set(l){els.forEach(function(e){e.innerHTML=e.getAttribute(l==='es'?'dat
 var cur='en';try{cur=localStorage.getItem('jr-lang')||(/^es/i.test(navigator.language)?'es':'en')}catch(e){}
 if(cur==='es')set('es');btn.addEventListener('click',function(){cur=cur==='es'?'en':'es';set(cur)});})();
 </script>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "026a8223f097485a8e2ca4d846d76994"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><script>(function(){try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem('breezy_notrack','1');if(/[?&]notrack=0/.test(q))localStorage.removeItem('breezy_notrack');if(localStorage.getItem('breezy_notrack'))return}catch(e){}var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "026a8223f097485a8e2ca4d846d76994"}');document.body.appendChild(s)})();</script><!-- End Cloudflare Web Analytics -->
 </body></html>
