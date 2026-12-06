@@ -772,6 +772,223 @@ var BREEZY_SCHEMAS = {
    }
   ]
  },
+ "grant": {
+  "title": "Grant Help Intake",
+  "tab": "Grant Help",
+  "fields": [
+   {
+    "name": "email",
+    "label": "Email",
+    "type": "email",
+    "required": true
+   },
+   {
+    "name": "full_name",
+    "label": "Full name",
+    "type": "text",
+    "required": true
+   },
+   {
+    "name": "phone",
+    "label": "Phone",
+    "type": "tel",
+    "required": true
+   },
+   {
+    "name": "business_name",
+    "label": "Business name",
+    "type": "text",
+    "required": true
+   },
+   {
+    "name": "city_state",
+    "label": "City and state",
+    "type": "text",
+    "required": true
+   },
+   {
+    "name": "what_you_do",
+    "label": "What does your business do?",
+    "type": "textarea",
+    "required": true
+   },
+   {
+    "name": "stage",
+    "label": "How long have you been in business?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "Still an idea",
+     "Less than 1 year",
+     "1 to 3 years",
+     "More than 3 years"
+    ]
+   },
+   {
+    "name": "registered",
+    "label": "How is the business set up?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "LLC or corporation",
+     "Sole proprietor (registered or DBA)",
+     "Not registered yet",
+     "Nonprofit",
+     "Not sure"
+    ]
+   },
+   {
+    "name": "employees",
+    "label": "How many people work in the business, including you?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "Just me",
+     "2 to 5",
+     "6 to 20",
+     "More than 20"
+    ]
+   },
+   {
+    "name": "revenue",
+    "label": "About how much did the business bring in last year?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "Nothing yet",
+     "Under $25,000",
+     "$25,000 to $100,000",
+     "$100,000 to $500,000",
+     "Over $500,000",
+     "Prefer not to say"
+    ]
+   },
+   {
+    "name": "owner_groups",
+    "label": "Does any of this describe the owner? (optional)",
+    "type": "checkbox",
+    "options": [
+     "Woman-owned",
+     "Veteran-owned",
+     "Minority-owned",
+     "Owner with a disability",
+     "First-generation business owner",
+     "None of these"
+    ]
+   },
+   {
+    "name": "service",
+    "label": "Which service do you want?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "Grant Finder ($79)",
+     "Small Application ($299)",
+     "Full Proposal ($899)",
+     "Not sure yet"
+    ]
+   },
+   {
+    "name": "amount",
+    "label": "About how much funding do you need?",
+    "type": "text",
+    "required": true
+   },
+   {
+    "name": "use_of_funds",
+    "label": "What would the money pay for?",
+    "type": "textarea",
+    "required": true
+   },
+   {
+    "name": "grant_in_mind",
+    "label": "Do you already have a grant or program in mind? (optional)",
+    "type": "textarea"
+   },
+   {
+    "name": "deadline",
+    "label": "Its deadline, if you know it (optional)",
+    "type": "text"
+   },
+   {
+    "name": "applied_before",
+    "label": "Have you applied for grants before?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "No, this is my first time",
+     "Yes, but I wasn't awarded",
+     "Yes, and I was awarded"
+    ]
+   },
+   {
+    "name": "have_docs",
+    "label": "Which of these do you have?",
+    "type": "checkbox",
+    "options": [
+     "Business plan",
+     "Tax returns or financial statements",
+     "EIN (federal tax ID)",
+     "State registration or business license",
+     "Bank account in the business name",
+     "A budget for what you want to fund",
+     "None of these yet"
+    ]
+   },
+   {
+    "name": "files",
+    "label": "Upload anything helpful (optional)",
+    "type": "files"
+   },
+   {
+    "name": "anything",
+    "label": "Anything else we should know? (optional)",
+    "type": "textarea"
+   },
+   {
+    "name": "confirm",
+    "label": "Please confirm",
+    "type": "consent",
+    "required": true,
+    "options": [
+     "Everything I provide is true, and I'll only ask you to write what's true.",
+     "I understand no one can guarantee a grant, and fees are not based on whether I'm awarded.",
+     "I'll submit applications myself. Breezy never asks for my passwords.",
+     "Breezy's fee won't be paid from grant money, and I'll follow each funder's rules, including any rules about paid help."
+    ]
+   },
+   {
+    "name": "signature",
+    "label": "Signature (type your full name)",
+    "type": "text",
+    "required": true
+   },
+   {
+    "name": "payment",
+    "label": "Payment",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "Send me a PayPal invoice after my pre-screen",
+     "Not sure yet, I'll decide after my pre-screen",
+     "I'd like to ask about hardship help"
+    ]
+   },
+   {
+    "name": "heard_from",
+    "label": "How did you hear about us?",
+    "type": "radio",
+    "options": [
+     "Facebook",
+     "Google",
+     "A friend or client",
+     "A workshop",
+     "Our free funding guide",
+     "Other"
+    ]
+   }
+  ]
+ },
  "hardship": {
   "title": "Financial Hardship Request",
   "tab": "Hardship",
