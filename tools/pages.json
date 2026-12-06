@@ -201,11 +201,11 @@
       "temperature": "t-warm",
       "guide": "business",
       "actionbar": {
-        "label": "Free visibility check",
-        "href": "/business#check",
-        "note": "Free, by email in 3 business days"
+        "label": "Get grant help",
+        "href": "/grant-help",
+        "note": "Free written pre-screen first"
       },
-      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't make loans or grants and don't charge to find funding. Not affiliated with the SBA, any government agency or any lender."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't make loans or grants and never charge a fee to \"get\" you one. Not affiliated with the SBA, any government agency or any lender."
     },
     "privacy.html": {
       "robots": null,
@@ -221,6 +221,20 @@
       "robots": "noindex",
       "sitemap": false,
       "_note": "On-site hardship request (forms.js). Keep noindex."
+    },
+    "grant-help.html": {
+      "section": "business",
+      "temperature": "t-signal",
+      "cta": {
+        "label": "Start the grant intake",
+        "href": "/grant-help#form"
+      },
+      "actionbar": {
+        "label": "Start the grant intake",
+        "href": "/grant-help#form",
+        "note": "Written pre-screen before you pay"
+      },
+      "_note": "Grant writing service + on-site intake (form-grant.json)."
     }
   }
 }
