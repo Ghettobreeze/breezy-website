@@ -9,12 +9,12 @@
 
   /* made-up sample businesses, one per industry */
   const IND = {
-    barber: { q: 'barber near me open now', name: 'Corner Chair Barbers', cat: 'Barber shop', hours: 'Tue–Sat · 9–7', tag: 'Fresh cuts, no long wait.', sub: 'Walk-ins welcome. Book ahead on weekends.', s: ['Classic cut', 'Fade', 'Beard trim', 'Kids cut'], cta: 'Book a chair' },
-    salon: { q: 'silk press near me', name: 'Velvet & Vine Salon', cat: 'Hair salon', hours: 'Tue–Sat · 10–6', tag: 'Healthy hair, done right.', sub: 'Color, cuts and silk presses by appointment.', s: ['Silk press', 'Color', 'Braids', 'Trims'], cta: 'Book an appointment' },
-    auto: { q: 'brake repair near me', name: 'Northgate Auto Care', cat: 'Auto repair shop', hours: 'Mon–Sat · 8–6', tag: 'Honest repairs. Clear quotes.', sub: 'Brakes, oil changes and diagnostics.', s: ['Oil change', 'Brakes', 'Diagnostics', 'Tires'], cta: 'Request a quote' },
-    restaurant: { q: 'breakfast near me', name: 'Sunny Side Kitchen', cat: 'Breakfast restaurant', hours: 'Daily · 7–3', tag: 'Breakfast all day.', sub: 'Dine in, carry out or order ahead.', s: ['Breakfast', 'Lunch', 'Carry out', 'Catering'], cta: 'See the menu' },
-    home: { q: 'emergency plumber near me', name: 'Brightline Plumbing', cat: 'Plumber', hours: 'Mon–Sat · 7–7', tag: 'Leaks fixed fast.', sub: 'Repairs, drains and water heaters.', s: ['Leak repair', 'Drains', 'Water heaters', 'Inspections'], cta: 'Call for service' },
-    care: { q: 'in-home care for seniors near me', name: 'Gentle Days Home Care', cat: 'Home care agency', hours: 'Mon–Fri · 9–5', tag: 'Care that feels like family.', sub: 'Companion and personal care at home.', s: ['Companion care', 'Personal care', 'Respite care', 'Meal prep'], cta: 'Schedule a visit' },
+    barber: { q: 'barber near me open now', name: 'Corner Chair Barbers', cat: 'Barber shop', hours: 'Tue–Sat · 9–7', tag: 'Fresh cuts, no long wait.', sub: 'Walk-ins welcome. Book ahead on weekends.', s: ['Classic cut', 'Fade', 'Beard trim', 'Kids cut'], cta: 'Book a chair' , open: "Open now \u00b7 closes 7pm", p: ["$30", "$35", "$15", "$20"], rev: "\"Best fade around, and I was in and out in 30 minutes.\"" },
+    salon: { q: 'silk press near me', name: 'Velvet & Vine Salon', cat: 'Hair salon', hours: 'Tue–Sat · 10–6', tag: 'Healthy hair, done right.', sub: 'Color, cuts and silk presses by appointment.', s: ['Silk press', 'Color', 'Braids', 'Trims'], cta: 'Book an appointment' , open: "Open now \u00b7 closes 6pm", p: ["$85", "from $90", "from $150", "$30"], rev: "\"My silk press lasted two weeks, and booking was easy.\"" },
+    auto: { q: 'brake repair near me', name: 'Northgate Auto Care', cat: 'Auto repair shop', hours: 'Mon–Sat · 8–6', tag: 'Honest repairs. Clear quotes.', sub: 'Brakes, oil changes and diagnostics.', s: ['Oil change', 'Brakes', 'Diagnostics', 'Tires'], cta: 'Request a quote' , open: "Open now \u00b7 closes 6pm", p: ["$49", "from $189", "$89", "from $99"], rev: "\"They showed me the old pads, and the price never changed.\"" },
+    restaurant: { q: 'breakfast near me', name: 'Sunny Side Kitchen', cat: 'Breakfast restaurant', hours: 'Daily · 7–3', tag: 'Breakfast all day.', sub: 'Dine in, carry out or order ahead.', s: ['Breakfast', 'Lunch', 'Carry out', 'Catering'], cta: 'See the menu' , open: "Open now \u00b7 closes 3pm", p: ["from $9", "from $12", "Order ahead", "Ask us"], rev: "\"The pancakes are worth it, and carry out was ready on time.\"" },
+    home: { q: 'emergency plumber near me', name: 'Brightline Plumbing', cat: 'Plumber', hours: 'Mon–Sat · 7–7', tag: 'Leaks fixed fast.', sub: 'Repairs, drains and water heaters.', s: ['Leak repair', 'Drains', 'Water heaters', 'Inspections'], cta: 'Call for service' , open: "Open now \u00b7 closes 7pm", p: ["from $149", "from $129", "Free quote", "$89"], rev: "\"Came out the same day and fixed the leak in an hour.\"" },
+    care: { q: 'in-home care for seniors near me', name: 'Gentle Days Home Care', cat: 'Home care agency', hours: 'Mon–Fri · 9–5', tag: 'Care that feels like family.', sub: 'Companion and personal care at home.', s: ['Companion care', 'Personal care', 'Respite care', 'Meal prep'], cta: 'Schedule a visit' , open: "Open now \u00b7 closes 5pm", p: ["$32/hr", "$36/hr", "$34/hr", "Ask us"], rev: "\"They treat my mom like family. We finally have peace of mind.\"" },
   };
   const typeInto = (el, text) => {
     if (still()) { el.textContent = text; return; }
@@ -26,7 +26,7 @@
     page.dataset.ind = key;
     $$('[data-pick]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.pick === key));
     $$('[data-t]').forEach((el) => {
-      const k = el.dataset.t; const val = k[0] === 's' && k.length === 2 ? v.s[+k[1]] : v[k];
+      const k = el.dataset.t; const val = /^[sp]\d$/.test(k) ? v[k[0]][+k[1]] : v[k];
       if (val == null) return;
       el.closest('.console__search') ? typeInto(el, val) : (el.textContent = val);
     });
@@ -34,6 +34,13 @@
     W.Breezy?.say?.(`Showing examples for a sample ${v.cat.toLowerCase()}.`);
   }
   d.addEventListener('click', (e) => { const b = e.target.closest('[data-pick]'); if (b) pick(b.dataset.pick); });
+
+  /* website before/after: load the stock photos only when the section comes near */
+  const wb = d.querySelector('[data-webba]');
+  if (wb) {
+    if ('IntersectionObserver' in W) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { wb.classList.add('is-near'); io.disconnect(); } }, { rootMargin: '600px 0px' }); io.observe(wb); }
+    else wb.classList.add('is-near');
+  }
 
   /* launch price countdown (computed from this device's date) */
   const days = Math.ceil((new Date(2027, 0, 31, 23, 59) - new Date()) / 864e5);
