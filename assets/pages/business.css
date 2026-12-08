@@ -478,3 +478,9 @@ html:has(.subnav){scroll-padding-top:calc(var(--header-h) + 4.25rem)}
 .bz-biz[data-ind=care] .mx__rev small,.bz-biz[data-ind=care] .mx__hours{color:#5C6F61}
 .bz-biz[data-ind=care] .mx__hours span:last-child{color:#3F6B4E}
 .bz-biz[data-ind=care] .mx__book{border-color:#3F6B4E;color:#3F6B4E}
+/* industry chips now live above the website before/after (light section) */
+.web .ind{border:0;padding:0;justify-items:center;width:100%;max-width:300px;margin-bottom:.4rem}
+.web .ind__label{color:var(--ink-2);text-align:center}
+.web .ind__chips{justify-content:center;flex-wrap:wrap;margin:0;padding:0;overflow:visible}
+.web .ind .chip{min-height:34px;padding:.3rem .7rem;font-size:.82rem;background:var(--white);border-color:var(--line);color:var(--ink)}
+.web .ind .chip[aria-pressed=true]{background:var(--navy-800);border-color:var(--navy-800);color:var(--white)}
