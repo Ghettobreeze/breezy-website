@@ -231,7 +231,8 @@
         "note": "Free written pre-screen first"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't make grants and never charge a fee to \"get\" you one. Listings are checked on each funder's site but can change; always confirm with the funder. Not affiliated with any government agency or funder.",
-      "_note": "Grant list. Data lives in the Breezy Illinois Grants List Google Sheet; tools/build_grants.py bakes tools/grants-snapshot.json in as a fallback."
+      "html_budget": 300000,
+      "_note": "Grant list (html_budget raised: ~130 baked grant cards; gzipped weight still within budget). Data lives in the Breezy Illinois Grants List Google Sheet; tools/build_grants.py bakes tools/grants-snapshot.json in as a fallback."
     },
     "grant-help.html": {
       "section": "business",

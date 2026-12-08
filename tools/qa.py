@@ -383,7 +383,8 @@ def run_checks(names, only, browser):
             rep.check(not bad, "a11y", name, f"{len(bad)} target=_blank links don't say '(opens in a new tab)'")
         if want("budgets"):
             size = f.stat().st_size
-            rep.check(size <= 60_000, "budgets", name, f"HTML {size/1000:.1f} KB > 60 KB")
+            lim = c.get("html_budget", 60_000)  # data pages (e.g. the grant list) may raise it in pages.json
+            rep.check(size <= lim, "budgets", name, f"HTML {size/1000:.1f} KB > {lim/1000:.0f} KB")
             first, own = page_weight(f, p, shared)
             for img in p.imgs:
                 t = resolve((img.get("src") or "").split("?")[0]) if (img.get("src") or "").startswith("/") else None
