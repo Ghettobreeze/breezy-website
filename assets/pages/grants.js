@@ -62,14 +62,9 @@
     var seen = {}, all = [];
     cards().forEach(function (c) { (c.dataset.cats || '').split('|').forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; all.push(k); } }); });
     all.sort();
-    catsBox.innerHTML = '<button class="chip" type="button" data-gr-cat="" aria-pressed="true">Everyone</button>' +
-      all.map(function (k) { return '<button class="chip" type="button" data-gr-cat="' + esc(k) + '" aria-pressed="false">' + esc(k) + '</button>'; }).join('');
     if (state.cat && !seen[state.cat]) state.cat = '';
-    press('[data-gr-cat]', 'grCat', state.cat);
-  }
-
-  function press(sel, key, val) {
-    document.querySelectorAll(sel).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset[key] === val)); });
+    catsBox.innerHTML = '<option value="">Everyone</option>' +
+      all.map(function (k) { return '<option value="' + esc(k) + '"' + (k === state.cat ? ' selected' : '') + '>' + esc(k) + '</option>'; }).join('');
   }
 
   function apply() {
@@ -93,12 +88,9 @@
   }
 
   tools.hidden = false;
-  tools.addEventListener('click', function (e) {
-    var b = e.target.closest('button'); if (!b) return;
-    if ('grLevel' in b.dataset) { state.level = b.dataset.grLevel; press('[data-gr-level]', 'grLevel', state.level); }
-    else if ('grCat' in b.dataset) { state.cat = b.dataset.grCat; press('[data-gr-cat]', 'grCat', state.cat); }
-    apply();
-  });
+  var levelSel = document.querySelector('[data-gr-level]');
+  levelSel.addEventListener('change', function () { state.level = levelSel.value; apply(); });
+  catsBox.addEventListener('change', function () { state.cat = catsBox.value; apply(); });
   q.addEventListener('input', function () { state.text = q.value.trim(); apply(); });
   openOnly.addEventListener('change', function () { state.open = openOnly.checked; apply(); });
   list.addEventListener('click', function (e) {

@@ -30,8 +30,8 @@
 <!-- /@head-common -->
 <link rel="stylesheet" href="/assets/pages/forms.css?v=1">
 <script src="/assets/pages/forms.js?v=3" defer></script>
-<link rel="stylesheet" href="/assets/pages/grants.css?v=4">
-<script src="/assets/pages/grants.js?v=3" defer></script>
+<link rel="stylesheet" href="/assets/pages/grants.css?v=5">
+<script src="/assets/pages/grants.js?v=4" defer></script>
 </head>
 <body class="t-warm">
 <!-- @header -->
@@ -71,17 +71,17 @@
 <div class="wrap">
 <div class="gr-tools" data-gr-tools hidden>
 <label class="gr-search"><span class="u-visually-hidden">Search grants</span><input type="search" placeholder="Search: salon, Chicago, women-owned…" data-gr-q></label>
-<p class="gr-label" aria-hidden="true">Where</p>
-<div class="gr-row" role="group" aria-label="Where">
-<button class="chip" type="button" data-gr-level="" aria-pressed="true">All</button>
-<button class="chip" type="button" data-gr-level="State" aria-pressed="false">Illinois</button>
-<button class="chip" type="button" data-gr-level="City" aria-pressed="false">City</button>
-<button class="chip" type="button" data-gr-level="County" aria-pressed="false">County</button>
-<button class="chip" type="button" data-gr-level="Regional" aria-pressed="false">Regional</button>
-<button class="chip" type="button" data-gr-level="National" aria-pressed="false">National</button>
+<div class="gr-selects">
+<label class="gr-select"><span>Where</span><select data-gr-level>
+<option value="">All levels</option>
+<option value="State">Illinois statewide</option>
+<option value="City">City or village</option>
+<option value="County">County</option>
+<option value="Regional">Regional</option>
+<option value="National">National</option>
+</select></label>
+<label class="gr-select"><span>Who it's for</span><select data-gr-cats><option value="">Everyone</option></select></label>
 </div>
-<p class="gr-label" aria-hidden="true">Who it's for</p>
-<div class="gr-row gr-cats" role="group" aria-label="Who it's for" data-gr-cats></div>
 <label class="gr-toggle"><input type="checkbox" data-gr-open> Hide programs that are closed for now</label>
 <p class="gr-count" aria-live="polite" data-gr-count></p>
 </div>
