@@ -44,3 +44,5 @@
 @media (max-width:520px){.gr-card__body dl{grid-template-columns:1fr}.gr-card__body dt{margin-top:.3rem}}
 .gr-fit{margin:0 0 .5rem;font-size:.9rem;font-weight:600}
 .gr-card__where{font-size:.85rem;font-weight:600;color:var(--navy-700)}
+.gr-hero__alert{margin-top:1rem;font-weight:700}
+@media (min-width:56em){.action-bar{display:flex;justify-content:center}.action-bar .btn{min-height:44px}}

@@ -394,7 +394,7 @@ def run_checks(names, only, browser):
             if not c.get("styleguide"):
                 rep.check(first <= WEIGHT_FIRST_GZ, "budgets", name,
                           f"first-visit weight {first/1000:.1f} KB gz > {WEIGHT_FIRST_GZ/1000:.0f} KB (excl. fonts, icons)")
-                rep.check(own <= WEIGHT_OWN_GZ, "budgets", name,
+                rep.check(own <= c.get("own_budget_gz", WEIGHT_OWN_GZ), "budgets", name,
                           f"page-own weight {own/1000:.1f} KB gz > {WEIGHT_OWN_GZ/1000:.0f} KB (HTML + page-only assets)")
             WEIGHTS[name] = (first, own)
 

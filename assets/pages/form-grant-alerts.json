@@ -1,0 +1,27 @@
+{
+  "id": "grant-alerts",
+  "title": "Grant Alerts Signup",
+  "tab": "Grant Alerts",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Grant%20alerts",
+  "_source": "Free grant alerts signup on /illinois-grants, Dec 8 2026.",
+  "_verify": [],
+  "intro": "Free. We'll email you when a new grant opens that fits your area and your business. About 1 minute.",
+  "done": {
+    "title": "You're on the list.",
+    "body": "We'll email you when a new grant fits. Want help with one now? Our Grant Finder checks which programs you qualify for."
+  },
+  "steps": [
+    {
+      "title": "Grant alerts",
+      "fields": [
+        { "name": "email", "label": "Email", "type": "email", "required": true, "autocomplete": "email" },
+        { "name": "first_name", "label": "First name (optional)", "type": "text", "autocomplete": "given-name" },
+        { "name": "area", "label": "Where is your business?", "type": "radio", "required": true, "options": ["City of Chicago", "Suburban Cook County", "Collar counties (Will, DuPage, Lake, Kane, McHenry)", "Elsewhere in Illinois", "Outside Illinois"] },
+        { "name": "interests", "label": "Which grants should we tell you about?", "type": "checkbox", "required": true, "options": ["Any grant I might qualify for", "Storefront and building repairs", "Startups and new businesses", "Women-owned", "Minority-owned", "Veteran-owned", "Food, grocery and restaurants", "Arts and creative", "Hiring and training", "Clean energy"] },
+        { "name": "confirm", "label": "Please confirm", "type": "consent", "required": true, "options": [
+          "Email me grant alerts from Breezy Career Services. I can stop them any time by replying \"stop\"."
+        ] }
+      ]
+    }
+  ]
+}
