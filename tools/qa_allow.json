@@ -17,7 +17,8 @@
     "small-business-help.html meta_changed": "Descriptions updated to cover the new business credit, bigger loans and crowdfunding sections.",
     "business.html prices_added Listing Care": "Listing Care $199/month tier approved by Shawn Dec 5, 2026 (strategy review).",
     "credit.html prices_added": "$500 = medical collections threshold the bureaus say they no longer report (already in step 2), repeated in the new section 4 callout. Not a Breezy price.",
-    "grant-help (Dec 6 2026)": "Grant help service launched: Grant Finder $79, Small Application $299, Full Proposal $899; linked from business.html plans and small-business-help.html."
+    "grant-help (Dec 6 2026)": "Grant help service launched: Grant Finder $79, Small Application $299, Full Proposal $899; linked from business.html plans and small-business-help.html.",
+    "website before/after (Dec 8 2026)": "Sample prices inside the made-up-business phone mockup (labeled sample), not Breezy prices."
   },
   "index.html": {
     "prices_added": [
@@ -67,7 +68,11 @@
       "$199",
       "$299,",
       "$79,",
-      "$899"
+      "$899",
+      "$15",
+      "$30",
+      "$35",
+      "$20"
     ]
   },
   "community.html": {
