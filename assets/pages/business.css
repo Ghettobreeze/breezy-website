@@ -484,3 +484,21 @@ html:has(.subnav){scroll-padding-top:calc(var(--header-h) + 4.25rem)}
 .web .ind__chips{justify-content:center;flex-wrap:wrap;margin:0;padding:0;overflow:visible}
 .web .ind .chip{min-height:34px;padding:.3rem .7rem;font-size:.82rem;background:var(--white);border-color:var(--line);color:var(--ink)}
 .web .ind .chip[aria-pressed=true]{background:var(--navy-800);border-color:var(--navy-800);color:var(--white)}
+/* hero: "What we fix" panel */
+.wwf{display:grid;gap:1rem;padding:clamp(1.1rem,2.5vw,1.6rem);border-radius:var(--r-lg);background:rgb(255 255 255/.04);border:1px solid rgb(255 255 255/.12);backdrop-filter:blur(6px)}
+.wwf__title{font:700 .78rem var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-500)}
+.wwf__list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.wwf__list li{display:grid;grid-template-columns:2.4rem 1fr;gap:.8rem;align-items:start;padding-bottom:.85rem;border-bottom:1px solid rgb(255 255 255/.08)}
+.wwf__list li:last-child{border:0;padding-bottom:0}
+.wwf__ico{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:12px;background:rgb(201 162 74/.14);font-size:1.15rem}
+.wwf__list div{display:grid;gap:.2rem}
+.wwf__list b{font:700 1rem var(--font-head);color:var(--white)}
+.wwf__list s{font-size:.86rem;color:var(--mist-2);text-decoration-color:rgb(232 120 100/.8);text-decoration-thickness:1.5px}
+.wwf__list em{font-style:normal;font-size:.9rem;color:var(--mist)}
+.wwf__list em::before{content:"→ ";color:var(--gold-500);font-weight:700}
+.wwf__go{justify-self:start;font-weight:700;color:var(--gold-500);text-decoration:none}
+.wwf__go:hover{text-decoration:underline}
+@media (max-width:55.99em){.biz-hero .hero__art{margin-top:var(--s-4)}}
+.wwf__list s{text-decoration:none;color:#E7B4A8}
+.wwf__list s::before{content:"✕ ";font-weight:700;color:#E07A63}
+@media (max-width:55.99em){.wwf__list s{display:none}.wwf__list li{padding-bottom:.6rem}.wwf{gap:.75rem}}
