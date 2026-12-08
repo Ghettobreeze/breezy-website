@@ -46,7 +46,7 @@
     return '<details class="gr-card" id="' + esc(id) + '" data-level="' + esc(g.level) + '" data-status="' + esc(g.status) + '" data-cats="' + esc(cats.join('|')) + '">' +
       '<summary><span class="gr-card__top"><span class="gr-status gr-status--' + (STATUS[g.status] || 'rounds') + '">' + esc(g.status) + '</span>' +
       '<span class="gr-level">' + esc(LEVEL[g.level] || g.level) + '</span></span>' +
-      '<span class="gr-card__name">' + esc(g.program) + '</span><span class="gr-card__amt">' + esc(g.amount) + '</span></summary>' +
+      '<span class="gr-card__name">' + esc(g.program) + '</span><span class="gr-card__where">' + esc(g.area) + ' · ' + esc(g.funder) + '</span><span class="gr-card__amt">' + esc(g.amount) + '</span></summary>' +
       '<div class="gr-card__body"><dl><dt>Who qualifies</dt><dd>' + esc(g.who) + '</dd><dt>Where</dt><dd>' + esc(g.area) + '</dd>' +
       '<dt>Deadline</dt><dd>' + esc(g.deadline) + '</dd><dt>Run by</dt><dd>' + esc(g.funder) + '</dd></dl>' +
       '<p class="gr-tags">' + cats.map(function (c) { return '<span class=tag>' + esc(c) + '</span>'; }).join('') + '</p>' +
