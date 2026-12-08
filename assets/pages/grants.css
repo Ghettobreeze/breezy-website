@@ -42,3 +42,5 @@
 @media (min-width:860px){.gr-cta{grid-template-columns:1.4fr 1fr}}
 .gr-cta__alt{display:inline-block;margin-top:.8rem;font-weight:600}
 @media (max-width:520px){.gr-card__body dl{grid-template-columns:1fr}.gr-card__body dt{margin-top:.3rem}}
+.gr-fit{margin:0 0 .5rem;font-size:.9rem;font-weight:600}
+.gr-card__where{font-size:.85rem;font-weight:600;color:var(--navy-700)}

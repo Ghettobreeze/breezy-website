@@ -36,6 +36,7 @@ def card(g):
         f'<summary><span class="gr-card__top"><span class="gr-status gr-status--{STATUS_CLASS.get(st, "rounds")}">{esc(st)}</span>'
         f'<span class="gr-level">{esc(LEVEL_LABEL.get(g["level"], g["level"]))}</span></span>'
         f'<span class="gr-card__name">{esc(g["program"])}</span>'
+        f'<span class="gr-card__where">{esc(g["area"])} · {esc(g["funder"])}</span>'
         f'<span class="gr-card__amt">{esc(g["amount"])}</span></summary>'
         f'<div class="gr-card__body"><dl>'
         f'<dt>Who qualifies</dt><dd>{esc(g["who"])}</dd>'
@@ -45,6 +46,7 @@ def card(g):
         f'<p class="gr-tags">{"".join(f"<span class=tag>{esc(c)}</span>" for c in cats)}</p>'
         f'<p class="gr-card__links"><a class="btn btn--primary btn--sm" href="{esc(g["link"])}" target="_blank" rel="noopener">Official page<span class="u-visually-hidden"> for {esc(g["program"])} (opens in a new tab)</span></a> '
         f'<a class="gr-share" href="#{esc(g["id"])}" data-gr-share>Copy link to this grant</a></p>'
+        f'<p class="gr-fit">Not sure you qualify? <a href="/grant-help#services">We\'ll check for you →</a></p>'
         f'<p class="gr-checked">Last checked {esc(nice_date(g["checked"]))}. Always confirm details on the funder\'s page.</p>'
         f'</div></details>'
     )

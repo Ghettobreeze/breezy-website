@@ -52,6 +52,7 @@
       '<p class="gr-tags">' + cats.map(function (c) { return '<span class=tag>' + esc(c) + '</span>'; }).join('') + '</p>' +
       '<p class="gr-card__links"><a class="btn btn--primary btn--sm" href="' + esc(safeUrl(g.link)) + '" target="_blank" rel="noopener">Official page<span class="u-visually-hidden"> for ' + esc(g.program) + ' (opens in a new tab)</span></a> ' +
       '<a class="gr-share" href="#' + esc(id) + '" data-gr-share>Copy link to this grant</a></p>' +
+      '<p class="gr-fit">Not sure you qualify? <a href="/grant-help#services">We\'ll check for you →</a></p>' +
       '<p class="gr-checked">Last checked ' + esc(niceDate(g.checked)) + ". Always confirm details on the funder's page.</p></div></details>";
   }
 
