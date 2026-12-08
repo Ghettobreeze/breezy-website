@@ -772,6 +772,63 @@ var BREEZY_SCHEMAS = {
    }
   ]
  },
+ "grant-alerts": {
+  "title": "Grant Alerts Signup",
+  "tab": "Grant Alerts",
+  "fields": [
+   {
+    "name": "email",
+    "label": "Email",
+    "type": "email",
+    "required": true
+   },
+   {
+    "name": "first_name",
+    "label": "First name (optional)",
+    "type": "text"
+   },
+   {
+    "name": "area",
+    "label": "Where is your business?",
+    "type": "radio",
+    "required": true,
+    "options": [
+     "City of Chicago",
+     "Suburban Cook County",
+     "Collar counties (Will, DuPage, Lake, Kane, McHenry)",
+     "Elsewhere in Illinois",
+     "Outside Illinois"
+    ]
+   },
+   {
+    "name": "interests",
+    "label": "Which grants should we tell you about?",
+    "type": "checkbox",
+    "required": true,
+    "options": [
+     "Any grant I might qualify for",
+     "Storefront and building repairs",
+     "Startups and new businesses",
+     "Women-owned",
+     "Minority-owned",
+     "Veteran-owned",
+     "Food, grocery and restaurants",
+     "Arts and creative",
+     "Hiring and training",
+     "Clean energy"
+    ]
+   },
+   {
+    "name": "confirm",
+    "label": "Please confirm",
+    "type": "consent",
+    "required": true,
+    "options": [
+     "Email me grant alerts from Breezy Career Services. I can stop them any time by replying \"stop\"."
+    ]
+   }
+  ]
+ },
  "grant": {
   "title": "Grant Help Intake",
   "tab": "Grant Help",
