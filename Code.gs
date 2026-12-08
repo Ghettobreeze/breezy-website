@@ -18,6 +18,7 @@ var CONFIG = {
   DAILY_CAP_PER_FORM: 30,      // submissions per form per day, everyone together
   DAILY_CAP_PER_EMAIL: 3,      // submissions per form per day from one email address
   TZ: 'America/Chicago',
+  QUIET_TABS: ['Grant Alerts'], // sign-ups that go to the sheet without an email to Shawn
   MAX_BODY_CHARS: 45 * 1024 * 1024
 };
 
@@ -250,6 +251,7 @@ function appendRow_(schema, id, values, links) {
 /* ---------- Email: no personal data, no attachments ---------- */
 
 function notify_(schema, ss) {
+  if (schema.tab && CONFIG.QUIET_TABS.indexOf(schema.tab) !== -1) return;
   try {
     MailApp.sendEmail({
       to: CONFIG.NOTIFY_EMAIL,
