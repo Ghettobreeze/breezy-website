@@ -1,4 +1,4 @@
-/* Guide template helpers (all 11 guides). Vanilla, deferred, loaded after /assets/breezy.js.
+/* Guide template helpers (all 12 guides). Vanilla, deferred, loaded after /assets/breezy.js.
    - [data-print]: open every <details>, then print (a clean handout via the print CSS in guide.css)
    - .toc-mobile closes after you pick a section
    - "Pick up where you left off": remembers, on this device only, which guide you were reading,
