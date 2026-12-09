@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DéAdore Models · Sample booking page by Breezy Career Services</title>
+<meta name="description" content="Sample model booking page made for DéAdore Collections by Breezy Career Services.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141012;--ink2:#2a2226;--blush:#f6e3e1;--blush2:#efcfcb;--rose:#b9505f;--gold:#c9a45c;--cream:#fffaf7;--mute:#6f6266;--r:20px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;padding-bottom:76px}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.sample{background:#fff4c7;color:#5a4300;font-size:.82rem;font-weight:600;text-align:center;padding:.55rem 1rem;line-height:1.4}
+.sample a{font-weight:700}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+header.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.logo{font:700 1.35rem/1 'Playfair Display',serif;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--gold);font-style:italic}
+.top nav{display:flex;gap:1.4rem;font-size:.9rem;font-weight:500}
+.top nav a{text-decoration:none;opacity:.85}
+.top nav a:hover{opacity:1;color:var(--gold)}
+@media (max-width:720px){.top nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn--gold{background:var(--gold);color:var(--ink);box-shadow:0 8px 24px -10px rgba(201,164,92,.8)}
+.btn--dark{background:var(--ink);color:#fff}
+.btn--ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn--line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{background:radial-gradient(120% 90% at 85% 10%,#3a2a30 0%,var(--ink) 60%);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;gap:2rem;padding:3.5rem 0 3rem;align-items:center}
+@media (min-width:880px){.hero .wrap{grid-template-columns:1.05fr .95fr;padding:5rem 0 4.5rem}}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font:700 clamp(2.4rem,6vw,4.1rem)/1.04 'Playfair Display',serif;margin:.8rem 0 1rem}
+.hero h1 em{color:var(--blush2)}
+.hero p.lede{font-size:1.08rem;color:#e9dfe1;max-width:34rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.hero .trust{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
+.pill{font-size:.78rem;font-weight:600;padding:.35rem .8rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;max-width:460px;margin-inline:auto;width:100%}
+.hero-art .p{border-radius:22px;overflow:hidden;aspect-ratio:3/4}
+.hero-art .p:nth-child(even){transform:translateY(1.5rem)}
+section{padding:4rem 0}
+.head{max-width:40rem;margin-bottom:2rem}
+.head h2{font:700 clamp(1.9rem,4vw,2.6rem)/1.12 'Playfair Display',serif;margin:.5rem 0 .6rem}
+.head p{color:var(--mute)}
+.services{display:flex;flex-wrap:wrap;gap:.6rem}
+.svc{display:flex;align-items:center;gap:.55rem;padding:.75rem 1.1rem;border-radius:14px;background:#fff;border:1px solid var(--blush2);font-weight:600}
+.svc i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--blush);font-style:normal;font-size:.95rem}
+.roster{background:var(--blush)}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.model{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 20px 40px -28px rgba(60,20,30,.45);display:flex;flex-direction:column}
+.model .art{aspect-ratio:4/5;position:relative}
+.model .tag{position:absolute;left:.8rem;top:.8rem;background:rgba(20,16,18,.82);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .65rem;border-radius:999px}
+.model .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.model h3{font:700 1.45rem/1.1 'Playfair Display',serif}
+.model .bio{color:var(--mute);font-size:.94rem}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.chips span{font-size:.75rem;font-weight:600;padding:.25rem .6rem;border-radius:999px;background:var(--blush);color:var(--ink2)}
+.model .btn{margin-top:auto}
+.how ol{list-style:none;padding:0;display:grid;gap:1rem;counter-reset:s}
+@media (min-width:760px){.how ol{grid-template-columns:repeat(3,1fr)}}
+.how li{background:#fff;border-radius:var(--r);padding:1.5rem;border:1px solid var(--blush2);counter-increment:s;position:relative}
+.how li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--gold);font:700 1.1rem 'Playfair Display',serif;margin-bottom:.8rem}
+.how h3{font-size:1.1rem;margin-bottom:.3rem}
+.how p{color:var(--mute);font-size:.95rem}
+.shoots{background:var(--ink);color:#fff}
+.shoots .head p{color:#cfc3c6}
+.sgrid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.shoot{border-radius:var(--r);aspect-ratio:4/3;display:flex;align-items:flex-end;padding:1.1rem;font:700 1.3rem/1.1 'Playfair Display',serif;position:relative;overflow:hidden}
+.shoot small{display:block;font:600 .72rem Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:.25rem}
+.s1{background:repeating-linear-gradient(180deg,#e9c6c1 0 22px,#f6e3e1 22px 44px);color:var(--ink)}
+.s2{background:linear-gradient(135deg,#d9cbbd,#f3ece4);color:var(--ink)}
+.s3{background:radial-gradient(circle at 30% 30%,#c9a45c,#7a5a1f);color:#fff}
+.s4{background:radial-gradient(circle,#ffffff22 2px,transparent 2.5px) 0 0/16px 16px,#3b2b31;color:#fff}
+.faq details{background:#fff;border-radius:16px;border:1px solid var(--blush2);padding:1rem 1.2rem;margin-bottom:.7rem}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";color:var(--rose);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--mute);margin-top:.5rem}
+.contact{background:var(--blush)}
+.cbox{background:var(--ink);color:#fff;border-radius:28px;padding:2.2rem;display:grid;gap:1.4rem}
+@media (min-width:820px){.cbox{grid-template-columns:1.2fr 1fr;align-items:center;padding:3rem}}
+.cbox h2{font:700 clamp(1.8rem,4vw,2.5rem)/1.1 'Playfair Display',serif}
+.cbox p{color:#d9cdd0}
+.clinks{display:grid;gap:.7rem}
+.clinks a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.95rem 1.1rem;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);text-decoration:none;font-weight:600}
+.clinks a span{color:var(--gold)}
+footer{background:#0c0a0b;color:#bfb2b5;font-size:.85rem;padding:2rem 0 1.5rem;text-align:center}
+footer .breezy{margin-top:.6rem;color:#fff}
+footer .breezy a{color:var(--gold)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(20,16,18,.96);backdrop-filter:blur(8px);display:flex;gap:.6rem;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom));justify-content:center}
+.bar .btn{flex:1;max-width:260px;min-height:46px}
+.expired{min-height:100vh;display:grid;place-items:center;text-align:center;padding:2rem;background:var(--cream)}
+.expired h1{font:700 2rem 'Playfair Display',serif;margin-bottom:.6rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE made for DéAdore Collections by Breezy Career Services. Details to be confirmed with you. Models shown are illustrations, not real people. <a href="mailto:breezycareerservices@gmail.com?subject=D%C3%A9Adore%20booking%20page">Like it? Email us</a></div>
+
+<header class="top"><div class="wrap">
+<a class="logo" href="#top">Dé<span>Adore</span> Models</a>
+<nav aria-label="Sections"><a href="#models">Models</a><a href="#how">How booking works</a><a href="#shoots">Shoots</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap">
+<div>
+<p class="eyebrow">DéAdore Collections · Business</p>
+<h1>Book a DéAdore model for your <em>next look.</em></h1>
+<p class="lede">Photoshoots, fashion shows, brand campaigns, event hosting and promo content. Pick your model, book a free consult, and we'll handle the rest.</p>
+<div class="ctas">
+<a class="btn btn--gold" href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book a free consult →</a>
+<a class="btn btn--ghost" href="#models">Meet the models</a>
+</div>
+<div class="trust"><span class="pill">Free consultation</span><span class="pill">Pricing based on your project</span><span class="pill">Made for every IT girl</span></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="p" data-toon="0"></div><div class="p" data-toon="1"></div><div class="p" data-toon="2"></div><div class="p" data-toon="3"></div>
+</div>
+</div></section>
+
+<section aria-labelledby="svc-h"><div class="wrap">
+<div class="head"><p class="eyebrow" style="color:var(--rose)">What you can book</p><h2 id="svc-h">One booking, any kind of shoot.</h2></div>
+<div class="services">
+<div class="svc"><i>📸</i>Photoshoots</div>
+<div class="svc"><i>✨</i>Fashion shows</div>
+<div class="svc"><i>💼</i>Brand campaigns</div>
+<div class="svc"><i>🎤</i>Event hosting</div>
+<div class="svc"><i>📱</i>Promo content</div>
+</div>
+</div></section>
+
+<section class="roster" id="models" aria-labelledby="m-h"><div class="wrap">
+<div class="head"><p class="eyebrow" style="color:var(--rose)">The roster</p><h2 id="m-h">Meet the DéAdore models.</h2><p>Sample names and bios. Your real models, photos and specialties go here.</p></div>
+<div class="grid" data-roster></div>
+</div></section>
+
+<section class="how" id="how" aria-labelledby="h-h"><div class="wrap">
+<div class="head"><p class="eyebrow" style="color:var(--rose)">How booking works</p><h2 id="h-h">Three steps to your shoot.</h2></div>
+<ol>
+<li><h3>Pick your model</h3><p>Browse the roster and choose who fits your brand, event or campaign.</p></li>
+<li><h3>Book a free consult</h3><p>Tell us the date, the vibe and what you need. We'll talk through requirements and pricing.</p></li>
+<li><h3>Confirm and shine</h3><p>Lock in your date and get ready. Your DéAdore model shows up camera-ready.</p></li>
+</ol>
+</div></section>
+
+<section class="shoots" id="shoots" aria-labelledby="s-h"><div class="wrap">
+<div class="head"><p class="eyebrow">Past shoots</p><h2 id="s-h">Recent DéAdore shoots.</h2><p>Your real shoot photos go here, one gallery per shoot.</p></div>
+<div class="sgrid">
+<div class="shoot s1"><div><small>Shoot</small>The Tier Shoot</div></div>
+<div class="shoot s2"><div><small>Shoot</small>Essentials Shoot</div></div>
+<div class="shoot s3"><div><small>Shoot</small>Poster Girl Shoot</div></div>
+<div class="shoot s4"><div><small>Shoot</small>Love Lace Shoot</div></div>
+</div>
+</div></section>
+
+<section class="faq" id="faq" aria-labelledby="f-h"><div class="wrap" style="max-width:780px">
+<div class="head"><p class="eyebrow" style="color:var(--rose)">Questions</p><h2 id="f-h">Before you book.</h2></div>
+<details><summary>How much does it cost?</summary><p>Pricing depends on the opportunity. Book a free consult and we'll give you a quote for your project.</p></details>
+<details><summary>What can I book a model for?</summary><p>Photoshoots, fashion shows, brand campaigns, event hosting and promotional content.</p></details>
+<details><summary>Can I book more than one model?</summary><p>Yes. Mention every model you'd like in your consult and we'll check availability for the group. (Confirm with you.)</p></details>
+<details><summary>Do your models travel?</summary><p>Ask during your consult. (Travel area to be confirmed with you.)</p></details>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="c-h"><div class="wrap">
+<div class="cbox">
+<div><p class="eyebrow">Ready when you are</p><h2 id="c-h">Let's book your DéAdore model.</h2><p style="margin-top:.6rem">Start with a free consultation. Prefer to talk first? Call or DM us.</p></div>
+<div class="clinks">
+<a href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book a free consult <span>→</span></a>
+<a href="tel:+16086401411">Call 608-640-1411 <span>→</span></a>
+<a href="https://www.instagram.com/deadorecollections/" target="_blank" rel="noopener">Instagram @deadorecollections <span>→</span></a>
+<a href="https://deadorecollections.com/" target="_blank" rel="noopener">Shop DéAdore Collections <span>→</span></a>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer>
+<p>© DéAdore Collections</p>
+<p class="breezy">Website sample by Breezy Career Services · Want this page for your business? Email <a href="mailto:breezycareerservices@gmail.com?subject=D%C3%A9Adore%20booking%20page">breezycareerservices@gmail.com</a></p>
+</footer>
+
+<div class="bar"><a class="btn btn--gold" href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book a consult</a><a class="btn btn--ghost" href="tel:+16086401411">Call</a></div>
+
+<script>
+(function(){
+  // Sample expires 48 hours after it was made (Dec 8, 2026, 6:00 pm Central).
+  var EXPIRES = Date.parse('2026-12-11T00:00:00Z');
+  if (Date.now() > EXPIRES) {
+    document.body.innerHTML = '<div class="expired"><div><h1>This sample has expired</h1><p>Want a booking page like it? Email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a>.</p></div></div>';
+    document.body.style.paddingBottom = '0';
+    return;
+  }
+
+  // Original cartoon-style illustrations (no real people). One per sample model.
+  function toon(o){
+    var H = o.hair, back = '', front = '';
+    if (o.style==='puff'){ back='<circle cx="150" cy="56" r="44" fill="'+H+'"/><ellipse cx="150" cy="146" rx="62" ry="70" fill="'+H+'"/>'; front='<path d="M96 152C98 110 122 90 150 90s52 20 54 62c-14-26-32-38-54-38s-40 12-54 38z" fill="'+H+'"/><rect x="132" y="92" width="36" height="8" rx="4" fill="'+o.acc+'"/>'; }
+    if (o.style==='waves'){ back='<path d="M84 128c-6-58 24-92 66-92s72 34 66 92c4 40 10 78 22 104-30 6-48-8-52-30l-6-48H120l-6 48c-4 22-22 36-52 30 12-26 18-64 22-104z" fill="'+H+'"/>'; front='<path d="M94 140c8-42 32-62 64-62 28 0 46 18 52 46-16-14-34-20-52-16-22 4-40 14-64 32z" fill="'+H+'"/>'; }
+    if (o.style==='braids'){ back='<path d="M88 132c-4-58 24-90 62-90s66 32 62 90z" fill="'+H+'"/><g fill="'+H+'"><rect x="78" y="112" width="18" height="160" rx="9"/><rect x="204" y="112" width="18" height="160" rx="9"/><rect x="94" y="122" width="14" height="140" rx="7"/><rect x="192" y="122" width="14" height="140" rx="7"/></g><g fill="'+o.acc+'"><circle cx="87" cy="274" r="6"/><circle cx="213" cy="274" r="6"/></g>'; front='<path d="M96 138c10-38 30-54 54-54s44 16 54 54c-14-20-32-30-54-30s-40 10-54 30z" fill="'+H+'"/><path d="M150 86v24" stroke="'+o.bg+'" stroke-width="3" opacity=".5"/>'; }
+    if (o.style==='pixie'){ back='<ellipse cx="150" cy="146" rx="58" ry="66" fill="'+H+'"/>'; front='<path d="M94 146c-6-50 22-78 60-78 34 0 58 24 54 62-16-24-44-34-74-26-16 6-30 20-40 42z" fill="'+H+'"/>'; }
+    return '<svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+o.alt+'" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">'+
+      '<rect width="300" height="380" fill="'+o.bg+'"/>'+
+      '<circle cx="245" cy="70" r="70" fill="'+o.bg2+'" opacity=".7"/><circle cx="40" cy="330" r="90" fill="'+o.bg2+'" opacity=".5"/>'+
+      back+
+      '<path d="M54 380c6-74 44-110 96-110s90 36 96 110z" fill="'+o.top+'"/>'+
+      (o.pattern==='dots' ? '<g fill="'+o.acc+'" opacity=".9"><circle cx="100" cy="320" r="7"/><circle cx="140" cy="350" r="7"/><circle cx="180" cy="315" r="7"/><circle cx="215" cy="352" r="7"/><circle cx="78" cy="360" r="7"/><circle cx="160" cy="300" r="5"/></g>' : '')+
+      (o.pattern==='lace' ? '<path d="M70 330q20-14 40 0t40 0 40 0 40 0" stroke="'+o.acc+'" stroke-width="4" fill="none" opacity=".8"/><path d="M62 356q22-14 44 0t44 0 44 0 44 0" stroke="'+o.acc+'" stroke-width="4" fill="none" opacity=".8"/>' : '')+
+      (o.pattern==='lapel' ? '<path d="M150 276l-30 104h-16l20-100zM150 276l30 104h16l-20-100z" fill="'+o.acc+'" opacity=".9"/>' : '')+
+      '<rect x="135" y="214" width="30" height="66" rx="13" fill="'+o.skin+'"/>'+
+      '<ellipse cx="150" cy="160" rx="54" ry="64" fill="'+o.skin+'"/>'+
+      front+
+      '<g fill="#2a1a1e"><ellipse cx="128" cy="164" rx="6" ry="7.5"/><ellipse cx="172" cy="164" rx="6" ry="7.5"/></g>'+
+      '<path d="M118 150q10-6 20-2M162 148q10-4 20 2" stroke="#2a1a1e" stroke-width="3.5" fill="none" stroke-linecap="round"/>'+
+      '<g fill="#fff"><circle cx="130" cy="161" r="2"/><circle cx="174" cy="161" r="2"/></g>'+
+      '<ellipse cx="116" cy="184" rx="10" ry="6" fill="'+o.blush+'" opacity=".55"/><ellipse cx="184" cy="184" rx="10" ry="6" fill="'+o.blush+'" opacity=".55"/>'+
+      '<path d="M138 196q12 9 24 0" stroke="'+o.lip+'" stroke-width="5" fill="none" stroke-linecap="round"/>'+
+      '<path d="M150 168l-4 14h8" stroke="#00000022" stroke-width="2.5" fill="none" stroke-linecap="round"/>'+
+      '<g fill="'+o.acc+'"><circle cx="98" cy="182" r="5"/><circle cx="202" cy="182" r="5"/></g>'+
+      (o.shades ? '<g><rect x="110" y="150" width="36" height="24" rx="10" fill="#141012"/><rect x="154" y="150" width="36" height="24" rx="10" fill="#141012"/><path d="M146 160h8" stroke="#141012" stroke-width="4"/><path d="M116 156h10" stroke="#ffffff55" stroke-width="3" stroke-linecap="round"/></g>' : '')+
+      '</svg>';
+  }
+  var M = [
+    {name:'Amara', tag:'Runway', bio:'Confident on the catwalk and in front of the lens. Loves bold color and statement sets.', chips:['Fashion shows','Photoshoots','Brand campaigns'],
+     t:{style:'puff',hair:'#1b1214',skin:'#7a4a32',bg:'#f2d4cf',bg2:'#e7b7b0',top:'#b9505f',acc:'#c9a45c',lip:'#5c1f2b',blush:'#c96a6a',pattern:'dots',alt:'Cartoon illustration of a model with an afro puff in a polka dot top'}},
+    {name:'Sienna', tag:'Editorial', bio:'Soft glam, lace and lifestyle. Perfect for product drops and look books.', chips:['Photoshoots','Promo content'],
+     t:{style:'waves',hair:'#4a2c1f',skin:'#e7b896',bg:'#efe4da',bg2:'#d9c4b2',top:'#f6efe9',acc:'#c9a45c',lip:'#a0414f',blush:'#e48a86',pattern:'lace',alt:'Cartoon illustration of a model with long wavy hair in a lace top'}},
+    {name:'Nia', tag:'Host', bio:'Warm, quick on her feet and great with a crowd. Pop-ups, launches and events.', chips:['Event hosting','Promo content','Fashion shows'],
+     t:{style:'braids',hair:'#20151a',skin:'#5b3524',bg:'#e8d9f0',bg2:'#cdb5de',top:'#141012',acc:'#c9a45c',lip:'#3d1520',blush:'#a5544f',pattern:'lapel',alt:'Cartoon illustration of a model with long braids in a black blazer'}},
+    {name:'Kiki', tag:'Campaign', bio:'Sharp, playful and always on trend. Made for brand campaigns and social content.', chips:['Brand campaigns','Promo content','Photoshoots'],
+     t:{style:'pixie',hair:'#2b1b12',skin:'#a76d4c',bg:'#fde9c8',bg2:'#f3cf8f',top:'#e9a6a0',acc:'#141012',lip:'#7d2a35',blush:'#d77d70',pattern:'',shades:true,alt:'Cartoon illustration of a model with a pixie cut and sunglasses'}}
+  ];
+  var roster = document.querySelector('[data-roster]');
+  roster.innerHTML = M.map(function(m){
+    return '<article class="model"><div class="art">'+toon(m.t)+'<span class="tag">'+m.tag+'</span></div>'+
+      '<div class="body"><h3>'+m.name+'</h3><p class="bio">'+m.bio+'</p><div class="chips">'+m.chips.map(function(c){return '<span>'+c+'</span>';}).join('')+'</div>'+
+      '<a class="btn btn--dark" href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book '+m.name+'</a></div></article>';
+  }).join('');
+  document.querySelectorAll('[data-toon]').forEach(function(el){ el.innerHTML = toon(M[+el.getAttribute('data-toon')].t); });
+})();
+</script>
+</body>
+</html>
