@@ -96,6 +96,29 @@ footer .breezy{margin-top:.6rem;color:#fff}
 footer .breezy a{color:var(--gold)}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(20,16,18,.96);backdrop-filter:blur(8px);display:flex;gap:.6rem;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom));justify-content:center}
 .bar .btn{flex:1;max-width:260px;min-height:46px}
+.pf-hero{background:radial-gradient(120% 90% at 85% 10%,#3a2a30 0%,var(--ink) 60%);color:#fff}
+.pf-hero .wrap{display:grid;gap:2rem;padding:2rem 0 3rem;align-items:center}
+@media (min-width:880px){.pf-hero .wrap{grid-template-columns:.9fr 1.1fr;padding:3rem 0 4rem}}
+.pf-back{display:inline-flex;gap:.4rem;color:var(--gold);font-weight:600;text-decoration:none;margin:1.2rem 0 0}
+.pf-portrait{border-radius:26px;overflow:hidden;aspect-ratio:4/5;max-width:440px;width:100%;margin-inline:auto;box-shadow:0 30px 60px -30px #000}
+.pf-hero h1{font:700 clamp(2.6rem,7vw,4.4rem)/1 'Playfair Display',serif;margin:.6rem 0 .8rem}
+.pf-hero .bio{color:#e9dfe1;font-size:1.05rem;max-width:34rem}
+.pf-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1.4rem 0;max-width:30rem}
+.pf-facts div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.7rem .9rem}
+.pf-facts dt{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.pf-facts dd{margin:0;font-weight:600}
+.gallery{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media (min-width:880px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.gallery figure{margin:0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 16px 36px -26px rgba(60,20,30,.5)}
+.gallery .art{aspect-ratio:4/5}
+.gallery figcaption{padding:.7rem .9rem;font-weight:600;font-size:.9rem}
+.gallery figcaption small{display:block;color:var(--mute);font-weight:500}
+.others{display:flex;flex-wrap:wrap;gap:.6rem}
+.others a{display:flex;align-items:center;gap:.6rem;padding:.4rem .9rem .4rem .4rem;border-radius:999px;background:#fff;border:1px solid var(--blush2);text-decoration:none;font-weight:600}
+.others a .mini{width:40px;height:40px;border-radius:50%;overflow:hidden}
+.model h3 a{text-decoration:none}
+.model .row{display:flex;gap:.5rem;margin-top:auto}
+.model .row .btn{flex:1;min-height:44px;padding:.6rem .8rem;font-size:.88rem}
 .expired{min-height:100vh;display:grid;place-items:center;text-align:center;padding:2rem;background:var(--cream)}
 .expired h1{font:700 2rem 'Playfair Display',serif;margin-bottom:.6rem}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -176,11 +199,13 @@ footer .breezy a{color:var(--gold)}
 <a href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book a free consult <span>→</span></a>
 <a href="tel:+16086401411">Call 608-640-1411 <span>→</span></a>
 <a href="https://www.instagram.com/deadorecollections/" target="_blank" rel="noopener">Instagram @deadorecollections <span>→</span></a>
+<a href="https://www.facebook.com/boutique.deadore" target="_blank" rel="noopener">Facebook <span>→</span></a>
 <a href="https://deadorecollections.com/" target="_blank" rel="noopener">Shop DéAdore Collections <span>→</span></a>
 </div>
 </div>
 </div></section>
 </main>
+<main id="profile" hidden></main>
 
 <footer>
 <p>© DéAdore Collections</p>
@@ -223,30 +248,68 @@ footer .breezy a{color:var(--gold)}
       pixie: '<path d="M42 380c4-52 28-86 64-96 12 22 76 22 88 0 36 10 60 44 64 96z" fill="'+o.top+'"/><path d="M106 284q44 40 88 0" stroke="#ffffff55" stroke-width="5" fill="none"/><path d="M120 380l8-60M180 380l-8-60" stroke="#ffffff44" stroke-width="3"/>'
     };
     var shades = o.shades ? '<g><path d="M108 150h38q2 18-14 22-20 2-24-22zM154 150h38q-4 24-24 22-16-4-14-22z" fill="#141012"/><path d="M146 154h8" stroke="#141012" stroke-width="4"/><path d="M114 156l10 0" stroke="#ffffff66" stroke-width="3" stroke-linecap="round"/><path d="M160 156l10 0" stroke="#ffffff66" stroke-width="3" stroke-linecap="round"/></g>' : '';
+    var gid = 'g' + (toon.n = (toon.n || 0) + 1);
     var sparkle = '<g fill="#ffffff" opacity=".8"><path d="M256 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M40 110l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>';
     return '<svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+o.alt+'" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">'+
-      '<defs><linearGradient id="g'+o.style+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+o.bg+'"/><stop offset="1" stop-color="'+o.bg2+'"/></linearGradient></defs>'+
-      '<rect width="300" height="380" fill="url(#g'+o.style+')"/>'+sparkle+
+      '<defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+o.bg+'"/><stop offset="1" stop-color="'+o.bg2+'"/></linearGradient></defs>'+
+      '<rect width="300" height="380" fill="url(#'+gid+')"/>'+sparkle+
       back + neck + outfits[o.style] + face + glow + (o.shades ? '' : eyes) + lips + front + hoops + shades +
       '</svg>';
   }
   var M = [
-    {name:'Amara', tag:'Runway', bio:'Confident on the catwalk and in front of the lens. Loves bold color and statement sets.', chips:['Fashion shows','Photoshoots','Brand campaigns'],
+    {id:'amara', long:'Amara brings big runway energy to every booking. She lights up a catwalk, owns a bold print and knows exactly how to move for the camera. Book her when you want your collection to make an entrance.', facts:[['Best for','Runway and lookbooks'],['Style','Bold color and prints'],['Books','Fashion shows, shoots'],['Vibe','Confident, high energy']], name:'Amara', tag:'Runway', bio:'Confident on the catwalk and in front of the lens. Loves bold color and statement sets.', chips:['Fashion shows','Photoshoots','Brand campaigns'],
      t:{style:'puff',hair:'#1b1214',skin:'#7a4a32',bg:'#f6d5d0',bg2:'#d98c95',top:'#a8283e',acc:'#f6e3e1',lip:'#8e1f35',blush:'#c96a6a',brow:'#1b1214',metal:'#d9b25f',pattern:'dots',alt:'Cartoon illustration of a model with an afro puff in a red polka dot puff-sleeve top'}},
-    {name:'Sienna', tag:'Editorial', bio:'Soft glam, lace and lifestyle. Perfect for product drops and look books.', chips:['Photoshoots','Promo content'],
+    {id:'sienna', long:'Sienna is soft glam from head to toe. Lace, neutrals and natural light are her sweet spot, and she makes product shots and lifestyle content feel effortless. Book her for drops, lookbooks and brand stories.', facts:[['Best for','Editorial and product'],['Style','Soft glam, lace, neutrals'],['Books','Shoots, promo content'],['Vibe','Calm, polished']], name:'Sienna', tag:'Editorial', bio:'Soft glam, lace and lifestyle. Perfect for product drops and look books.', chips:['Photoshoots','Promo content'],
      t:{style:'waves',hair:'#3a2018',skin:'#e7b896',bg:'#f4e8dc',bg2:'#c9a487',top:'#f8f1ea',acc:'#c9a45c',lip:'#b0384f',blush:'#e48a86',brow:'#3a2018',metal:'#d9b25f',pattern:'lace',alt:'Cartoon illustration of a model with long wavy hair in a cream lace top'}},
-    {name:'Nia', tag:'Host', bio:'Warm, quick on her feet and great with a crowd. Pop-ups, launches and events.', chips:['Event hosting','Promo content','Fashion shows'],
+    {id:'nia', long:'Nia is the one you want holding the mic. She keeps a crowd engaged, handles a pop-up like a pro and still turns heads in noire. Book her for launches, events and anything live.', facts:[['Best for','Events and launches'],['Style','Noire, tailored, gold'],['Books','Hosting, shows, promo'],['Vibe','Warm, quick, magnetic']], name:'Nia', tag:'Host', bio:'Warm, quick on her feet and great with a crowd. Pop-ups, launches and events.', chips:['Event hosting','Promo content','Fashion shows'],
      t:{style:'braids',hair:'#20151a',skin:'#5b3524',bg:'#3a2a30',bg2:'#141012',top:'#141012',acc:'#c9a45c',lip:'#7a2236',blush:'#a5544f',brow:'#20151a',metal:'#e0bd6a',pattern:'lapel',alt:'Cartoon illustration of a model with long braids in a black blazer with gold buttons'}},
-    {name:'Kiki', tag:'Campaign', bio:'Sharp, playful and always on trend. Made for brand campaigns and social content.', chips:['Brand campaigns','Promo content','Photoshoots'],
+    {id:'kiki', long:'Kiki is all attitude in the best way. Shades on, trend-forward and made for social, she turns a campaign into content people actually stop scrolling for. Book her for brand campaigns and reels.', facts:[['Best for','Campaigns and social'],['Style','Trendy, playful, satin'],['Books','Campaigns, promo, shoots'],['Vibe','Playful, sharp']], name:'Kiki', tag:'Campaign', bio:'Sharp, playful and always on trend. Made for brand campaigns and social content.', chips:['Brand campaigns','Promo content','Photoshoots'],
      t:{style:'pixie',hair:'#2b1b12',skin:'#a76d4c',bg:'#fde9c8',bg2:'#e9a24f',top:'#d9737f',acc:'#141012',lip:'#9a2c40',blush:'#d77d70',brow:'#2b1b12',metal:'#d9b25f',pattern:'',shades:true,alt:'Cartoon illustration of a model with a pixie cut and sunglasses in a blush satin jumpsuit'}}
   ];
+  var LOOKS = [
+    {name:'Polka Dot', top:'#a8283e', bg:'#f6d5d0', bg2:'#d98c95', acc:'#f6e3e1'},
+    {name:'Noire', top:'#141012', bg:'#3a2a30', bg2:'#141012', acc:'#c9a45c'},
+    {name:'Lace', top:'#f8f1ea', bg:'#f4e8dc', bg2:'#c9a487', acc:'#c9a45c'},
+    {name:'Amour', top:'#d9737f', bg:'#fde3e6', bg2:'#e9a0ab', acc:'#fff'},
+    {name:'Tier', top:'#e7c8a6', bg:'#efe6da', bg2:'#c8b49a', acc:'#8a6a3d'},
+    {name:'Coka', top:'#5a3a2a', bg:'#f3e2cf', bg2:'#b98a62', acc:'#e0bd6a'}
+  ];
+  function variant(t, look){ var o = {}; for (var k in t) o[k] = t[k]; o.top = look.top; o.bg = look.bg; o.bg2 = look.bg2; if (t.style !== 'braids') o.acc = look.acc; o.alt = t.alt.replace(/ in .*/, '') + ' wearing the ' + look.name + ' look'; return o; }
   var roster = document.querySelector('[data-roster]');
   roster.innerHTML = M.map(function(m){
-    return '<article class="model"><div class="art">'+toon(m.t)+'<span class="tag">'+m.tag+'</span></div>'+
-      '<div class="body"><h3>'+m.name+'</h3><p class="bio">'+m.bio+'</p><div class="chips">'+m.chips.map(function(c){return '<span>'+c+'</span>';}).join('')+'</div>'+
-      '<a class="btn btn--dark" href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book '+m.name+'</a></div></article>';
+    return '<article class="model"><a class="art" href="#model-'+m.id+'" aria-label="View '+m.name+'\'s profile">'+toon(m.t)+'<span class="tag">'+m.tag+'</span></a>'+
+      '<div class="body"><h3><a href="#model-'+m.id+'">'+m.name+'</a></h3><p class="bio">'+m.bio+'</p><div class="chips">'+m.chips.map(function(c){return '<span>'+c+'</span>';}).join('')+'</div>'+
+      '<div class="row"><a class="btn btn--line" href="#model-'+m.id+'">View profile</a><a class="btn btn--dark" href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book '+m.name+'</a></div></div></article>';
   }).join('');
   document.querySelectorAll('[data-toon]').forEach(function(el){ el.innerHTML = toon(M[+el.getAttribute('data-toon')].t); });
+
+  var home = document.getElementById('top'), prof = document.getElementById('profile'), baseTitle = document.title;
+  function profile(m){
+    var others = M.filter(function(x){ return x !== m; });
+    return '<section class="pf-hero" style="padding:0"><div class="wrap" style="display:block;padding:0"><a class="pf-back" href="#models">← All models</a></div><div class="wrap">'+
+      '<div class="pf-portrait">'+toon(m.t)+'</div>'+
+      '<div><p class="eyebrow">DéAdore Models · '+m.tag+'</p><h1>'+m.name+'</h1><p class="bio">'+m.long+'</p>'+
+      '<dl class="pf-facts">'+m.facts.map(function(f){ return '<div><dt>'+f[0]+'</dt><dd>'+f[1]+'</dd></div>'; }).join('')+'</dl>'+
+      '<div class="ctas" style="display:flex;flex-wrap:wrap;gap:.75rem"><a class="btn btn--gold" href="https://deadore-collections.square.site" target="_blank" rel="noopener">Book '+m.name+' →</a><a class="btn btn--ghost" href="tel:+16086401411">Call to ask</a></div></div>'+
+      '</div></section>'+
+      '<section><div class="wrap"><div class="head"><p class="eyebrow" style="color:var(--rose)">Gallery</p><h2>'+m.name+' in DéAdore.</h2><p>Sample looks styled after DéAdore collections. Real photos from her shoots go here.</p></div>'+
+      '<div class="gallery">'+LOOKS.map(function(l){ return '<figure><div class="art">'+toon(variant(m.t, l))+'</div><figcaption>'+l.name+' look<small>DéAdore '+l.name+' collection</small></figcaption></figure>'; }).join('')+'</div></div></section>'+
+      '<section class="roster"><div class="wrap"><div class="head"><p class="eyebrow" style="color:var(--rose)">More models</p><h2>Meet the rest of the roster.</h2></div>'+
+      '<div class="others">'+others.map(function(x){ return '<a href="#model-'+x.id+'"><span class="mini">'+toon(x.t)+'</span>'+x.name+' · '+x.tag+'</a>'; }).join('')+'</div></div></section>';
+  }
+  function route(){
+    var h = location.hash, m = null;
+    if (h.indexOf('#model-') === 0) M.forEach(function(x){ if ('#model-' + x.id === h) m = x; });
+    if (m) {
+      prof.innerHTML = profile(m); prof.hidden = false; home.hidden = true;
+      document.title = m.name + ' · DéAdore Models · Sample by Breezy Career Services';
+      window.scrollTo(0, 0);
+    } else if (!prof.hidden) {
+      prof.hidden = true; home.hidden = false; document.title = baseTitle;
+      var t = h && document.querySelector(h); if (t) t.scrollIntoView();
+    }
+  }
+  window.addEventListener('hashchange', route); route();
 })();
 </script>
 </body>
