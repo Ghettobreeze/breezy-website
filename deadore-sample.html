@@ -206,36 +206,39 @@ footer .breezy a{color:var(--gold)}
     if (o.style==='waves'){ back='<path d="M84 128c-6-58 24-92 66-92s72 34 66 92c4 40 10 78 22 104-30 6-48-8-52-30l-6-48H120l-6 48c-4 22-22 36-52 30 12-26 18-64 22-104z" fill="'+H+'"/>'; front='<path d="M94 140c8-42 32-62 64-62 28 0 46 18 52 46-16-14-34-20-52-16-22 4-40 14-64 32z" fill="'+H+'"/>'; }
     if (o.style==='braids'){ back='<path d="M88 132c-4-58 24-90 62-90s66 32 62 90z" fill="'+H+'"/><g fill="'+H+'"><rect x="78" y="112" width="18" height="160" rx="9"/><rect x="204" y="112" width="18" height="160" rx="9"/><rect x="94" y="122" width="14" height="140" rx="7"/><rect x="192" y="122" width="14" height="140" rx="7"/></g><g fill="'+o.acc+'"><circle cx="87" cy="274" r="6"/><circle cx="213" cy="274" r="6"/></g>'; front='<path d="M96 138c10-38 30-54 54-54s44 16 54 54c-14-20-32-30-54-30s-40 10-54 30z" fill="'+H+'"/><path d="M150 86v24" stroke="'+o.bg+'" stroke-width="3" opacity=".5"/>'; }
     if (o.style==='pixie'){ back='<ellipse cx="150" cy="146" rx="58" ry="66" fill="'+H+'"/>'; front='<path d="M94 146c-6-50 22-78 60-78 34 0 58 24 54 62-16-24-44-34-74-26-16 6-30 20-40 42z" fill="'+H+'"/>'; }
+    var face = '<path d="M98 150c0-40 22-66 52-66s52 26 52 66c0 34-20 66-52 74-32-8-52-40-52-74z" fill="'+o.skin+'"/>';
+    var eyes = '<g><path d="M116 158q12-10 24 0q-12 8-24 0z" fill="#fff"/><path d="M160 158q12-10 24 0q-12 8-24 0z" fill="#fff"/>'+
+      '<circle cx="128" cy="157.5" r="5" fill="#2a1a1e"/><circle cx="172" cy="157.5" r="5" fill="#2a1a1e"/><circle cx="129.5" cy="156" r="1.6" fill="#fff"/><circle cx="173.5" cy="156" r="1.6" fill="#fff"/>'+
+      '<path d="M114 157q14-14 28-1l6-5M186 157q-14-14-28-1l-6-5" stroke="#141012" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'+
+      '<path d="M117 152l-3-5M122 149l-1-5M178 149l1-5M183 152l3-5" stroke="#141012" stroke-width="1.8" stroke-linecap="round"/>'+
+      '<path d="M114 140q14-9 28-3M158 137q14-6 28 3" stroke="'+o.brow+'" stroke-width="4" fill="none" stroke-linecap="round"/></g>';
+    var lips = '<path d="M136 196q7-6 14-2q7-4 14 2q-7 10-14 10t-14-10z" fill="'+o.lip+'"/><path d="M143 199q7 3 14 0" stroke="#ffffff66" stroke-width="2" fill="none" stroke-linecap="round"/>';
+    var glow = '<ellipse cx="118" cy="180" rx="11" ry="6" fill="'+o.blush+'" opacity=".45"/><ellipse cx="182" cy="180" rx="11" ry="6" fill="'+o.blush+'" opacity=".45"/><path d="M147 150l-2 26q5 3 10 0" stroke="#00000022" stroke-width="2.5" fill="none" stroke-linecap="round"/><ellipse cx="124" cy="172" rx="6" ry="3" fill="#ffffff" opacity=".25"/>';
+    var hoops = '<g fill="none" stroke="'+o.metal+'" stroke-width="4"><circle cx="99" cy="190" r="13"/><circle cx="201" cy="190" r="13"/></g>';
+    var neck = '<path d="M136 210h28l4 70h-36z" fill="'+o.skin+'"/><path d="M128 262q22 22 44 0" stroke="'+o.metal+'" stroke-width="3" fill="none"/><circle cx="150" cy="273" r="5" fill="'+o.metal+'"/>';
+    var outfits = {
+      puff:  '<path d="M40 380c4-52 26-86 62-96 14 16 82 16 96 0 36 10 58 44 62 96z" fill="'+o.top+'"/><ellipse cx="62" cy="318" rx="34" ry="30" fill="'+o.top+'"/><ellipse cx="238" cy="318" rx="34" ry="30" fill="'+o.top+'"/><g fill="'+o.acc+'" opacity=".95"><circle cx="100" cy="330" r="7"/><circle cx="140" cy="356" r="7"/><circle cx="182" cy="322" r="7"/><circle cx="222" cy="350" r="7"/><circle cx="60" cy="318" r="6"/><circle cx="240" cy="314" r="6"/><circle cx="160" cy="300" r="5"/></g>',
+      waves: '<path d="M44 380c4-50 28-84 66-94l40 20 40-20c38 10 62 44 66 94z" fill="'+o.top+'"/><path d="M110 286l40 20 40-20" stroke="'+o.acc+'" stroke-width="4" fill="none"/><path d="M80 340q14-10 28 0t28 0 28 0 28 0 28 0" stroke="'+o.acc+'" stroke-width="3" fill="none" opacity=".8"/><path d="M74 362q15-10 30 0t30 0 30 0 30 0 30 0" stroke="'+o.acc+'" stroke-width="3" fill="none" opacity=".8"/>',
+      braids:'<path d="M40 380c4-52 28-86 66-96l44 40 44-40c38 10 62 44 66 96z" fill="'+o.top+'"/><path d="M106 284l44 40-22 56h-16zM194 284l-44 40 22 56h16z" fill="#2a2226"/><g fill="'+o.metal+'"><circle cx="150" cy="342" r="5"/><circle cx="150" cy="364" r="5"/></g>',
+      pixie: '<path d="M42 380c4-52 28-86 64-96 12 22 76 22 88 0 36 10 60 44 64 96z" fill="'+o.top+'"/><path d="M106 284q44 40 88 0" stroke="#ffffff55" stroke-width="5" fill="none"/><path d="M120 380l8-60M180 380l-8-60" stroke="#ffffff44" stroke-width="3"/>'
+    };
+    var shades = o.shades ? '<g><path d="M108 150h38q2 18-14 22-20 2-24-22zM154 150h38q-4 24-24 22-16-4-14-22z" fill="#141012"/><path d="M146 154h8" stroke="#141012" stroke-width="4"/><path d="M114 156l10 0" stroke="#ffffff66" stroke-width="3" stroke-linecap="round"/><path d="M160 156l10 0" stroke="#ffffff66" stroke-width="3" stroke-linecap="round"/></g>' : '';
+    var sparkle = '<g fill="#ffffff" opacity=".8"><path d="M256 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M40 110l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>';
     return '<svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+o.alt+'" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">'+
-      '<rect width="300" height="380" fill="'+o.bg+'"/>'+
-      '<circle cx="245" cy="70" r="70" fill="'+o.bg2+'" opacity=".7"/><circle cx="40" cy="330" r="90" fill="'+o.bg2+'" opacity=".5"/>'+
-      back+
-      '<path d="M54 380c6-74 44-110 96-110s90 36 96 110z" fill="'+o.top+'"/>'+
-      (o.pattern==='dots' ? '<g fill="'+o.acc+'" opacity=".9"><circle cx="100" cy="320" r="7"/><circle cx="140" cy="350" r="7"/><circle cx="180" cy="315" r="7"/><circle cx="215" cy="352" r="7"/><circle cx="78" cy="360" r="7"/><circle cx="160" cy="300" r="5"/></g>' : '')+
-      (o.pattern==='lace' ? '<path d="M70 330q20-14 40 0t40 0 40 0 40 0" stroke="'+o.acc+'" stroke-width="4" fill="none" opacity=".8"/><path d="M62 356q22-14 44 0t44 0 44 0 44 0" stroke="'+o.acc+'" stroke-width="4" fill="none" opacity=".8"/>' : '')+
-      (o.pattern==='lapel' ? '<path d="M150 276l-30 104h-16l20-100zM150 276l30 104h16l-20-100z" fill="'+o.acc+'" opacity=".9"/>' : '')+
-      '<rect x="135" y="214" width="30" height="66" rx="13" fill="'+o.skin+'"/>'+
-      '<ellipse cx="150" cy="160" rx="54" ry="64" fill="'+o.skin+'"/>'+
-      front+
-      '<g fill="#2a1a1e"><ellipse cx="128" cy="164" rx="6" ry="7.5"/><ellipse cx="172" cy="164" rx="6" ry="7.5"/></g>'+
-      '<path d="M118 150q10-6 20-2M162 148q10-4 20 2" stroke="#2a1a1e" stroke-width="3.5" fill="none" stroke-linecap="round"/>'+
-      '<g fill="#fff"><circle cx="130" cy="161" r="2"/><circle cx="174" cy="161" r="2"/></g>'+
-      '<ellipse cx="116" cy="184" rx="10" ry="6" fill="'+o.blush+'" opacity=".55"/><ellipse cx="184" cy="184" rx="10" ry="6" fill="'+o.blush+'" opacity=".55"/>'+
-      '<path d="M138 196q12 9 24 0" stroke="'+o.lip+'" stroke-width="5" fill="none" stroke-linecap="round"/>'+
-      '<path d="M150 168l-4 14h8" stroke="#00000022" stroke-width="2.5" fill="none" stroke-linecap="round"/>'+
-      '<g fill="'+o.acc+'"><circle cx="98" cy="182" r="5"/><circle cx="202" cy="182" r="5"/></g>'+
-      (o.shades ? '<g><rect x="110" y="150" width="36" height="24" rx="10" fill="#141012"/><rect x="154" y="150" width="36" height="24" rx="10" fill="#141012"/><path d="M146 160h8" stroke="#141012" stroke-width="4"/><path d="M116 156h10" stroke="#ffffff55" stroke-width="3" stroke-linecap="round"/></g>' : '')+
+      '<defs><linearGradient id="g'+o.style+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+o.bg+'"/><stop offset="1" stop-color="'+o.bg2+'"/></linearGradient></defs>'+
+      '<rect width="300" height="380" fill="url(#g'+o.style+')"/>'+sparkle+
+      back + neck + outfits[o.style] + face + glow + (o.shades ? '' : eyes) + lips + front + hoops + shades +
       '</svg>';
   }
   var M = [
     {name:'Amara', tag:'Runway', bio:'Confident on the catwalk and in front of the lens. Loves bold color and statement sets.', chips:['Fashion shows','Photoshoots','Brand campaigns'],
-     t:{style:'puff',hair:'#1b1214',skin:'#7a4a32',bg:'#f2d4cf',bg2:'#e7b7b0',top:'#b9505f',acc:'#c9a45c',lip:'#5c1f2b',blush:'#c96a6a',pattern:'dots',alt:'Cartoon illustration of a model with an afro puff in a polka dot top'}},
+     t:{style:'puff',hair:'#1b1214',skin:'#7a4a32',bg:'#f6d5d0',bg2:'#d98c95',top:'#a8283e',acc:'#f6e3e1',lip:'#8e1f35',blush:'#c96a6a',brow:'#1b1214',metal:'#d9b25f',pattern:'dots',alt:'Cartoon illustration of a model with an afro puff in a red polka dot puff-sleeve top'}},
     {name:'Sienna', tag:'Editorial', bio:'Soft glam, lace and lifestyle. Perfect for product drops and look books.', chips:['Photoshoots','Promo content'],
-     t:{style:'waves',hair:'#4a2c1f',skin:'#e7b896',bg:'#efe4da',bg2:'#d9c4b2',top:'#f6efe9',acc:'#c9a45c',lip:'#a0414f',blush:'#e48a86',pattern:'lace',alt:'Cartoon illustration of a model with long wavy hair in a lace top'}},
+     t:{style:'waves',hair:'#3a2018',skin:'#e7b896',bg:'#f4e8dc',bg2:'#c9a487',top:'#f8f1ea',acc:'#c9a45c',lip:'#b0384f',blush:'#e48a86',brow:'#3a2018',metal:'#d9b25f',pattern:'lace',alt:'Cartoon illustration of a model with long wavy hair in a cream lace top'}},
     {name:'Nia', tag:'Host', bio:'Warm, quick on her feet and great with a crowd. Pop-ups, launches and events.', chips:['Event hosting','Promo content','Fashion shows'],
-     t:{style:'braids',hair:'#20151a',skin:'#5b3524',bg:'#e8d9f0',bg2:'#cdb5de',top:'#141012',acc:'#c9a45c',lip:'#3d1520',blush:'#a5544f',pattern:'lapel',alt:'Cartoon illustration of a model with long braids in a black blazer'}},
+     t:{style:'braids',hair:'#20151a',skin:'#5b3524',bg:'#3a2a30',bg2:'#141012',top:'#141012',acc:'#c9a45c',lip:'#7a2236',blush:'#a5544f',brow:'#20151a',metal:'#e0bd6a',pattern:'lapel',alt:'Cartoon illustration of a model with long braids in a black blazer with gold buttons'}},
     {name:'Kiki', tag:'Campaign', bio:'Sharp, playful and always on trend. Made for brand campaigns and social content.', chips:['Brand campaigns','Promo content','Photoshoots'],
-     t:{style:'pixie',hair:'#2b1b12',skin:'#a76d4c',bg:'#fde9c8',bg2:'#f3cf8f',top:'#e9a6a0',acc:'#141012',lip:'#7d2a35',blush:'#d77d70',pattern:'',shades:true,alt:'Cartoon illustration of a model with a pixie cut and sunglasses'}}
+     t:{style:'pixie',hair:'#2b1b12',skin:'#a76d4c',bg:'#fde9c8',bg2:'#e9a24f',top:'#d9737f',acc:'#141012',lip:'#9a2c40',blush:'#d77d70',brow:'#2b1b12',metal:'#d9b25f',pattern:'',shades:true,alt:'Cartoon illustration of a model with a pixie cut and sunglasses in a blush satin jumpsuit'}}
   ];
   var roster = document.querySelector('[data-roster]');
   roster.innerHTML = M.map(function(m){
