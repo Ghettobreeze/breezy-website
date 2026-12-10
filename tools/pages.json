@@ -174,6 +174,17 @@
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
     },
+    "car-buying.html": {
+      "section": "resources",
+      "temperature": "t-warm",
+      "guide": "money",
+      "actionbar": {
+        "label": "Build your credit first",
+        "href": "/credit-roadmap",
+        "note": "We don't sell cars, loans or credit repair"
+      },
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't sell cars, loans or insurance and aren't paid by any dealer or lender."
+    },
     "budget.html": {
       "section": "resources",
       "temperature": "t-warm",
