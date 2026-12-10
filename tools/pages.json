@@ -175,6 +175,7 @@
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
     },
     "car-buying.html": {
+      "html_budget": 80000,
       "section": "resources",
       "temperature": "t-warm",
       "guide": "money",
