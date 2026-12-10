@@ -1,0 +1,12 @@
+/* /agreement: client agreement text and service schedules */
+.ag h2{margin-top:var(--s-5)}
+.ag .ag-h{font-size:var(--step-1);margin-top:var(--s-3)}
+.ag .ag-group{font-size:var(--step-1);margin-top:var(--s-4)}
+.ag details{margin-bottom:0}
+.ag details[open]{box-shadow:var(--shadow-1)}
+.ag-table{overflow-x:auto;margin-top:.75rem}
+.ag-table table{width:100%;border-collapse:collapse;font-size:.95em}
+.ag-table th,.ag-table td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-top:1px solid var(--line)}
+.ag-table th[scope=row]{width:9.5rem;color:var(--navy-800);font-weight:700}
+.ag-table thead th{border-top:0;color:var(--navy-800)}
+@media (max-width:540px){.ag-table th[scope=row]{width:auto;display:block;border-top:1px solid var(--line);padding-bottom:0}.ag-table th[scope=row]+td{display:block;border-top:0;padding-top:.25rem}.ag-table tr{display:block}}

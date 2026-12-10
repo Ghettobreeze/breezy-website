@@ -271,6 +271,14 @@
         "note": "Written pre-screen before you pay"
       },
       "_note": "Grant writing service + on-site intake (form-grant.json)."
+    },
+    "agreement.html": {
+      "section": "",
+      "temperature": "t-warm",
+      "robots": "noindex",
+      "sitemap": false,
+      "html_budget": 60000,
+      "_note": "Client agreement + schedules + signing form (forms.js). Keep noindex. Text comes from the Claude Doc 'Breezy client agreement and service schedules'."
     }
   }
 }

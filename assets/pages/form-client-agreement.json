@@ -1,0 +1,111 @@
+{
+  "id": "client-agreement",
+  "title": "Client Agreement",
+  "tab": "Agreements",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Signed%20client%20agreement",
+  "intro": "Sign here after you've read the Client Agreement and the Schedule for your service above. It takes about 2 minutes. Your signed copy is saved with the date and time, and we'll email you a copy.",
+  "done": {
+    "title": "Signed. Thank you!",
+    "body": "We've got your signed agreement. Shawn Breeze will email you a copy and your first PayPal invoice within 1 business day. Work starts once that invoice is paid."
+  },
+  "steps": [
+    {
+      "title": "About you",
+      "fields": [
+        {
+          "name": "full_name",
+          "label": "Your full legal name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "business_name",
+          "label": "Business name (if you're signing for a business)",
+          "type": "text",
+          "required": false,
+          "autocomplete": "organization"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel"
+        }
+      ]
+    },
+    {
+      "title": "Your service",
+      "fields": [
+        {
+          "name": "services",
+          "label": "Which service are you signing for? Pick every one you're buying.",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            "B1: Google Listing Fix",
+            "B2: Review Kit",
+            "B3: Get Found Setup",
+            "B4: Listing Care (monthly)",
+            "B5: Monthly Visibility Service (monthly)",
+            "W1: Website Refresh",
+            "W2: One-Page Site",
+            "W3: Small Business Site",
+            "W4: Leads & Tracking Setup (add-on)",
+            "W5: Website Updates (monthly)",
+            "P1: Business Roadmap",
+            "P2: Business Plan",
+            "G1: Grant Finder",
+            "G2: Small Application",
+            "G3: Full Proposal",
+            "C1: First Step",
+            "C2: Career Launch Package",
+            "C3: Career Roadmap",
+            "C4: Career add-ons"
+          ]
+        },
+        {
+          "name": "agreed_changes",
+          "label": "Changes we agreed to in writing, if any (a payment plan, hardship price, discount or custom scope). Leave blank if none.",
+          "type": "textarea",
+          "required": false,
+          "max": 1500
+        }
+      ]
+    },
+    {
+      "title": "Review and sign",
+      "fields": [
+        {
+          "name": "agreement",
+          "label": "Please confirm each item",
+          "type": "consent",
+          "required": true,
+          "options": [
+            "I've read the Client Agreement and the Schedule for each service I picked, and I agree to them.",
+            "I understand project deposits are non-refundable once paid, even if I cancel before work starts.",
+            "I understand monthly services renew automatically until I cancel at least 7 days before my next billing date, and months already billed aren't refunded.",
+            "I understand no one can guarantee results like a job, calls, rankings, a loan or a grant.",
+            "I'm 18 or older, or I'm the parent or guardian signing for the client.",
+            "Typing my name below is my electronic signature and is the same as signing on paper."
+          ]
+        },
+        {
+          "name": "signature",
+          "label": "Signature (type your full name)",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        }
+      ]
+    }
+  ]
+}
