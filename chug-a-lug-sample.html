@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chug-A-Lug Pub &amp; Grill | Duckpin Bowling, Rooftop &amp; Kitchen in Glenwood, IL</title>
+<meta name="description" content="Three floors of food, drinks and games on Halsted in Glenwood: duckpin bowling, billiards, a huge rooftop, Wednesday karaoke and weekend DJs.">
+<style>
+:root{--bg:#0b0b10;--card:#15151d;--line:#262633;--txt:#f3f1ea;--mut:#a9a6b5;--amber:#ffb000;--hot:#ff3d6e;--teal:#27d3c3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:76px}
+a{color:inherit}
+.sample{background:#ffe9a8;color:#3a2a00;font-size:13px;text-align:center;padding:8px 12px;font-weight:600}
+.sample a{color:#3a2a00}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:rgba(11,11,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header img{height:42px;width:auto}
+.logo-txt{font-weight:900;letter-spacing:.5px;font-size:20px}
+.logo-txt span{color:var(--amber)}
+nav{display:flex;gap:16px;font-size:14px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:#fff}
+.hcall{background:var(--amber);color:#111;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:999px;font-size:14px;white-space:nowrap}
+@media(max-width:760px){nav{display:none}}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.15)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,16,.15) 0%,rgba(11,11,16,.55) 45%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:2;padding:28px 18px 34px;max-width:1080px;margin:0 auto;width:100%}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;background:rgba(0,0,0,.55);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.dot{width:9px;height:9px;border-radius:50%;background:#777}
+.dot.open{background:#39e07a;box-shadow:0 0 10px #39e07a}
+h1{font-size:clamp(38px,9vw,76px);line-height:.98;margin:14px 0 10px;font-weight:900;letter-spacing:-1px}
+h1 em{font-style:normal;color:var(--amber)}
+.lead{font-size:clamp(17px,2.6vw,21px);color:#e4e1d8;max-width:620px;margin:0 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:12px;border:2px solid transparent}
+.b1{background:var(--amber);color:#111}.b2{background:transparent;border-color:#fff;color:#fff}.b3{background:var(--hot);color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+section{padding:54px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,5vw,42px);line-height:1.05;margin:0 0 8px;font-weight:900;letter-spacing:-.5px}
+.sub{color:var(--mut);margin:0 0 24px;max-width:640px}
+.tag{color:var(--amber);font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:2px;margin-bottom:8px}
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;position:relative}
+.day.today{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber) inset}
+.day .d{font-size:13px;font-weight:800;color:var(--amber);text-transform:uppercase;letter-spacing:1.5px}
+.day h3{margin:6px 0 4px;font-size:22px}
+.day p{margin:0;color:var(--mut);font-size:15px}
+.pill{position:absolute;top:14px;right:14px;background:var(--amber);color:#111;font-size:11px;font-weight:900;padding:3px 8px;border-radius:999px;display:none}
+.day.today .pill{display:block}
+.play{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pcard .ph{aspect-ratio:4/3;background:linear-gradient(135deg,#2a1838,#10222a);position:relative}
+.pcard .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pcard .bd{padding:16px}
+.pcard h3{margin:0 0 4px;font-size:21px}.pcard p{margin:0;color:var(--mut);font-size:15px}
+.roof{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:center}
+@media(max-width:760px){.roof{grid-template-columns:1fr}}
+.roof img{width:100%;border-radius:20px;display:block;aspect-ratio:4/3;object-fit:cover;background:#1b1b26}
+.tops{display:flex;gap:10px;margin:16px 0 20px}
+.top{flex:1;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 6px;cursor:pointer;color:var(--txt);font:inherit}
+.top b{display:block;font-size:30px;color:var(--teal);line-height:1}
+.top.on{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:20px}
+.mi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-weight:800;font-size:17px}
+.mi small{display:block;color:var(--mut);font-weight:500;font-size:13px;margin-top:2px}
+.deliv{color:var(--mut);font-size:14px;margin-top:12px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block;background:#1b1b26}
+@media(max-width:560px){.gal{grid-template-columns:repeat(2,1fr)}}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.rule{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:12px;padding:14px 16px}
+.rule b{display:block;margin-bottom:2px}.rule span{color:var(--mut);font-size:15px}
+.party{background:linear-gradient(135deg,#3a0f22,#141428);border:1px solid #4a2040;border-radius:22px;padding:30px 22px}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 18px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.now td{color:var(--amber)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+.map{border:0;width:100%;height:300px;border-radius:18px;filter:grayscale(.3) invert(.9) hue-rotate(180deg)}
+footer{border-top:1px solid var(--line);padding:30px 0 20px;color:var(--mut);font-size:14px;text-align:center}
+footer a{color:var(--mut)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px;background:rgba(11,11,16,.96);border-top:1px solid var(--line)}
+.bar a{text-align:center;text-decoration:none;font-weight:800;padding:12px 4px;border-radius:12px;font-size:15px}
+.bar .c{background:#fff;color:#111}.bar .r{background:var(--teal);color:#062a26}.bar .o{background:var(--amber);color:#111}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE made for Chug-A-Lug Pub &amp; Grill by Breezy Career Services. Details to be confirmed with you. <a href="mailto:breezycareerservices@gmail.com?subject=Chug-A-Lug%20website">Like it? Email us</a></div>
+
+<header>
+  <a href="#top" style="text-decoration:none"><img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/logos/logo-header.png" alt="Chug-A-Lug Pub &amp; Grill" onerror="this.outerHTML='&lt;span class=logo-txt&gt;CHUG-A-LUG &lt;span&gt;PUB &amp;amp; GRILL&lt;/span&gt;&lt;/span&gt;'"></a>
+  <nav><a href="#tonight">This week</a><a href="#play">Play</a><a href="#rooftop">Rooftop</a><a href="#eat">Eat</a><a href="#parties">Parties</a><a href="#visit">Visit</a></nav>
+  <a class="hcall" href="tel:+17083120070">Call</a>
+</header>
+
+<div class="hero" id="top">
+  <img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/web/bowling-20240405-1022.jpg" alt="Duckpin bowling lanes at Chug-A-Lug">
+  <div class="in">
+    <span class="kick"><span class="dot" id="dot"></span><span id="status">Glenwood, IL · on Halsted</span></span>
+    <h1>Eat. Drink. <em>Bowl.</em><br>Go to the roof.</h1>
+    <p class="lead">Duckpin bowling, billiards, games, a full kitchen and a huge rooftop, all under one roof on Halsted.</p>
+    <div class="btns">
+      <a class="btn b1" href="https://www.chugalugpub.com/Order-Online/">Order online</a>
+      <a class="btn b3" href="#rooftop">Reserve a rooftop table</a>
+      <a class="btn b2" href="#tonight">What's on this week</a>
+    </div>
+  </div>
+</div>
+
+<section id="tonight"><div class="wrap">
+  <div class="tag">This week at Chug-A-Lug</div>
+  <h2>Something going on every night</h2>
+  <p class="sub">New events drop on our Instagram first. <a href="https://www.instagram.com/chugalugpubgrill/">Follow @chugalugpubgrill</a></p>
+  <div class="week">
+    <div class="day" data-d="0,1,2"><span class="pill">TODAY</span><div class="d">Sun – Tue</div><h3>Bowl &amp; bite</h3><p>Lanes, pool tables and the full menu. Open 11am – 11pm.</p></div>
+    <div class="day" data-d="3"><span class="pill">TONIGHT</span><div class="d">Wednesday</div><h3>Karaoke night</h3><p>Hosted by Lady Red from Soul 106.3. Grab the mic.</p></div>
+    <div class="day" data-d="4"><span class="pill">TODAY</span><div class="d">Thursday</div><h3>Pre-weekend</h3><p>Open until midnight. Rooftop tables up for grabs.</p></div>
+    <div class="day" data-d="5,6"><span class="pill">TONIGHT</span><div class="d">Fri &amp; Sat</div><h3>DJs &amp; live music</h3><p>Open until 2am. 25+ after 8pm.</p></div>
+  </div>
+</div></section>
+
+<section id="play"><div class="wrap">
+  <div class="tag">Play</div>
+  <h2>Not just a bar. A night out.</h2>
+  <p class="sub">Bring the crew, pick a game, keep the drinks coming.</p>
+  <div class="play">
+    <div class="pcard"><div class="ph"><img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/web/bowling-20240405-1022.jpg" alt="Duckpin bowling" loading="lazy" onerror="this.remove()"></div><div class="bd"><h3>Duckpin bowling</h3><p>Smaller balls, smaller pins, way more trash talk. Easy for first-timers.</p></div></div>
+    <div class="pcard"><div class="ph"><img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/photos/games/47393.jpg" alt="Billiards and games" loading="lazy" onerror="this.remove()"></div><div class="bd"><h3>Billiards &amp; gaming</h3><p>Pool tables and games for when the lanes are full or the competition gets serious.</p></div></div>
+    <div class="pcard"><div class="ph"><img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/home-content/events.jpg" alt="Karaoke and DJ nights" loading="lazy" onerror="this.remove()"></div><div class="bd"><h3>Karaoke &amp; DJs</h3><p>Karaoke Wednesdays. DJs and live music every Friday and Saturday.</p></div></div>
+  </div>
+</div></section>
+
+<section id="rooftop"><div class="wrap roof">
+  <img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/home-content/rooftop.jpg" alt="The Chug-A-Lug rooftop" loading="lazy" onerror="this.style.visibility='hidden'">
+  <div>
+    <div class="tag">The rooftop</div>
+    <h2>The best seat on Halsted</h2>
+    <p class="sub" style="margin-bottom:0">A huge rooftop for drinks with your people. Lock in a table before the weekend fills up.</p>
+    <div class="tops" role="group" aria-label="Table size">
+      <button class="top" data-n="2"><b>2</b>top</button>
+      <button class="top on" data-n="4"><b>4</b>top</button>
+      <button class="top" data-n="6"><b>6</b>top</button>
+    </div>
+    <div class="btns"><a class="btn b1" id="rcall" href="tel:+17085123360">Call to reserve</a><a class="btn b2" id="rmail" href="mailto:events@chugalugpub.com?subject=Rooftop%20table%20for%204">Email us</a></div>
+  </div>
+</div></section>
+
+<section id="eat"><div class="wrap">
+  <div class="tag">Eat &amp; drink</div>
+  <h2>Pub food done right</h2>
+  <p class="sub">Dine in, take it to the lanes, or get it delivered.</p>
+  <div class="menu">
+    <div class="mi">Appetizers<small>Built for sharing</small></div>
+    <div class="mi">Burgers<small>Stacked and messy</small></div>
+    <div class="mi">Pizza<small>Fresh from the oven</small></div>
+    <div class="mi">Sandwiches<small>Pub favorites</small></div>
+    <div class="mi">Salads<small>Lighter side</small></div>
+    <div class="mi">Entrees<small>Full plates</small></div>
+  </div>
+  <div class="btns"><a class="btn b1" href="https://www.chugalugpub.com/Order-Online/">Order pickup</a><a class="btn b2" href="https://www.toasttab.com/chug-a-lug-pub-and-grill-18409-south-halsted-st/giftcards">Buy a gift card</a></div>
+  <p class="deliv">Also on DoorDash, Uber Eats and Grubhub. Ask about our rewards program.</p>
+  <div class="gal" style="margin-top:24px">
+    <img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/photos/food/47408.jpg" alt="Food at Chug-A-Lug" loading="lazy" onerror="this.remove()">
+    <img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/home-content/menus.jpg" alt="Chug-A-Lug menu favorites" loading="lazy" onerror="this.remove()">
+    <img src="https://dvvfw3pu42z1e.cloudfront.net/assets/custom/009529/images/photos/rooftop/47405.jpg" alt="Rooftop at night" loading="lazy" onerror="this.remove()">
+  </div>
+</div></section>
+
+<section id="parties"><div class="wrap">
+  <div class="party">
+    <div class="tag">Parties &amp; private events</div>
+    <h2>Birthdays, work nights, the whole squad</h2>
+    <p class="sub">Lanes, rooftop tables and party space for groups. Tell us the date, the headcount and the vibe, and we'll put it together.</p>
+    <div class="btns"><a class="btn b3" href="mailto:events@chugalugpub.com?subject=Party%20inquiry">Plan a party</a><a class="btn b2" href="tel:+17085123360">708.512.3360</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="tag">Know before you go</div>
+  <h2>House rules</h2>
+  <p class="sub">So everybody has a good night.</p>
+  <div class="rules">
+    <div class="rule"><b>25+ after 8pm, Fri &amp; Sat</b><span>No exceptions. Security checks ages. Physical ID only.</span></div>
+    <div class="rule"><b>Dress to impress</b><span>No sleeveless shirts for men, no excessive skin, no baggy clothes.</span></div>
+    <div class="rule"><b>Re-entry after 10pm</b><span>Strict re-entry policy. Plan accordingly.</span></div>
+    <div class="rule"><b>Doors close early</b><span>Doors close 1 hour before closing time.</span></div>
+    <div class="rule"><b>The line</b><span>No drinking or smoking in line. Anyone who does won't be admitted.</span></div>
+    <div class="rule"><b>All ages earlier</b><span>Families welcome for lunch and early evening. Confirm with you.</span></div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+  <div>
+    <div class="tag">Visit</div>
+    <h2>18409 S Halsted St</h2>
+    <p class="sub" style="margin-bottom:6px">Glenwood, IL 60425 · minutes from Homewood and I-80</p>
+    <table class="hours" id="hours">
+      <tr data-d="0"><td>Sunday</td><td>11am – 11pm</td></tr>
+      <tr data-d="1"><td>Monday</td><td>11am – 11pm</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>11am – 11pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>11am – midnight</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>11am – midnight</td></tr>
+      <tr data-d="5"><td>Friday</td><td>11am – 2am</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>11am – 2am</td></tr>
+    </table>
+    <p style="margin:0 0 4px">Front desk: <a href="tel:+17083120070"><b>708.312.0070</b></a></p>
+    <p style="margin:0 0 4px">Reservations: <a href="tel:+17085123360"><b>708.512.3360</b></a></p>
+    <p style="margin:0 0 16px">Events: <a href="mailto:events@chugalugpub.com">events@chugalugpub.com</a></p>
+    <div class="btns"><a class="btn b1" href="https://www.google.com/maps/dir/?api=1&amp;destination=18409+S+Halsted+St,+Glenwood,+IL+60425">Get directions</a><a class="btn b2" href="https://www.instagram.com/chugalugpubgrill/">Instagram</a></div>
+  </div>
+  <iframe class="map" loading="lazy" title="Map to Chug-A-Lug" src="https://www.google.com/maps?q=18409+S+Halsted+St,+Glenwood,+IL+60425&amp;output=embed"></iframe>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Chug-A-Lug Pub &amp; Grill · 18409 S Halsted St, Glenwood, IL 60425 · <a href="tel:+17083120070">708.312.0070</a></p>
+  <p>Please drink responsibly. © 2026 Chug-A-Lug Pub &amp; Grill</p>
+  <p>Website by Breezy Career Services</p>
+</div></footer>
+
+<div class="bar"><a class="c" href="tel:+17083120070">Call</a><a class="r" href="#rooftop">Reserve</a><a class="o" href="https://www.chugalugpub.com/Order-Online/">Order</a></div>
+
+<script>
+(function(){
+  // open/closed in Chicago time
+  var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+  var d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+  var close=[23,23,23,24,24,26,26];
+  var prev=(d+6)%7,open=false;
+  if(h>=11&&h<Math.min(close[d],24))open=true;
+  if(close[d]>24&&h>=11)open=true;
+  if(h<close[prev]-24)open=true;
+  var label=['11pm','11pm','11pm','midnight','midnight','2am','2am'];
+  document.getElementById('dot').className='dot'+(open?' open':'');
+  document.getElementById('status').textContent=open?('Open now · until '+(h<close[prev]-24?label[prev]:label[d])):'Closed now · opens 11am';
+  document.querySelectorAll('.day').forEach(function(el){if(el.dataset.d.split(',').indexOf(String(d))>-1)el.classList.add('today')});
+  var r=document.querySelector('#hours tr[data-d="'+d+'"]');if(r)r.className='now';
+  // rooftop table size
+  document.querySelectorAll('.top').forEach(function(b){b.onclick=function(){
+    document.querySelectorAll('.top').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    document.getElementById('rmail').href='mailto:events@chugalugpub.com?subject='+encodeURIComponent('Rooftop table for '+b.dataset.n);
+  }});
+  if(Date.now()>Date.UTC(2026,11,24,0,0)){document.body.innerHTML='<div style="min-height:90vh;display:grid;place-items:center;text-align:center;padding:20px"><div><h1 style="font-size:32px">This sample has expired</h1><p>Want it back? Email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></div></div>';}
+})();
+</script>
+<script>(function(){try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem('breezy_notrack','1');if(/[?&]notrack=0/.test(q))localStorage.removeItem('breezy_notrack');if(localStorage.getItem('breezy_notrack'))return}catch(e){}var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "026a8223f097485a8e2ca4d846d76994"}');document.body.appendChild(s)})();</script>
+</body>
+</html>
