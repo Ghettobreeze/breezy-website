@@ -1,123 +1,319 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Osso Affordable Insurance | Sample website</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osso Affordable Insurance | Markham, IL | Sample website</title>
 <meta name="robots" content="noindex, nofollow">
 <script>if(Date.now()>Date.UTC(2026,11,19,6,0)){document.documentElement.innerHTML='<body style="font-family:Arial;padding:40px;text-align:center"><h1>This sample has expired</h1><p>Want a site like it? Email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></body>'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,"Times New Roman",serif;background:#fbf6ee;color:#2b2420;line-height:1.5}
-.sans{font-family:Inter,Arial,sans-serif}
-.demo{position:sticky;top:0;z-index:20;background:#2b2420;color:#f6e9d6;font:600 12px/1.35 Inter,Arial,sans-serif;text-align:center;padding:7px 12px}
-header{display:flex;align-items:center;justify-content:space-between;padding:16px 6vw;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px}
-.mark{width:42px;height:42px;border-radius:50%;background:#c4622d;color:#fff;display:flex;align-items:center;justify-content:center;font:700 20px Georgia,serif}
-.brand b{font-size:19px;display:block;line-height:1.1}.brand small{font:12px Inter,Arial,sans-serif;color:#7a6a5c}
-.lang{font:600 12px Inter,Arial,sans-serif;border:1px solid #d9c7b0;border-radius:20px;display:flex;overflow:hidden}
-.lang span{padding:5px 11px}.lang span.on{background:#2f5d50;color:#fff}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;padding:26px 6vw 46px;align-items:start}
-.hero h1{font-size:44px;line-height:1.08;font-weight:400;letter-spacing:-.01em}
-.hero h1 em{color:#c4622d}
-.hero p{font:17px/1.55 Inter,Arial,sans-serif;color:#5a4d42;margin:16px 0 22px;max-width:520px}
-.call{display:inline-flex;align-items:center;gap:9px;background:#2f5d50;color:#fff;text-decoration:none;font:700 17px Inter,Arial,sans-serif;padding:14px 22px;border-radius:40px}
-.addr{font:14px Inter,Arial,sans-serif;color:#7a6a5c;margin-top:14px}
-.quote{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(80,50,20,.10);border:1px solid #efe2cf}
-.quote h2{font-size:26px;font-weight:400}
-.quote p{font:14px Inter,Arial,sans-serif;color:#7a6a5c;margin:4px 0 14px}
-label{display:block;font:600 13px Inter,Arial,sans-serif;margin:10px 0 5px}
-input,select{width:100%;font:16px Inter,Arial,sans-serif;padding:12px;border:1px solid #d9c7b0;border-radius:10px;background:#fffdf9}
-.chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips span{font:600 13px Inter,Arial,sans-serif;border:1.5px solid #d9c7b0;border-radius:20px;padding:7px 12px}
-.chips span.on{border-color:#c4622d;background:#fbe9dd;color:#8f3f17}
-.cf{font:700 10px Inter,Arial,sans-serif;color:#8a5a00;background:#fff4d6;border:1px solid #e0b860;border-radius:4px;padding:1px 5px;vertical-align:middle;margin-left:4px;letter-spacing:.03em}
-.send{margin-top:16px;width:100%;border:0;background:#c4622d;color:#fff;font:700 17px Inter,Arial,sans-serif;padding:14px;border-radius:12px}
-.small{font:12px Inter,Arial,sans-serif;color:#9a8a7c;margin-top:8px;text-align:center}
-section{padding:46px 6vw}
-.band{background:#f3e8d8}
-h3{font-size:30px;font-weight:400;margin-bottom:6px}
-.lead{font:16px Inter,Arial,sans-serif;color:#5a4d42;margin-bottom:22px}
-.help{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.help div{background:#fffdf9;border-radius:14px;padding:18px;border:1px solid #ead9c2}
-.help b{font-size:19px;font-weight:400;display:block;margin-bottom:4px}
-.help p{font:14px Inter,Arial,sans-serif;color:#6a5b4e}
-.stop{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.map{border-radius:16px;min-height:260px;background:#e4ddd0;position:relative;overflow:hidden;border:1px solid #d9c7b0}
-.map .rd{position:absolute;background:#fff}
-.map .pin{position:absolute;left:48%;top:42%;width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#c4622d;box-shadow:0 3px 8px rgba(0,0,0,.25)}
-.map .lbl{position:absolute;left:calc(48% + 30px);top:40%;font:700 13px Inter,Arial,sans-serif;background:#fff;padding:4px 8px;border-radius:6px}
-.map .st{position:absolute;font:600 11px Inter,Arial,sans-serif;color:#8a7a6c}
-table{width:100%;border-collapse:collapse;font:15px Inter,Arial,sans-serif}
-td{padding:9px 0;border-bottom:1px dashed #d9c7b0}td:last-child{text-align:right;font-weight:600}
-.btn2{display:inline-block;margin-top:16px;margin-right:8px;font:700 15px Inter,Arial,sans-serif;text-decoration:none;color:#2f5d50;border:2px solid #2f5d50;border-radius:30px;padding:10px 18px}
-footer{background:#2b2420;color:#d8c8b4;font:13px Inter,Arial,sans-serif;padding:26px 6vw;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-@media(max-width:760px){
- header{padding:14px 18px}.hero{grid-template-columns:1fr;padding:12px 18px 34px;gap:24px}
- .hero h1{font-size:34px}.hero p{font-size:16px}.call{width:100%;justify-content:center}
- section{padding:36px 18px}.help,.stop{grid-template-columns:1fr}h3{font-size:26px}
- .brand small{display:none}.map .pin{left:22%}.map .lbl{left:calc(22% + 30px)}
+:root{
+  --ink:#16205A;      /* deep agency blue */
+  --ink-2:#26338A;
+  --sun:#FFC72C;      /* road-sign yellow */
+  --sky:#EAF0FF;
+  --paper:#FFFFFF;
+  --text:#121735;
+  --muted:#4B5376;
+  --ok:#14805A;
+  --line:#D5DCF2;
+  --r-lg:22px;--r-sm:10px;
 }
-</style></head><body>
-<div class="demo">SAMPLE made for Osso Affordable Insurance by Breezy Career Services. Details to be confirmed with you. <a href="/osso-check" style="color:inherit">See your free plan</a></div>
-<header>
- <div class="brand"><div class="mark">O</div><div><b>Osso Affordable Insurance</b><small>Markham, IL · on 159th Street</small></div></div>
- <div class="lang" title="Language toggle (sample)"><span class="on">English</span><span>Español</span></div>
-</header>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.02;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.sample{background:#FFF3C4;color:#4A3A00;font-size:13.5px;font-weight:600;text-align:center;padding:8px 14px}
+.sample a{color:inherit}
 
-<div class="hero">
- <div>
-  <h1>Insurance help from a <em>real office</em> right here on 159th.</h1>
-  <p>Talk to a person, ask your questions, and get a quote that fits your budget. Call us, send a quick quote request, or just stop in.</p>
-  <a class="call" href="tel:+17087164274">📞 Call (708) 716-4274</a>
-  <div class="addr">3330 W 159th St, Markham, IL 60428 · Open Saturdays 9–3</div>
- </div>
- <form class="quote" onsubmit="return false">
-  <h2>Get a free quote</h2>
-  <p>Takes about a minute. We'll get back to you.</p>
-  <label>Your name</label><input placeholder="First and last name">
-  <label>Phone</label><input placeholder="(708) 555-0123" inputmode="tel">
-  <label>What do you need? <span class="cf">CONFIRM</span></label>
-  <div class="chips"><span class="on">Auto</span><span>Home</span><span>Renters</span><span>Life</span><span>Business</span><span>Other</span></div>
-  <label>Best time to reach you</label>
-  <select><option>Anytime</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
-  <button class="send">Request my free quote</button>
-  <div class="small">No obligation. Sample form — not connected yet.</div>
- </form>
-</div>
+/* header */
+.top{background:var(--ink);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font:800 20px/1 "Bricolage Grotesque",sans-serif;display:block}
+.brand small{font-size:13px;opacity:.75}
+.right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;background:rgba(255,255,255,.1);border-radius:99px;padding:3px}
+.lang button{all:unset;cursor:pointer;font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.callbtn{background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;padding:10px 16px;border-radius:99px;white-space:nowrap}
 
-<section class="band">
- <h3>How we can help</h3>
- <div class="lead">Coverage types below are placeholders, to be confirmed with you. <span class="cf">CONFIRM</span></div>
- <div class="help">
-  <div><b>Auto</b><p>Get a quote, ask about coverage, or review the policy you already have.</p></div>
-  <div><b>Home &amp; renters</b><p>Protect where you live and what's inside it.</p></div>
-  <div><b>Life &amp; business</b><p>Ask what options make sense for your family or your shop.</p></div>
- </div>
-</section>
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:26px 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:end}
+.hero h1{font-size:clamp(44px,6.6vw,84px);font-weight:800}
+.hero .lede{font-size:19px;max-width:30em;opacity:.9;margin:20px 0 26px}
+.ways{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.way{display:inline-flex;align-items:center;gap:8px;border:2px solid rgba(255,255,255,.35);border-radius:99px;padding:10px 16px;text-decoration:none;font-weight:600}
+.way.main{background:#fff;color:var(--ink);border-color:#fff}
+.way svg{width:18px;height:18px}
+.street{display:flex;align-items:center;gap:14px;margin-top:6px;padding:18px 0 22px;border-top:2px dashed rgba(255,199,44,.55);font-weight:600}
+.street .pin{width:34px;height:34px;border-radius:50%;background:var(--sun);display:grid;place-items:center;color:var(--ink);flex:none}
 
-<section>
- <div class="stop">
+/* quote builder: the showpiece */
+.quote{background:#fff;color:var(--text);border-radius:var(--r-lg) var(--r-lg) 0 0;padding:28px 28px 30px;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.quote h2{font-size:30px}
+.quote .sub{color:var(--muted);margin:6px 0 18px;font-size:15.5px}
+.step{font-weight:700;font-size:15px;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.step i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px}
+.tile{all:unset;cursor:pointer;border:2px solid var(--line);border-radius:14px;padding:14px 8px 12px;text-align:center;font-weight:600;font-size:15px;position:relative;transition:border-color .15s,background .15s}
+.tile svg{display:block;width:34px;height:34px;margin:0 auto 6px;color:var(--ink-2)}
+.tile[aria-pressed="true"]{border-color:var(--ink);background:var(--sky)}
+.tile .tick{position:absolute;top:7px;right:7px;width:20px;height:20px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;transform:scale(0);transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.tile[aria-pressed="true"] .tick{transform:scale(1)}
+.tile:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:14px;font-weight:600;display:block}
+input,select{width:100%;margin-top:5px;font:inherit;font-size:16px;padding:12px 13px;border:2px solid var(--line);border-radius:var(--r-sm);background:#fff;color:var(--text)}
+input:focus,select:focus{border-color:var(--ink);outline:none}
+.full{grid-column:1/-1}
+.send{margin-top:16px;width:100%;border:0;cursor:pointer;background:var(--ink);color:#fff;font:700 18px Figtree,sans-serif;padding:16px;border-radius:14px}
+.send:hover{background:var(--ink-2)}
+.fine{font-size:13px;color:var(--muted);margin:10px 0 0;text-align:center}
+.err{color:#B42318;font-size:14px;font-weight:600;margin:10px 0 0;display:none}
+.done{display:none;text-align:center;padding:24px 6px}
+.done .big{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;margin:0 auto 14px}
+.done h3{font-size:28px;margin-bottom:8px}
+.done p{color:var(--muted);margin:0 0 6px}
+.confirm{display:inline-block;font-size:12px;font-weight:700;background:#FFF3C4;color:#6B5200;border-radius:6px;padding:1px 7px;vertical-align:middle}
+
+/* sections */
+section{padding:80px 0}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(34px,4.6vw,52px);color:var(--ink)}
+.sec-head p{color:var(--muted);font-size:18px;margin:12px 0 0}
+
+.cover{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.cv{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-top:2px solid var(--line)}
+.cv svg{width:44px;height:44px;color:var(--ink-2)}
+.cv h3{font-size:24px;margin-bottom:4px}
+.cv p{margin:0;color:var(--muted)}
+
+.how{background:var(--sky)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.st{background:#fff;border-radius:var(--r-lg);padding:28px}
+.st .n{font:800 56px/1 "Bricolage Grotesque",sans-serif;color:var(--sun);-webkit-text-stroke:2px var(--ink);display:block;margin-bottom:10px}
+.st h3{font-size:24px;margin-bottom:6px;color:var(--ink)}
+.st p{margin:0;color:var(--muted)}
+
+.bring{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.check{list-style:none;margin:0;padding:0}
+.check li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:2px solid var(--line);font-size:18px}
+.check li svg{flex:none;width:26px;height:26px;color:var(--ok);margin-top:2px}
+.check small{display:block;color:var(--muted);font-size:15px}
+
+.visit{background:var(--ink);color:#fff}
+.visit .sec-head h2{color:#fff}.visit .sec-head p{color:rgba(255,255,255,.8)}
+.vgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+.hours{background:rgba(255,255,255,.07);border-radius:var(--r-lg);padding:28px}
+.hours h3{font-size:24px;margin-bottom:12px}
+.hours table{width:100%;border-collapse:collapse;font-size:17px}
+.hours td{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--sun)}
+.addr{font-size:20px;font-weight:700;margin:22px 0 14px}
+.map{border-radius:var(--r-lg);overflow:hidden;min-height:340px;background:#24317a}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+.lic{padding:40px 0;text-align:center;color:var(--muted);font-size:15px}
+footer{background:#0E1640;color:rgba(255,255,255,.8);padding:30px 0 100px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer b{color:#fff}
+
+/* mobile action bar */
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);display:none;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:30;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.bar a{text-align:center;text-decoration:none;font-weight:700;padding:13px;border-radius:12px}
+.bar .c{background:var(--ink);color:#fff}.bar .q{background:var(--sun);color:var(--ink)}
+
+@media (max-width:900px){
+  .hero .wrap,.bring,.vgrid{grid-template-columns:1fr}
+  .quote{border-radius:var(--r-lg);margin-bottom:28px}
+  .hero{padding-bottom:0}
+  .steps,.cover{grid-template-columns:1fr}
+  .bar{display:grid}
+  .callbtn{display:none}
+}
+@media (max-width:420px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .fields{grid-template-columns:1fr}
+  .brand small{display:none}
+  .quote{padding:22px 18px 24px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE made for Osso Affordable Insurance by Breezy Career Services. Details to be confirmed with you. <a href="/osso-check">See your free plan</a></div>
+
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Osso Affordable Insurance home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#FFC72C"/><path d="M10 25c0-7.7 6.3-13 14-13s14 5.3 14 13c-2.2-2-4.6-2-7 0-2.4-2-4.6-2-7 0-2.4-2-4.6-2-7 0-2.4-2-4.8-2-7 0Z" fill="#16205A"/><path d="M24 24v9.5a3 3 0 0 1-6 0" stroke="#16205A" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>
+    <span><b>Osso Affordable Insurance</b><small data-es="En la calle 159, Markham">On 159th Street in Markham</small></span>
+  </a>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" aria-pressed="true" data-lang="en">English</button>
+      <button type="button" aria-pressed="false" data-lang="es">Español</button>
+    </div>
+    <a class="callbtn" href="tel:+17087164274">(708) 716-4274</a>
+  </div>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
   <div>
-   <h3>Prefer to stop in?</h3>
-   <div class="lead">Bring your questions (and your current policy, if you have one).</div>
-   <table>
-    <tr><td>Monday – Friday</td><td>10am – 7pm</td></tr>
-    <tr><td>Saturday</td><td>9am – 3pm</td></tr>
-    <tr><td>Sunday</td><td>Closed</td></tr>
-   </table>
-   <a class="btn2" href="https://maps.google.com/?q=3330+W+159th+St+Markham+IL+60428">Get directions</a>
-   <a class="btn2" href="tel:+17087164274">Call the office</a>
+    <h1 data-es="Seguro que te ayuda una persona de verdad, aquí en la 159.">Insurance help from real people on 159th Street.</h1>
+    <p class="lede" data-es="Auto, casa, inquilinos, vida y negocio. Llámanos, pide una cotización en un minuto o pasa por la oficina. Te explicamos tus opciones sin complicaciones.">Auto, home, renters, life and business. Call us, ask for a quote in a minute, or stop by the office. We'll walk you through your options in plain language.</p>
+    <div class="ways">
+      <a class="way main" href="tel:+17087164274"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1Z"/></svg><span data-es="Llamar">Call</span>&nbsp;(708) 716-4274</a>
+      <a class="way" href="https://www.google.com/maps/search/?api=1&amp;query=Osso%20Affordable%20Insurance%2C%203330%20W%20159th%20St%2C%20Markham%2C%20IL%2060428" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5Z"/></svg><span data-es="Cómo llegar">Get directions</span></a>
+    </div>
+    <div class="street"><span class="pin"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Z"/></svg></span><span>3330 W 159th St, Markham, IL 60428</span></div>
   </div>
-  <div class="map" aria-label="Map placeholder">
-   <div class="rd" style="left:0;right:0;top:50%;height:16px"></div>
-   <div class="rd" style="top:0;bottom:0;left:30%;width:12px"></div>
-   <div class="rd" style="top:0;bottom:0;left:75%;width:9px"></div>
-   <span class="st" style="left:12px;top:calc(50% + 20px)">W 159th St</span>
-   <div class="pin"></div><div class="lbl">Osso · 3330 W 159th St</div>
-  </div>
- </div>
-</section>
 
-<footer>
- <div><b style="color:#fff">Osso Affordable Insurance</b><br>3330 W 159th St, Markham, IL 60428 · (708) 716-4274</div>
- <div>Website by <a href="https://breezycareerservices.com" style="color:inherit">Breezy Career Services</a></div>
-</footer>
-</body></html>
+  <div class="quote" id="quote">
+    <form id="qform" novalidate>
+      <h2 data-es="Pide tu cotización gratis">Get your free quote</h2>
+      <p class="sub" data-es="Toma como un minuto. Una persona de nuestra oficina te contacta.">Takes about a minute. Someone from our office gets back to you.</p>
+      <p class="step"><i>1</i><span data-es="¿Qué quieres asegurar?">What do you want to cover?</span> <span class="confirm" title="Coverage types to be confirmed with Osso">CONFIRM</span></p>
+      <div class="tiles" role="group" aria-label="Coverage types">
+        <button type="button" class="tile" aria-pressed="true" data-v="Auto"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3.5" fill="none"/></svg></span><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M8 30v-6l4-9h24l4 9v6Z"/><circle cx="15" cy="32" r="4" fill="currentColor"/><circle cx="33" cy="32" r="4" fill="currentColor"/><path stroke="currentColor" stroke-width="3" d="M8 24h32"/></svg><span data-es="Auto">Auto</span></button>
+        <button type="button" class="tile" aria-pressed="false" data-v="Home"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3.5" fill="none"/></svg></span><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M8 22 24 9l16 13M12 19v20h24V19"/><path fill="currentColor" d="M21 39V28h6v11Z"/></svg><span data-es="Casa">Home</span></button>
+        <button type="button" class="tile" aria-pressed="false" data-v="Renters"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3.5" fill="none"/></svg></span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="32" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path stroke="currentColor" stroke-width="3" d="M17 16h4M27 16h4M17 24h4M27 24h4"/><path fill="currentColor" d="M20 40v-8h8v8Z"/></svg><span data-es="Inquilinos">Renters</span></button>
+        <button type="button" class="tile" aria-pressed="false" data-v="Life"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3.5" fill="none"/></svg></span><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M24 39S9 30 9 19a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 11-15 20-15 20Z"/></svg><span data-es="Vida">Life</span></button>
+        <button type="button" class="tile" aria-pressed="false" data-v="Business"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3.5" fill="none"/></svg></span><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M7 18h34v20H7ZM17 18v-5h14v5M7 27h34"/></svg><span data-es="Negocio">Business</span></button>
+        <button type="button" class="tile" aria-pressed="false" data-v="Not sure"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3.5" fill="none"/></svg></span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="3"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M19 20a5 5 0 1 1 7 4.6c-1.3.6-2 1.4-2 2.9"/><circle cx="24" cy="32.5" r="2" fill="currentColor"/></svg><span data-es="No estoy seguro">Not sure</span></button>
+      </div>
+      <p class="step"><i>2</i><span data-es="¿Cómo te contactamos?">How can we reach you?</span></p>
+      <div class="fields">
+        <label><span data-es="Tu nombre">Your name</span><input id="qn" autocomplete="name" placeholder="First and last name" data-es-ph="Nombre y apellido"></label>
+        <label><span data-es="Teléfono">Phone</span><input id="qp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(708) 555-0123"></label>
+        <label class="full"><span data-es="Mejor hora para llamarte">Best time to call you</span>
+          <select id="qt"><option data-es="Cualquier hora">Any time</option><option data-es="Mañana">Morning</option><option data-es="Tarde">Afternoon</option><option data-es="Después de las 5">After 5 pm</option></select></label>
+      </div>
+      <button class="send" type="submit" data-es="Pedir mi cotización gratis">Request my free quote</button>
+      <p class="err" id="qerr" role="alert" data-es="Escribe tu nombre y un teléfono de 10 dígitos para que podamos llamarte.">Add your name and a 10-digit phone number so we can call you back.</p>
+      <p class="fine" data-es="Sin compromiso. Formulario de muestra: todavía no envía nada.">No obligation. Sample form: it doesn't send anything yet.</p>
+    </form>
+    <div class="done" id="qdone" role="status" tabindex="-1">
+      <div class="big"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="#fff" stroke-width="3" fill="none"/></svg></div>
+      <h3 data-es="Solicitud lista">Quote request ready</h3>
+      <p id="qsum"></p>
+      <p data-es="En tu sitio real, esto llega directo a tu teléfono y correo para que puedas llamar rápido.">On your real site, this goes straight to your phone and email so you can call back fast.</p>
+      <button class="send" type="button" id="qagain" data-es="Empezar otra vez">Start over</button>
+    </div>
+  </div>
+</div></div>
+
+<section id="cover"><div class="wrap">
+  <div class="sec-head"><h2 data-es="Lo que podemos asegurar">What we can cover</h2><p data-es="Te ayudamos a comparar y escoger lo que tiene sentido para tu bolsillo.">We help you compare options and pick what makes sense for your budget.</p> <span class="confirm">CONFIRM</span></div>
+  <div class="cover">
+    <div class="cv"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M8 30v-6l4-9h24l4 9v6Z"/><circle cx="15" cy="32" r="4" fill="currentColor"/><circle cx="33" cy="32" r="4" fill="currentColor"/></svg><div><h3 data-es="Auto">Auto</h3><p data-es="Cotiza un seguro nuevo, revisa tu póliza actual o pregunta por la cobertura mínima de Illinois.">Get a new quote, look over the policy you have, or ask what Illinois requires.</p></div></div>
+    <div class="cv"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M8 22 24 9l16 13M12 19v20h24V19"/></svg><div><h3 data-es="Casa">Home</h3><p data-es="Protege tu casa y lo que hay adentro.">Protect your house and what's inside it.</p></div></div>
+    <div class="cv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="32" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path stroke="currentColor" stroke-width="3" d="M17 16h4M27 16h4M17 24h4M27 24h4"/></svg><div><h3 data-es="Inquilinos">Renters</h3><p data-es="Cubre tus cosas donde rentas, muchas veces por poco al mes.">Cover your things where you rent.</p></div></div>
+    <div class="cv"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M24 39S9 30 9 19a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 11-15 20-15 20Z"/></svg><div><h3 data-es="Vida">Life</h3><p data-es="Planea para las personas que quieres.">Plan ahead for the people you love.</p></div></div>
+    <div class="cv"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M7 18h34v20H7ZM17 18v-5h14v5M7 27h34"/></svg><div><h3 data-es="Negocio">Business</h3><p data-es="Cobertura para tu pequeño negocio.">Coverage for your small business.</p></div></div>
+    <div class="cv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="3"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M19 20a5 5 0 1 1 7 4.6c-1.3.6-2 1.4-2 2.9"/></svg><div><h3 data-es="¿Tienes preguntas?">Questions about a policy?</h3><p data-es="Trae tu póliza y te ayudamos a entenderla.">Bring it in and we'll help you make sense of it.</p></div></div>
+  </div>
+</div></section>
+
+<section class="how"><div class="wrap">
+  <div class="sec-head"><h2 data-es="Cómo funciona una cotización">How a quote works</h2></div>
+  <div class="steps">
+    <div class="st"><span class="n">1</span><h3 data-es="Cuéntanos qué necesitas">Tell us what you need</h3><p data-es="Llama, llena el formulario o pasa por la oficina.">Call, fill out the form, or walk in.</p></div>
+    <div class="st"><span class="n">2</span><h3 data-es="Comparamos opciones">We compare options</h3><p data-es="Buscamos coberturas que caben en tu presupuesto.">We look for coverage that fits your budget.</p></div>
+    <div class="st"><span class="n">3</span><h3 data-es="Tú decides">You decide</h3><p data-es="Haz tus preguntas. Sin presión.">Ask your questions, take your time. No pressure.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap bring">
+  <div class="sec-head"><h2 data-es="Trae esto y terminamos más rápido">Bring these and we'll finish faster</h2><p data-es="No es obligatorio, pero ayuda a darte un precio exacto.">Not required, but it helps us give you an exact price.</p></div>
+  <ul class="check">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="currentColor" stroke-width="3" fill="none"/></svg><span><span data-es="Tu licencia de conducir">Your driver's license</span><small data-es="Y la de cualquier otra persona que maneje el carro.">And anyone else who drives the car.</small></span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="currentColor" stroke-width="3" fill="none"/></svg><span><span data-es="Tu póliza actual">Your current policy</span><small data-es="La página de declaraciones muestra lo que pagas hoy.">The declarations page shows what you pay today.</small></span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="currentColor" stroke-width="3" fill="none"/></svg><span><span data-es="El VIN o la tarjeta del carro">Your car's VIN or registration</span><small data-es="El VIN está en el tablero, del lado del conductor.">The VIN is on the dashboard, driver's side.</small></span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="currentColor" stroke-width="3" fill="none"/></svg><span><span data-es="Tu dirección">The address to insure</span><small data-es="Para casa o inquilinos.">For home or renters coverage.</small></span></li>
+  </ul>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="sec-head"><h2 data-es="Ven a la oficina">Stop by the office</h2><p data-es="Trae tus preguntas. Te atendemos en persona.">Bring your questions. You'll talk to a person, not a phone tree.</p></div>
+  <div class="vgrid">
+    <div class="hours">
+      <h3><span data-es="Horario">Hours</span> <span class="confirm">CONFIRM</span></h3>
+      <table id="hrs">
+        <tr data-d="1"><td data-es="Lunes">Monday</td><td>10 am – 7 pm</td></tr>
+        <tr data-d="2"><td data-es="Martes">Tuesday</td><td>10 am – 7 pm</td></tr>
+        <tr data-d="3"><td data-es="Miércoles">Wednesday</td><td>10 am – 7 pm</td></tr>
+        <tr data-d="4"><td data-es="Jueves">Thursday</td><td>10 am – 7 pm</td></tr>
+        <tr data-d="5"><td data-es="Viernes">Friday</td><td>10 am – 7 pm</td></tr>
+        <tr data-d="6"><td data-es="Sábado">Saturday</td><td>9 am – 3 pm</td></tr>
+        <tr data-d="0"><td data-es="Domingo">Sunday</td><td data-es="Cerrado">Closed</td></tr>
+      </table>
+      <p class="addr">3330 W 159th St<br>Markham, IL 60428</p>
+      <div class="ways" style="margin:0">
+        <a class="way main" href="tel:+17087164274"><span data-es="Llamar">Call</span>&nbsp;(708) 716-4274</a>
+        <a class="way" href="https://www.google.com/maps/search/?api=1&amp;query=Osso%20Affordable%20Insurance%2C%203330%20W%20159th%20St%2C%20Markham%2C%20IL%2060428" target="_blank" rel="noopener"><span data-es="Cómo llegar">Get directions</span></a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Map to Osso Affordable Insurance, 3330 W 159th St, Markham" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3330%20W%20159th%20St%2C%20Markham%2C%20IL%2060428&amp;output=embed"></iframe></div>
+  </div>
+</div></section>
+
+<div class="lic wrap"><span data-es="Licencia de seguros de Illinois #">Illinois insurance license #</span> ______ <span class="confirm">CONFIRM</span></div>
+</main>
+
+<footer><div class="wrap">
+  <div><b>Osso Affordable Insurance</b><br>3330 W 159th St, Markham, IL 60428 &nbsp;|&nbsp; <a href="tel:+17087164274">(708) 716-4274</a></div>
+  <div>Website by <a href="https://breezycareerservices.com">Breezy Career Services</a></div>
+</div></footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="c" href="tel:+17087164274" data-es="Llamar">Call</a>
+  <a class="q" href="#quote" data-es="Cotización gratis">Free quote</a>
+</nav>
+
+<script>
+(function(){
+  var lang='en';
+  // remember English text for every translatable node
+  document.querySelectorAll('[data-es]').forEach(function(el){el.dataset.en=el.textContent});
+  document.querySelectorAll('[data-es-ph]').forEach(function(el){el.dataset.enPh=el.placeholder});
+  function setLang(l){
+    lang=l;document.documentElement.lang=l;
+    document.querySelectorAll('[data-es]').forEach(function(el){el.textContent=l==='es'?el.dataset.es:el.dataset.en});
+    document.querySelectorAll('[data-es-ph]').forEach(function(el){el.placeholder=l==='es'?el.dataset.esPh:el.dataset.enPh});
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.lang)}});
+
+  // coverage tiles
+  var tiles=[].slice.call(document.querySelectorAll('.tile'));
+  tiles.forEach(function(t){t.onclick=function(){t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true')}});
+
+  // highlight today's hours
+  var d=new Date().getDay(),row=document.querySelector('#hrs tr[data-d="'+d+'"]');if(row)row.className='today';
+
+  // sample quote form
+  var f=document.getElementById('qform'),done=document.getElementById('qdone'),err=document.getElementById('qerr');
+  f.onsubmit=function(e){
+    e.preventDefault();
+    var n=document.getElementById('qn').value.trim(),p=document.getElementById('qp').value.replace(/\D/g,'');
+    if(!n||p.length<10){err.style.display='block';return}
+    err.style.display='none';
+    var picked=tiles.filter(function(t){return t.getAttribute('aria-pressed')==='true'}).map(function(t){return t.querySelector('span[data-es]').textContent});
+    document.getElementById('qsum').textContent=(lang==='es'?'Para: ':'For: ')+n+' | '+(picked.join(', ')||(lang==='es'?'Sin escoger':'Not picked'));
+    f.style.display='none';done.style.display='block';done.focus();
+  };
+  document.getElementById('qagain').onclick=function(){f.reset();done.style.display='none';f.style.display='block'};
+})();
+</script>
+</body>
+</html>
