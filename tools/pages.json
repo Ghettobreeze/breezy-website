@@ -293,6 +293,17 @@
         "note": "Written pre-screen before you pay"
       },
       "_note": "Government contracts service + on-site intake (form-contracts.json)."
+    },
+    "open-contracts.html": {
+      "section": "resources",
+      "temperature": "t-signal",
+      "actionbar": {
+        "label": "Is it worth bidding?",
+        "href": "/government-contracts#services",
+        "note": "Bid or No-Bid Review: a straight answer before you spend hours on a bid."
+      },
+      "html_budget": 120000,
+      "_note": "Free open government contracts list. Data: tools/contracts-snapshot.json, baked by tools/build_contracts.py; contracts.js hides past-due cards."
     }
   }
 }

@@ -1,0 +1,15 @@
+/* /open-contracts: extends grants.css cards (tools/build_contracts.py, contracts.js) */
+.oc-card summary .oc-due{background:#dcefe2;color:#1d5b33}
+.oc-card.is-soon summary .oc-due{background:#fbefcf;color:#6b4b00}
+.oc-level--federal{background:#e3ebf6}
+.oc-level--county,.oc-level--city{background:#efe7f6}
+.oc-card code{font:600 .85rem/1.3 var(--font-mono);word-break:break-all}
+.oc-note{margin:0 0 .75rem;padding:.6rem .8rem;border-left:3px solid var(--navy-600);background:var(--cream-100);font-size:.92rem}
+.oc-how{margin:0 0 .5rem;font-size:.85rem;color:var(--fg-2)}
+.oc-empty{font-weight:600}
+.oc-sources{display:grid;gap:.75rem;margin:0;padding:0;list-style:none}
+@media (min-width:860px){.oc-sources{grid-template-columns:1fr 1fr}}
+.oc-sources li{display:grid;gap:.3rem;padding:1rem 1.1rem;border:1.5px solid var(--rule);border-radius:14px;background:var(--card)}
+.oc-sources a{font-size:1.05rem;color:var(--link)}
+.oc-sources span{font-size:.95rem}
+.oc-free{margin-top:1.25rem;font-weight:600}
