@@ -279,6 +279,20 @@
       "sitemap": false,
       "html_budget": 60000,
       "_note": "Client agreement + schedules + signing form (forms.js). Keep noindex. Text comes from the Claude Doc 'Breezy client agreement and service schedules'."
+    },
+    "government-contracts.html": {
+      "section": "business",
+      "temperature": "t-signal",
+      "cta": {
+        "label": "Start the contracts intake",
+        "href": "/government-contracts#form"
+      },
+      "actionbar": {
+        "label": "Start the contracts intake",
+        "href": "/government-contracts#form",
+        "note": "Written pre-screen before you pay"
+      },
+      "_note": "Government contracts service + on-site intake (form-contracts.json)."
     }
   }
 }

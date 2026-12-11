@@ -1,0 +1,269 @@
+{
+  "id": "contracts",
+  "title": "Government Contracts Intake",
+  "tab": "Contracts",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Government%20contracts",
+  "intro": "For small businesses that want to sell to the federal government, the State of Illinois, the City of Chicago, Cook County or other local agencies. About 8 minutes. Best guesses are fine. We'll email you a written pre-screen before you pay anything.",
+  "done": {
+    "title": "Thanks! We've got it.",
+    "body": "You'll get a written pre-screen by email within 1 business day: where you stand, which service fits, and any questions. Nothing is charged until you say go."
+  },
+  "steps": [
+    {
+      "title": "About you",
+      "fields": [
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        {
+          "name": "full_name",
+          "label": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel"
+        },
+        {
+          "name": "business_name",
+          "label": "Business name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "organization"
+        },
+        {
+          "name": "city_state",
+          "label": "City and state",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "title": "Your business",
+      "fields": [
+        {
+          "name": "what_you_do",
+          "label": "What does your business sell or do? Be specific (for example: commercial cleaning for offices, HVAC repair, IT help desk, catering).",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "naics",
+          "label": "Your NAICS codes, if you know them (optional)",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "stage",
+          "label": "How long have you been in business?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Less than 1 year",
+            "1 to 2 years",
+            "3 to 5 years",
+            "More than 5 years"
+          ]
+        },
+        {
+          "name": "employees",
+          "label": "How many people work in the business, including you?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Just me",
+            "2 to 5",
+            "6 to 20",
+            "More than 20"
+          ]
+        },
+        {
+          "name": "revenue",
+          "label": "About how much did the business bring in last year?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Under $100,000",
+            "$100,000 to $500,000",
+            "$500,000 to $2 million",
+            "Over $2 million",
+            "Prefer not to say"
+          ]
+        },
+        {
+          "name": "past_work",
+          "label": "Your best past jobs or clients, government or private, and what you did for them (optional)",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Where you stand",
+      "fields": [
+        {
+          "name": "sam_status",
+          "label": "Are you registered on SAM.gov?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Yes, active",
+            "Started but not finished",
+            "It expired",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "certifications",
+          "label": "Which certifications do you have? (optional)",
+          "type": "checkbox",
+          "required": false,
+          "options": [
+            "SBA 8(a)",
+            "Woman-owned small business (WOSB or EDWOSB)",
+            "Veteran or service-disabled veteran-owned (VOSB or SDVOSB)",
+            "HUBZone",
+            "Illinois BEP (minority, woman or disability-owned)",
+            "Illinois Small Business Set-Aside (SBSP)",
+            "City of Chicago or Cook County MBE, WBE or VBE",
+            "None yet",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "owner_groups",
+          "label": "Does any of this describe the owners? It helps us spot certifications you may qualify for. (optional)",
+          "type": "checkbox",
+          "required": false,
+          "options": [
+            "Woman-owned",
+            "Minority-owned",
+            "Veteran-owned",
+            "Service-disabled veteran",
+            "Owner with a disability",
+            "None of these"
+          ],
+          "help": "We use this only to spot programs you may qualify for. Skip it if you like."
+        },
+        {
+          "name": "buyers",
+          "label": "Who do you want to sell to?",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            "Federal agencies",
+            "State of Illinois",
+            "City of Chicago",
+            "Cook County",
+            "Other cities, schools or park districts",
+            "Big contractors, as a subcontractor",
+            "Not sure"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The help you want",
+      "fields": [
+        {
+          "name": "service",
+          "label": "Which service do you want?",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            "Registration Walk-Through",
+            "Capability Statement",
+            "Contract Finder",
+            "Bid or No-Bid Review",
+            "Contract Watch (monthly)",
+            "Quote Response",
+            "Full Proposal",
+            "Not sure yet"
+          ]
+        },
+        {
+          "name": "solicitation",
+          "label": "Have a specific opportunity in mind? Paste the link or solicitation number (optional)",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "deadline",
+          "label": "Its due date, if you know it (optional)",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "files",
+          "label": "Upload anything helpful, like a current capability statement or the solicitation (optional)",
+          "type": "files",
+          "help": "Never upload tax ID numbers, bank statements or IDs."
+        },
+        {
+          "name": "anything",
+          "label": "Anything else we should know? (optional)",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Agreement",
+      "fields": [
+        {
+          "name": "confirm",
+          "label": "Please confirm",
+          "type": "consent",
+          "required": true,
+          "options": [
+            "Everything I provide is true. I'll only list certifications, past work and abilities my business really has.",
+            "I understand no one can guarantee a contract award, and fees are not based on whether I win.",
+            "I'll register and submit bids myself. Breezy never asks for my passwords.",
+            "I understand SAM.gov registration and most certifications are free from the government, and Breezy is not a government agency."
+          ]
+        },
+        {
+          "name": "signature",
+          "label": "Signature (type your full name)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "payment",
+          "label": "Payment",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Send me a PayPal invoice after my pre-screen",
+            "Not sure yet, I'll decide after my pre-screen",
+            "I'd like to ask about hardship help"
+          ]
+        },
+        {
+          "name": "heard_from",
+          "label": "How did you hear about us?",
+          "type": "radio",
+          "required": false,
+          "options": [
+            "Facebook",
+            "Google",
+            "A friend or client",
+            "A workshop",
+            "Other"
+          ]
+        }
+      ]
+    }
+  ]
+}
