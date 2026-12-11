@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osso Affordable Insurance | Sample website</title>
+<meta name="robots" content="noindex, nofollow">
+<script>if(Date.now()>Date.UTC(2026,11,19,6,0)){document.documentElement.innerHTML='<body style="font-family:Arial;padding:40px;text-align:center"><h1>This sample has expired</h1><p>Want a site like it? Email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></body>'}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,"Times New Roman",serif;background:#fbf6ee;color:#2b2420;line-height:1.5}
+.sans{font-family:Inter,Arial,sans-serif}
+.demo{position:sticky;top:0;z-index:20;background:#2b2420;color:#f6e9d6;font:600 12px/1.35 Inter,Arial,sans-serif;text-align:center;padding:7px 12px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 6vw;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:42px;height:42px;border-radius:50%;background:#c4622d;color:#fff;display:flex;align-items:center;justify-content:center;font:700 20px Georgia,serif}
+.brand b{font-size:19px;display:block;line-height:1.1}.brand small{font:12px Inter,Arial,sans-serif;color:#7a6a5c}
+.lang{font:600 12px Inter,Arial,sans-serif;border:1px solid #d9c7b0;border-radius:20px;display:flex;overflow:hidden}
+.lang span{padding:5px 11px}.lang span.on{background:#2f5d50;color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;padding:26px 6vw 46px;align-items:start}
+.hero h1{font-size:44px;line-height:1.08;font-weight:400;letter-spacing:-.01em}
+.hero h1 em{color:#c4622d}
+.hero p{font:17px/1.55 Inter,Arial,sans-serif;color:#5a4d42;margin:16px 0 22px;max-width:520px}
+.call{display:inline-flex;align-items:center;gap:9px;background:#2f5d50;color:#fff;text-decoration:none;font:700 17px Inter,Arial,sans-serif;padding:14px 22px;border-radius:40px}
+.addr{font:14px Inter,Arial,sans-serif;color:#7a6a5c;margin-top:14px}
+.quote{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(80,50,20,.10);border:1px solid #efe2cf}
+.quote h2{font-size:26px;font-weight:400}
+.quote p{font:14px Inter,Arial,sans-serif;color:#7a6a5c;margin:4px 0 14px}
+label{display:block;font:600 13px Inter,Arial,sans-serif;margin:10px 0 5px}
+input,select{width:100%;font:16px Inter,Arial,sans-serif;padding:12px;border:1px solid #d9c7b0;border-radius:10px;background:#fffdf9}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font:600 13px Inter,Arial,sans-serif;border:1.5px solid #d9c7b0;border-radius:20px;padding:7px 12px}
+.chips span.on{border-color:#c4622d;background:#fbe9dd;color:#8f3f17}
+.cf{font:700 10px Inter,Arial,sans-serif;color:#8a5a00;background:#fff4d6;border:1px solid #e0b860;border-radius:4px;padding:1px 5px;vertical-align:middle;margin-left:4px;letter-spacing:.03em}
+.send{margin-top:16px;width:100%;border:0;background:#c4622d;color:#fff;font:700 17px Inter,Arial,sans-serif;padding:14px;border-radius:12px}
+.small{font:12px Inter,Arial,sans-serif;color:#9a8a7c;margin-top:8px;text-align:center}
+section{padding:46px 6vw}
+.band{background:#f3e8d8}
+h3{font-size:30px;font-weight:400;margin-bottom:6px}
+.lead{font:16px Inter,Arial,sans-serif;color:#5a4d42;margin-bottom:22px}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.help div{background:#fffdf9;border-radius:14px;padding:18px;border:1px solid #ead9c2}
+.help b{font-size:19px;font-weight:400;display:block;margin-bottom:4px}
+.help p{font:14px Inter,Arial,sans-serif;color:#6a5b4e}
+.stop{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.map{border-radius:16px;min-height:260px;background:#e4ddd0;position:relative;overflow:hidden;border:1px solid #d9c7b0}
+.map .rd{position:absolute;background:#fff}
+.map .pin{position:absolute;left:48%;top:42%;width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#c4622d;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.map .lbl{position:absolute;left:calc(48% + 30px);top:40%;font:700 13px Inter,Arial,sans-serif;background:#fff;padding:4px 8px;border-radius:6px}
+.map .st{position:absolute;font:600 11px Inter,Arial,sans-serif;color:#8a7a6c}
+table{width:100%;border-collapse:collapse;font:15px Inter,Arial,sans-serif}
+td{padding:9px 0;border-bottom:1px dashed #d9c7b0}td:last-child{text-align:right;font-weight:600}
+.btn2{display:inline-block;margin-top:16px;margin-right:8px;font:700 15px Inter,Arial,sans-serif;text-decoration:none;color:#2f5d50;border:2px solid #2f5d50;border-radius:30px;padding:10px 18px}
+footer{background:#2b2420;color:#d8c8b4;font:13px Inter,Arial,sans-serif;padding:26px 6vw;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:760px){
+ header{padding:14px 18px}.hero{grid-template-columns:1fr;padding:12px 18px 34px;gap:24px}
+ .hero h1{font-size:34px}.hero p{font-size:16px}.call{width:100%;justify-content:center}
+ section{padding:36px 18px}.help,.stop{grid-template-columns:1fr}h3{font-size:26px}
+ .brand small{display:none}.map .pin{left:22%}.map .lbl{left:calc(22% + 30px)}
+}
+</style></head><body>
+<div class="demo">SAMPLE made for Osso Affordable Insurance by Breezy Career Services. Details to be confirmed with you. <a href="/osso-check" style="color:inherit">See your free plan</a></div>
+<header>
+ <div class="brand"><div class="mark">O</div><div><b>Osso Affordable Insurance</b><small>Markham, IL · on 159th Street</small></div></div>
+ <div class="lang" title="Language toggle (sample)"><span class="on">English</span><span>Español</span></div>
+</header>
+
+<div class="hero">
+ <div>
+  <h1>Insurance help from a <em>real office</em> right here on 159th.</h1>
+  <p>Talk to a person, ask your questions, and get a quote that fits your budget. Call us, send a quick quote request, or just stop in.</p>
+  <a class="call" href="tel:+17087164274">📞 Call (708) 716-4274</a>
+  <div class="addr">3330 W 159th St, Markham, IL 60428 · Open Saturdays 9–3</div>
+ </div>
+ <form class="quote" onsubmit="return false">
+  <h2>Get a free quote</h2>
+  <p>Takes about a minute. We'll get back to you.</p>
+  <label>Your name</label><input placeholder="First and last name">
+  <label>Phone</label><input placeholder="(708) 555-0123" inputmode="tel">
+  <label>What do you need? <span class="cf">CONFIRM</span></label>
+  <div class="chips"><span class="on">Auto</span><span>Home</span><span>Renters</span><span>Life</span><span>Business</span><span>Other</span></div>
+  <label>Best time to reach you</label>
+  <select><option>Anytime</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+  <button class="send">Request my free quote</button>
+  <div class="small">No obligation. Sample form — not connected yet.</div>
+ </form>
+</div>
+
+<section class="band">
+ <h3>How we can help</h3>
+ <div class="lead">Coverage types below are placeholders, to be confirmed with you. <span class="cf">CONFIRM</span></div>
+ <div class="help">
+  <div><b>Auto</b><p>Get a quote, ask about coverage, or review the policy you already have.</p></div>
+  <div><b>Home &amp; renters</b><p>Protect where you live and what's inside it.</p></div>
+  <div><b>Life &amp; business</b><p>Ask what options make sense for your family or your shop.</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="stop">
+  <div>
+   <h3>Prefer to stop in?</h3>
+   <div class="lead">Bring your questions (and your current policy, if you have one).</div>
+   <table>
+    <tr><td>Monday – Friday</td><td>10am – 7pm</td></tr>
+    <tr><td>Saturday</td><td>9am – 3pm</td></tr>
+    <tr><td>Sunday</td><td>Closed</td></tr>
+   </table>
+   <a class="btn2" href="https://maps.google.com/?q=3330+W+159th+St+Markham+IL+60428">Get directions</a>
+   <a class="btn2" href="tel:+17087164274">Call the office</a>
+  </div>
+  <div class="map" aria-label="Map placeholder">
+   <div class="rd" style="left:0;right:0;top:50%;height:16px"></div>
+   <div class="rd" style="top:0;bottom:0;left:30%;width:12px"></div>
+   <div class="rd" style="top:0;bottom:0;left:75%;width:9px"></div>
+   <span class="st" style="left:12px;top:calc(50% + 20px)">W 159th St</span>
+   <div class="pin"></div><div class="lbl">Osso · 3330 W 159th St</div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div><b style="color:#fff">Osso Affordable Insurance</b><br>3330 W 159th St, Markham, IL 60428 · (708) 716-4274</div>
+ <div>Website by <a href="https://breezycareerservices.com" style="color:inherit">Breezy Career Services</a></div>
+</footer>
+</body></html>
