@@ -302,7 +302,7 @@
         "href": "/government-contracts#services",
         "note": "Bid or No-Bid Review: a straight answer before you spend hours on a bid."
       },
-      "html_budget": 120000,
+      "html_budget": 300000,
       "_note": "Free open government contracts list. Data: tools/contracts-snapshot.json, baked by tools/build_contracts.py; contracts.js hides past-due cards."
     }
   }

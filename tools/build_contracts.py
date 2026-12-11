@@ -14,9 +14,10 @@ SRC = {
     "sam": ("SAM.gov", lambda r: "https://sam.gov/search/?index=opp&page=1&sort=-relevance&sfm%5Bstatus%5D%5Bis_active%5D=true&sfm%5BsimpleSearch%5D%5BkeywordRadio%5D=ALL&sfm%5BsimpleSearch%5D%5BkeywordTags%5D%5B0%5D%5Bkey%5D=" + quote(r["ref"]) + "&sfm%5BsimpleSearch%5D%5BkeywordTags%5D%5B0%5D%5Bvalue%5D=" + quote(r["ref"])),
     "bidbuy": ("Illinois BidBuy", lambda r: ("https://www.bidbuy.illinois.gov/bso/external/bidDetail.sdo?bidId=" + quote(r["ref"])) if r["ref"] else "https://www.bidbuy.illinois.gov/bso/view/search/external/advancedSearchBid.xhtml?openBids=true"),
     "cook": ("Cook County Bonfire", lambda r: "https://cookcountyil.bonfirehub.com/portal/?tab=openOpportunities"),
-    "chicago": ("City of Chicago eProcurement", lambda r: "https://eprocurement.cityofchicago.org/OA_HTML/OA.jsp?OAFunc=PON_ABSTRACT_PAGE"),
+    "chicago": ("City of Chicago solicitations", lambda r: "https://webapps1.chicago.gov/vcsearch/solicitations"),
+    "cta": ("City of Chicago solicitations (CTA)", lambda r: "https://webapps1.chicago.gov/vcsearch/cta/solicitationdetails/" + quote(r["ref"])),
 }
-LEVEL_ID = {"Federal": "federal", "Illinois": "state", "Cook County": "county", "City of Chicago": "city"}
+LEVEL_ID = {"Federal": "federal", "Illinois": "state", "Cook County": "county", "City of Chicago": "city", "CTA": "city"}
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
@@ -41,7 +42,8 @@ def card(r):
         "sam": "Opens a SAM.gov search for this notice number. Free; a SAM.gov account is only needed to bid.",
         "bidbuy": "Opens the bid on Illinois BidBuy. Viewing is free; register as a vendor to respond.",
         "cook": "Opens Cook County's open opportunities. Search the number above.",
-        "chicago": "Opens Chicago's eProcurement list. Find the number above, then Details and the PDF.",
+        "chicago": "Opens Chicago's active solicitations. Type the number above into Specification #, then open Details.",
+        "cta": "Opens the CTA notice. CTA takes bids through its Bonfire portal (free to register).",
     }[r["src"]]
     note = f'<p class="oc-note">{esc(r["note"])}</p>' if r.get("note") else ""
     return (
