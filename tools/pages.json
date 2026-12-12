@@ -1,6 +1,6 @@
 {
   "_readme": "Pages that tools/sync_chrome.py may touch and tools/qa.py checks. Only files listed here are ever rewritten. *-offer, *-sample, maryanns*, madebykodak* and gopi* pages are refused even if listed. temperature: '' (Gold Hour), 't-warm' (Front Porch) or 't-signal' (Signal). section sets aria-current in the nav. cta = header button (pathfinder:true opens the Find my path dialog). actionbar = mobile sticky bar (null = none). robots = meta robots (null = indexable). sitemap:false keeps a page out of sitemap.xml. fonts overrides which Google Fonts set loads (base, t-warm, t-signal, all) when a page mixes temperatures.",
-  "version": "20261204",
+  "version": "20261211",
   "defaults": {
     "temperature": "",
     "section": "",
