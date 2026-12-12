@@ -47,16 +47,16 @@ a{color:inherit}
 .callbtn{background:var(--sun);color:var(--night);font-weight:800;text-decoration:none;padding:10px 16px;border-radius:99px;white-space:nowrap}
 
 /* HERO: the storefront */
-.hero{background:linear-gradient(180deg,var(--sky) 0%,#EAF4FB 62%,#fff 62%);padding-top:44px;overflow:hidden}
-.hero-copy{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
-.hero h1{font-size:clamp(44px,7vw,92px);color:var(--navy);max-width:11.5em}
+.hero{background:linear-gradient(180deg,var(--sky) 0%,#EAF4FB 62%,#fff 62%);padding-top:30px;overflow:hidden}
+.hero-copy{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.hero h1{font-size:clamp(40px,5.4vw,74px);color:var(--navy);max-width:11em}
 .hero h1 .hand{display:block;font-size:.5em;color:var(--brick);letter-spacing:0;margin-bottom:4px;font-weight:700}
 .hero-side{max-width:360px;padding-bottom:10px}
 .hero-side p{margin:0 0 14px;color:#334064;font-size:18px}
 .status{display:inline-flex;align-items:center;gap:9px;background:#fff;border-radius:99px;padding:7px 14px 7px 10px;font-weight:700;font-size:15px;box-shadow:0 4px 14px rgba(29,52,97,.1)}
 .dot{width:12px;height:12px;border-radius:50%;background:#9AA3B5}
 .dot.on{background:#1FA36F;box-shadow:0 0 0 5px rgba(31,163,111,.18)}
-.scene{display:block;width:100%;height:auto;margin-top:18px}
+.scene{display:block;width:100%;height:auto;margin-top:-70px}
 .scene text{font-family:Fraunces,Georgia,serif}
 #neon{transition:opacity .4s}
 .store-acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:-8px 0 0;position:relative}
@@ -231,6 +231,8 @@ footer a{color:#fff}
 
 @media (max-width:980px){
   .links{display:none}.callbtn{display:none}
+  .hero-copy{flex-direction:column;align-items:flex-start;gap:16px}
+  .scene{margin-top:10px}
   .desk .wrap,.cheat .wrap,.visit .wrap,.faq .wrap,.detail{grid-template-columns:1fr}
   .hub{grid-template-columns:1fr 1fr}
   .board{grid-template-columns:1fr 1fr}
