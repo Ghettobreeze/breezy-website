@@ -295,6 +295,20 @@
     syncMotion();
   }
 
-  [nav, actionBar, reveal, countup, dials, ba, pathfinder, checklists, faq, filters, scrollspy, quiz, utilities].forEach((fn) => { try { fn(); } catch (err) { console.error('breezy:', fn.name, err); } });
+
+  function toTop() {
+    if (d.querySelector('.to-top')) return;
+    const b = d.createElement('button');
+    b.type = 'button'; b.className = 'to-top';
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to top';
+    if (d.querySelector('.action-bar')) d.body.classList.add('has-action-bar');
+    b.addEventListener('click', () => { W.scrollTo({ top: 0, behavior: W.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); const t = d.querySelector('#main, main, h1'); if (t) { t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } });
+    d.body.appendChild(b);
+    let on = false;
+    const check = () => { const s = W.scrollY > 900; if (s !== on) { on = s; b.classList.toggle('is-on', s); } };
+    W.addEventListener('scroll', check, { passive: true }); check();
+  }
+
+  [nav, actionBar, reveal, countup, dials, ba, pathfinder, checklists, faq, filters, scrollspy, quiz, utilities, toTop].forEach((fn) => { try { fn(); } catch (err) { console.error('breezy:', fn.name, err); } });
   W.Breezy = { store, say, setDial, countTo, openPathfinder: () => d.querySelector('[data-open-pathfinder]')?.click() };
 })();

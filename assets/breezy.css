@@ -680,3 +680,20 @@ html[data-motion=off] *,html[data-motion=off] *::before,html[data-motion=off] *:
 
 /* ============================ page blocks ============================
    Page agents: add page-only rules below under a banner like  page: business  and keep them scoped to a page class. */
+
+/* Section menu ("On this page"), shared with the business page, + back to top */
+:root{--sub-h:3.25rem}
+html:has(.subnav){scroll-padding-top:calc(var(--header-h) + 4.25rem)}
+.subnav{position:sticky;top:var(--header-h);z-index:45;background:rgb(255 253 248/.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.subnav ul{display:flex;gap:.25rem;list-style:none;padding:0;margin-inline:auto;overflow-x:auto;scrollbar-width:none;min-height:var(--sub-h);align-items:center}
+.subnav ul::-webkit-scrollbar{display:none}
+.subnav a{display:inline-flex;align-items:center;min-height:40px;padding:.3rem .8rem;border-radius:var(--r-pill);white-space:nowrap;font:650 .9rem var(--font-body);color:var(--navy-800);text-decoration:none}
+.subnav a:hover{background:var(--navy-100)}
+.subnav a[aria-current]{background:var(--navy-800);color:var(--white)}
+.subnav li:first-child a{color:var(--gold-700)}
+.subnav li:first-child a[aria-current]{background:var(--gold-500);color:var(--navy-900)}
+.to-top{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:45;display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem 1rem;border-radius:var(--r-pill);border:0;background:var(--navy-800);color:var(--white);font:700 .9rem var(--font-head);box-shadow:0 8px 22px rgb(8 17 32/.28);cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity var(--dur-2),transform var(--dur-2)}
+.to-top.is-on{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:16px;height:16px}
+.has-action-bar .to-top{bottom:calc(5.2rem + env(safe-area-inset-bottom))}
+@media print{.to-top,.subnav{display:none}}
