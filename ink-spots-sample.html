@@ -123,6 +123,22 @@ details p{padding:0 18px 18px}
 footer{background:var(--k);color:#ddd;padding:40px 0 30px;font-size:14px}
 footer a{color:var(--y)}
 .fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+/* banners feature */
+.bnr{background:var(--m);color:#fff}
+.bnr h2{color:#fff}
+.bgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+@media(max-width:860px){.bgrid{grid-template-columns:1fr}}
+.vinyl{background:#fff;color:var(--k);border:3px solid var(--k);box-shadow:10px 10px 0 var(--k);padding:26px 22px;position:relative;text-align:center}
+.vinyl::before,.vinyl::after{content:"";position:absolute;top:10px;width:14px;height:14px;border-radius:50%;border:3px solid var(--k);background:var(--paper)}
+.vinyl::before{left:10px}.vinyl::after{right:10px}
+.vinyl b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(40px,8vw,64px);line-height:.95;text-transform:uppercase}
+.vinyl span{display:inline-block;margin-top:10px;background:var(--y);border:2px solid var(--k);font-weight:800;padding:4px 10px}
+.sizes{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.sizes button{font:inherit;font-weight:800;padding:10px 14px;border:3px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.sizes button[aria-pressed="true"]{background:var(--y);color:var(--k);border-color:var(--y)}
+.uses{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin:0 0 24px;font-weight:600}
+.uses li::before{content:"■ ";color:var(--y)}
+.bnr .btn{color:var(--k)}
 /* mobile bar */
 .mbar{position:fixed;left:0;right:0;bottom:0;display:flex;border-top:3px solid var(--k);background:#fff;z-index:20}
 .mbar a{flex:1;text-align:center;padding:14px 6px;font-weight:800;text-decoration:none;border-right:3px solid var(--k)}
@@ -135,7 +151,7 @@ footer a{color:var(--y)}
 
 <header><div class="hd">
 <a class="logo" href="#top"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Ink Spots</a>
-<nav aria-label="Main"><a href="#print">What we print</a><a href="#quote">Get a quote</a><a href="#how">How it works</a><a href="#visit">Visit</a></nav>
+<nav aria-label="Main"><a href="#banners">Banners</a><a href="#print">What we print</a><a href="#quote">Get a quote</a><a href="#how">How it works</a><a href="#visit">Visit</a></nav>
 <a class="btn" href="tel:+17087541300" style="padding:10px 16px;box-shadow:3px 3px 0 var(--k)">(708) 754-1300</a>
 </div></header>
 
@@ -165,6 +181,24 @@ footer a{color:var(--y)}
 </div>
 </div>
 </div>
+
+<section class="bnr" id="banners"><div class="wrap bgrid">
+<div>
+<h2>Banners, fast</h2>
+<p style="font-size:19px">Vinyl banners for grand openings, churches, birthdays, graduations, car washes and events. Indoor or outdoor, with grommets so they hang right. Last-minute? Call. Customers say we've turned banners around in under 24 hours.</p>
+<p style="font-weight:800;margin-top:18px">Pick a size to start your quote:</p>
+<div class="sizes" id="bsizes">
+<button type="button" aria-pressed="false" data-s="2×4 ft">2×4 ft</button>
+<button type="button" aria-pressed="true" data-s="3×6 ft">3×6 ft</button>
+<button type="button" aria-pressed="false" data-s="4×8 ft">4×8 ft</button>
+<button type="button" aria-pressed="false" data-s="Custom size">Custom</button>
+</div>
+<ul class="uses"><li>Grand openings</li><li>Church &amp; school events</li><li>Birthday &amp; graduation</li><li>Step-and-repeat backdrops</li><li>Sales &amp; promos</li><li>Yard &amp; fence banners</li></ul>
+<a class="btn" href="#quote" id="baddq">Add a 3×6 ft banner to my quote</a>
+<p class="small" style="color:#ffe0f1">Sizes, materials and same-day timing to confirm with you. <span class="confirm">CONFIRM</span></p>
+</div>
+<div class="vinyl" aria-hidden="true"><b id="bprev">Grand<br>Opening!</b><span id="bsz">3×6 ft vinyl · grommets</span></div>
+</div></section>
 
 <section id="print"><div class="wrap">
 <h2>What we print</h2>
@@ -308,6 +342,10 @@ document.getElementById('qfile').addEventListener('click',function(e){
 });
 ['qwhen','qdet','qname'].forEach(function(id){document.getElementById(id).addEventListener('input',draw)});
 draw();
+// banner sizes
+var bsize='3×6 ft';
+document.getElementById('bsizes').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;bsize=b.dataset.s;this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});document.getElementById('bsz').textContent=bsize+' vinyl · grommets';document.getElementById('baddq').textContent='Add a '+bsize+' banner to my quote'});
+document.getElementById('baddq').addEventListener('click',function(){var item='Banner ('+bsize+')';if(sel.indexOf(item)<0)sel.push(item);var pb=document.querySelector('.prod[data-p="Banners"]');draw()});
 // open now (Chicago time)
 try{
   var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
