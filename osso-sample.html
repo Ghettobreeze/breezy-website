@@ -623,7 +623,7 @@ footer a{color:#fff}
   }
   function startChat(pre){
     log.innerHTML='';S={};
-    bot(t('Hi! Welcome to Osso. I\'m here for the family at the front desk.','¡Hola! Bienvenido a Osso. Estoy aquí en la recepción por la familia.'),function(){
+    bot(t('Hi! Welcome to Osso. You\'re at our front desk.','¡Hola! Bienvenido a Osso. Estás en nuestra recepción.'),function(){
       if(pre){S.what=pre;S.lab=t(pre,(picks.filter(function(p){return p[0]===pre})[0]||[pre,pre])[1]);add('me',S.lab);askName();return}
       bot(t('What are we protecting today?','¿Qué vamos a proteger hoy?'),function(){chips(picks,function(p,label){S.what=p[0];S.lab=label;add('me',label);askName()})});
     });
@@ -642,7 +642,7 @@ footer a{color:#fff}
   }
   function askTime(){
     bot(t('When\'s a good time to call?','¿Cuándo te podemos llamar?'),function(){
-      chips([['Any time','Cualquier hora'],['Morning','En la mañana'],['Afternoon','En la tarde'],['After 5 pm','Después de las 5']],function(p,label){S.time=label;add('me',label);askOk()});
+      chips([['Any time','Cualquier hora','soon','pronto'],['Morning','En la mañana','in the morning','en la mañana'],['Afternoon','En la tarde','in the afternoon','en la tarde'],['After 5 pm','Después de las 5','after 5 pm','después de las 5']],function(p,label){S.when=t(p[2],p[3]);add('me',label);askOk()});
     });
   }
   function askOk(){
@@ -653,7 +653,7 @@ footer a{color:#fff}
   }
   function finish(){
     var first=S.name.split(' ')[0];
-    bot(t('Thank you, '+first+'! We\'ll call you '+S.time.toLowerCase()+' about '+(S.what==='Not sure'?'your options':S.lab)+'.','¡Gracias, '+first+'! Te llamamos '+S.time.toLowerCase()+' sobre tu seguro.'),function(){
+    bot(t('Thank you, '+first+'! We\'ll call you '+S.when+' about '+(S.what==='Not sure'?'your options':S.lab)+'.','¡Gracias, '+first+'! Te llamamos '+S.when+' sobre tu seguro.'),function(){
       var n=add('note',t('On your real site, this message goes straight to the office phone and email, and the customer gets a text confirming it.','En tu sitio real, este mensaje llega directo al teléfono y correo de la oficina, y el cliente recibe un texto de confirmación.'));
       chips([['Start over','Empezar otra vez']],function(){startChat()});
     });
