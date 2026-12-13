@@ -891,7 +891,7 @@
 </div>
 </section>
 <script>
-(function(){var s=(new URLSearchParams(location.search).get('s')||'').toUpperCase();if(!/^[BWPGCK]\d$/.test(s))return;var d=document.getElementById(s.toLowerCase());if(d)d.open=true;var n=0,t=setInterval(function(){var i=document.querySelector('[data-bform="client-agreement"] input[type=checkbox][value^="'+s+':"]');if(i){if(!i.checked)i.click();clearInterval(t)}else if(++n>40)clearInterval(t)},250)})();
+(function(){var L=(new URLSearchParams(location.search).get('s')||'').toUpperCase().split(',').filter(function(x){return /^[BWPGCK]\d$/.test(x)});if(!L.length)return;L.forEach(function(s){var d=document.getElementById(s.toLowerCase());if(d)d.open=true});var done={},n=0,t=setInterval(function(){L.forEach(function(s){if(done[s])return;var i=document.querySelector('[data-bform="client-agreement"] input[type=checkbox][value^="'+s+':"]');if(i){if(!i.checked)i.click();done[s]=1}});if(Object.keys(done).length===L.length||++n>40)clearInterval(t)},250)})();
 </script>
 <!-- @actionbar --><!-- /@actionbar -->
 </main>
