@@ -152,6 +152,17 @@
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Breezy is not a law firm, does not file expungement or sealing requests, and is not connected to any court, clerk or government agency."
     },
+    "background-check.html": {
+      "section": "resources",
+      "temperature": "t-warm",
+      "guide": "teens",
+      "actionbar": {
+        "label": "Get help with this",
+        "href": "/careers#match",
+        "note": "Hardship help available"
+      },
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Breezy is not a law firm, does not dispute reports or file expungement or sealing requests, and is not connected to any background check company, court or government agency."
+    },
     "credit.html": {
       "section": "resources",
       "temperature": "t-warm",
