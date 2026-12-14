@@ -6,7 +6,7 @@
   "intro": "Sign here after you've read the Client Agreement and the Schedule for your service above. It takes about 2 minutes. Your signed copy is saved with the date and time, and we'll email you a copy.",
   "done": {
     "title": "Signed. Thank you!",
-    "body": "We've got your signed agreement. Shawn Breeze will email you a copy and your first PayPal invoice within 1 business day. Work starts once that invoice is paid."
+    "body": "We've got your signed agreement and just emailed a copy to the address you gave (check spam if you don't see it). Shawn Breeze will send your first PayPal invoice within 1 business day. Work starts once that invoice is paid, unless your agreed changes say otherwise."
   },
   "steps": [
     {
@@ -97,12 +97,12 @@
           "type": "consent",
           "required": true,
           "options": [
-            "I've read the Client Agreement and the Schedule for each service I picked, and I agree to them.",
+            "I've read the Client Agreement (version 2026-12-14) and the Schedule for each service I picked, and I agree to them.",
             "I understand project deposits are non-refundable once paid, even if I cancel before work starts.",
             "I understand monthly services renew automatically until I cancel at least 7 days before my next billing date, and months already billed aren't refunded.",
             "I understand no one can guarantee results like a job, calls, rankings, a loan or a grant.",
             "I'm 18 or older, or I'm the parent or guardian signing for the client.",
-            "Typing my name below is my electronic signature and is the same as signing on paper."
+            "Typing my name below is my electronic signature and is the same as signing on paper. I agree to get this Agreement and notices by email."
           ]
         },
         {
