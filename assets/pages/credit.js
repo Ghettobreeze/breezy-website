@@ -1,7 +1,8 @@
 /* page: credit. In-browser dispute letter builder (#letter-builder).
    The wording below is copied from /downloads/Credit-Dispute-Letter-to-Credit-Bureau.docx and
    /downloads/Credit-Dispute-Letter-to-Company.docx. If those files change, change this text too.
-   Nothing typed here is stored or sent: no localStorage, no network. Print uses Breezy.printBlock (guide.js). */
+   Nothing typed here is stored or sent. An anonymous count (letter type and action only) is sent via
+   letter-count.js; no names, addresses or account numbers, no localStorage, no cookies. Print uses Breezy.printBlock (guide.js). */
 (() => {
   const d = document;
   const box = d.querySelector('[data-lb]'); if (!box) return;
@@ -104,14 +105,15 @@
   form.addEventListener('change', render);
   form.addEventListener('submit', (e) => e.preventDefault());
 
+  const tally = (ev) => { try { window.breezyLetterCount?.(ev, checked('kind')[0] || 'bureau', 'builder'); } catch (e) {} };
   box.querySelector('[data-lb-print]').addEventListener('click', () => {
-    render();
+    render(); tally('print');
     const W = window.Breezy || {};
     if (W.printBlock) W.printBlock(paper.cloneNode(true)); else window.print();
   });
   box.querySelector('[data-lb-copy]').addEventListener('click', (e) => {
     const b = e.currentTarget, old = b.textContent;
-    const done = (ok) => { b.textContent = ok ? 'Copied' : 'Copy failed'; window.Breezy?.say?.(ok ? 'Letter copied.' : 'Copy did not work. Select the letter text instead.'); setTimeout(() => { b.textContent = old; }, 2000); };
+    const done = (ok) => { if (ok) tally('copy'); b.textContent = ok ? 'Copied' : 'Copy failed'; window.Breezy?.say?.(ok ? 'Letter copied.' : 'Copy did not work. Select the letter text instead.'); setTimeout(() => { b.textContent = old; }, 2000); };
     (navigator.clipboard ? navigator.clipboard.writeText(asText()) : Promise.reject()).then(() => done(true), () => done(false));
   });
   box.querySelector('[data-lb-reset]').addEventListener('click', () => {
