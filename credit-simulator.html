@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Credit Score Simulator: See What Moves Your Score | Breezy Career Services</title>
+<meta name="description" content="A free credit score simulator. Move a few sliders and see an estimated score range, your biggest levers, and how paying down cards, fixing an error or waiting a year might change it. Private, no sign-up.">
+<link rel="canonical" href="https://breezycareerservices.com/credit-simulator">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Breezy Career Services">
+<meta property="og:title" content="Free Credit Score Simulator: See What Moves Your Score">
+<meta property="og:description" content="Try what-if changes and see an estimated range. Free, private, no sign-up.">
+<meta property="og:url" content="https://breezycareerservices.com/credit-simulator">
+<meta property="og:image" content="https://breezycareerservices.com/og/credit-simulator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://breezycareerservices.com/og/credit-simulator.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- @head-common -->
+<meta name="theme-color" content="#0B1726">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/breezy.css?v=20261211">
+<script>document.documentElement.classList.replace('no-js','js');try{if(localStorage.getItem('breezy:motion')==='"off"')document.documentElement.dataset.motion='off'}catch(e){}</script>
+<script src="/assets/breezy.js?v=20261211" defer></script>
+<!-- /@head-common -->
+<link rel="stylesheet" href="/assets/pages/guide.css?v=20261211">
+<script src="/assets/pages/guide.js?v=20261211" defer></script>
+<script src="/assets/pages/credit-simulator.js?v=20261216" defer></script>
+<style>
+.sim{display:grid;gap:var(--s-5);align-items:start}
+@media (min-width:60em){.sim{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.sim__out{position:sticky;top:calc(var(--header-h) + 1rem)}}
+.sim__in,.sim__out,.sim-try{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);padding:clamp(1rem,.8rem + 1vw,1.5rem)}
+.sim__in{display:grid;gap:1.25rem}
+.sim fieldset{border:0;margin:0;padding:0;min-width:0}
+.sim legend,.sim__label{display:block;font-weight:700;color:var(--navy-800);margin-bottom:.15rem;padding:0}
+.sim__hint{display:block;font-size:.86rem;color:var(--ink-2);margin:0 0 .5rem;font-weight:400}
+.sim__opts{display:grid;gap:.4rem}
+@media (min-width:30em){.sim__opts--2{grid-template-columns:1fr 1fr}}
+.sim__opt{position:relative;display:flex;align-items:center;gap:.6rem;min-height:48px;padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--cream-50);cursor:pointer;line-height:1.3;font-size:.95rem}
+.sim__opt input{flex:none;width:1.15rem;height:1.15rem;margin:0;accent-color:var(--navy-800)}
+.sim__opt:has(input:checked){border-color:var(--navy-800);background:var(--white);box-shadow:inset 0 0 0 1px var(--navy-800)}
+.sim__opt:has(input:focus-visible){box-shadow:var(--focus-ring)}
+.sim select,.sim-try select{width:100%;min-height:48px;font:inherit;font-size:1rem;padding:.5rem .75rem;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink)}
+.sim select:focus-visible,.sim-try select:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.sim__row{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem}
+.sim__row output{font:800 1.15rem var(--font-head);color:var(--navy-800);white-space:nowrap}
+.sim input[type=range],.sim-try input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--navy-800);cursor:pointer}
+.sim input[type=range]:focus-visible,.sim-try input[type=range]:focus-visible{outline:3px solid var(--navy-800);outline-offset:2px;border-radius:6px}
+.sim__ticks{display:flex;justify-content:space-between;font-size:.78rem;color:var(--ink-2);margin-top:-.2rem}
+.sim__grid2{display:grid;gap:1.25rem}
+@media (min-width:30em){.sim__grid2{grid-template-columns:1fr 1fr}}
+.sim__reset{justify-self:start;min-height:44px;padding:.2rem .1rem;border:0;background:none;color:var(--navy-700);font:600 .9rem var(--font-body);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.sim__kicker{font:700 .74rem var(--font-head);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0}
+.sim__range{font:800 clamp(2.2rem,1.6rem + 2.5vw,3rem)/1.05 var(--font-head);color:var(--navy-800);margin:.15rem 0 .35rem;font-variant-numeric:tabular-nums}
+.sim__band{display:inline-block;padding:.2rem .7rem;border-radius:var(--r-pill);font-weight:700;font-size:.9rem;background:var(--navy-100);color:var(--navy-800)}
+.sim__band[data-b="0"]{background:#FBE4E2;color:#8A1C14}.sim__band[data-b="1"]{background:#FBEBD5;color:#7A4A0A}.sim__band[data-b="2"]{background:#F6EBCD;color:#5E4710}.sim__band[data-b="3"]{background:#DDEFE3;color:#155C38}.sim__band[data-b="4"]{background:#CFE8DA;color:#0F4A2C}
+.scale{position:relative;margin:1.1rem 0 .3rem}
+.scale__bar{display:flex;height:12px;border-radius:999px;overflow:hidden}
+.scale__bar span{display:block;height:100%}
+.scale__hit{position:absolute;top:-5px;height:22px;border:3px solid var(--navy-900);border-radius:8px;background:rgb(255 255 255/.35);transition:left var(--dur-2) var(--ease),width var(--dur-2) var(--ease)}
+.scale__lab{position:relative;height:1.1rem;font-size:.74rem;color:var(--ink-2);margin-top:.35rem}
+.scale__lab span{position:absolute;top:0;transform:translateX(-50%)}.scale__lab span:first-child{transform:none}
+.sim__note{font-size:.88rem;color:var(--ink-2);margin:.75rem 0 0}
+.sim__note strong{color:var(--ink)}
+.sim__alert{margin:.75rem 0 0;padding:.6rem .8rem;border-radius:var(--r-md);background:var(--cream-50);border-left:4px solid var(--gold-500);font-size:.9rem}
+.sim__levers{margin:1rem 0 0;padding-top:.9rem;border-top:1px dashed var(--line)}
+.sim__levers h3,.sim-try h3{font-size:1.1rem;margin:0 0 .5rem}
+.sim__levers ol{margin:0;padding-left:1.2rem;display:grid;gap:.6rem}
+.sim__levers li{font-size:.95rem}
+.sim__pts{display:inline-block;margin-left:.25rem;font-size:.8rem;font-weight:700;color:var(--ok);white-space:nowrap}
+.sim-try{display:grid;gap:1rem;margin-top:var(--s-5)}
+.sim-try,.sim__out{scroll-margin-top:calc(var(--header-h) + 4.5rem)}
+.sim-try__out{padding:.9rem 1rem;border-radius:var(--r-md);background:var(--cream-50)}
+.sim-try__move{font:800 1.35rem/1.2 var(--font-head);color:var(--navy-800);margin:0 0 .35rem;font-variant-numeric:tabular-nums}
+.sim-try__move .up{color:var(--ok)}.sim-try__move .down{color:var(--warn)}
+.sim-try__out p{margin:.35rem 0 0;font-size:.93rem}
+.sim__mini{display:flex;align-items:center;justify-content:space-between;gap:.5rem;position:sticky;top:calc(var(--header-h) + 4.25rem);z-index:5;margin:-.25rem -.25rem 0;padding:.5rem .75rem;border-radius:var(--r-md);background:var(--navy-800);color:var(--white);font-size:.9rem;box-shadow:var(--shadow-2)}
+.sim__mini strong{font:800 1.05rem var(--font-head);font-variant-numeric:tabular-nums}
+.sim__mini a{color:var(--gold-300);font-weight:650;white-space:nowrap;min-height:32px;display:inline-flex;align-items:center}
+.no-js .sim__mini{display:none}
+@media (min-width:60em){.sim__mini{display:none}}
+@media (prefers-reduced-motion:reduce){.scale__hit{transition:none}}
+html[data-motion=off] .scale__hit{transition:none}
+@media print{.sim,.sim-try{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this my real score?", "acceptedAnswer": {"@type": "Answer", "text": "No. This simulator shows an estimated range for learning. FICO's exact formula is secret, there are many versions of credit scores, and each lender picks which one to use. To see a real score, check your bank or card app, and get your free credit reports at AnnualCreditReport.com."}}, {"@type": "Question", "name": "How do I check my real score for free?", "acceptedAnswer": {"@type": "Answer", "text": "Many banks and credit card companies show a free score in their app or online account. Your full credit reports from Equifax, Experian and TransUnion are free every week at AnnualCreditReport.com, the only official free site. Checking your own credit never lowers your score."}}, {"@type": "Question", "name": "How fast can my score go up?", "acceptedAnswer": {"@type": "Answer", "text": "Paying down card balances can show up as soon as your cards report the new, lower balance, often within a month or two. Fixing a real error can help once the dispute is finished. Late payments and collections take longer: they count less as they age, and generally fall off after 7 years."}}, {"@type": "Question", "name": "Should I pay someone to fix my credit?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can dispute errors yourself for free, and our free letter builder writes the letter for you. Nobody can legally remove accurate, up-to-date negative information from your credit report, no matter what they promise."}}, {"@type": "Question", "name": "Does Breezy see or save my answers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your slider positions are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them."}}]}
+</script>
+</head>
+<body class="t-warm">
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+<div class="wrap site-header__inner">
+<a class="site-header__logo" href="/"><img src="/logo-white.svg" alt="Breezy Career Services home" width="144" height="44"></a>
+<button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="site-header__burger" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
+<nav class="site-nav" id="site-menu" aria-label="Main">
+<ul class="site-nav__list">
+<li><a class="site-nav__link site-nav__link--careers" href="/careers"><span class="site-nav__label">For Job Seekers</span><span class="site-nav__desc">Resumes, LinkedIn and job search help</span></a></li>
+<li><a class="site-nav__link site-nav__link--business" href="/business"><span class="site-nav__label">For Businesses</span><span class="site-nav__desc">Get found on Google, websites, plans and grant help</span></a></li>
+<li><a class="site-nav__link site-nav__link--community" href="/community"><span class="site-nav__label">For Communities</span><span class="site-nav__desc">Free workshops for job seekers and small businesses</span></a></li>
+<li><a class="site-nav__link site-nav__link--resources" href="/resources" aria-current="page"><span class="site-nav__label">Free Resources</span><span class="site-nav__desc">16 free guides. No sign-up, no catch.</span></a></li>
+<li><a class="site-nav__link site-nav__link--about" href="/about"><span class="site-nav__label">About</span><span class="site-nav__desc">Meet Shawn and why Breezy exists</span></a></li>
+</ul>
+<a class="btn btn--primary btn--sm site-nav__cta" href="/#path" data-open-pathfinder>Find my path</a>
+<p class="site-nav__extra"><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay">Pay online</a></p>
+</nav>
+</div>
+</header>
+<!-- /@header -->
+<main id="main">
+<div class="progress" data-progress aria-hidden="true"></div>
+
+<section class="hero hero--guide" data-guide-title="Credit Score Simulator">
+<div class="wrap guide-hero">
+<div class="guide-hero__copy">
+<p class="print-only guide-print-head">breezycareerservices.com/credit-simulator · Credit Score Simulator · Checked Dec 2026 by Shawn Breeze</p>
+<ol class="crumbs"><li><a href="/resources">Free Resources</a></li><li><a href="/credit">Free credit help</a></li><li aria-current="page">Credit score simulator</li></ol>
+<p class="eyebrow">Free credit tool</p>
+<h1 class="hero__title">See what moves your credit score.</h1>
+<p class="hero__lede">Move a few sliders about your credit. You'll see an estimated score range, the moves that matter most for you, and what might happen if you pay down a card, fix an error or just wait. It's free and private. Nothing you pick leaves your phone.</p>
+<div class="byline">
+<span class="byline__avatar" aria-hidden="true">SB</span>
+<ul class="guide-meta"><li class="guide-meta__by">Checked Dec 2026 by Shawn Breeze</li><li>5 min</li><li class="guide-meta__free">Free, no sign-up</li></ul>
+</div>
+<div class="guide-tools">
+<a class="guide-tool" href="#sim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Start the simulator</a>
+<a class="guide-tool" href="#try"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-6 4 4 8-9"/><path d="M15 9h6v6"/></svg>Try a change</a>
+</div>
+</div>
+</div>
+</section>
+
+<div class="wrap rail-layout guide-body">
+<nav class="toc-rail" data-scrollspy aria-label="On this page"><p class="toc-rail__title">On this page</p><ol>
+<li><a href="#honest">Is this my real score?</a></li><li><a href="#sim">The simulator</a></li><li><a href="#try">Try a change</a></li><li><a href="#factors">What goes into a score</a></li><li><a href="#timing">How long things stay</a></li><li><a href="#real">Check your real score free</a></li><li><a href="#faq">Common questions</a></li><li><a href="#next">Your next step</a></li>
+</ol></nav>
+<div class="guide-main">
+<details class="toc-mobile"><summary>On this page <span data-toc-current>Is this my real score?</span></summary><ol>
+<li><a href="#honest">Is this my real score?</a></li><li><a href="#sim">The simulator</a></li><li><a href="#try">Try a change</a></li><li><a href="#factors">What goes into a score</a></li><li><a href="#timing">How long things stay</a></li><li><a href="#real">Check your real score free</a></li><li><a href="#faq">Common questions</a></li><li><a href="#next">Your next step</a></li>
+</ol></details>
+
+<div class="callout"><strong>Please read first.</strong> This is a learning tool, not your real credit score, and not financial advice. Breezy isn't connected to FICO, VantageScore, Equifax, Experian or TransUnion. We don't do credit repair and we never charge to dispute anything. Your one official free source for credit reports is <a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com<span class="u-visually-hidden"> (opens in a new tab)</span></a>. Information checked December 16, 2026.</div>
+
+<section id="honest" class="guide-sec cp">
+<div class="head"><h2>Is this my real score? No, and here's why</h2></div>
+<ul>
+<li><strong>Nobody outside FICO knows the exact formula.</strong> It's secret. Any site that says it calculates your exact FICO score is guessing.</li>
+<li><strong>You have many scores, not one.</strong> There are different FICO versions, plus VantageScore, and each bureau may have different information about you. Lenders pick which one to use.</li>
+<li><strong>What we do instead:</strong> we use the five parts FICO says go into a score, and how much each one counts, to show a rough <em>range</em> and which moves matter most. Use it to learn and plan. Use your real reports to make decisions.</li>
+<li><strong>Private.</strong> No sign-up and nothing is sent anywhere. Your answers are only remembered on this device so you can come back. "Forget me on this device" at the bottom clears them.</li>
+</ul>
+</section>
+
+<section id="sim" class="guide-sec">
+<div class="head"><h2>The simulator</h2><p>Pick what's closest to you. Not sure? Guess. You can change anything and the result updates right away.</p></div>
+<div class="sim" data-sim>
+<div class="sim__in">
+<p class="sim__mini" aria-hidden="true"><span>Estimate: <strong data-mini>—</strong></span><a href="#sim-result" tabindex="-1">See why ↓</a></p>
+
+<div>
+<label class="sim__label" for="sim-known">Do you know your score?</label>
+<span class="sim__hint" id="sim-known-hint">Optional. If you know it, we'll use it as the starting point for "Try a change."</span>
+<select id="sim-known" data-k="known" aria-describedby="sim-known-hint">
+<option value="">I don't know my score</option>
+<option value="300-579">My score is about 300 to 579</option>
+<option value="580-619">My score is about 580 to 619</option>
+<option value="620-669">My score is about 620 to 669</option>
+<option value="670-699">My score is about 670 to 699</option>
+<option value="700-739">My score is about 700 to 739</option>
+<option value="740-769">My score is about 740 to 769</option>
+<option value="770-799">My score is about 770 to 799</option>
+<option value="800-850">My score is about 800 to 850</option>
+</select>
+</div>
+
+<fieldset>
+<legend>Payment history</legend>
+<span class="sim__hint">Late means 30 or more days past due. Pick the worst thing on your reports.</span>
+<div class="sim__opts">
+<label class="sim__opt"><input type="radio" name="sim-pay" value="none" data-k="pay" checked>No late payments</label>
+<label class="sim__opt"><input type="radio" name="sim-pay" value="one" data-k="pay">One late payment in the last 2 years</label>
+<label class="sim__opt"><input type="radio" name="sim-pay" value="several" data-k="pay">Several late payments</label>
+<label class="sim__opt"><input type="radio" name="sim-pay" value="collection" data-k="pay">A collection or charge-off</label>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>What kinds of credit do you have?</legend>
+<span class="sim__hint">An installment loan is one with set monthly payments, like a car, student or personal loan.</span>
+<div class="sim__opts">
+<label class="sim__opt"><input type="radio" name="sim-mix" value="cards" data-k="mix" checked>Credit cards only</label>
+<label class="sim__opt"><input type="radio" name="sim-mix" value="both" data-k="mix">Cards and a loan</label>
+<label class="sim__opt"><input type="radio" name="sim-mix" value="loans" data-k="mix">Loans only, no credit cards</label>
+</div>
+</fieldset>
+
+<div data-util-wrap>
+<div class="sim__row"><label class="sim__label" for="sim-util">Card balances used</label><output for="sim-util" data-o="util">30%</output></div>
+<span class="sim__hint" id="sim-util-hint">All your card balances added up, divided by all your card limits. Example: $300 owed on $1,000 of limits is 30%.</span>
+<input type="range" id="sim-util" min="0" max="100" step="1" value="30" data-k="util" aria-describedby="sim-util-hint">
+<div class="sim__ticks" aria-hidden="true"><span>0%</span><span>30%</span><span>100%</span></div>
+</div>
+
+<div class="sim__grid2">
+<div>
+<label class="sim__label" for="sim-oldest">Oldest account</label>
+<span class="sim__hint">How long ago you opened it.</span>
+<select id="sim-oldest" data-k="oldest">
+<option value="0.3">Under 6 months</option>
+<option value="0.75">6 to 11 months</option>
+<option value="1.5">1 to 2 years</option>
+<option value="3.5" selected>3 to 4 years</option>
+<option value="7">5 to 9 years</option>
+<option value="14">10 to 19 years</option>
+<option value="25">20 years or more</option>
+</select>
+</div>
+<div>
+<label class="sim__label" for="sim-avg">Average age of accounts</label>
+<span class="sim__hint">A guess is fine.</span>
+<select id="sim-avg" data-k="avg">
+<option value="0.5">Under 1 year</option>
+<option value="1.5" selected>1 to 2 years</option>
+<option value="4">3 to 5 years</option>
+<option value="7.5">6 to 9 years</option>
+<option value="12">10 years or more</option>
+</select>
+</div>
+</div>
+
+<div>
+<div class="sim__row"><label class="sim__label" for="sim-inq">Hard inquiries, last 12 months</label><output for="sim-inq" data-o="inq">1</output></div>
+<span class="sim__hint" id="sim-inq-hint">A hard inquiry is when you apply for credit and the lender pulls your report. Checking your own credit doesn't count.</span>
+<input type="range" id="sim-inq" min="0" max="6" step="1" value="1" data-k="inq" aria-describedby="sim-inq-hint">
+<div class="sim__ticks" aria-hidden="true"><span>0</span><span>3</span><span>6+</span></div>
+</div>
+
+<div>
+<div class="sim__row"><label class="sim__label" for="sim-new">New accounts, last 12 months</label><output for="sim-new" data-o="newacc">0</output></div>
+<input type="range" id="sim-new" min="0" max="4" step="1" value="0" data-k="newacc">
+<div class="sim__ticks" aria-hidden="true"><span>0</span><span>2</span><span>4+</span></div>
+</div>
+
+<button type="button" class="sim__reset" data-sim-reset>Start over</button>
+<noscript><p>The simulator needs JavaScript. The tables below explain what moves a score, so you can still use this page without it.</p></noscript>
+</div>
+
+<div class="sim__out" id="sim-result" data-sim-out aria-live="polite">
+<p class="sim__kicker">Estimated range</p>
+<p class="sim__range" data-r>—</p>
+<span class="sim__band" data-band>—</span>
+<div class="scale" aria-hidden="true">
+<div class="scale__bar"><span style="flex:279;background:#E8A39C"></span><span style="flex:90;background:#F0C48A"></span><span style="flex:70;background:#E8D08F"></span><span style="flex:60;background:#9CCFAF"></span><span style="flex:51;background:#5FAF83"></span></div>
+<span class="scale__hit" data-hit></span>
+<div class="scale__lab"><span style="left:0">300</span><span style="left:50.9%">580</span><span style="left:67.3%">670</span><span style="left:80%">740</span><span style="left:90.9%">800</span></div>
+</div>
+<p class="sim__note"><strong>An estimate for learning, not your real score.</strong> FICO's formula is secret, there are many score versions, and lenders use different ones. Your real score could be outside this range.</p>
+<div data-alerts></div>
+<div class="sim__levers">
+<h3>Your biggest levers</h3>
+<ol data-levers><li>Pick your answers to see what matters most for you.</li></ol>
+</div>
+</div>
+</div>
+
+<div class="sim-try" id="try" data-try>
+<div>
+<h3>Try a change</h3>
+<p class="sim__hint">Pick one change and see how your estimated range might move. It starts from your answers above, or from your real score if you picked one.</p>
+<label class="sim__label" for="sim-change">What if I…</label>
+<select id="sim-change" data-change>
+<option value="pay">Pay my card balances down</option>
+<option value="dispute">Get an error removed by disputing it</option>
+<option value="wait">Wait 12 months, paying on time</option>
+<option value="apply">Apply for a new credit card</option>
+</select>
+</div>
+<div data-target-wrap>
+<div class="sim__row"><label class="sim__label" for="sim-target">Pay balances down to</label><output for="sim-target" data-o="target">9%</output></div>
+<input type="range" id="sim-target" min="0" max="100" step="1" value="9" data-target>
+</div>
+<div class="sim-try__out" data-try-out aria-live="polite"><p>Pick a change to see what might happen.</p></div>
+</div>
+</section>
+
+<section id="factors" class="guide-sec cp">
+<div class="head"><h2>What goes into a credit score</h2><p>FICO says these five parts make up your score. The percents are for the general population. How much each matters for you depends on your whole report.</p></div>
+<table class="t t--stack"><thead><tr><th>Part</th><th>About how much it counts</th><th>What it looks at</th><th>Your move</th></tr></thead><tbody>
+<tr><td data-label="Part"><strong>Payment history</strong></td><td data-label="About how much it counts">35%</td><td data-label="What it looks at">Paying on time, late payments, collections</td><td data-label="Your move">Never miss one. Set autopay for at least the minimum.</td></tr>
+<tr><td data-label="Part"><strong>Amounts owed</strong></td><td data-label="About how much it counts">30%</td><td data-label="What it looks at">How much of your card limits you're using</td><td data-label="Your move">Under 30% helps. Under 10% is better.</td></tr>
+<tr><td data-label="Part"><strong>Length of history</strong></td><td data-label="About how much it counts">15%</td><td data-label="What it looks at">Age of your oldest account and your average</td><td data-label="Your move">Keep old cards open. Time does the rest.</td></tr>
+<tr><td data-label="Part"><strong>New credit</strong></td><td data-label="About how much it counts">10%</td><td data-label="What it looks at">Recent applications and new accounts</td><td data-label="Your move">Apply only for what you need. Space applications out.</td></tr>
+<tr><td data-label="Part"><strong>Credit mix</strong></td><td data-label="About how much it counts">10%</td><td data-label="What it looks at">Cards and loans together</td><td data-label="Your move">You don't need one of each. Never borrow just for this.</td></tr></tbody></table>
+</section>
+
+<section id="timing" class="guide-sec cp">
+<div class="head"><h2>How long things stay</h2><p>This is why some changes are fast and some take patience.</p></div>
+<table class="t t--stack"><thead><tr><th>What</th><th>How long</th><th>Good to know</th></tr></thead><tbody>
+<tr><td data-label="What"><strong>Card balances</strong></td><td data-label="How long">Until your card reports a new balance, usually once a month</td><td data-label="Good to know">The fastest lever. Pay down before the statement closes.</td></tr>
+<tr><td data-label="What"><strong>Hard inquiries</strong></td><td data-label="How long">Stay 2 years, count for 12 months</td><td data-label="Good to know">Shopping for one car, mortgage or student loan within 45 days usually counts as one inquiry on newer FICO versions.</td></tr>
+<tr><td data-label="What"><strong>Late payments, collections</strong></td><td data-label="How long">Generally up to 7 years</td><td data-label="Good to know">They count less as they get older. Accurate ones can't be removed early.</td></tr>
+<tr><td data-label="What"><strong>Bankruptcy</strong></td><td data-label="How long">Up to 10 years</td><td data-label="Good to know">You can still rebuild while it's there.</td></tr>
+<tr><td data-label="What"><strong>Mistakes</strong></td><td data-label="How long">Until you dispute them</td><td data-label="Good to know">Anything wrong can be disputed for free. Our <a href="/credit#letter-builder">letter builder</a> writes the letter for you.</td></tr></tbody></table>
+</section>
+
+<section id="real" class="guide-sec cp">
+<div class="head"><h2>Check your real score and reports for free</h2></div>
+<ul>
+<li><strong>Your reports:</strong> get all three for free every week at <a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com<span class="u-visually-hidden"> (opens in a new tab)</span></a>. That's the only official free site.</li>
+<li><strong>A score:</strong> many banks and card companies show you a free score in their app. Look for which version it is (FICO or VantageScore).</li>
+<li><strong>Checking your own credit never hurts your score.</strong></li>
+<li><strong>Found a mistake?</strong> Our free <a href="/credit">credit guide</a> walks you through disputing it, step by step.</li>
+</ul>
+</section>
+
+<section id="faq" class="guide-sec">
+<div class="head"><h2>Common questions</h2></div>
+<div class="faq" data-faq="single">
+<details class="faq__item"><summary>Is this my real score?</summary><div class="faq__a"><p>No. This simulator shows an estimated range for learning. FICO's exact formula is secret, there are many versions of credit scores, and each lender picks which one to use. To see a real score, check your bank or card app, and get your free credit reports at AnnualCreditReport.com.</p></div></details>
+<details class="faq__item"><summary>How do I check my real score for free?</summary><div class="faq__a"><p>Many banks and credit card companies show a free score in their app or online account. Your full credit reports from Equifax, Experian and TransUnion are free every week at AnnualCreditReport.com, the only official free site. Checking your own credit never lowers your score.</p></div></details>
+<details class="faq__item"><summary>How fast can my score go up?</summary><div class="faq__a"><p>Paying down card balances can show up as soon as your cards report the new, lower balance, often within a month or two. Fixing a real error can help once the dispute is finished. Late payments and collections take longer: they count less as they age, and generally fall off after 7 years.</p></div></details>
+<details class="faq__item"><summary>Should I pay someone to fix my credit?</summary><div class="faq__a"><p>No. You can dispute errors yourself for free, and our free letter builder writes the letter for you. Nobody can legally remove accurate, up-to-date negative information from your credit report, no matter what they promise.</p></div></details>
+<details class="faq__item"><summary>Does Breezy see or save my answers?</summary><div class="faq__a"><p>No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your slider positions are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them.</p></div></details>
+</div>
+</section>
+
+<section id="next" class="guide-sec guide-next">
+<div class="head"><p class="eyebrow">Your next step</p><h2>Turn the what-ifs into a plan</h2></div>
+<div class="next-step">
+<div class="next-step__card"><p class="next-step__label">Start with your reports</p><h3>Free credit guide and dispute letters</h3><p>Pull your reports, find mistakes and dispute them yourself with our free letter builder.</p><a class="btn btn--primary btn--sm" href="/credit">Open the credit guide</a></div>
+<div class="next-step__card"><p class="next-step__label">Go from okay to excellent</p><h3>The Road to Excellent Credit</h3><p>A stage-by-stage plan to 740+, with a card balance calculator and a 24-month checklist.</p><a class="btn btn--line btn--sm" href="/credit-roadmap">See the roadmap</a></div>
+<div class="next-step__card"><p class="next-step__label">Find money to pay down cards</p><h3>Budget Basics</h3><p>A simple budget that leaves room for every payment, on time.</p><ul><li><a href="/budget">Budget Basics →</a></li><li><a href="/business-credit">Build Business Credit →</a></li><li><a href="/resources">All 16 free guides →</a></li></ul></div>
+</div>
+</section>
+
+<section id="sources" class="guide-sec">
+<details><summary>Sources</summary><ul class="sources">
+<li>Information checked December 16, 2026. The simulator's math is our own rough model built on FICO's published category weights. It is not FICO's formula.</li>
+<li>myFICO, "What's in my FICO Scores?" (payment history 35%, amounts owed 30%, length of credit history 15%, new credit 10%, credit mix 10%; inquiries count for 12 months and stay 2 years), myfico.com</li>
+<li>myFICO, "What should my credit utilization ratio be?" (below 30%; below 10% can help build and keep a good score), myfico.com</li>
+<li>myFICO, "How to manage credit inquiries" (rate-shopping window of 45 days on newer FICO versions, 14 days on older ones), myfico.com</li>
+<li>myFICO, "What are the minimum requirements for a FICO Score?" (an account open at least 6 months and one reported in the last 6 months), myfico.com</li>
+<li>Experian, "What are the credit score ranges?" (FICO ranges: Poor 300–579, Fair 580–669, Good 670–739, Very Good 740–799, Exceptional 800–850), experian.com</li>
+<li>Consumer Financial Protection Bureau, "How long does information stay on my credit report?" (most negative information 7 years, bankruptcy up to 10; no one can remove accurate negative information; disputing errors is free), consumerfinance.gov</li>
+<li>Federal Trade Commission, "Only scammers say they'll remove all negative information from your credit report" (Aug 2024; free weekly reports at AnnualCreditReport.com), consumer.ftc.gov</li>
+</ul></details>
+</section>
+</div>
+</div>
+<!-- @actionbar -->
+<div class="action-bar" data-action-bar>
+<p class="action-bar__note">We never sell credit repair</p>
+<a class="btn btn--primary" href="/credit">Open the free credit guide</a>
+</div>
+<!-- /@actionbar -->
+</main>
+<!-- @footer -->
+<footer class="site-footer">
+<div class="wrap site-footer__grid">
+<div class="site-footer__brand">
+<img src="/logo-white.svg" alt="Breezy Career Services" width="151" height="46" loading="lazy">
+<p>Career help for every stage, and visibility for small businesses. Breezy Career Services LLC, run by Shawn Breeze.</p>
+<p class="site-footer__place"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22s7-6.6 7-12.5A7 7 0 0 0 5 9.5C5 15.4 12 22 12 22Zm0-10a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span>Based in Homewood, working with clients everywhere. Free guides for everyone, everywhere.</span></p>
+</div>
+<div>
+<h2>Start here</h2>
+<ul>
+<li><a href="/start?for=first-step">First Step (graduates)</a></li>
+<li><a href="/start">Career Launch &amp; Roadmap</a></li>
+<li><a href="/visibility-check">Business intake &amp; free visibility check</a></li>
+<li><a href="/grant-help">Grant help</a></li>
+<li><a href="/government-contracts">Government contracts</a></li>
+<li><a href="/hardship">Hardship help</a></li>
+<li><a href="/community#workshops">Plan a workshop</a></li>
+</ul>
+</div>
+<div>
+<h2>Free resources</h2>
+<ul>
+<li><a href="/resume-templates">Free resume templates</a></li>
+<li><a href="/credit">Free credit help</a></li>
+<li><a href="/job-scams">Spot a job scam</a></li>
+<li><a href="/get-found-on-google">Get found on Google</a></li>
+<li><a href="/resources">All 16 free guides →</a></li>
+</ul>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="tel:+17087623636">(708) 762-3636</a></li>
+<li><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></li>
+<li><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener">Follow us on Facebook<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="/pay">Pay online: PayPal, Venmo or card →</a></li>
+<li><a href="/privacy">Privacy policy</a> · <a href="/terms">Terms and refunds</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap site-footer__bottom">
+<p class="site-footer__fine" data-disclaimer>© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Score estimates are for learning only. We don't offer credit repair and don't charge to dispute anything. Not affiliated with FICO, VantageScore, Equifax, Experian, TransUnion or any lender.</p>
+<div class="site-footer__tools"><button type="button" data-motion-toggle aria-pressed="false">Pause motion</button><button type="button" data-forget>Forget me on this device</button></div>
+</div>
+</footer>
+<!-- /@footer -->
+<!-- Cloudflare Web Analytics --><script>(function(){try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem('breezy_notrack','1');if(/[?&]notrack=0/.test(q))localStorage.removeItem('breezy_notrack');if(localStorage.getItem('breezy_notrack'))return}catch(e){}var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "026a8223f097485a8e2ca4d846d76994"}');document.body.appendChild(s)})();</script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
