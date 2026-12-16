@@ -326,6 +326,17 @@
         "note": "Free, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't sell credit building, tradelines or credit repair, and no vendor named here pays us. Not affiliated with Dun & Bradstreet, Experian, Equifax or any lender or vendor."
+    },
+    "certifications.html": {
+      "section": "resources",
+      "temperature": "t-warm",
+      "guide": "business",
+      "actionbar": {
+        "label": "See free business help",
+        "href": "/small-business-help",
+        "note": "Free, no sign-up"
+      },
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. We don't sell certifications, and no program or certifier named here pays us. Not affiliated with SBA, the State of Illinois, the City of Chicago, Cook County or any certifier."
     }
   }
 }
