@@ -5,17 +5,19 @@
    Answers a (all optional; null/''/'unsure' = Not sure): known '300-579'..'800-850'; pay none|one|several|collection|unsure;
    pastDue no|yes|unsure; lateWhen lt6m|6to24m|2y+|unsure; colWhen lt1y|1to3y|3y+|unsure; colPaid paid|unpaid|unsure;
    mix cards|both|loans; cardDebt, cardLimit ($); utilGuess (%); maxCardUtil 15|40|60|80|95; accountsWithBalance 0|1.5|3.5|6;
-   oldest, avg (years); inq 0..6; newacc 0..4. Scenario-only: _ageAdd (years aged), _cols (collections), _moreLates.
-   Structure: S0 = 850 - penalties (utilization, top card, balances, ages, inquiries, new accounts, mix); score = S0 - payment
-   penalty, which scales with S0 (clean high files lose more). Labels: [FICO] published, [Community] myFICO forums, [Est] ours.
+   oldest, avg (years); inq 0..6; newacc 0..4. Scenario-only (no effect on the estimate): autoLoan, mortgage (booleans,
+   only asked when mix includes loans); otherLoans yes|no|unsure (open loans besides those); _ageAdd, _cols, _moreLates.
+   Score = S0 - payment penalty; S0 = 850 - other penalties; the payment penalty grows with S0.
+   Labels: [FICO] published, [Community] myFICO forums, [Est] ours.
    Keys: F-cat weights; F-min min. criteria; F-2019 FICO 9 example profiles; F-2009 680-vs-780 table; F-inq inquiries;
-   F-col collections; F-hi high scorers; F-est FICO Score Estimator; C-util/C-azeo/C-new/C-age/C-late forum threads.
-   Details: research_notes/FICO simulator calibration/fico_mechanics.md. Test: work/sim/calibrate.js */
+   F-col collections; F-hi high scorers; F-est FICO Score Estimator; F-drop myFICO "score drop after paying off a loan";
+   E-car Experian paying off a car loan (2017, 2025); C-util/C-azeo/C-new/C-age/C-late forum threads.
+   Notes: research_notes/FICO simulator calibration/fico_mechanics.md. Test: work/sim/calibrate.js */
 (function (W) {
   'use strict';
 
   var CFG = {
-    structure: 'penalty',                         // 850 minus penalties (the old 'weighted' structure was retired Dec 2026)
+    structure: 'penalty',                         // 850 minus penalties
     weights: { payment: .35, utilization: .30, length: .15, newCredit: .10, mix: .10 },   // [FICO] F-cat (explanatory copy only)
     bands: [[300, 579, 'Poor'], [580, 669, 'Fair'], [670, 739, 'Good'], [740, 799, 'Very good'], [800, 850, 'Exceptional']],  // [FICO] ranges via Experian
     minScoreAgeYears: .5,                         // [FICO] F-min: needs an account open 6+ months
@@ -23,15 +25,13 @@
 
     /* --- amounts owed --- */
     util: {
-      // aggregate card utilization % -> penalty. [Est] values; shape from [FICO] F-2019 deltas (max-out -118 from 12%,
-      // -76 from 22%, -19 from 51%; pay-down-25% +12 from 12%) with [Community] C-util breakpoints near 9/29/49/69/89%
+      // overall card use % -> penalty. [Est] values; shape from [FICO] F-2019 deltas, [Community] C-util breaks 9/29/49/69/89%
       curve: [[1, 0], [5, 4], [9, 20], [15, 46], [22, 70], [29, 88], [35, 100], [49, 126], [60, 140], [69, 147], [80, 153], [89, 158], [100, 162]],
       zero: 15,                // [Community] C-azeo: all cards at $0 cost ~14-20 vs one small balance
       unsureAssume: 35,        // [Est] % assumed when they have cards but no idea how much they use
-      // most-used single card % -> penalty; only the part above what the overall % already implies is charged,
-      // so answering this optional question never costs points by itself. [Community] C-util 29/49% card thresholds, [Est] values
+      // most-used card % -> penalty, only the part above the overall %. [Community] C-util, [Est] values
       maxCard: [[29, 0], [49, 12], [69, 24], [89, 34], [100, 40]],
-      // accounts (cards and loans) carrying a balance -> penalty. [FICO] F-est buckets, [Est] values (kept small)
+      // accounts with a balance -> penalty. [FICO] F-est buckets, [Est] values
       balances: [[3.5, 0], [6, 8]]
     },
 
@@ -59,8 +59,7 @@
       oneLate: [[500, 20], [600, 26], [670, 34], [740, 44], [800, 75], [850, 95]],
       severalMult: 1.6, severalMin: 30, severalMax: 150,   // [FICO] F-2019 90-day late -123 at 793 (~1.6x a 30-day); [Est]
       moreLateShare: .6,       // [Est] each extra recent late on an already-dirty file adds this share of one late ([FICO] F-2019 Sophia -27)
-      // collection / charge-off: clamp(slope*(S0-600)+base, min, max). [FICO] F-2009 settlement -45..-65 at 680,
-      // -105..-125 at 780; F-2019 Sophia fit. [Est] values; slope kept gentle so dirty files still feel balance changes
+      // collection: clamp(slope*(S0-600)+base, min, max). [FICO] F-2009 (-45..-65 at 680, -105..-125 at 780), F-2019 fit; [Est]
       col: { slope: .3, base: 48, min: 45, max: 140 },
       colSecondShare: .5,      // [Est] a second collection adds half of one (diminishing, but well over 20 points)
       colPaidMult: { paid: .85, unpaid: 1, unsure: 1 },   // [FICO] F-col: FICO 9/10 ignore paid collections, FICO 8 doesn't; [Est] middle ground
@@ -96,7 +95,10 @@
       maxoutAddPct: 35,       // [Est] overall % used rises this much when one card is maxed
       closeLimitShare: .25,   // [Est] share of total limit lost when the oldest card closes
       closeAgeShare: .15,     // [Est] average age drop when the oldest card closes (shows up over time)
-      disputeCap: 80          // [Est] "Fix an error" never shows more than this, and removes only the worst item
+      disputeCap: 80,         // [Est] "Fix an error" never shows more than this, and removes only the worst item
+      // pay off car loan / mortgage: never a gain. [FICO] F-drop, E-car: small temporary dip, mostly if it was the only open
+      // loan. [Est] dip by score; other loans open: 2; "Not sure": halfway; thin +3
+      payoffOnly: [[550, 4], [650, 7], [740, 11], [800, 14]], payoffOther: 2, payoffThin: 3
     }
   };
 
@@ -333,13 +335,25 @@
   }
 
   /* ---------- scenarios ---------- */
-  var NAMES = ['paydown', 'dispute', 'wait', 'newcard', 'limit', 'miss', 'maxout', 'closeoldest', 'collection'];
+  var NAMES = ['paydown', 'dispute', 'wait', 'newcard', 'limit', 'miss', 'maxout', 'closeoldest', 'collection', 'payoffcar', 'payoffhome'];
   function scenario(a, name, params) {
     a = a || {}; params = params || {};
     var est = estimate(a), before = { low: est.low, high: est.high }, s2 = null, why = '', warn = '', delta = null, off = offsetFor(a);
     function no(msg) { return { before: before, after: before, why: msg, available: false, delta: 0 }; }
-    var u = utilPct(a), g = ages(a), c = counts(a);
+    var u = utilPct(a), g = ages(a), c = counts(a), note = '';
     switch (name) {
+      case 'payoffcar': case 'payoffhome':
+        var car = name === 'payoffcar', S = CFG.scen, both = a.autoLoan && a.mortgage, ol = a.otherLoans, what = car ? 'car loan' : 'mortgage';
+        if (!(car ? a.autoLoan : a.mortgage)) return no('You didn\'t say you have a ' + what + '. Change your answers above to try this one.');
+        var only = !both && ol === 'no', maybe = !both && ol !== 'yes' && !only, dip = lerp(S.payoffOnly, est.mid);
+        dip = (only ? dip : maybe ? (dip + S.payoffOther) / 2 : S.payoffOther) + (thin(a) ? S.payoffThin : 0);
+        delta = Math.min(0, -r5(dip)) || 0;
+        why = 'Paying off a ' + what + ' is good for your money, but scores give more weight to open loans in good standing. ' +
+          (only ? 'Since it\'s your only open loan, your score may dip a little for a few months.' : maybe ? 'If it was your only open loan, your score may dip a little for a few months.' : 'You\'d still have another open loan, so any dip should be small.') +
+          ' The paid-off ' + (car ? 'loan' : 'mortgage') + ' stays on your report as positive history for up to 10 years.' +
+          (!hasCards(a) && only ? ' With no cards, you\'d have no open accounts left, so keep one open and in use.' : '');
+        note = 'Never skip a payment to protect your score. A late payment hurts far more.';
+        break;
       case 'paydown':
         if (!hasCards(a)) return no('You don\'t have credit cards, so there\'s no card balance to pay down.');
         if (knowsDollars(a)) {
@@ -366,7 +380,7 @@
         break;
       case 'newcard':
         s2 = copy(a, { inq: Math.min(6, c[0] + 1), newacc: Math.min(4, c[1] + 1), avg: Math.max(.25, g[1] * CFG.scen.newCardAvgShare) });
-        // short term only: the extra limit (and, for loans-only files, having a card at all) is a separate note, not in the number
+        // short term only; the extra limit is a note, not in the number
         var later = copy(s2, {}), lim = CFG.scen.newCardLimit;
         if (knowsDollars(a)) later.cardLimit = a.cardLimit + lim;
         else if (!hasCards(a)) { later.mix = 'both'; later.cardDebt = 20; later.cardLimit = lim; }
@@ -414,7 +428,7 @@
     if (delta === null) delta = r5(raw(s2, off) - raw(a, off));
     var after = { low: clampS(before.low + delta), high: clampS(before.high + delta) };
     if (after.high - after.low < 20) { if (after.high === 850) after.low = 830; else after.high = Math.min(850, after.low + 20); }
-    return { before: before, after: after, why: why, available: true, delta: delta, warn: warn, band: bandText(after.low, after.high), bandIndex: bandIndex((after.low + after.high) / 2) };
+    return { before: before, after: after, why: why, available: true, delta: delta, warn: warn, note: note, band: bandText(after.low, after.high), bandIndex: bandIndex((after.low + after.high) / 2) };
   }
 
   W.BreezyCreditModel = { estimate: estimate, levers: levers, quickWins: quickWins, scenario: scenario, scenarioNames: NAMES, bands: CFG.bands, config: CFG,

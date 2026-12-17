@@ -12,7 +12,7 @@
   var $ = function (s, c) { return (c || d).querySelector(s); }, $$ = function (s, c) { return [].slice.call((c || d).querySelectorAll(s)); };
   var form = $('[data-form]', box), out = $('[data-sim-out]'), tryBox = $('[data-try]'), sum = $('[data-summary]'), live = $('[data-live]');
   var STEPS = $$('.q', form), mq = W.matchMedia('(max-width: 59.99em)');
-  var RADIOS = ['pay', 'pastDue', 'lateWhen', 'colWhen', 'colPaid', 'mix', 'utilGuess', 'maxCardUtil', 'accountsWithBalance', 'oldest', 'avg', 'inq', 'newacc', 'known'];
+  var RADIOS = ['pay', 'pastDue', 'lateWhen', 'colWhen', 'colPaid', 'mix', 'loanType', 'otherLoans', 'utilGuess', 'maxCardUtil', 'accountsWithBalance', 'oldest', 'avg', 'inq', 'newacc', 'known'];
 
   /* ---------- state ---------- */
   var ans = {}, mode = 'intro', cur = 0, done = false, guessMode = false, scen = null, scenParam = null, revealed = false;
@@ -28,6 +28,7 @@
   function has(k) { return ans[k] !== undefined && ans[k] !== null; }
   function isLate() { return ans.pay === 'one' || ans.pay === 'several' || ans.pay === 'collection'; }
   function cards() { return ans.mix !== 'loans'; }
+  function loans() { return ans.mix === 'both' || ans.mix === 'loans'; }
   function numOr(v) { return v === undefined || v === null || v === 'unsure' || v === '' ? null : parseFloat(v); }
 
   /* answers for the model (documented at the top of credit-sim-model.js) */
@@ -41,18 +42,19 @@
       a.utilGuess = guessMode ? numOr(ans.utilGuess) : null;
       a.maxCardUtil = numOr(ans.maxCardUtil);
     }
+    if (loans()) { var lt = ans.loanType; a.autoLoan = lt === 'car' || lt === 'both'; a.mortgage = lt === 'home' || lt === 'both'; a.otherLoans = ans.otherLoans || 'unsure'; }
     a.accountsWithBalance = numOr(ans.accountsWithBalance);
     a.oldest = numOr(ans.oldest); a.avg = numOr(ans.avg); a.inq = numOr(ans.inq); a.newacc = numOr(ans.newacc);
     return a;
   }
 
   /* ---------- which steps/groups apply ---------- */
-  function stepOn(q) { var c = q.dataset.if; return !c || (c === 'cards' && cards()); }
+  function stepOn(q) { var c = q.dataset.if; return !c || (c === 'cards' && cards()) || (c === 'loans' && loans()); }
   function visibleSteps() { return STEPS.filter(stepOn); }
   function syncConditional() {
     $$('[data-if]', form).forEach(function (g) {
       if (g.classList.contains('q')) return;
-      var c = g.dataset.if, on = c === 'late' ? isLate() : c === 'collection' ? ans.pay === 'collection' : true;
+      var c = g.dataset.if, on = c === 'late' ? isLate() : c === 'collection' ? ans.pay === 'collection' : c === 'loan' ? /^(car|home|both)$/.test(ans.loanType) : true;
       if (g.hidden === on) g.hidden = !on;
     });
     $('[data-money]', form).classList.toggle('is-off', guessMode);
@@ -164,6 +166,9 @@
     return null;
   }
   function renderTry(a) {
+    var sh = { payoffcar: a && a.autoLoan, payoffhome: a && a.mortgage };
+    $$('[data-scen^=payoff]', tryBox).forEach(function (b) { b.hidden = !sh[b.dataset.scen]; if (b.hidden && scen === b.dataset.scen) scen = null; });
+    $('[data-loan-scen]', tryBox).hidden = !(sh.payoffcar || sh.payoffhome);
     $$('[data-scen]', tryBox).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.scen === scen)); b.setAttribute('aria-disabled', String(!a)); });
     if (!a) { tPar.hidden = true; tOut.innerHTML = '<p class="whatif__idle">Answer the questions first, then tap a change.</p>'; return; }
     if (!scen) { tPar.hidden = true; tOut.innerHTML = '<p class="whatif__idle">Tap a change above to see your before and after.</p>'; return; }
@@ -181,7 +186,7 @@
     var dl = r.delta, word = dl === 0 ? 'About the same in this simulator.' : 'Might move about <span class="' + (dl > 0 ? 'up' : 'down') + '">' + (dl > 0 ? '+' : '−') + Math.abs(dl) + ' points</span> in this simulator.';
     tOut.innerHTML = '<div class="ba"><div class="ba__c"><small>Now</small><b>' + r.before.low + '–' + r.before.high + '</b></div><span class="ba__arrow" aria-hidden="true">→</span>' +
       '<div class="ba__c ba__c--after"><small>After</small><b>' + r.after.low + '–' + r.after.high + '</b><em>' + esc(r.band) + '</em></div></div>' +
-      '<p class="ba__move">' + word + '</p><p class="ba__why">' + esc(r.why) + '</p>' +
+      '<p class="ba__move">' + word + '</p><p class="ba__why">' + esc(r.why) + '</p>' + (r.note ? '<p class="ba__warn"><strong>' + esc(r.note) + '</strong></p>' : '') +
       (r.warn === 'only-if-wrong' ? '<p class="ba__warn"><strong>Only if it\'s really an error.</strong> Dispute errors for free with our <a href="/credit#letter-builder">letter builder</a>. Anyone who promises to remove accurate items is scamming you.</p>' : '');
   }
   tryBox.addEventListener('click', function (e) {
@@ -193,11 +198,11 @@
   tPar.addEventListener('change', function (e) { var i = +e.target.value; if (tPar._list && tPar._list[i]) { scenParam = tPar._list[i][0]; renderTry(model()); } });
 
   /* ---------- answers summary (phone, after the result) ---------- */
-  var LBL = { pay: 'Late payments', mix: 'Kinds of credit', debt: 'Card balances', maxcard: 'Most-used card', balances: 'Accounts with a balance', age: 'Age of accounts', newcredit: 'Applications', known: 'Real score' };
+  var LBL = { pay: 'Late payments', mix: 'Kinds of credit', loans: 'Car loan or mortgage', debt: 'Card balances', maxcard: 'Most-used card', balances: 'Accounts with a balance', age: 'Age of accounts', newcredit: 'Applications', known: 'Real score' };
   function radioText(n) { var r = $('input[name="' + n + '"]:checked', form); return r ? r.nextElementSibling.textContent : ''; }
   function stepText(k) {
     if (k === 'debt') { if (guessMode) return radioText('utilGuess') || 'Not answered'; var dbt = parseMoney(ans.cardDebt), l = parseMoney(ans.cardLimit); return dbt !== null && l ? money(dbt) + ' of ' + money(l) : 'Not answered'; }
-    var q = form.querySelector('[data-step="' + k + '"]'), parts = $$('.q__group', q).filter(function (g) { return !g.hidden; }).map(function (g) { return radioText(g.dataset.g); }).filter(Boolean);
+    var q = form.querySelector('[data-step="' + k + '"]'), parts = $$('.q__group', q).filter(function (g) { return !g.hidden; }).map(function (g) { var t = radioText(g.dataset.g); return t && g.dataset.g === 'otherLoans' ? 'other loans: ' + t.toLowerCase() : t; }).filter(Boolean);
     return parts.join(', ') || (q.hasAttribute('data-optional') ? 'Skipped' : 'Not answered');
   }
   function renderSummary() {
@@ -257,9 +262,9 @@
   /* ---------- starter profiles ---------- */
   var PROFILES = {
     starting: { pay: 'none', mix: 'cards', cardDebt: '150', cardLimit: '500', maxCardUtil: '40', accountsWithBalance: '1.5', oldest: '0.75', avg: '0.5', inq: '1', newacc: '1', known: '' },
-    rebuilding: { pay: 'collection', pastDue: 'no', lateWhen: '6to24m', colWhen: '1to3y', colPaid: 'unpaid', mix: 'both', cardDebt: '900', cardLimit: '1500', maxCardUtil: '80', accountsWithBalance: '3.5', oldest: '7', avg: '4', inq: '2', newacc: '1', known: '' },
-    maxed: { pay: 'one', pastDue: 'no', lateWhen: '6to24m', mix: 'both', cardDebt: '4600', cardLimit: '5000', maxCardUtil: '95', accountsWithBalance: '3.5', oldest: '7', avg: '4', inq: '2', newacc: '0', known: '' },
-    '740': { pay: 'none', mix: 'both', cardDebt: '2400', cardLimit: '12000', maxCardUtil: '40', accountsWithBalance: '3.5', oldest: '14', avg: '7.5', inq: '1', newacc: '0', known: '' }
+    rebuilding: { pay: 'collection', pastDue: 'no', lateWhen: '6to24m', colWhen: '1to3y', colPaid: 'unpaid', mix: 'both', loanType: 'car', otherLoans: 'no', cardDebt: '900', cardLimit: '1500', maxCardUtil: '80', accountsWithBalance: '3.5', oldest: '7', avg: '4', inq: '2', newacc: '1', known: '' },
+    maxed: { pay: 'one', pastDue: 'no', lateWhen: '6to24m', mix: 'both', loanType: 'car', otherLoans: 'yes', cardDebt: '4600', cardLimit: '5000', maxCardUtil: '95', accountsWithBalance: '3.5', oldest: '7', avg: '4', inq: '2', newacc: '0', known: '' },
+    '740': { pay: 'none', mix: 'both', loanType: 'both', otherLoans: 'no', cardDebt: '2400', cardLimit: '12000', maxCardUtil: '40', accountsWithBalance: '3.5', oldest: '14', avg: '7.5', inq: '1', newacc: '0', known: '' }
   };
   function useProfile(k) {
     ans = JSON.parse(JSON.stringify(PROFILES[k])); guessMode = false; done = true; scen = null; revealed = false;
