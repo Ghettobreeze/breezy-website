@@ -69,7 +69,7 @@
   let dlg, input, list, status, opener, timer;
   const item = (u, t, y, dsc) => `<li><a href="${esc(u)}">${y && TYPE[y] ? `<span class="sx__y${y === 'paid' ? ' sx__y--paid' : ''}">${TYPE[y]}</span>` : ''}<span class="sx__t">${esc(t)}</span>${dsc ? `<span class="sx__d">${esc(dsc)}</span>` : ''}</a></li>`;
   const popular = () => POPULAR.map(([u, t, y]) => item(u, t, y)).join('');
-  const help = '<p class="sx__help">Can\'t find it? Call or text <a href="tel:+17087623636">(708) 762-3636</a> or email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a>. A real person will help.</p>';
+  const help = '<p class="sx__help">Can\'t find it? Call or text <a href="tel:+17083947489">(708) 394-7489</a> or email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a>. A real person will help.</p>';
 
   function render() {
     const q = input.value.trim();

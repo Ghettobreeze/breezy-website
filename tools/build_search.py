@@ -107,7 +107,7 @@ TOOLS = [
     ("/job-seekers-toolkit#tracker", "Job search tracker", "A free spreadsheet to track your applications.", "job search tracker spreadsheet applications"),
 ]
 EXTRA = [
-    ("tel:+17087623636", "Call or text Breezy: (708) 762-3636", "Talk to a real person.", "contact phone call text number reach talk", "contact"),
+    ("tel:+17083947489", "Call or text Breezy: (708) 394-7489", "Talk to a real person.", "contact phone call text number reach talk", "contact"),
     ("mailto:breezycareerservices@gmail.com", "Email Breezy", "breezycareerservices@gmail.com", "contact email reach question", "contact"),
     ("/pay", "Pay online", "PayPal, Venmo or card.", "pay invoice payment paypal venmo card", "other"),
     ("/hardship", "Hardship help", "Money tight? Tell us what you can pay. No proof needed.", "hardship cant afford discount payment plan free help", "other"),
