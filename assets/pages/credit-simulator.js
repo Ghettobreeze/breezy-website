@@ -1,140 +1,338 @@
-/* Credit score simulator for /credit-simulator. Educational what-if model, NOT FICO's formula.
-   Built on FICO's published category weights (payment 35, amounts owed 30, length 15, new credit 10, mix 10).
-   Nothing leaves the page; slider positions are remembered in localStorage under "breezy:" (cleared by Forget me). */
+/* /credit-simulator UI. Talks to the scoring model only through window.BreezyCreditModel (credit-sim-model.js):
+   estimate(answers), levers(answers), scenario(answers, name, params).
+   Phone (<60em): one question per screen with Back/Next and no score until the last answer.
+   Desktop: the whole form beside a sticky result card that appears once the required answers are in.
+   Private: answers are remembered only in this browser (localStorage "breezy:credit-sim"); "Forget me" clears them.
+   Share sends only the page URL, never answers. */
 (function () {
-  var box = document.querySelector('[data-sim]'); if (!box) return;
-  var d = document, KEY = 'breezy:credit-sim';
-  var out = d.querySelector('[data-sim-out]'), tryBox = d.querySelector('[data-try]');
-  var DEF = { known: '', pay: 'none', mix: 'cards', util: 30, oldest: 3.5, avg: 1.5, inq: 1, newacc: 0 };
-  var W = { pay: .35, util: .30, len: .15, nc: .10, mix: .10 };
-  var BANDS = [[300, 579, 'Poor'], [580, 669, 'Fair'], [670, 739, 'Good'], [740, 799, 'Very good'], [800, 850, 'Exceptional']];
-
-  /* ---------- model: each part scored 0..1, weighted, mapped to 300..850 ---------- */
-  function lerp(pts, x) { // piecewise-linear through [x,y] points
-    if (x <= pts[0][0]) return pts[0][1];
-    for (var i = 1; i < pts.length; i++) if (x <= pts[i][0]) { var a = pts[i - 1], b = pts[i]; return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); }
-    return pts[pts.length - 1][1];
-  }
-  var PAY = { none: 1, one: .62, several: .4, collection: .28 };
-  function fPay(s) { return PAY[s.pay] + (s.aged || 0); }
-  function fUtil(s) { if (s.mix === 'loans') return .7; if (s.util <= 0) return .9; return lerp([[1, 1], [9, 1], [30, .72], [50, .45], [75, .22], [100, .05]], s.util); }
-  function fLen(s) { return .5 * lerp([[0, .02], [.5, .08], [1, .18], [2, .32], [4, .5], [7, .68], [10, .8], [15, .9], [25, 1]], s.oldest) + .5 * lerp([[0, .02], [1, .15], [2, .32], [4, .55], [7, .75], [10, .88], [15, 1]], s.avg); }
-  function fNew(s) { return .5 * [1, .85, .72, .6, .5, .4, .3][Math.min(s.inq, 6)] + .5 * [1, .8, .62, .48, .36][Math.min(s.newacc, 4)]; }
-  var MIX = { both: 1, cards: .65, loans: .55 };
-  // mild curve so middling answers don't land too high, plus a thin-file nudge for files under 2 years old (our own calibration)
-  function score(s) { var S = W.pay * Math.min(1, fPay(s)) + W.util * fUtil(s) + W.len * fLen(s) + W.nc * fNew(s) + W.mix * MIX[s.mix];
-    return 300 + 550 * Math.pow(S, 1.05) - 40 * Math.max(0, (2 - s.oldest) / 2); }
-  function r5(x) { return Math.round(x / 5) * 5; }
-  function clamp(x) { return Math.max(300, Math.min(850, x)); }
-  function rangeOf(mid) { return [clamp(r5(mid - 25)), clamp(r5(mid + 25))]; }
-  function band(x) { for (var i = 0; i < BANDS.length; i++) if (x <= BANDS[i][1]) return i; return 4; }
-  function bandText(lo, hi) { var a = band(lo), b = band(hi); return a === b ? BANDS[a][2] : BANDS[a][2] + ' to ' + BANDS[b][2].toLowerCase(); }
-  function copy(s, o) { var n = {}, k; for (k in s) n[k] = s[k]; for (k in o) n[k] = o[k]; return n; }
-  function pts(n) { n = Math.round(n); return (n >= 0 ? '+' : '−') + Math.abs(n); }
+  'use strict';
+  var d = document, W = window, M = W.BreezyCreditModel;
+  var box = d.querySelector('[data-sim]'); if (!box || !M) return;
+  var KEY = 'breezy:credit-sim', URL_ = 'https://breezycareerservices.com/credit-simulator';
+  var $ = function (s, c) { return (c || d).querySelector(s); }, $$ = function (s, c) { return [].slice.call((c || d).querySelectorAll(s)); };
+  var form = $('[data-form]', box), out = $('[data-sim-out]'), tryBox = $('[data-try]'), sum = $('[data-summary]'), live = $('[data-live]');
+  var STEPS = $$('.q', form), mq = W.matchMedia('(max-width: 59.99em)');
+  var RADIOS = ['pay', 'pastDue', 'lateWhen', 'colWhen', 'colPaid', 'mix', 'utilGuess', 'maxCardUtil', 'accountsWithBalance', 'oldest', 'avg', 'inq', 'newacc', 'known'];
 
   /* ---------- state ---------- */
-  var st = copy(DEF, {});
-  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved && typeof saved === 'object') for (var k in DEF) if (k in saved) st[k] = saved[k]; } catch (e) {}
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
-  var NUM = { util: 1, oldest: 1, avg: 1, inq: 1, newacc: 1 };
-
-  function paint() { // controls <- state
-    box.querySelectorAll('[data-k]').forEach(function (el) {
-      var k = el.dataset.k;
-      if (el.type === 'radio') el.checked = el.value === String(st[k]);
-      else el.value = String(st[k]);
-    });
+  var ans = {}, mode = 'intro', cur = 0, done = false, guessMode = false, scen = null, scenParam = null, revealed = false;
+  function load() {
+    try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2 && s.ans) { ans = s.ans; done = !!s.done; guessMode = !!s.guess; } } catch (e) {}
   }
-  function readAll() {
-    box.querySelectorAll('[data-k]').forEach(function (el) {
-      var k = el.dataset.k;
-      if (el.type === 'radio') { if (el.checked) st[k] = el.value; }
-      else st[k] = NUM[k] ? parseFloat(el.value) : el.value;
-    });
+  function save() { try { localStorage.setItem(KEY, JSON.stringify({ v: 2, ans: ans, done: done, guess: guessMode })); } catch (e) {} }
+
+  /* ---------- helpers ---------- */
+  function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+  function parseMoney(v) { var t = String(v || '').replace(/[^0-9.]/g, ''); if (!t) return null; var n = parseFloat(t); return isFinite(n) ? n : null; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function has(k) { return ans[k] !== undefined && ans[k] !== null; }
+  function isLate() { return ans.pay === 'one' || ans.pay === 'several' || ans.pay === 'collection'; }
+  function cards() { return ans.mix !== 'loans'; }
+  function numOr(v) { return v === undefined || v === null || v === 'unsure' || v === '' ? null : parseFloat(v); }
+
+  /* answers for the model (documented at the top of credit-sim-model.js) */
+  function model() {
+    var a = { known: ans.known || '', pay: ans.pay || 'unsure', mix: ans.mix || 'cards' };
+    if (isLate()) { a.pastDue = ans.pastDue || 'unsure'; a.lateWhen = ans.lateWhen || 'unsure'; }
+    if (ans.pay === 'collection') { a.colWhen = ans.colWhen || 'unsure'; a.colPaid = ans.colPaid || 'unsure'; }
+    if (cards()) {
+      if (!guessMode) { a.cardDebt = parseMoney(ans.cardDebt); a.cardLimit = parseMoney(ans.cardLimit); }
+      else { a.cardDebt = null; a.cardLimit = null; }
+      a.utilGuess = guessMode ? numOr(ans.utilGuess) : null;
+      a.maxCardUtil = numOr(ans.maxCardUtil);
+    }
+    a.accountsWithBalance = numOr(ans.accountsWithBalance);
+    a.oldest = numOr(ans.oldest); a.avg = numOr(ans.avg); a.inq = numOr(ans.inq); a.newacc = numOr(ans.newacc);
+    return a;
   }
 
-  /* ---------- levers ---------- */
-  function levers(s, base) {
-    var L = [];
-    if (s.mix !== 'loans' && s.util >= 10) L.push({ g: score(copy(s, { util: 7 })) - base, h: s.util >= 30
-      ? '<strong>Get your card balances under 30%, ideally under 10%.</strong> This is usually your fastest move. It can show up as soon as your cards report the lower balance. <a href="/credit-roadmap#calc">Use the balance calculator</a>.'
-      : '<strong>Get your card balances under 10%.</strong> You\'re under 30% already. Paying before your statement closes gets you lower.' });
-    if (s.pay !== 'none') L.push({ g: score(copy(s, { pay: 'none' })) - base, err: 1, h: '<strong>Check all three reports for mistakes.</strong> If a late payment or collection is wrong, dispute it for free with our <a href="/credit#letter-builder">letter builder</a>. If it\'s accurate, it can stay up to 7 years, but it counts less as it gets older.' });
-    else L.push({ g: base - score(copy(s, { pay: 'one' })), keep: 1, h: '<strong>Keep every payment on time.</strong> Set autopay for at least the minimum. One late payment can undo more than everything else on this list.' });
-    if (s.inq > 0 || s.newacc > 0) L.push({ g: score(copy(s, { inq: 0, newacc: 0 })) - base, h: '<strong>Pause new applications.</strong> Inquiries only count for 12 months, and new accounts weigh less as they age.' });
-    if (s.mix === 'loans') L.push({ g: score(copy(s, { mix: 'both', util: 5 })) - base, h: '<strong>No credit cards?</strong> One no-fee secured card, used for one small bill and paid in full, can help. See the <a href="/credit-roadmap">roadmap</a> for how to pick one.' });
-    L.push({ g: score(copy(s, { oldest: s.oldest + 2, avg: s.avg + 2 })) - base, h: '<strong>Keep your oldest accounts open and let time work.</strong> You can\'t rush this part, and closing an old card can hurt.' });
-    L.sort(function (a, b) { return b.g - a.g; });
-    return L.slice(0, 3).map(function (l) {
-      var n = Math.round(l.g / 5) * 5, tag = n < 5 ? '' : l.keep ? 'protects about ' + n + ' points here' : l.err ? 'up to about +' + n + ' here, if it\'s an error' : 'up to about +' + n + ' here';
-      return '<li>' + l.h + (tag ? ' <span class="sim__pts">(' + tag + ')</span>' : '') + '</li>';
-    }).join('');
+  /* ---------- which steps/groups apply ---------- */
+  function stepOn(q) { var c = q.dataset.if; return !c || (c === 'cards' && cards()); }
+  function visibleSteps() { return STEPS.filter(stepOn); }
+  function syncConditional() {
+    $$('[data-if]', form).forEach(function (g) {
+      if (g.classList.contains('q')) return;
+      var c = g.dataset.if, on = c === 'late' ? isLate() : c === 'collection' ? ans.pay === 'collection' : true;
+      if (g.hidden === on) g.hidden = !on;
+    });
+    $('[data-money]', form).classList.toggle('is-off', guessMode);
+    var gg = $('#g-utilGuess'); gg.hidden = !guessMode;
+    var t = $('[data-guess-toggle]'); t.setAttribute('aria-expanded', String(guessMode));
+    t.textContent = guessMode ? 'I know the dollars after all' : 'I\'m not sure of the dollars';
+    STEPS.forEach(function (q) { q.hidden = !stepOn(q); });
+  }
+  /* required groups still missing in a step -> [{name, el}] */
+  function missing(q) {
+    var m = [];
+    if (q.hasAttribute('data-optional')) return m;
+    $$('.q__group', q).forEach(function (g) {
+      if (g.hidden || g.closest('[hidden]')) return;
+      var n = g.dataset.g; if (!has(n) || ans[n] === '') { if (n !== 'known') m.push({ name: n, el: g }); }
+    });
+    if (q.dataset.step === 'debt' && !guessMode) {
+      var dbt = parseMoney(ans.cardDebt), lim = parseMoney(ans.cardLimit);
+      if (dbt === null || lim === null) m.push({ name: 'money', msg: 'Add both numbers, or tap "I\'m not sure of the dollars."' });
+      else if (lim <= 0) m.push({ name: 'money', msg: 'Your total limits need to be more than $0. If you have no cards, go back and pick "Loans only."' });
+    }
+    return m;
+  }
+  function allMissing() { var n = 0; visibleSteps().forEach(function (q) { n += missing(q).length; }); return n; }
+  function requiredDone() { return allMissing() === 0; }
+
+  /* ---------- paint inputs from state ---------- */
+  function paint() {
+    RADIOS.forEach(function (n) { $$('input[name="' + n + '"]', form).forEach(function (r) { r.checked = has(n) && r.value === String(ans[n]); }); });
+    $('#sim-debt').value = ans.cardDebt ? Number(parseMoney(ans.cardDebt)).toLocaleString('en-US') : '';
+    $('#sim-limit').value = ans.cardLimit ? Number(parseMoney(ans.cardLimit)).toLocaleString('en-US') : '';
+    syncConditional(); utilLine();
+  }
+  function utilLine() {
+    var o = $('[data-util-out]'), dbt = parseMoney(ans.cardDebt), lim = parseMoney(ans.cardLimit);
+    if (dbt === null || lim === null || lim <= 0) { o.textContent = ''; return; }
+    var p = dbt / lim * 100;
+    o.innerHTML = p > 100 ? 'That\'s <b>more than</b> your limits (about ' + Math.round(p) + '%).' : 'That\'s about <b>' + Math.round(p) + '%</b> of your limits.' + (p >= 30 ? ' Under 30% helps.' : p >= 10 ? ' Under 10% is even better.' : ' Nice and low.');
   }
 
   /* ---------- result ---------- */
-  var elR = out.querySelector('[data-r]'), elB = out.querySelector('[data-band]'), elHit = out.querySelector('[data-hit]'),
-      elAl = out.querySelector('[data-alerts]'), elLv = out.querySelector('[data-levers]');
+  var elR = $('[data-r]'), elB = $('[data-band]'), zone = $('[data-zone]'), body = $('[data-body]'), empty = $('[data-empty]'), main = $('[data-main]');
   function pos(x) { return (x - 300) / 550 * 100; }
+  var BC = ['#D2695C', '#DE9A4B', '#D8C063', '#7CB98F', '#47A672'];
+  var FN = { payment: 'Payment history', utilization: 'Card balances', length: 'Length of history', newCredit: 'New credit', mix: 'Credit mix' };
+  var ORDER = { Hurting: 0, OK: 1, Strong: 2 };
+  var lastSaid = '', liveT;
+  function showResult() { return mq.matches ? done && mode === 'result' : requiredDone(); }
   function render() {
-    box.querySelector('[data-o="util"]').textContent = st.util + '%';
-    box.querySelector('[data-o="inq"]').textContent = st.inq >= 6 ? '6 or more' : String(st.inq);
-    box.querySelector('[data-o="newacc"]').textContent = st.newacc >= 4 ? '4 or more' : String(st.newacc);
-    var uw = box.querySelector('[data-util-wrap]'), noCards = st.mix === 'loans';
-    uw.style.opacity = noCards ? '.45' : ''; box.querySelector('#sim-util').disabled = noCards;
-    var mid = score(st), r = rangeOf(mid);
-    elR.textContent = r[0] + '–' + r[1];
-    var mini = box.querySelector('[data-mini]'); if (mini) mini.textContent = r[0] + '–' + r[1];
-    elB.textContent = bandText(r[0], r[1]); elB.dataset.b = band((r[0] + r[1]) / 2);
-    elHit.style.left = pos(r[0]) + '%'; elHit.style.width = Math.max(2, pos(r[1]) - pos(r[0])) + '%';
-    var al = [];
-    if (st.known) { var k = st.known.split('-'); al.push('You said your real score is about <strong>' + k[0] + '–' + k[1] + '</strong>. Real numbers beat our guess, so "Try a change" starts from yours.'); }
-    if (st.oldest < .5) al.push('With no account open 6 months yet, you may not have a FICO score at all. FICO needs at least one account open 6 months or more.');
-    if (noCards) al.push('No credit cards, so card balances don\'t apply. We left that slider out.');
-    elAl.innerHTML = al.map(function (a) { return '<p class="sim__alert">' + a + '</p>'; }).join('');
-    elLv.innerHTML = levers(st, mid);
-    renderTry(mid);
-    save();
-  }
-
-  /* ---------- try a change ---------- */
-  var chg = tryBox.querySelector('[data-change]'), tgt = tryBox.querySelector('[data-target]'),
-      tWrap = tryBox.querySelector('[data-target-wrap]'), tOut = tryBox.querySelector('[data-try-out]');
-  var AGE = { one: .08, several: .08, collection: .07, none: 0 };
-  function renderTry(mid) {
-    var c = chg.value, s2, why;
-    tWrap.hidden = c !== 'pay';
-    tryBox.querySelector('[data-o="target"]').textContent = tgt.value + '%';
-    if (c === 'pay') {
-      if (st.mix === 'loans') { tOut.innerHTML = '<p>You picked "loans only," so there are no card balances to pay down. Try another change.</p>'; return; }
-      if (+tgt.value >= st.util) { tOut.innerHTML = '<p>Your balances are at ' + st.util + '% now. Slide "Pay balances down to" lower than that to see what paying down might do.</p>'; return; }
-      s2 = copy(st, { util: parseFloat(tgt.value) });
-      why = 'Scores look at the balance your cards last reported. Once the lower balance reports, often within a month or two, the score can reflect it. Paying before your statement closes is what gets reported.';
-    } else if (c === 'dispute') {
-      if (st.pay === 'none') { tOut.innerHTML = '<p>You picked "no late payments," so there\'s nothing to dispute here. Still, check your reports: mistakes are common, and fixing one is free.</p>'; return; }
-      s2 = copy(st, { pay: 'none' });
-      why = '<strong>Only if it\'s really an error.</strong> You can dispute anything wrong for free with our <a href="/credit#letter-builder">letter builder</a>. Nobody can legally remove accurate, up-to-date negative information, and it can stay up to 7 years.';
-    } else if (c === 'wait') {
-      s2 = copy(st, { oldest: st.oldest + 1, avg: st.avg + 1, inq: 0, newacc: 0, aged: AGE[st.pay] });
-      why = 'This assumes every payment is on time, balances stay the same, and you don\'t apply for anything. Inquiries stop counting after 12 months (they stay on your report 2 years). Late payments count less as they age but generally stay up to 7 years.';
-    } else {
-      s2 = copy(st, { inq: Math.min(6, st.inq + 1), newacc: Math.min(4, st.newacc + 1), avg: Math.max(.25, st.avg * .8), mix: st.mix === 'loans' ? 'both' : st.mix });
-      why = 'A new application usually means a small, short dip: a hard inquiry, plus a newer average age. Later, the extra limit can help if you keep balances low, but we can\'t know your new limit, so it isn\'t counted here. Only apply for credit you need.';
+    syncConditional(); utilLine();
+    var ready = mq.matches ? done : requiredDone();
+    var a = model();
+    empty.hidden = ready; body.hidden = !ready; main.hidden = !ready;
+    if (!ready) {
+      var n = allMissing();
+      $('[data-count]').textContent = n ? n + ' answer' + (n === 1 ? '' : 's') + ' to go.' : '';
+      revealed = false; zone.style.left = '0%'; zone.style.width = '0%';
+      renderTry(null); save(); return;
     }
-    var delta = r5(score(s2) - mid), from, to;
-    if (st.known) { var k = st.known.split('-'); from = [+k[0], +k[1]]; } else from = rangeOf(mid);
-    to = [clamp(from[0] + delta), clamp(from[1] + delta)];
-    var cls = delta > 0 ? 'up' : delta < 0 ? 'down' : '';
-    var word = delta === 0 ? 'about the same' : '<span class="' + cls + '">about ' + pts(delta) + ' points</span>';
-    tOut.innerHTML = '<p class="sim-try__move">' + from[0] + '–' + from[1] + ' → ' + to[0] + '–' + to[1] + '</p>' +
-      '<p>Might move ' + word + ' in this simulator' + (to[0] !== from[0] && band((to[0] + to[1]) / 2) !== band((from[0] + from[1]) / 2) ? ', into <strong>' + BANDS[band((to[0] + to[1]) / 2)][2] + '</strong>' : '') + '. A rough guess, not a promise.</p>' +
-      '<p>' + why + '</p>';
+    var e = M.estimate(a);
+    elR.innerHTML = e.low + '<span class="dash">–</span>' + e.high;
+    elB.textContent = e.band; elB.style.setProperty('--bc', BC[e.bandIndex]);
+    $$('[data-body] .scale__seg', out).forEach(function (s, i) { var lo = M.bands[i][0], hi = M.bands[i][1]; s.classList.toggle('is-on', e.high >= lo && e.low <= hi); });
+    var L = pos(e.low) + '%', Wd = Math.max(3, pos(e.high) - pos(e.low)) + '%';
+    if (!revealed && out.offsetParent) {   // the one motion moment: the range zone slides into place
+      revealed = true; zone.classList.add('is-reveal'); zone.style.left = '0%'; zone.style.width = Wd;
+      void zone.offsetWidth; requestAnimationFrame(function () { zone.style.left = L; setTimeout(function () { zone.classList.remove('is-reveal'); }, 900); });
+    } else { zone.style.left = L; zone.style.width = Wd; }
+    var wEl = $('[data-width]'); wEl.textContent = e.widthReason || ''; wEl.hidden = !e.widthReason;
+    var notes = e.notes.slice();
+    if (a.known) notes.unshift('You told us your real score is about ' + a.known.replace('-', ' to ') + '. Real numbers beat our guess, so we built around it.');
+    $('[data-notes]').innerHTML = notes.map(function (t) { return '<p class="res__alert">' + esc(t) + '</p>'; }).join('');
+    var f = Object.keys(e.factors).sort(function (x, y) { return ORDER[e.factors[x].rating] - ORDER[e.factors[y].rating]; });
+    $('[data-factors]').innerHTML = f.map(function (k) { var x = e.factors[k]; return '<li><b>' + FN[k] + '</b><span class="rate rate--' + x.rating + '">' + x.rating + '</span><p>' + esc(x.note) + '</p></li>'; }).join('');
+    var mv = M.levers(a).slice(0, 3);
+    $('[data-moves-h]').textContent = mv.length === 3 ? 'Your top 3 moves' : 'Your top moves';
+    $('[data-moves]').innerHTML = mv.map(moveHTML).join('');
+    $('[data-date]').textContent = 'on ' + new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    renderTry(a); renderSummary(); save();
+    var say = 'Estimated range ' + e.low + ' to ' + e.high + ', ' + e.band + '.';
+    clearTimeout(liveT); liveT = setTimeout(function () { if (say !== lastSaid && showResult()) { lastSaid = say; live.textContent = say; } }, 700);
+  }
+  function moveHTML(l) {
+    var g = l.gain >= 5 ? (l.protect ? 'Protects about ' + l.gain + ' points' : (l.title.indexOf('mistakes') > -1 ? 'Up to about +' : 'About +') + l.gain + ' points' + (l.title.indexOf('mistakes') > -1 ? ', if wrong' : '')) : '';
+    return '<li><strong>' + esc(l.title) + '</strong><p>' + esc(l.detail) + (l.link ? ' <a href="' + l.link.href + '">' + esc(l.link.text) + '</a>.' : '') + '</p>' +
+      '<div class="moves__meta">' + (g ? '<span class="gain">' + g + '</span>' : '') + (l.timing ? '<span>' + esc(l.timing) + '</span>' : '') + '</div></li>';
   }
 
-  box.addEventListener('input', function () { readAll(); render(); });
-  box.addEventListener('change', function () { readAll(); render(); });
-  tryBox.addEventListener('input', function () { render(); });
-  tryBox.addEventListener('change', function () { render(); });
-  box.querySelector('[data-sim-reset]').addEventListener('click', function () { st = copy(DEF, {}); paint(); render(); });
-  d.addEventListener('click', function (e) { if (e.target.closest('[data-forget]')) setTimeout(function () { st = copy(DEF, {}); paint(); render(); try { localStorage.removeItem(KEY); } catch (x) {} }, 0); });
-  paint(); render();
+  /* ---------- what if ---------- */
+  var tOut = $('[data-try-out]', tryBox), tPar = $('[data-params]', tryBox);
+  function paramChoices(a) {
+    if (scen === 'paydown') {
+      var e = M.estimate(a), c = [];
+      if (a.cardDebt !== null && a.cardLimit > 0 && a.cardDebt > 0) {
+        var to = function (p) { var x = a.cardDebt - a.cardLimit * p / 100; return x < 300 ? Math.ceil(x / 10) * 10 : x < 1000 ? Math.ceil(x / 25) * 25 : Math.ceil(x / 100) * 100; };
+        if (e.util >= 30) c.push([to(29), money(to(29)) + ' (under 30%)']);
+        if (e.util >= 10) c.push([to(9), money(to(9)) + ' (under 10%)']);
+        [250, 500, 1000].forEach(function (v) { if (v < a.cardDebt && c.every(function (x) { return Math.abs(x[0] - v) > 50; })) c.push([v, money(v)]); });
+        c.push([a.cardDebt, 'All of it (' + money(a.cardDebt) + ')']);
+        c.sort(function (x, y) { return x[0] - y[0]; });
+        return { label: 'How much would you pay?', key: 'amount', list: c };
+      }
+      if (e.util !== null && e.util > 0) return { label: 'Pay down to about', key: 'toPct', list: [[e.util / 2, 'Half of what you owe'], [25, 'Under 30%'], [7, 'Under 10%'], [0, '$0']].filter(function (x) { return x[0] < e.util; }) };
+    }
+    if (scen === 'limit' && a.cardLimit) return { label: 'How big an increase?', key: 'amount', list: [[500, '$500'], [1000, '$1,000'], [2500, '$2,500'], [5000, '$5,000']] };
+    return null;
+  }
+  function renderTry(a) {
+    $$('[data-scen]', tryBox).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.scen === scen)); b.setAttribute('aria-disabled', String(!a)); });
+    if (!a) { tPar.hidden = true; tOut.innerHTML = '<p class="whatif__idle">Answer the questions first, then tap a change.</p>'; return; }
+    if (!scen) { tPar.hidden = true; tOut.innerHTML = '<p class="whatif__idle">Tap a change above to see your before and after.</p>'; return; }
+    var pc = paramChoices(a), params = {};
+    if (pc) {
+      if (scenParam === null || !pc.list.some(function (x) { return x[0] === scenParam; })) scenParam = pc.list[Math.min(1, pc.list.length - 1)][0];
+      params[pc.key] = scenParam;
+      tPar.hidden = false;
+      tPar.innerHTML = '<fieldset class="q__group"><legend class="q__sub">' + pc.label + '</legend><div class="opts">' + pc.list.map(function (x, i) {
+        return '<label class="opt"><input type="radio" name="scen-p" value="' + i + '"' + (x[0] === scenParam ? ' checked' : '') + '><span>' + x[1] + '</span></label>'; }).join('') + '</div></fieldset>';
+      tPar._list = pc.list;
+    } else { tPar.hidden = true; tPar.innerHTML = ''; }
+    var r = M.scenario(a, scen, params);
+    if (!r.available) { tOut.innerHTML = '<p class="ba__why">' + esc(r.why) + '</p>'; return; }
+    var dl = r.delta, word = dl === 0 ? 'About the same in this simulator.' : 'Might move about <span class="' + (dl > 0 ? 'up' : 'down') + '">' + (dl > 0 ? '+' : '−') + Math.abs(dl) + ' points</span> in this simulator.';
+    tOut.innerHTML = '<div class="ba"><div class="ba__c"><small>Now</small><b>' + r.before.low + '–' + r.before.high + '</b></div><span class="ba__arrow" aria-hidden="true">→</span>' +
+      '<div class="ba__c ba__c--after"><small>After</small><b>' + r.after.low + '–' + r.after.high + '</b><em>' + esc(r.band) + '</em></div></div>' +
+      '<p class="ba__move">' + word + '</p><p class="ba__why">' + esc(r.why) + '</p>' +
+      (r.warn === 'only-if-wrong' ? '<p class="ba__warn"><strong>Only if it\'s really wrong.</strong> Dispute errors for free with our <a href="/credit#letter-builder">letter builder</a>. Anyone who promises to remove accurate items is scamming you.</p>' : '');
+  }
+  tryBox.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-scen]'); if (!b) return;
+    if (b.getAttribute('aria-disabled') === 'true') { topOf(box); return; }
+    scen = scen === b.dataset.scen ? null : b.dataset.scen; scenParam = null; renderTry(model());
+    var r = tOut.getBoundingClientRect(); if (r.bottom > W.innerHeight) tOut.scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' });
+  });
+  tPar.addEventListener('change', function (e) { var i = +e.target.value; if (tPar._list && tPar._list[i]) { scenParam = tPar._list[i][0]; renderTry(model()); } });
+
+  /* ---------- answers summary (phone, after the result) ---------- */
+  var LBL = { pay: 'Late payments', mix: 'Kinds of credit', debt: 'Card balances', maxcard: 'Most-used card', balances: 'Accounts with a balance', age: 'Age of accounts', newcredit: 'Applications', known: 'Real score' };
+  function radioText(n) { var r = $('input[name="' + n + '"]:checked', form); return r ? r.nextElementSibling.textContent : ''; }
+  function stepText(k) {
+    if (k === 'debt') { if (guessMode) return radioText('utilGuess') || 'Not answered'; var dbt = parseMoney(ans.cardDebt), l = parseMoney(ans.cardLimit); return dbt !== null && l ? money(dbt) + ' of ' + money(l) : 'Not answered'; }
+    var q = form.querySelector('[data-step="' + k + '"]'), parts = $$('.q__group', q).filter(function (g) { return !g.hidden; }).map(function (g) { return radioText(g.dataset.g); }).filter(Boolean);
+    return parts.join(', ') || (q.hasAttribute('data-optional') ? 'Skipped' : 'Not answered');
+  }
+  function renderSummary() {
+    $('[data-sum-list]', sum).innerHTML = visibleSteps().map(function (q) { var k = q.dataset.step;
+      return '<div><dt>' + LBL[k] + '</dt><dd>' + esc(stepText(k)) + '</dd><button type="button" class="linkbtn" data-edit="' + k + '" aria-label="Edit ' + LBL[k].toLowerCase() + '">Edit</button></div>'; }).join('') +
+      '<div><dt></dt><dd><button type="button" class="linkbtn" data-reset>Start over</button></dd></div>';
+  }
+
+  /* ---------- phone wizard ---------- */
+  function reduced() { return W.matchMedia('(prefers-reduced-motion: reduce)').matches || d.documentElement.dataset.motion === 'off'; }
+  function topOf(el) { var r = el.getBoundingClientRect(), hh = 150; if (r.top < hh || r.top > W.innerHeight * .5) W.scrollTo({ top: W.scrollY + r.top - hh, behavior: 'instant' }); }
+  function setMode(m, focus) {
+    mode = m; box.dataset.mode = m;
+    d.documentElement.classList.toggle('sim-stepping', mq.matches && m === 'step');
+    var steps = visibleSteps(); cur = Math.max(0, Math.min(cur, steps.length - 1));
+    STEPS.forEach(function (q) { q.classList.toggle('is-cur', m === 'step' && steps[cur] === q); });
+    $('[data-prog]').hidden = !(mq.matches && m === 'step');
+    $('[data-nav]').hidden = !(mq.matches && m === 'step');
+    sum.hidden = !(mq.matches && m === 'result');
+    if (mq.matches && m === 'step') {
+      $('[data-prog-t]').textContent = 'Question ' + (cur + 1) + ' of ' + steps.length;
+      $('[data-prog-bar]').style.width = ((cur + 1) / steps.length * 100) + '%';
+      $('[data-back]').hidden = false;
+      var last = cur === steps.length - 1, q = steps[cur];
+      var empty = q.hasAttribute('data-optional') && !$$('.q__group', q).some(function (g) { return has(g.dataset.g) && ans[g.dataset.g] !== ''; });
+      $('[data-next]').textContent = last ? 'See my estimate' : empty ? 'Skip' : 'Next';
+      $('[data-finish]').hidden = !done || last;
+    }
+    render();
+    if (!focus) return;
+    if (m === 'step') { var t = $('.q.is-cur .q__title', form); topOf($('[data-prog]')); t.focus({ preventScroll: true }); }
+    else if (m === 'result') { topOf(out); out.focus({ preventScroll: true }); }
+    else if (m === 'intro') { topOf(box); }
+  }
+  function showErrors(q, list) {
+    $$('.q__err', q).forEach(function (e) { e.hidden = true; });
+    list.forEach(function (m) { var e = $('[data-err="' + m.name + '"]', q); if (e) { e.textContent = m.msg || 'Pick an answer to keep going, or tap "Not sure."'; e.hidden = false; } });
+    var f = list[0]; if (!f) return;
+    var inp = f.name === 'money' ? (parseMoney(ans.cardDebt) === null ? $('#sim-debt') : $('#sim-limit')) : $('input', f.el);
+    if (inp) inp.focus();
+  }
+  function next() {
+    var steps = visibleSteps(), q = steps[cur], m = missing(q);
+    if (m.length) { showErrors(q, m); return; }
+    showErrors(q, []);
+    if (cur >= steps.length - 1) { done = true; setMode('result', true); return; }
+    cur++; setMode('step', true);
+  }
+  function back() { if (cur === 0) { setMode('intro', true); $('[data-go]').focus(); return; } cur--; setMode('step', true); }
+  function finish() {
+    var steps = visibleSteps();
+    for (var i = 0; i < steps.length; i++) if (missing(steps[i]).length) { cur = i; setMode('step', true); showErrors(steps[i], missing(steps[i])); return; }
+    done = true; setMode('result', true);
+  }
+  function editStep(k) { var steps = visibleSteps(); cur = Math.max(0, steps.findIndex(function (q) { return q.dataset.step === k; })); setMode('step', true); }
+
+  /* ---------- starter profiles ---------- */
+  var PROFILES = {
+    starting: { pay: 'none', mix: 'cards', cardDebt: '150', cardLimit: '500', maxCardUtil: '40', accountsWithBalance: '1.5', oldest: '0.75', avg: '0.5', inq: '1', newacc: '1', known: '' },
+    rebuilding: { pay: 'collection', pastDue: 'no', lateWhen: '6to24m', colWhen: '1to3y', colPaid: 'unpaid', mix: 'both', cardDebt: '900', cardLimit: '1500', maxCardUtil: '80', accountsWithBalance: '3.5', oldest: '7', avg: '4', inq: '2', newacc: '1', known: '' },
+    maxed: { pay: 'one', pastDue: 'no', lateWhen: '6to24m', mix: 'both', cardDebt: '4600', cardLimit: '5000', maxCardUtil: '95', accountsWithBalance: '3.5', oldest: '7', avg: '4', inq: '2', newacc: '0', known: '' },
+    '740': { pay: 'none', mix: 'both', cardDebt: '2400', cardLimit: '12000', maxCardUtil: '40', accountsWithBalance: '3.5', oldest: '14', avg: '7.5', inq: '1', newacc: '0', known: '' }
+  };
+  function useProfile(k) {
+    ans = JSON.parse(JSON.stringify(PROFILES[k])); guessMode = false; done = true; scen = null; revealed = false;
+    $$('[data-profile]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.profile === k)); });
+    paint(); setMode(mq.matches ? 'result' : 'desk', true);
+    if (!mq.matches) topOf(box);
+  }
+
+  /* ---------- reset / forget ---------- */
+  function reset(clear) {
+    ans = {}; done = false; guessMode = false; scen = null; cur = 0; revealed = false; lastSaid = '';
+    $$('[data-profile]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    $$('.q__err', form).forEach(function (e) { e.hidden = true; });
+    paint();
+    setMode(mq.matches ? 'intro' : 'desk', false);
+    if (clear) { try { localStorage.removeItem(KEY); } catch (e) {} }
+  }
+
+  /* ---------- print + share ---------- */
+  function printPlan() {
+    var a = model(), e = M.estimate(a), lv = M.levers(a).slice(0, 3), f = e.factors;
+    var n = d.createElement('div'); n.className = 'plan-print';
+    n.innerHTML = '<h1>My credit plan</h1><p class="pp-small">From the free simulator at breezycareerservices.com/credit-simulator, ' + new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + '</p>' +
+      '<p class="pp-range">' + e.low + '–' + e.high + '</p><p><strong>' + esc(e.band) + '.</strong> An estimate for learning, not my real score. ' + esc(e.widthReason || '') + '</p>' +
+      '<h2>My top moves</h2><ol>' + lv.map(function (l) { return '<li><strong>' + esc(l.title) + '.</strong> ' + esc(l.detail) + (l.timing ? ' (' + esc(l.timing) + ')' : '') + '</li>'; }).join('') + '</ol>' +
+      '<h2>What\'s helping and hurting</h2><ul>' + Object.keys(f).map(function (k) { return '<li><strong>' + FN[k] + ': ' + f[k].rating + '.</strong> ' + esc(f[k].note) + '</li>'; }).join('') + '</ul>' +
+      '<p class="pp-small" style="margin-top:1rem">Not affiliated with FICO or any credit bureau. Get your free reports at AnnualCreditReport.com. Disputing errors is free; nobody can legally remove accurate information.</p>';
+    if (W.Breezy && W.Breezy.printBlock) W.Breezy.printBlock(n); else W.print();
+  }
+  function share() {
+    var st = $('[data-share-status]');
+    var data = { title: 'Free credit score simulator', text: 'See what moves a credit score. Free, private, no sign-up.', url: URL_ };
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    var copied = function () { st.textContent = 'Link copied. Paste it anywhere to share. Your answers stay on this device.'; };
+    var manual = function () { st.innerHTML = 'Copy this link to share it:<input type="text" readonly value="' + URL_ + '" aria-label="Link to this page">'; var i = $('input', st); i.focus(); i.select(); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(URL_).then(copied, manual); else manual();
+  }
+
+  /* ---------- events ---------- */
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.addEventListener('change', function (e) {
+    var t = e.target; if (t.type !== 'radio') return;
+    ans[t.name] = t.value;
+    var g = t.closest('.q__group'), er = g && $('.q__err', g); if (er) er.hidden = true;
+    $$('[data-profile]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    if (t.name === 'mix') { var steps = visibleSteps(); cur = Math.min(cur, steps.length - 1); }
+    if (mode === 'step') setMode('step'); else render();
+  });
+  form.addEventListener('input', function (e) {
+    var t = e.target; if (t.name !== 'cardDebt' && t.name !== 'cardLimit') return;
+    var n = parseMoney(t.value); ans[t.name] = n === null ? null : String(n);
+    var er = $('[data-err="money"]'); er.hidden = true;
+    render();
+  });
+  form.addEventListener('focusout', function (e) { var t = e.target; if ((t.name === 'cardDebt' || t.name === 'cardLimit') && parseMoney(t.value) !== null) t.value = Number(parseMoney(t.value)).toLocaleString('en-US'); });
+  form.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.tagName === 'INPUT' && mq.matches && mode === 'step') { e.preventDefault(); next(); } });
+  $('[data-guess-toggle]').addEventListener('click', function () { guessMode = !guessMode; render(); if (mode === 'step') setMode('step'); var f = guessMode ? $('#g-utilGuess input') : $('#sim-debt'); if (f) f.focus(); });
+  $('[data-go]').addEventListener('click', function () { cur = 0; setMode('step', true); });
+  $('[data-next]').addEventListener('click', next);
+  $('[data-back]').addEventListener('click', back);
+  $('[data-finish]').addEventListener('click', finish);
+  d.addEventListener('click', function (e) {
+    var p = e.target.closest('[data-profile]'); if (p) { useProfile(p.dataset.profile); return; }
+    var ed = e.target.closest('[data-edit]'); if (ed) { editStep(ed.dataset.edit); return; }
+    if (e.target.closest('[data-edit-all]')) { editStep(visibleSteps()[0].dataset.step); return; }
+    if (e.target.closest('[data-reset]')) { reset(false); save(); if (mq.matches) { topOf(box); $('[data-go]').focus(); } return; }
+    if (e.target.closest('[data-print-plan]')) { printPlan(); return; }
+    if (e.target.closest('[data-share]')) { share(); return; }
+    if (e.target.closest('[data-forget]')) setTimeout(function () { reset(true); }, 0);
+  });
+  function layout() {
+    box.classList.toggle('is-wizard', mq.matches);
+    if (mq.matches) setMode(done ? 'result' : mode === 'step' ? 'step' : 'intro');
+    else { STEPS.forEach(function (q) { q.classList.remove('is-cur'); }); setMode('desk'); }
+  }
+  if (mq.addEventListener) mq.addEventListener('change', layout); else if (mq.addListener) mq.addListener(layout);
+
+  load(); paint(); layout();
 })();

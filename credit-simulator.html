@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Credit Score Simulator: See What Moves Your Score | Breezy Career Services</title>
-<meta name="description" content="A free credit score simulator. Move a few sliders and see an estimated score range, your biggest levers, and how paying down cards, fixing an error or waiting a year might change it. Private, no sign-up.">
+<meta name="description" content="A free credit score simulator. Answer a few quick questions and see an estimated score range, your top moves, and how paying down cards, fixing an error or waiting a year might change it. Private, no sign-up.">
 <link rel="canonical" href="https://breezycareerservices.com/credit-simulator">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Breezy Career Services">
@@ -30,66 +30,11 @@
 <!-- /@head-common -->
 <link rel="stylesheet" href="/assets/pages/guide.css?v=20261211">
 <script src="/assets/pages/guide.js?v=20261211" defer></script>
-<script src="/assets/pages/credit-simulator.js?v=20261216" defer></script>
-<style>
-.sim{display:grid;gap:var(--s-5);align-items:start}
-@media (min-width:60em){.sim{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.sim__out{position:sticky;top:calc(var(--header-h) + 1rem)}}
-.sim__in,.sim__out,.sim-try{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);padding:clamp(1rem,.8rem + 1vw,1.5rem)}
-.sim__in{display:grid;gap:1.25rem}
-.sim fieldset{border:0;margin:0;padding:0;min-width:0}
-.sim legend,.sim__label{display:block;font-weight:700;color:var(--navy-800);margin-bottom:.15rem;padding:0}
-.sim__hint{display:block;font-size:.86rem;color:var(--ink-2);margin:0 0 .5rem;font-weight:400}
-.sim__opts{display:grid;gap:.4rem}
-@media (min-width:30em){.sim__opts--2{grid-template-columns:1fr 1fr}}
-.sim__opt{position:relative;display:flex;align-items:center;gap:.6rem;min-height:48px;padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--cream-50);cursor:pointer;line-height:1.3;font-size:.95rem}
-.sim__opt input{flex:none;width:1.15rem;height:1.15rem;margin:0;accent-color:var(--navy-800)}
-.sim__opt:has(input:checked){border-color:var(--navy-800);background:var(--white);box-shadow:inset 0 0 0 1px var(--navy-800)}
-.sim__opt:has(input:focus-visible){box-shadow:var(--focus-ring)}
-.sim select,.sim-try select{width:100%;min-height:48px;font:inherit;font-size:1rem;padding:.5rem .75rem;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink)}
-.sim select:focus-visible,.sim-try select:focus-visible{outline:none;box-shadow:var(--focus-ring)}
-.sim__row{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem}
-.sim__row output{font:800 1.15rem var(--font-head);color:var(--navy-800);white-space:nowrap}
-.sim input[type=range],.sim-try input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--navy-800);cursor:pointer}
-.sim input[type=range]:focus-visible,.sim-try input[type=range]:focus-visible{outline:3px solid var(--navy-800);outline-offset:2px;border-radius:6px}
-.sim__ticks{display:flex;justify-content:space-between;font-size:.78rem;color:var(--ink-2);margin-top:-.2rem}
-.sim__grid2{display:grid;gap:1.25rem}
-@media (min-width:30em){.sim__grid2{grid-template-columns:1fr 1fr}}
-.sim__reset{justify-self:start;min-height:44px;padding:.2rem .1rem;border:0;background:none;color:var(--navy-700);font:600 .9rem var(--font-body);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
-.sim__kicker{font:700 .74rem var(--font-head);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0}
-.sim__range{font:800 clamp(2.2rem,1.6rem + 2.5vw,3rem)/1.05 var(--font-head);color:var(--navy-800);margin:.15rem 0 .35rem;font-variant-numeric:tabular-nums}
-.sim__band{display:inline-block;padding:.2rem .7rem;border-radius:var(--r-pill);font-weight:700;font-size:.9rem;background:var(--navy-100);color:var(--navy-800)}
-.sim__band[data-b="0"]{background:#FBE4E2;color:#8A1C14}.sim__band[data-b="1"]{background:#FBEBD5;color:#7A4A0A}.sim__band[data-b="2"]{background:#F6EBCD;color:#5E4710}.sim__band[data-b="3"]{background:#DDEFE3;color:#155C38}.sim__band[data-b="4"]{background:#CFE8DA;color:#0F4A2C}
-.scale{position:relative;margin:1.1rem 0 .3rem}
-.scale__bar{display:flex;height:12px;border-radius:999px;overflow:hidden}
-.scale__bar span{display:block;height:100%}
-.scale__hit{position:absolute;top:-5px;height:22px;border:3px solid var(--navy-900);border-radius:8px;background:rgb(255 255 255/.35);transition:left var(--dur-2) var(--ease),width var(--dur-2) var(--ease)}
-.scale__lab{position:relative;height:1.1rem;font-size:.74rem;color:var(--ink-2);margin-top:.35rem}
-.scale__lab span{position:absolute;top:0;transform:translateX(-50%)}.scale__lab span:first-child{transform:none}
-.sim__note{font-size:.88rem;color:var(--ink-2);margin:.75rem 0 0}
-.sim__note strong{color:var(--ink)}
-.sim__alert{margin:.75rem 0 0;padding:.6rem .8rem;border-radius:var(--r-md);background:var(--cream-50);border-left:4px solid var(--gold-500);font-size:.9rem}
-.sim__levers{margin:1rem 0 0;padding-top:.9rem;border-top:1px dashed var(--line)}
-.sim__levers h3,.sim-try h3{font-size:1.1rem;margin:0 0 .5rem}
-.sim__levers ol{margin:0;padding-left:1.2rem;display:grid;gap:.6rem}
-.sim__levers li{font-size:.95rem}
-.sim__pts{display:inline-block;margin-left:.25rem;font-size:.8rem;font-weight:700;color:var(--ok);white-space:nowrap}
-.sim-try{display:grid;gap:1rem;margin-top:var(--s-5)}
-.sim-try,.sim__out{scroll-margin-top:calc(var(--header-h) + 4.5rem)}
-.sim-try__out{padding:.9rem 1rem;border-radius:var(--r-md);background:var(--cream-50)}
-.sim-try__move{font:800 1.35rem/1.2 var(--font-head);color:var(--navy-800);margin:0 0 .35rem;font-variant-numeric:tabular-nums}
-.sim-try__move .up{color:var(--ok)}.sim-try__move .down{color:var(--warn)}
-.sim-try__out p{margin:.35rem 0 0;font-size:.93rem}
-.sim__mini{display:flex;align-items:center;justify-content:space-between;gap:.5rem;position:sticky;top:calc(var(--header-h) + 4.25rem);z-index:5;margin:-.25rem -.25rem 0;padding:.5rem .75rem;border-radius:var(--r-md);background:var(--navy-800);color:var(--white);font-size:.9rem;box-shadow:var(--shadow-2)}
-.sim__mini strong{font:800 1.05rem var(--font-head);font-variant-numeric:tabular-nums}
-.sim__mini a{color:var(--gold-300);font-weight:650;white-space:nowrap;min-height:32px;display:inline-flex;align-items:center}
-.no-js .sim__mini{display:none}
-@media (min-width:60em){.sim__mini{display:none}}
-@media (prefers-reduced-motion:reduce){.scale__hit{transition:none}}
-html[data-motion=off] .scale__hit{transition:none}
-@media print{.sim,.sim-try{display:none}}
-</style>
+<link rel="stylesheet" href="/assets/pages/credit-simulator.css?v=20261217">
+<script src="/assets/pages/credit-sim-model.js?v=20261217" defer></script>
+<script src="/assets/pages/credit-simulator.js?v=20261217" defer></script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this my real score?", "acceptedAnswer": {"@type": "Answer", "text": "No. This simulator shows an estimated range for learning. FICO's exact formula is secret, there are many versions of credit scores, and each lender picks which one to use. To see a real score, check your bank or card app, and get your free credit reports at AnnualCreditReport.com."}}, {"@type": "Question", "name": "How do I check my real score for free?", "acceptedAnswer": {"@type": "Answer", "text": "Many banks and credit card companies show a free score in their app or online account. Your full credit reports from Equifax, Experian and TransUnion are free every week at AnnualCreditReport.com, the only official free site. Checking your own credit never lowers your score."}}, {"@type": "Question", "name": "How fast can my score go up?", "acceptedAnswer": {"@type": "Answer", "text": "Paying down card balances can show up as soon as your cards report the new, lower balance, often within a month or two. Fixing a real error can help once the dispute is finished. Late payments and collections take longer: they count less as they age, and generally fall off after 7 years."}}, {"@type": "Question", "name": "Should I pay someone to fix my credit?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can dispute errors yourself for free, and our free letter builder writes the letter for you. Nobody can legally remove accurate, up-to-date negative information from your credit report, no matter what they promise."}}, {"@type": "Question", "name": "Does Breezy see or save my answers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your slider positions are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this my real score?", "acceptedAnswer": {"@type": "Answer", "text": "No. This simulator shows an estimated range for learning. FICO's exact formula is secret, there are many versions of credit scores, and each lender picks which one to use. To see a real score, check your bank or card app, and get your free credit reports at AnnualCreditReport.com."}}, {"@type": "Question", "name": "How do I check my real score for free?", "acceptedAnswer": {"@type": "Answer", "text": "Many banks and credit card companies show a free score in their app or online account. Your full credit reports from Equifax, Experian and TransUnion are free every week at AnnualCreditReport.com, the only official free site. Checking your own credit never lowers your score."}}, {"@type": "Question", "name": "How fast can my score go up?", "acceptedAnswer": {"@type": "Answer", "text": "Paying down card balances can show up as soon as your cards report the new, lower balance, often within a month or two. Fixing a real error can help once the dispute is finished. Late payments and collections take longer: they count less as they age, and generally fall off after 7 years."}}, {"@type": "Question", "name": "Should I pay someone to fix my credit?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can dispute errors yourself for free, and our free letter builder writes the letter for you. Nobody can legally remove accurate, up-to-date negative information from your credit report, no matter what they promise."}}, {"@type": "Question", "name": "Does Breezy see or save my answers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your answers are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them."}}]}
 </script>
 </head>
 <body class="t-warm">
@@ -123,7 +68,7 @@ html[data-motion=off] .scale__hit{transition:none}
 <ol class="crumbs"><li><a href="/resources">Free Resources</a></li><li><a href="/credit">Free credit help</a></li><li aria-current="page">Credit score simulator</li></ol>
 <p class="eyebrow">Free credit tool</p>
 <h1 class="hero__title">See what moves your credit score.</h1>
-<p class="hero__lede">Move a few sliders about your credit. You'll see an estimated score range, the moves that matter most for you, and what might happen if you pay down a card, fix an error or just wait. It's free and private. Nothing you pick leaves your phone.</p>
+<p class="hero__lede">Answer a few quick questions about your credit. You'll see an estimated score range, the moves that matter most for you, and what might happen if you pay down a card, fix an error or just wait. It's free and private. Nothing you pick leaves your phone.</p>
 <div class="byline">
 <span class="byline__avatar" aria-hidden="true">SB</span>
 <ul class="guide-meta"><li class="guide-meta__by">Checked Dec 2026 by Shawn Breeze</li><li>5 min</li><li class="guide-meta__free">Free, no sign-up</li></ul>
@@ -158,135 +103,95 @@ html[data-motion=off] .scale__hit{transition:none}
 </section>
 
 <section id="sim" class="guide-sec">
-<div class="head"><h2>The simulator</h2><p>Pick what's closest to you. Not sure? Guess. You can change anything and the result updates right away.</p></div>
+<div class="head"><h2>The simulator</h2><p>About 8 quick questions, a couple of minutes. Not sure of something? Tap "Not sure." <strong>An estimate for learning, not your real score.</strong></p></div>
 <div class="sim" data-sim>
-<div class="sim__in">
-<p class="sim__mini" aria-hidden="true"><span>Estimate: <strong data-mini>—</strong></span><a href="#sim-result" tabindex="-1">See why ↓</a></p>
-
-<div>
-<label class="sim__label" for="sim-known">Do you know your score?</label>
-<span class="sim__hint" id="sim-known-hint">Optional. If you know it, we'll use it as the starting point for "Try a change."</span>
-<select id="sim-known" data-k="known" aria-describedby="sim-known-hint">
-<option value="">I don't know my score</option>
-<option value="300-579">My score is about 300 to 579</option>
-<option value="580-619">My score is about 580 to 619</option>
-<option value="620-669">My score is about 620 to 669</option>
-<option value="670-699">My score is about 670 to 699</option>
-<option value="700-739">My score is about 700 to 739</option>
-<option value="740-769">My score is about 740 to 769</option>
-<option value="770-799">My score is about 770 to 799</option>
-<option value="800-850">My score is about 800 to 850</option>
-</select>
+<div class="sim__in" data-sim-in>
+<div class="sim-intro" data-intro>
+<p class="sim-intro__lead">Tap your answers. Your range shows up after the last question, with your top moves and what-ifs.</p>
+<button type="button" class="btn btn--primary btn--lg sim-intro__go" data-go>Start the questions</button>
 </div>
-
-<fieldset>
-<legend>Payment history</legend>
-<span class="sim__hint">Late means 30 or more days past due. Pick the worst thing on your reports.</span>
-<div class="sim__opts">
-<label class="sim__opt"><input type="radio" name="sim-pay" value="none" data-k="pay" checked>No late payments</label>
-<label class="sim__opt"><input type="radio" name="sim-pay" value="one" data-k="pay">One late payment in the last 2 years</label>
-<label class="sim__opt"><input type="radio" name="sim-pay" value="several" data-k="pay">Several late payments</label>
-<label class="sim__opt"><input type="radio" name="sim-pay" value="collection" data-k="pay">A collection or charge-off</label>
+<div class="starters" data-starters>
+<p class="starters__t" id="starters-t">Not sure what to pick? Start from an example, then change anything.</p>
+<div class="starters__list" role="group" aria-labelledby="starters-t"><button type="button" class="starter" data-profile="starting"><strong>Just starting out</strong><span>Under a year of credit</span></button><button type="button" class="starter" data-profile="rebuilding"><strong>Rebuilding after collections</strong><span>A collection, still paying</span></button><button type="button" class="starter" data-profile="maxed"><strong>Cards maxed out</strong><span>Cards near their limits</span></button><button type="button" class="starter" data-profile="740"><strong>Going for 740+</strong><span>Solid, want excellent</span></button></div>
 </div>
-</fieldset>
-
-<fieldset>
-<legend>What kinds of credit do you have?</legend>
-<span class="sim__hint">An installment loan is one with set monthly payments, like a car, student or personal loan.</span>
-<div class="sim__opts">
-<label class="sim__opt"><input type="radio" name="sim-mix" value="cards" data-k="mix" checked>Credit cards only</label>
-<label class="sim__opt"><input type="radio" name="sim-mix" value="both" data-k="mix">Cards and a loan</label>
-<label class="sim__opt"><input type="radio" name="sim-mix" value="loans" data-k="mix">Loans only, no credit cards</label>
+<div class="prog" data-prog hidden><p class="prog__t" data-prog-t>Question 1 of 8</p><div class="prog__bar" aria-hidden="true"><span data-prog-bar></span></div></div>
+<form class="qs" data-form novalidate>
+<section class="q" data-step="pay" aria-labelledby="t-pay"><h3 class="q__title" id="t-pay" tabindex="-1">Have you ever been late on a bill that shows on your credit?</h3><fieldset class="q__group" data-g="pay" aria-describedby="h-pay"><legend class="q__sub">Pick the worst thing on your credit reports</legend><p class="q__hint" id="h-pay">Late means 30 or more days past due. Utility bills and rent usually don't count unless they went to collections.</p><div class="opts"><label class="opt"><input type="radio" name="pay" value="none"><span>No, never late</span></label><label class="opt"><input type="radio" name="pay" value="one"><span>One late payment</span></label><label class="opt"><input type="radio" name="pay" value="several"><span>Several late payments</span></label><label class="opt"><input type="radio" name="pay" value="collection"><span>A collection or charge-off</span></label><label class="opt opt--unsure"><input type="radio" name="pay" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="pay" hidden></p></fieldset><fieldset class="q__group" data-g="pastDue" data-if="late" hidden><legend class="q__sub">Is anything past due right now?</legend><div class="opts"><label class="opt"><input type="radio" name="pastDue" value="no"><span>No, I'm caught up</span></label><label class="opt"><input type="radio" name="pastDue" value="yes"><span>Yes, something is past due</span></label><label class="opt opt--unsure"><input type="radio" name="pastDue" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="pastDue" hidden></p></fieldset><fieldset class="q__group" data-g="lateWhen" data-if="late" hidden><legend class="q__sub">When was your most recent late payment?</legend><div class="opts"><label class="opt"><input type="radio" name="lateWhen" value="lt6m"><span>Within the last 6 months</span></label><label class="opt"><input type="radio" name="lateWhen" value="6to24m"><span>6 months to 2 years ago</span></label><label class="opt"><input type="radio" name="lateWhen" value="2y+"><span>More than 2 years ago</span></label><label class="opt opt--unsure"><input type="radio" name="lateWhen" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="lateWhen" hidden></p></fieldset><fieldset class="q__group" data-g="colWhen" aria-describedby="h-colWhen" data-if="collection" hidden><legend class="q__sub">When did the collection or charge-off happen?</legend><p class="q__hint" id="h-colWhen">A charge-off is when a lender gives up on collecting and writes the debt off.</p><div class="opts"><label class="opt"><input type="radio" name="colWhen" value="lt1y"><span>Within the last year</span></label><label class="opt"><input type="radio" name="colWhen" value="1to3y"><span>1 to 3 years ago</span></label><label class="opt"><input type="radio" name="colWhen" value="3y+"><span>More than 3 years ago</span></label><label class="opt opt--unsure"><input type="radio" name="colWhen" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="colWhen" hidden></p></fieldset><fieldset class="q__group" data-g="colPaid" data-if="collection" hidden><legend class="q__sub">Is it paid off?</legend><div class="opts"><label class="opt"><input type="radio" name="colPaid" value="paid"><span>Yes, it's paid</span></label><label class="opt"><input type="radio" name="colPaid" value="unpaid"><span>Not yet</span></label><label class="opt opt--unsure"><input type="radio" name="colPaid" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="colPaid" hidden></p></fieldset></section>
+<section class="q" data-step="mix" aria-labelledby="t-mix"><h3 class="q__title" id="t-mix" tabindex="-1">What kinds of credit do you have?</h3><fieldset class="q__group" data-g="mix" aria-describedby="h-mix"><legend class="q__sub">Pick the one that fits you</legend><p class="q__hint" id="h-mix">A loan has set monthly payments, like a car, student or personal loan.</p><div class="opts"><label class="opt"><input type="radio" name="mix" value="cards"><span>Credit cards only</span></label><label class="opt"><input type="radio" name="mix" value="both"><span>Cards and a loan</span></label><label class="opt"><input type="radio" name="mix" value="loans"><span>Loans only, no credit cards</span></label></div><p class="q__err" data-err="mix" hidden></p></fieldset></section>
+<section class="q" data-step="debt" data-if="cards" aria-labelledby="t-debt"><h3 class="q__title" id="t-debt" tabindex="-1">Your card balances</h3><div class="money" data-money><div class="money__f"><label class="q__sub" for="sim-debt">About how much do you owe on all your cards?</label><p class="q__hint" id="h-debt">Add up the balances. A round number is fine.</p><div class="money__in"><span aria-hidden="true">$</span><input id="sim-debt" name="cardDebt" type="text" inputmode="numeric" autocomplete="off" placeholder="1,500" aria-describedby="h-debt"></div></div><div class="money__f"><label class="q__sub" for="sim-limit">About what are your total credit limits?</label><p class="q__hint" id="h-limit">The most you could charge on all your cards together.</p><div class="money__in"><span aria-hidden="true">$</span><input id="sim-limit" name="cardLimit" type="text" inputmode="numeric" autocomplete="off" placeholder="4,000" aria-describedby="h-limit"></div></div><p class="money__out" data-util-out aria-live="off"></p><p class="q__err" data-err="money" hidden></p></div><fieldset class="q__group" data-g="utilGuess" id="g-utilGuess" hidden><legend class="q__sub">Then roughly how much of your limits do you use?</legend><div class="opts opts--2"><label class="opt"><input type="radio" name="utilGuess" value="5"><span>Under 10%</span></label><label class="opt"><input type="radio" name="utilGuess" value="20"><span>10% to 29%</span></label><label class="opt"><input type="radio" name="utilGuess" value="40"><span>30% to 49%</span></label><label class="opt"><input type="radio" name="utilGuess" value="62"><span>50% to 74%</span></label><label class="opt"><input type="radio" name="utilGuess" value="88"><span>75% or more</span></label><label class="opt opt--unsure"><input type="radio" name="utilGuess" value="unsure"><span>No idea</span></label></div><p class="q__err" data-err="utilGuess" hidden></p></fieldset><button type="button" class="linkbtn" data-guess-toggle aria-expanded="false" aria-controls="g-utilGuess">I'm not sure of the dollars</button></section>
+<section class="q" data-step="maxcard" data-optional data-if="cards" aria-labelledby="t-maxcard"><h3 class="q__title" id="t-maxcard" tabindex="-1">Your most-used card<span class="q__opt">Optional</span></h3><fieldset class="q__group" data-g="maxCardUtil" aria-describedby="h-maxCardUtil"><legend class="q__sub">About how much of its limit do you use?</legend><p class="q__hint" id="h-maxCardUtil">Pick the card with the biggest balance compared to its limit. A card close to its limit can hurt, even if your total looks OK.</p><div class="opts opts--2"><label class="opt"><input type="radio" name="maxCardUtil" value="15"><span>Under 30%</span></label><label class="opt"><input type="radio" name="maxCardUtil" value="40"><span>30% to 49%</span></label><label class="opt"><input type="radio" name="maxCardUtil" value="60"><span>50% to 69%</span></label><label class="opt"><input type="radio" name="maxCardUtil" value="80"><span>70% to 89%</span></label><label class="opt"><input type="radio" name="maxCardUtil" value="95"><span>90% or more</span></label><label class="opt opt--unsure"><input type="radio" name="maxCardUtil" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="maxCardUtil" hidden></p></fieldset></section>
+<section class="q" data-step="balances" data-optional aria-labelledby="t-balances"><h3 class="q__title" id="t-balances" tabindex="-1">Accounts with a balance<span class="q__opt">Optional</span></h3><fieldset class="q__group" data-g="accountsWithBalance"><legend class="q__sub">How many of your cards and loans have a balance right now?</legend><div class="opts opts--2"><label class="opt"><input type="radio" name="accountsWithBalance" value="0"><span>None</span></label><label class="opt"><input type="radio" name="accountsWithBalance" value="1.5"><span>1 or 2</span></label><label class="opt"><input type="radio" name="accountsWithBalance" value="3.5"><span>3 or 4</span></label><label class="opt"><input type="radio" name="accountsWithBalance" value="6"><span>5 or more</span></label><label class="opt opt--unsure"><input type="radio" name="accountsWithBalance" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="accountsWithBalance" hidden></p></fieldset></section>
+<section class="q" data-step="age" aria-labelledby="t-age"><h3 class="q__title" id="t-age" tabindex="-1">How long have you had credit?</h3><fieldset class="q__group" data-g="oldest"><legend class="q__sub">Your oldest account was opened</legend><div class="opts opts--2"><label class="opt"><input type="radio" name="oldest" value="0.3"><span>Under 6 months ago</span></label><label class="opt"><input type="radio" name="oldest" value="0.75"><span>6 to 11 months ago</span></label><label class="opt"><input type="radio" name="oldest" value="1.5"><span>1 to 2 years ago</span></label><label class="opt"><input type="radio" name="oldest" value="3.5"><span>3 to 4 years ago</span></label><label class="opt"><input type="radio" name="oldest" value="7"><span>5 to 9 years ago</span></label><label class="opt"><input type="radio" name="oldest" value="14"><span>10 to 19 years ago</span></label><label class="opt"><input type="radio" name="oldest" value="25"><span>20 or more years ago</span></label><label class="opt opt--unsure"><input type="radio" name="oldest" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="oldest" hidden></p></fieldset><fieldset class="q__group" data-g="avg" aria-describedby="h-avg"><legend class="q__sub">Average age of all your accounts</legend><p class="q__hint" id="h-avg">A guess is fine. Count closed accounts that still show on your reports.</p><div class="opts opts--2"><label class="opt"><input type="radio" name="avg" value="0.5"><span>Under 1 year</span></label><label class="opt"><input type="radio" name="avg" value="1.5"><span>1 to 2 years</span></label><label class="opt"><input type="radio" name="avg" value="4"><span>3 to 5 years</span></label><label class="opt"><input type="radio" name="avg" value="7.5"><span>6 to 9 years</span></label><label class="opt"><input type="radio" name="avg" value="15"><span>10 years or more</span></label><label class="opt opt--unsure"><input type="radio" name="avg" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="avg" hidden></p></fieldset></section>
+<section class="q" data-step="newcredit" aria-labelledby="t-newcredit"><h3 class="q__title" id="t-newcredit" tabindex="-1">Applied for credit lately?</h3><fieldset class="q__group" data-g="inq" aria-describedby="h-inq"><legend class="q__sub">Hard inquiries in the last 12 months</legend><p class="q__hint" id="h-inq">A hard inquiry is when you apply for credit and the lender pulls your report. Checking your own credit doesn't count.</p><div class="opts opts--3"><label class="opt"><input type="radio" name="inq" value="0"><span>None</span></label><label class="opt"><input type="radio" name="inq" value="1"><span>1</span></label><label class="opt"><input type="radio" name="inq" value="2"><span>2</span></label><label class="opt"><input type="radio" name="inq" value="4"><span>3 to 5</span></label><label class="opt"><input type="radio" name="inq" value="6"><span>6 or more</span></label><label class="opt opt--unsure"><input type="radio" name="inq" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="inq" hidden></p></fieldset><fieldset class="q__group" data-g="newacc"><legend class="q__sub">New accounts opened in the last 12 months</legend><div class="opts opts--3"><label class="opt"><input type="radio" name="newacc" value="0"><span>None</span></label><label class="opt"><input type="radio" name="newacc" value="1"><span>1</span></label><label class="opt"><input type="radio" name="newacc" value="2"><span>2</span></label><label class="opt"><input type="radio" name="newacc" value="3"><span>3 or more</span></label><label class="opt opt--unsure"><input type="radio" name="newacc" value="unsure"><span>Not sure</span></label></div><p class="q__err" data-err="newacc" hidden></p></fieldset></section>
+<section class="q" data-step="known" data-optional aria-labelledby="t-known"><h3 class="q__title" id="t-known" tabindex="-1">Do you know your real score?<span class="q__opt">Optional</span></h3><fieldset class="q__group" data-g="known" aria-describedby="h-known"><legend class="q__sub">If you do, we'll build the range around it</legend><p class="q__hint" id="h-known">Many bank and card apps show a free score. Any recent one works.</p><div class="opts opts--2"><label class="opt"><input type="radio" name="known" value=""><span>I don't know it</span></label><label class="opt"><input type="radio" name="known" value="300-579"><span>300 to 579</span></label><label class="opt"><input type="radio" name="known" value="580-619"><span>580 to 619</span></label><label class="opt"><input type="radio" name="known" value="620-669"><span>620 to 669</span></label><label class="opt"><input type="radio" name="known" value="670-699"><span>670 to 699</span></label><label class="opt"><input type="radio" name="known" value="700-739"><span>700 to 739</span></label><label class="opt"><input type="radio" name="known" value="740-769"><span>740 to 769</span></label><label class="opt"><input type="radio" name="known" value="770-799"><span>770 to 799</span></label><label class="opt"><input type="radio" name="known" value="800-850"><span>800 to 850</span></label></div><p class="q__err" data-err="known" hidden></p></fieldset></section>
+</form>
+<div class="sim-nav" data-nav hidden>
+<button type="button" class="btn btn--line sim-nav__back" data-back>Back</button>
+<button type="button" class="btn btn--dark sim-nav__next" data-next>Next</button>
+<button type="button" class="linkbtn sim-nav__finish" data-finish hidden>Back to my result</button>
 </div>
-</fieldset>
-
-<div data-util-wrap>
-<div class="sim__row"><label class="sim__label" for="sim-util">Card balances used</label><output for="sim-util" data-o="util">30%</output></div>
-<span class="sim__hint" id="sim-util-hint">All your card balances added up, divided by all your card limits. Example: $300 owed on $1,000 of limits is 30%.</span>
-<input type="range" id="sim-util" min="0" max="100" step="1" value="30" data-k="util" aria-describedby="sim-util-hint">
-<div class="sim__ticks" aria-hidden="true"><span>0%</span><span>30%</span><span>100%</span></div>
-</div>
-
-<div class="sim__grid2">
-<div>
-<label class="sim__label" for="sim-oldest">Oldest account</label>
-<span class="sim__hint">How long ago you opened it.</span>
-<select id="sim-oldest" data-k="oldest">
-<option value="0.3">Under 6 months</option>
-<option value="0.75">6 to 11 months</option>
-<option value="1.5">1 to 2 years</option>
-<option value="3.5" selected>3 to 4 years</option>
-<option value="7">5 to 9 years</option>
-<option value="14">10 to 19 years</option>
-<option value="25">20 years or more</option>
-</select>
-</div>
-<div>
-<label class="sim__label" for="sim-avg">Average age of accounts</label>
-<span class="sim__hint">A guess is fine.</span>
-<select id="sim-avg" data-k="avg">
-<option value="0.5">Under 1 year</option>
-<option value="1.5" selected>1 to 2 years</option>
-<option value="4">3 to 5 years</option>
-<option value="7.5">6 to 9 years</option>
-<option value="15">10 years or more</option>
-</select>
-</div>
-</div>
-
-<div>
-<div class="sim__row"><label class="sim__label" for="sim-inq">Hard inquiries, last 12 months</label><output for="sim-inq" data-o="inq">1</output></div>
-<span class="sim__hint" id="sim-inq-hint">A hard inquiry is when you apply for credit and the lender pulls your report. Checking your own credit doesn't count.</span>
-<input type="range" id="sim-inq" min="0" max="6" step="1" value="1" data-k="inq" aria-describedby="sim-inq-hint">
-<div class="sim__ticks" aria-hidden="true"><span>0</span><span>3</span><span>6+</span></div>
-</div>
-
-<div>
-<div class="sim__row"><label class="sim__label" for="sim-new">New accounts, last 12 months</label><output for="sim-new" data-o="newacc">0</output></div>
-<input type="range" id="sim-new" min="0" max="4" step="1" value="0" data-k="newacc">
-<div class="sim__ticks" aria-hidden="true"><span>0</span><span>2</span><span>4+</span></div>
-</div>
-
-<button type="button" class="sim__reset" data-sim-reset>Start over</button>
+<button type="button" class="linkbtn sim__reset" data-reset>Start over</button>
 <noscript><p>The simulator needs JavaScript. The tables below explain what moves a score, so you can still use this page without it.</p></noscript>
 </div>
 
-<div class="sim__out" id="sim-result" data-sim-out aria-live="polite">
-<p class="sim__kicker">Estimated range</p>
-<p class="sim__range" data-r>—</p>
-<span class="sim__band" data-band>—</span>
-<div class="scale" aria-hidden="true">
-<div class="scale__bar"><span style="flex:279;background:#E8A39C"></span><span style="flex:90;background:#F0C48A"></span><span style="flex:70;background:#E8D08F"></span><span style="flex:60;background:#9CCFAF"></span><span style="flex:51;background:#5FAF83"></span></div>
-<span class="scale__hit" data-hit></span>
-<div class="scale__lab"><span style="left:0">300</span><span style="left:50.9%">580</span><span style="left:67.3%">670</span><span style="left:80%">740</span><span style="left:90.9%">800</span></div>
+<div class="sim__out" id="sim-result" data-sim-out tabindex="-1">
+<div class="res" data-res>
+<div class="res__head">
+<div class="res__empty" data-empty>
+<p class="res__label">Your estimated range</p>
+<p class="res__wait">Shows up here once you've answered the questions.</p>
+<p class="res__count" data-count></p>
+<div class="scale scale--idle" aria-hidden="true"><div class="scale__bar"><span class="scale__seg" data-b="0" style="flex:279"><i>Poor</i></span><span class="scale__seg" data-b="1" style="flex:90"><i>Fair</i></span><span class="scale__seg" data-b="2" style="flex:70"><i>Good</i></span><span class="scale__seg" data-b="3" style="flex:60"><i>Very good</i></span><span class="scale__seg" data-b="4" style="flex:51"><i>Exceptional</i></span></div><div class="scale__lab"><span style="left:0.0%">300</span><span style="left:50.9%">580</span><span style="left:67.3%">670</span><span style="left:80.0%">740</span><span style="left:90.9%">800</span></div></div>
 </div>
-<p class="sim__note"><strong>An estimate for learning, not your real score.</strong> FICO's formula is secret, there are many score versions, and lenders use different ones. Your real score could be outside this range.</p>
-<div data-alerts></div>
-<div class="sim__levers">
-<h3>Your biggest levers</h3>
-<ol data-levers><li>Pick your answers to see what matters most for you.</li></ol>
+<div data-body hidden>
+<p class="res__label">Your estimated range</p>
+<p class="res__range" data-r>&nbsp;</p>
+<p class="res__band" data-band>&nbsp;</p>
+<div class="scale" aria-hidden="true">
+<div class="scale__bar"><span class="scale__seg" data-b="0" style="flex:279"><i>Poor</i></span><span class="scale__seg" data-b="1" style="flex:90"><i>Fair</i></span><span class="scale__seg" data-b="2" style="flex:70"><i>Good</i></span><span class="scale__seg" data-b="3" style="flex:60"><i>Very good</i></span><span class="scale__seg" data-b="4" style="flex:51"><i>Exceptional</i></span></div>
+<span class="scale__zone" data-zone></span>
+<div class="scale__lab"><span style="left:0.0%">300</span><span style="left:50.9%">580</span><span style="left:67.3%">670</span><span style="left:80.0%">740</span><span style="left:90.9%">800</span></div>
+</div>
+<p class="res__caveat"><strong>An estimate for learning, not your real score.</strong> Lenders may use a different score version.</p>
+<p class="res__width" data-width hidden></p>
+</div>
+</div>
+<div class="res__main" data-main hidden>
+<div data-notes></div>
+<h3 class="res__h">What's helping and what's hurting</h3>
+<ul class="factors" data-factors></ul>
+<h3 class="res__h" data-moves-h>Your top 3 moves</h3>
+<ol class="moves" data-moves></ol>
+<div class="res__actions" data-no-print>
+<button type="button" class="btn btn--primary btn--sm" data-print-plan>Print my plan</button>
+<button type="button" class="btn btn--line btn--sm" data-share>Share this tool</button>
+<button type="button" class="linkbtn res__edit" data-edit-all>Edit my answers</button>
+</div>
+<p class="res__status" data-share-status role="status"></p>
+<p class="res__foot">breezycareerservices.com/credit-simulator <span data-date></span></p>
+</div>
 </div>
 </div>
 </div>
 
 <div class="sim-try" id="try" data-try>
-<div>
-<h3>Try a change</h3>
-<p class="sim__hint">Pick one change and see how your estimated range might move. It starts from your answers above, or from your real score if you picked one.</p>
-<label class="sim__label" for="sim-change">What if I…</label>
-<select id="sim-change" data-change>
-<option value="pay">Pay my card balances down</option>
-<option value="dispute">Get an error removed by disputing it</option>
-<option value="wait">Wait 12 months, paying on time</option>
-<option value="apply">Apply for a new credit card</option>
-</select>
+<h3>What if I…</h3>
+<p class="q__hint">Tap one change to see how your range might move. One at a time. A rough guess, not a promise.</p>
+<div class="whatif">
+<h4 class="whatif__h">Could help</h4>
+<div class="whatif__btns"><button type="button" class="whatif__b whatif__b--up" data-scen="paydown" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Pay down my cards</button><button type="button" class="whatif__b whatif__b--up" data-scen="dispute" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Fix an error on my report</button><button type="button" class="whatif__b whatif__b--up" data-scen="wait" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Wait 12 months, paying on time</button><button type="button" class="whatif__b whatif__b--up" data-scen="newcard" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Open a new card</button><button type="button" class="whatif__b whatif__b--up" data-scen="limit" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Get a limit increase</button></div>
+<h4 class="whatif__h">Could hurt</h4>
+<div class="whatif__btns"><button type="button" class="whatif__b whatif__b--down" data-scen="miss" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Miss a payment</button><button type="button" class="whatif__b whatif__b--down" data-scen="maxout" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Max out a card</button><button type="button" class="whatif__b whatif__b--down" data-scen="closeoldest" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Close my oldest card</button><button type="button" class="whatif__b whatif__b--down" data-scen="collection" aria-pressed="false"><span class="whatif__ic" aria-hidden="true"></span>Get a collection</button></div>
 </div>
-<div data-target-wrap>
-<div class="sim__row"><label class="sim__label" for="sim-target">Pay balances down to</label><output for="sim-target" data-o="target">9%</output></div>
-<input type="range" id="sim-target" min="0" max="100" step="1" value="9" data-target>
+<div class="whatif__params" data-params hidden></div>
+<div class="whatif__out" data-try-out><p class="whatif__idle">Answer the questions first, then tap a change.</p></div>
 </div>
-<div class="sim-try__out" data-try-out aria-live="polite"><p>Pick a change to see what might happen.</p></div>
+
+<div class="sim-sum" data-summary hidden>
+<h3>Your answers</h3>
+<dl data-sum-list></dl>
 </div>
+<p class="u-visually-hidden" aria-live="polite" data-live></p>
 </section>
 
 <section id="factors" class="guide-sec cp">
@@ -326,7 +231,7 @@ html[data-motion=off] .scale__hit{transition:none}
 <details class="faq__item"><summary>How do I check my real score for free?</summary><div class="faq__a"><p>Many banks and credit card companies show a free score in their app or online account. Your full credit reports from Equifax, Experian and TransUnion are free every week at AnnualCreditReport.com, the only official free site. Checking your own credit never lowers your score.</p></div></details>
 <details class="faq__item"><summary>How fast can my score go up?</summary><div class="faq__a"><p>Paying down card balances can show up as soon as your cards report the new, lower balance, often within a month or two. Fixing a real error can help once the dispute is finished. Late payments and collections take longer: they count less as they age, and generally fall off after 7 years.</p></div></details>
 <details class="faq__item"><summary>Should I pay someone to fix my credit?</summary><div class="faq__a"><p>No. You can dispute errors yourself for free, and our free letter builder writes the letter for you. Nobody can legally remove accurate, up-to-date negative information from your credit report, no matter what they promise.</p></div></details>
-<details class="faq__item"><summary>Does Breezy see or save my answers?</summary><div class="faq__a"><p>No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your slider positions are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them.</p></div></details>
+<details class="faq__item"><summary>Does Breezy see or save my answers?</summary><div class="faq__a"><p>No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your answers are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them.</p></div></details>
 </div>
 </section>
 
