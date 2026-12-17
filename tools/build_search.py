@@ -26,6 +26,7 @@ NAMES = {
     "/careers": "Career services for job seekers",
     "/business": "Business services: Google, websites, plans",
     "/illinois-grants": "Illinois small business grants list",
+    "/small-business-grants": "National small business grants list",
     "/grant-help": "Grant writing help",
     "/government-contracts": "Government contracts help",
     "/open-contracts": "Open Illinois bids and contracts",
@@ -55,7 +56,7 @@ NAMES = {
     "/privacy": "Privacy policy",
     "/terms": "Terms and refunds",
 }
-MERGE = {"/credit-simulator", "/illinois-grants", "/open-contracts"}
+MERGE = {"/credit-simulator", "/illinois-grants", "/small-business-grants", "/open-contracts"}
 PAID = {"/careers", "/business", "/grant-help", "/government-contracts", "/start"}
 OTHER = {"/", "/about", "/privacy", "/terms", "/resources", "/community", "/visibility-check"}
 
@@ -80,6 +81,7 @@ KEYWORDS = {
     "/business-credit": "business credit net 30 duns d-u-n-s vendor tradelines ein credit",
     "/small-business-help": "funding loans grants free money sba sbdc mentor kiva microloan",
     "/illinois-grants": "grants free money funding illinois small business grant list",
+    "/small-business-grants": "grants free money funding national nationwide usa united states small business grant list startup women minority black veteran farm artist contest grant scam",
     "/open-contracts": "bids rfp rfq government contracts open bids city county state bid opportunities",
     "/grant-help": "grant writer grant writing application proposal paid help",
     "/government-contracts": "government contracts help bid proposal paid help",
@@ -97,6 +99,7 @@ TOOLS = [
     ("/budget#download", "Budget template (Excel or PDF)", "A simple monthly budget spreadsheet you can download.", "budget template spreadsheet excel pdf worksheet"),
     ("/resume-templates#templates", "Resume templates (Word or PDF)", "Two ATS-friendly resume templates to download.", "resume templates word pdf cv download"),
     ("/illinois-grants", "Illinois grants list", "Open grants for Illinois small businesses, updated monthly.", "grants list free money funding"),
+    ("/small-business-grants", "National grants list", "Small business grants anyone in the U.S. can apply for, updated monthly.", "grants list free money funding national usa"),
     ("/open-contracts", "Open Illinois bids", "Government contracts small businesses can bid on.", "bids contracts rfp open"),
     ("/credit-roadmap#calc", "Card balance calculator", "How much to pay down to lower your credit card use.", "credit card balance utilization calculator"),
     ("/car-buying#calc", "Car payment calculator", "What car payment you can really afford.", "car payment loan calculator afford down payment"),

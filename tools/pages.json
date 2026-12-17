@@ -362,6 +362,19 @@
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General information, not legal, tax or financial advice. Breezy is not a law firm and doesn't sell trusts, insurance, legal services or credit repair. Not affiliated with any court, government agency, insurer or law firm.",
       "_note": "National asset-protection guide (Dec 17, 2026). 50-state exemption table is inline HTML (no-JS safe) with a small inline <select> filter."
+    },
+    "small-business-grants.html": {
+      "section": "resources",
+      "temperature": "t-warm",
+      "actionbar": {
+        "label": "Find my grants",
+        "href": "/grant-help#services",
+        "note": "Not sure which of these fit you? Our $79 Grant Finder checks for you."
+      },
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't make grants and never charge a fee to \"get\" you one. Listings are checked on each funder's site but can change; always confirm with the funder. Not affiliated with any government agency or funder.",
+      "html_budget": 300000,
+      "own_budget_gz": 45000,
+      "_note": "National grant list (Dec 17, 2026). html_budget raised like illinois-grants: ~106 baked grant cards; gzipped weight still within budget. Source of truth is tools/national-grants.json (no Google Sheet); tools/build_grants.py bakes the cards and hero counts. Research notes per row: tools/national-grants-sources.json."
     }
   }
 }

@@ -1,6 +1,7 @@
-/* /illinois-grants: live list from the published "Public" tab of the Breezy Illinois Grants List sheet.
+/* Grant lists. /illinois-grants: live list from the published "Public" tab of the Breezy Illinois Grants List sheet.
    The page ships a baked copy (tools/build_grants.py); if data-csv is set we fetch the sheet and re-render,
-   so sheet edits show without republishing. Card markup mirrors build_grants.py. */
+   so sheet edits show without republishing. /small-business-grants has no data-csv: it only filters the baked
+   cards (from tools/national-grants.json). Every filter control is optional. Card markup mirrors build_grants.py. */
 (function () {
   var list = document.querySelector('[data-gr-list]');
   if (!list) return;
@@ -9,7 +10,8 @@
   var countEl = document.querySelector('[data-gr-count]');
   var q = document.querySelector('[data-gr-q]');
   var openOnly = document.querySelector('[data-gr-open]');
-  var state = { level: '', cat: '', text: '', open: false };
+  var statusSel = document.querySelector('[data-gr-status]');
+  var state = { level: '', cat: '', text: '', open: false, status: '' };
   var STATUS = { 'Open': 'open', 'Rolling': 'open', 'Opens in rounds': 'rounds', 'Closed for now': 'closed' };
   var ORDER = { 'Open': 0, 'Rolling': 1, 'Opens in rounds': 2, 'Closed for now': 3 };
   var LEVEL = { State: 'Illinois', City: 'City', County: 'County', Regional: 'Regional', National: 'National' };
@@ -74,6 +76,7 @@
       var ok = (!state.level || c.dataset.level === state.level) &&
         (!state.cat || (c.dataset.cats || '').split('|').indexOf(state.cat) > -1) &&
         (!state.open || c.dataset.status !== 'Closed for now') &&
+        (!state.status || (state.status === 'open' ? (c.dataset.status === 'Open' || c.dataset.status === 'Rolling') : c.dataset.status === state.status)) &&
         (!t || c.textContent.toLowerCase().indexOf(t) > -1);
       c.hidden = !ok; if (ok) n++;
     });
@@ -89,10 +92,11 @@
 
   tools.hidden = false;
   var levelSel = document.querySelector('[data-gr-level]');
-  levelSel.addEventListener('change', function () { state.level = levelSel.value; apply(); });
+  if (levelSel) levelSel.addEventListener('change', function () { state.level = levelSel.value; apply(); });
+  if (statusSel) statusSel.addEventListener('change', function () { state.status = statusSel.value; apply(); });
   catsBox.addEventListener('change', function () { state.cat = catsBox.value; apply(); });
   q.addEventListener('input', function () { state.text = q.value.trim(); apply(); });
-  openOnly.addEventListener('change', function () { state.open = openOnly.checked; apply(); });
+  if (openOnly) openOnly.addEventListener('change', function () { state.open = openOnly.checked; apply(); });
   list.addEventListener('click', function (e) {
     var a = e.target.closest('[data-gr-share]'); if (!a) return;
     e.preventDefault();

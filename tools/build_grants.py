@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Bake tools/grants-snapshot.json into illinois-grants.html between <!-- @grants --> markers.
+"""Bake grant cards into the two grant list pages, between <!-- @grants --> markers.
 
-The live page re-renders from the published Google Sheet (data-csv on [data-gr-list]);
-this static copy is what search engines and no-JS visitors see, and the fallback if
-Google is slow. Card markup must match renderCard() in assets/pages/grants.js.
+illinois-grants.html      <- tools/grants-snapshot.json. The live page re-renders from the published Google
+                             Sheet (data-csv on [data-gr-list]); this static copy is what search engines and
+                             no-JS visitors see, and the fallback if Google is slow.
+small-business-grants.html <- tools/national-grants.json (the source of truth for the national list; no sheet).
+                             Also fills the hero counts between <!-- @ng-stats --> markers.
+
+Card markup must match renderCard() in assets/pages/grants.js.
 """
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGE = ROOT / "illinois-grants.html"
 SNAP = ROOT / "tools" / "grants-snapshot.json"
+NAT_PAGE = ROOT / "small-business-grants.html"
+NAT = ROOT / "tools" / "national-grants.json"
 COLS = ["id", "program", "funder", "level", "area", "cats", "who", "amount", "status", "deadline", "link", "checked"]
 STATUS_CLASS = {"Open": "open", "Rolling": "open", "Opens in rounds": "rounds", "Closed for now": "closed"}
 LEVEL_LABEL = {"State": "Illinois", "City": "City", "County": "County", "Regional": "Regional", "National": "National"}
@@ -52,15 +58,26 @@ def card(g):
     )
 
 
-def main():
-    rows = json.loads(SNAP.read_text())["rows"]
+def bake(page, rows):
     grants = [dict(zip(COLS, r)) for r in rows]
     grants.sort(key=lambda g: (ORDER.get(g["status"], 9), g["program"].lower()))
     block = "<!-- @grants -->\n" + "\n".join(card(g) for g in grants) + "\n<!-- /@grants -->"
-    src = PAGE.read_text()
+    src = page.read_text()
     new = re.sub(r"<!-- @grants -->.*?<!-- /@grants -->", lambda _: block, src, flags=re.S)
-    PAGE.write_text(new)
-    print(f"baked {len(grants)} grants into {PAGE.name}")
+    page.write_text(new)
+    print(f"baked {len(grants)} grants into {page.name}")
+    return grants
+
+
+def main():
+    bake(PAGE, json.loads(SNAP.read_text())["rows"])
+    if NAT_PAGE.exists():
+        grants = bake(NAT_PAGE, json.loads(NAT.read_text())["rows"])
+        n_open = sum(g["status"] in ("Open", "Rolling") for g in grants)
+        stats = (f"<!-- @ng-stats --><strong>{len(grants)} grants</strong> on the list. "
+                 f"<strong>{n_open} are open now</strong> or take applications year-round.<!-- /@ng-stats -->")
+        src = NAT_PAGE.read_text()
+        NAT_PAGE.write_text(re.sub(r"<!-- @ng-stats -->.*?<!-- /@ng-stats -->", lambda _: stats, src, flags=re.S))
 
 
 if __name__ == "__main__":

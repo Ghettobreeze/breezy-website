@@ -1,0 +1,1074 @@
+{
+ "_note": "Sidecar for the monthly check of tools/national-grants.json: where each row was verified, plus rows merged into it and rows dropped on Dec 17, 2026.",
+ "updated": "2026-12-17",
+ "rows": [
+  {
+   "id": "amber-grant",
+   "program": "Amber Grant",
+   "slice": "existing",
+   "link": "https://ambergrantsforwomen.com/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "nase-growth-grant",
+   "program": "NASE Growth Grant",
+   "slice": "existing",
+   "link": "https://www.nase.org/become-a-member/member-benefits/business-resources/growth-grants",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "hello-alice",
+   "program": "Hello Alice grant programs",
+   "slice": "existing",
+   "link": "https://helloalice.com/small-business-grants-and-funding",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "sbir-sttr-federal",
+   "program": "SBIR / STTR (federal research grants)",
+   "slice": "existing",
+   "link": "https://www.sbir.gov/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": [
+    {
+     "slice": "federal",
+     "id": "fed-sbir-sttr-reauthorized-note",
+     "link": "https://www.sba.gov/sba-newsroom/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization/",
+     "notes": "MERGE INTO existing sbir-sttr-federal row rather than a new row. Sources: SBA news release 26-43 (Apr 13, 2026); CRS Insight IN12705."
+    }
+   ]
+  },
+  {
+   "id": "chi-bmo-celebrating-women",
+   "program": "BMO Celebrating Women Grant Program",
+   "slice": "existing",
+   "link": "https://usnewsroom.bmo.com/2026-03-30-BMO-Celebrating-Women-Grant-Program-Now-Accepting-2026-Applications",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-heroes-small-business-grant",
+   "program": "Heroes Small Business Grant Program",
+   "slice": "existing",
+   "link": "https://www.hiringourheroes.org/small-business-grant/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-ifw-honeycomb-celebration-grant",
+   "program": "Honeycomb Celebration Grant",
+   "slice": "existing",
+   "link": "https://ifundwomen.com/grants",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-skip-grants",
+   "program": "Skip Small Business Grants",
+   "slice": "existing",
+   "link": "https://help.helloskip.com/en/articles/6701522-what-are-the-skip-grants",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-halstead-grant",
+   "program": "Halstead Grant for Emerging Jewelry Artists",
+   "slice": "existing",
+   "link": "https://grant.halsteadbead.com",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-verizon-digital-ready",
+   "program": "Verizon Small Business Digital Ready Grants",
+   "slice": "existing",
+   "link": "https://digitalready.verizonwireless.com/funding/details",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-pilot-growth-fund",
+   "program": "Pilot Small Business Growth Fund",
+   "slice": "existing",
+   "link": "https://helloalice.com/grants/pilot-small-business-growth-fund/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-allstate-main-street",
+   "program": "Allstate Main Street Grants Program",
+   "slice": "existing",
+   "link": "https://helloalice.com/grants/allstate-main-street-grants-program/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-att-small-business-contest",
+   "program": "AT&T Small Business Contest",
+   "slice": "existing",
+   "link": "https://about.att.com/story/2026/att-small-business-contest.html",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-co-100-awards",
+   "program": "CO-100 Top Small Business Awards",
+   "slice": "existing",
+   "link": "https://www.uschamber.com/co/co-100/co100-applications-open",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-ebay-up-and-running",
+   "program": "eBay Live x Up & Running Grants",
+   "slice": "existing",
+   "link": "https://www.ebayinc.com/stories/news/ebay-invests-in-the-future-of-live-commerce-with-2026-up-and-running-grants/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-fund-her-future",
+   "program": "Fund Her Future Small Business Grants",
+   "slice": "existing",
+   "link": "https://www.hrblock.com/fund-her-future-small-business-grants/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-famous-amos-ingredients-for-success",
+   "program": "Ingredients for Success Entrepreneurs Initiative",
+   "slice": "existing",
+   "link": "https://my.reviewr.com/s2/site/FAsuccessingredients_2026",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-naacp-inclusive-beauty-fund",
+   "program": "Inclusive Beauty Fund Grant",
+   "slice": "existing",
+   "link": "https://naacp.org/find-resources/grants/inclusive-beauty-fund-grant",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-farmer-veteran-fellowship-fund",
+   "program": "Farmer Veteran Fellowship Fund",
+   "slice": "existing",
+   "link": "https://farmvetco.org/fvfellowship/",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-cartier-womens-initiative",
+   "program": "Cartier Women's Initiative Regional Awards",
+   "slice": "existing",
+   "link": "https://www.cartierwomensinitiative.com/regional-awards",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "us-breva-thrive-grant",
+   "program": "Breva Thrive Grant",
+   "slice": "existing",
+   "link": "https://www.breva.ai/thrive-grant",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-reap",
+   "program": "Rural Energy for America Program (REAP) Grants",
+   "slice": "existing",
+   "link": "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-grants-7",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-vapg",
+   "program": "Value-Added Producer Grants (VAPG)",
+   "slice": "existing",
+   "link": "https://www.rd.usda.gov/programs-services/business-programs/value-added-producer-grants",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-lfpp",
+   "program": "Local Food Promotion Program (LFPP)",
+   "slice": "existing",
+   "link": "https://www.ams.usda.gov/services/grants/lfpp",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-fmpp",
+   "program": "Farmers Market Promotion Program (FMPP)",
+   "slice": "existing",
+   "link": "https://www.ams.usda.gov/services/grants/fmpp",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-fsa-organic-cost-share",
+   "program": "Organic Certification Cost Share Program (OCCSP)",
+   "slice": "existing",
+   "link": "https://www.fsa.usda.gov/news-events/news/07-02-2026/usda-helps-organic-producers-certification-costs",
+   "notes": "Existing row from the Illinois list (illinois-grants).",
+   "merged_from": []
+  },
+  {
+   "id": "eddie-awards",
+   "program": "EDDIE Awards (entrepreneurs with disabilities)",
+   "slice": "brands",
+   "link": "https://www.synergieswork.org/eddie-awards",
+   "notes": "Confirmed on synergieswork.org/eddie-awards and /eddie-awards-application/ (says applications closed for 2027). Gala Apr 15, 2027. Not men-only.",
+   "merged_from": []
+  },
+  {
+   "id": "threadneedle-alley-grant",
+   "program": "Threadneedle Alley Grant (entrepreneurs 40+)",
+   "slice": "brands",
+   "link": "https://www.threadneedlealley.org/learn-more",
+   "notes": "Confirmed on threadneedlealley.org/learn-more. No gender limit stated (not men-only).",
+   "merged_from": []
+  },
+  {
+   "id": "business-freedom-grant",
+   "program": "Business Freedom Grant",
+   "slice": "brands",
+   "link": "https://businessfreedomgrant.com/",
+   "notes": "Confirmed on businessfreedomgrant.com. Country/age limits are in separate Official Rules I did not open. Note the paid club gives 2 bonus points, which is a small pay-to-boost element. Not men-only.",
+   "merged_from": []
+  },
+  {
+   "id": "runnin-down-a-dream-grant",
+   "program": "Runnin' Down a Dream Grants",
+   "slice": "brands",
+   "link": "https://rdad.org/",
+   "notes": "Confirmed on rdad.org. Requires reading the book (a purchase or library copy). Not men-only.",
+   "merged_from": []
+  },
+  {
+   "id": "microsoft-imagine-cup",
+   "program": "Microsoft Imagine Cup",
+   "slice": "brands",
+   "link": "https://imaginecup.microsoft.com/",
+   "notes": "Confirmed on imaginecup.microsoft.com and its FAQ. This is a competition, not a grant. Not men-only.",
+   "merged_from": []
+  },
+  {
+   "id": "us-chamber-readiness-for-resiliency",
+   "program": "Small Business Readiness for Resiliency (R4R) Grants",
+   "slice": "brands",
+   "link": "https://www.uschamberfoundation.org/solutions/disaster-response-and-resiliency/small-business-readiness-for-resiliency",
+   "notes": "Confirmed on uschamberfoundation.org R4R page. Random selection if oversubscribed; one grant per EIN per year.",
+   "merged_from": []
+  },
+  {
+   "id": "progressive-driving-small-business-forward",
+   "program": "Driving Small Business Forward",
+   "slice": "brands",
+   "link": "https://helloalice.com/grants/progressive/",
+   "notes": "Confirmed on helloalice.com/grants/progressive (2025 round, closed). Unclear if it will return.",
+   "merged_from": []
+  },
+  {
+   "id": "do-good-x-pre-accelerator",
+   "program": "DO GOOD Pre-Accelerator",
+   "slice": "brands",
+   "link": "https://dogoodx.org/pre-accelerator",
+   "notes": "Confirmed on dogoodx.org/pre-accelerator. This is very likely the TikTok's 'DO GOOD Accelerator'. No gender limit stated (not men-only).",
+   "merged_from": []
+  },
+  {
+   "id": "hey-helen-grant",
+   "program": "Hey Helen Grant",
+   "slice": "brands",
+   "link": "https://visionaries.co/helen-grant",
+   "notes": "Confirmed on visionaries.co/helen-grant. Has a $15 fee.",
+   "merged_from": [
+    {
+     "slice": "demographic",
+     "id": "us-hey-helen-grant",
+     "link": "https://visionaries.co/helen-grant/",
+     "notes": "Official page checked. $15 fee noted."
+    }
+   ]
+  },
+  {
+   "id": "freed-fellowship-grant",
+   "program": "Freed Fellowship Grant",
+   "slice": "brands",
+   "link": "https://www.freedfellowship.com/",
+   "notes": "Confirmed on freedfellowship.com. $19 fee.",
+   "merged_from": [
+    {
+     "slice": "demographic",
+     "id": "us-freed-fellowship",
+     "link": "https://www.freedfellowship.com/",
+     "notes": "Official site checked. $19 fee noted. Open to all owners, encourages women and minority owners."
+    },
+    {
+     "slice": "federal",
+     "id": "us-freed-fellowship",
+     "link": "https://www.freedfellowship.com/",
+     "notes": "Official site checked; $19 fee (small, disclosed)."
+    }
+   ]
+  },
+  {
+   "id": "ifw-startup-accelerator-grant",
+   "program": "IFW Startup Accelerator Grant",
+   "slice": "brands",
+   "link": "https://www.ifundwomen.com/grants/startup-accelerator-grant",
+   "notes": "Confirmed on ifundwomen.com. Gender limit stated only in page description, not body.",
+   "merged_from": [
+    {
+     "slice": "demographic",
+     "id": "us-ifw-startup-accelerator-grant",
+     "link": "https://www.ifundwomen.com/grants/startup-accelerator-grant",
+     "notes": "Official IFW page checked. $15 fee noted. Eligibility text is open to any owner of 50%+."
+    }
+   ]
+  },
+  {
+   "id": "entreprenista-evolve-grant",
+   "program": "Entreprenista Evolve Grant",
+   "slice": "brands",
+   "link": "https://www.entreprenista.com/evolve-grant",
+   "notes": "Confirmed on entreprenista.com/evolve-grant (round closed 11/30/2026, drawing ~12/10/2026).",
+   "merged_from": [
+    {
+     "slice": "demographic",
+     "id": "us-entreprenista-evolve-grant",
+     "link": "https://entreprenista.com/evolve",
+     "notes": "Official page checked; dates not posted."
+    }
+   ]
+  },
+  {
+   "id": "kickstarter-culture-fund",
+   "program": "Kickstarter Culture Fund",
+   "slice": "brands",
+   "link": "https://landing.kickstarter.com/culture-fund",
+   "notes": "Confirmed on landing.kickstarter.com/culture-fund. Ends with 2026; may not renew.",
+   "merged_from": []
+  },
+  {
+   "id": "amex-shop-small-grant",
+   "program": "American Express Shop Small Grant Program",
+   "slice": "brands",
+   "link": "https://mainstreet.org/about/partner-collaborations/amex-shop-small-grant-program",
+   "notes": "Official page confirms $20,000 and closed round; the 20-FTE brick-and-mortar rule comes from a third-party summary of the last round.",
+   "merged_from": []
+  },
+  {
+   "id": "secretsos-small-business-grant",
+   "program": "Secretsos Small Business Grant",
+   "slice": "brands",
+   "link": "https://secretsos.com/grants/",
+   "notes": "Confirmed on secretsos.com/grants. $15 fee.",
+   "merged_from": []
+  },
+  {
+   "id": "adiq-cares-grant",
+   "program": "AdIQ Cares Small Business Grant",
+   "slice": "brands",
+   "link": "https://front.adiq.com/adiq-cares.html",
+   "notes": "Confirmed on front.adiq.com/adiq-cares.html (form labeled Q3 2026; page date unknown).",
+   "merged_from": []
+  },
+  {
+   "id": "hustlers-microgrant",
+   "program": "Hustler's Microgrant",
+   "slice": "brands",
+   "link": "https://www.hersuitespot.com/hustlersgrant/",
+   "notes": "Confirmed on hersuitespot.com/hustlersgrant. $15 fee.",
+   "merged_from": []
+  },
+  {
+   "id": "us-tory-burch-fellows",
+   "program": "Tory Burch Foundation Fellows Program",
+   "slice": "demographic",
+   "link": "https://www.toryburchfoundation.org/fellows/",
+   "notes": "Official page checked. Cash amount not stated on page, so none is claimed.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "tory-burch-fellows",
+     "link": "https://www.toryburchfoundation.org/Fellows",
+     "notes": "Confirmed on toryburchfoundation.org/Fellows and fellows.toryburchfoundation.org."
+    },
+    {
+     "slice": "industry",
+     "id": "tory-burch-fellows",
+     "link": "https://www.toryburchfoundation.org/Fellows",
+     "notes": "Official pages (grant is for business education costs)."
+    }
+   ]
+  },
+  {
+   "id": "us-women-veterans-giving-award",
+   "program": "Women Veterans Giving Small Business Award",
+   "slice": "demographic",
+   "link": "https://womenveteransgiving.wildapricot.org/small-business-award",
+   "notes": "Official page plus VA News (news.va.gov/146401) for 2026 dates.",
+   "merged_from": []
+  },
+  {
+   "id": "us-warrior-rising-business-showers",
+   "program": "Warrior Rising Business Showers",
+   "slice": "demographic",
+   "link": "https://warriorrising.org/programs/",
+   "notes": "Official programs page (invite-only, grants not guaranteed) plus VA News for up-to-$20,000 amount.",
+   "merged_from": []
+  },
+  {
+   "id": "us-women-founders-network-fast-pitch",
+   "program": "Women Founders Network Fast Pitch",
+   "slice": "demographic",
+   "link": "https://www.womenfoundersnetwork.org/about-fast-pitch",
+   "notes": "Official page checked; no fee mentioned.",
+   "merged_from": []
+  },
+  {
+   "id": "us-galaxy-grant",
+   "program": "Galaxy Grant",
+   "slice": "demographic",
+   "link": "https://galaxyofstars.org/galaxy-grants/",
+   "notes": "Official page checked. Free to apply. Selection method not described beyond referrals improving odds, so treat as a drawing-style grant.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "galaxy-grants",
+     "link": "https://galaxyofstars.org/galaxy-grants/",
+     "notes": "Confirmed on galaxyofstars.org/galaxy-grants and /who-is-eligible/. Site also sells a 'Galaxy Plus' membership; not stated as required."
+    }
+   ]
+  },
+  {
+   "id": "us-herrise-microgrant",
+   "program": "HerRise MicroGrant",
+   "slice": "demographic",
+   "link": "https://www.hersuitespot.com/herrise/",
+   "notes": "Official page checked. $15 fee noted.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "herrise-microgrant",
+     "link": "https://hersuitespot.com/herrise-microgrant/",
+     "notes": "Confirmed eligibility and $15 fee on hersuitespot.com; award amount not shown on the page."
+    }
+   ]
+  },
+  {
+   "id": "us-giving-joy-grant",
+   "program": "Giving Joy Grant",
+   "slice": "demographic",
+   "link": "https://givingjoygrants.org/grant-application",
+   "notes": "Official page checked.",
+   "merged_from": []
+  },
+  {
+   "id": "us-transform-business-grant",
+   "program": "TRANSFORM Business Grant",
+   "slice": "demographic",
+   "link": "https://www.transformgrant.org/the-grant/",
+   "notes": "Official page checked. Covers disability, second-chance and LGBTQ+ founders.",
+   "merged_from": []
+  },
+  {
+   "id": "us-kitty-fund-mom-grant",
+   "program": "Kitty Fund Mom Business Grant",
+   "slice": "demographic",
+   "link": "https://foundersfirstcdc.org/kitty-fund",
+   "notes": "Official page checked. Page gives both $20,000/20 and $25,000/25 totals; we list the per-business $1,000.",
+   "merged_from": [
+    {
+     "slice": "federal",
+     "id": "us-founders-first-kitty-fund",
+     "link": "https://foundersfirstcdc.org/kitty-fund",
+     "notes": "Official page, 2027 dates."
+    }
+   ]
+  },
+  {
+   "id": "us-founders-first-pride-grant",
+   "program": "Pride Business Grant (National Pride Grant)",
+   "slice": "demographic",
+   "link": "https://foundersfirstcdc.org/pride-grant",
+   "notes": "Official page checked.",
+   "merged_from": [
+    {
+     "slice": "federal",
+     "id": "us-founders-first-pride",
+     "link": "https://foundersfirstcdc.org/pride-grant",
+     "notes": "Official page, 2027 dates. 'Minority-owned' tag used loosely for LGBTQIA+; adjust if a better tag exists."
+    }
+   ]
+  },
+  {
+   "id": "us-tadlock-veteran-grant",
+   "program": "Tadlock Veteran Business Grant",
+   "slice": "demographic",
+   "link": "https://foundersfirstcdc.org/stephen-tadlock",
+   "notes": "Official page checked.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "founders-first-tadlock-veteran-grant",
+     "link": "https://foundersfirstcdc.org/stephen-tadlock",
+     "notes": "Confirmed on foundersfirstcdc.org/stephen-tadlock; page gives two different totals (25 vs 20 awards)."
+    },
+    {
+     "slice": "federal",
+     "id": "us-tadlock-veteran-grant",
+     "link": "https://foundersfirstcdc.org/stephen-tadlock",
+     "notes": "Official page; total listed inconsistently ($20K/20 vs $25K/25)."
+    }
+   ]
+  },
+  {
+   "id": "us-hire-heroes-ripple-grant",
+   "program": "Ripple Grant",
+   "slice": "demographic",
+   "link": "https://www.hireheroesusa.org/ripple-grant-application/",
+   "notes": "Official page checked.",
+   "merged_from": []
+  },
+  {
+   "id": "us-sephora-15-percent-pledge-grant",
+   "program": "Sephora x Fifteen Percent Pledge Beauty Grant",
+   "slice": "demographic",
+   "link": "https://15percentpledge.org/award/sephora",
+   "notes": "Official page checked.",
+   "merged_from": [
+    {
+     "slice": "federal",
+     "id": "us-sephora-beauty-grant",
+     "link": "https://15percentpledge.org/award-sephora",
+     "notes": "Official page; no fee mentioned. Annual."
+    }
+   ]
+  },
+  {
+   "id": "us-thiel-fellowship",
+   "program": "Thiel Fellowship",
+   "slice": "demographic",
+   "link": "https://www.thielfellowship.org/faq",
+   "notes": "Official FAQ checked.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "thiel-fellowship",
+     "link": "https://thielfellowship.org/",
+     "notes": "Amount confirmed on thielfellowship.org; the age limit isn't on the home page."
+    }
+   ]
+  },
+  {
+   "id": "us-cfda-aapi-design-grant",
+   "program": "CFDA x Genesis House AAPI Design + Innovation Grant",
+   "slice": "demographic",
+   "link": "https://cfda.com/news/apply-now-cfda-genesis-house-aapi-design-innovation-grant-2/",
+   "notes": "Official CFDA announcement (4th edition, May 2026) checked.",
+   "merged_from": [
+    {
+     "slice": "industry",
+     "id": "cfda-genesis-house-aapi-grant",
+     "link": "https://cfda.com/programs/designers/cfda-genesis-house-aapi-design-innovation-grant/",
+     "notes": "Official page."
+    }
+   ]
+  },
+  {
+   "id": "us-first-peoples-fund-abl",
+   "program": "Artist in Business Leadership (ABL) Fellowship",
+   "slice": "demographic",
+   "link": "https://www.firstpeoplesfund.org/programs/fellowships",
+   "notes": "Official fellowships page checked.",
+   "merged_from": []
+  },
+  {
+   "id": "us-ladies-who-launch-launch-program",
+   "program": "Launch Program",
+   "slice": "demographic",
+   "link": "https://www.ladieswholaunch.org/launch-program",
+   "notes": "Official page checked; some FAQ text still dated 2023.",
+   "merged_from": [
+    {
+     "slice": "federal",
+     "id": "us-ladies-who-launch",
+     "link": "https://ladieswholaunch.submittable.com/submit",
+     "notes": "Submittable page: 'no open calls'. 2026 close date from Nav (Mar 24, 2026)."
+    }
+   ]
+  },
+  {
+   "id": "us-boundless-futures-empowher",
+   "program": "EmpowHer Grant",
+   "slice": "demographic",
+   "link": "https://theboundlessfuturesfoundation.submittable.com/submit",
+   "notes": "Official Submittable page plus the foundation's Dec 16, 2024 press release (PR Newswire) for past amounts. Status of the fall 2026 cycle not stated.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "boundless-futures-empowher-grant",
+     "link": "https://boundlessfutures.org/our-impact/",
+     "notes": "Confirmed on boundlessfutures.org/our-impact. Current-cycle deadline not on that page (third-party lists showed Jan 30 in 2026)."
+    }
+   ]
+  },
+  {
+   "id": "us-lisc-coramino-fund",
+   "program": "Coramino Fund",
+   "slice": "demographic",
+   "link": "https://lisc.org/grancoramino",
+   "notes": "Official LISC page checked.",
+   "merged_from": []
+  },
+  {
+   "id": "us-lee-black-kitchen-initiative",
+   "program": "Black Kitchen Initiative Grant",
+   "slice": "demographic",
+   "link": "https://www.leeinitiative.org/blackkitcheninitiative",
+   "notes": "Official page checked. Per-grant amount not stated.",
+   "merged_from": []
+  },
+  {
+   "id": "us-bwp-nikon-grant",
+   "program": "Black Women Photographers x Nikon Grant",
+   "slice": "demographic",
+   "link": "https://www.blackwomenphotographers.com/grant-fund",
+   "notes": "Official page checked.",
+   "merged_from": []
+  },
+  {
+   "id": "us-yippitydoo-big-idea-grant",
+   "program": "YippityDoo Big Idea Grant",
+   "slice": "demographic",
+   "link": "https://www.yippitydoo.com/faq/",
+   "notes": "Official FAQ checked. $15 fee noted.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "yippitydoo-big-idea-grant",
+     "link": "https://www.yippitydoo.com/big-idea-grant/",
+     "notes": "Eligibility and fee confirmed on yippitydoo.com; amount not shown on page."
+    }
+   ]
+  },
+  {
+   "id": "southern-smoke-emergency-relief",
+   "program": "Southern Smoke Emergency Relief Fund",
+   "slice": "industry",
+   "link": "https://www.southernsmoke.org/emergency-relief/",
+   "notes": "Official page checked. Relief for individuals, not business expenses.",
+   "merged_from": []
+  },
+  {
+   "id": "irc-chase-innovator-awards",
+   "program": "Innovator Awards for independent restaurants",
+   "slice": "industry",
+   "link": "https://ircinnovatorawards.chase.com/",
+   "notes": "Official page shows only the 2025 cycle; watch for a new round.",
+   "merged_from": []
+  },
+  {
+   "id": "ulta-muse-accelerator",
+   "program": "MUSE Accelerator",
+   "slice": "industry",
+   "link": "https://www.ulta.com/muse-accelerator",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "fca-emergency-grants",
+   "program": "Emergency Grants",
+   "slice": "industry",
+   "link": "https://www.foundationforcontemporaryarts.org/grants/emergency-grants",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "creative-capital-award",
+   "program": "Creative Capital Award (Open Call)",
+   "slice": "industry",
+   "link": "https://creative-capital.org/award/award-application/",
+   "notes": "Official page confirms closed; amounts not shown on page so not stated.",
+   "merged_from": []
+  },
+  {
+   "id": "cerf-emergency-relief",
+   "program": "Emergency Relief Grants for craft artists",
+   "slice": "industry",
+   "link": "https://cerfplus.org/grants/emergency-relief/",
+   "notes": "Official page; amount inconsistent on page.",
+   "merged_from": []
+  },
+  {
+   "id": "cerf-get-ready-grants",
+   "program": "Get Ready Grants for craft artists",
+   "slice": "industry",
+   "link": "https://cerfplus.org/grants/get-ready-grants/",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "pollock-krasner-grant",
+   "program": "Grant for Artists",
+   "slice": "industry",
+   "link": "https://pkf.org/how-to-apply/",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "rauschenberg-medical-emergency",
+   "program": "Rauschenberg Medical Emergency Grants",
+   "slice": "industry",
+   "link": "https://nyfa.org/awards-grants/rauschenberg-medical-emergency-grants/",
+   "notes": "Official NYFA page.",
+   "merged_from": []
+  },
+  {
+   "id": "musicares-financial-assistance",
+   "program": "Financial Assistance for music professionals",
+   "slice": "industry",
+   "link": "https://musicares.org/get-help/",
+   "notes": "Official page. Payments go straight to landlord/provider.",
+   "merged_from": []
+  },
+  {
+   "id": "sweet-relief-musicians",
+   "program": "Sweet Relief Musicians Fund assistance",
+   "slice": "industry",
+   "link": "https://sweetrelief.org/request-assistance.html",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "musicians-foundation-grant",
+   "program": "Emergency financial assistance",
+   "slice": "industry",
+   "link": "https://www.musiciansfoundation.org/apply",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "sundance-documentary-fund",
+   "program": "Documentary Fund",
+   "slice": "industry",
+   "link": "https://apply.sundance.org/prog/2027_documentary_fund_grant/",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "cfda-vogue-fashion-fund",
+   "program": "CFDA/Vogue Fashion Fund",
+   "slice": "industry",
+   "link": "https://cfda.com/news/apply-for-the-2026-cfda-vogue-fashion-fund-now/",
+   "notes": "Official CFDA pages.",
+   "merged_from": []
+  },
+  {
+   "id": "cfda-next-thread-award",
+   "program": "The Next Thread Initiative Designer Award",
+   "slice": "industry",
+   "link": "https://cfda.com/tnti-designer-award/",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "fashion-trust-us-awards",
+   "program": "Fashion Trust U.S. Awards",
+   "slice": "industry",
+   "link": "https://fashiontrustus.com/apply",
+   "notes": "Official page says applications open.",
+   "merged_from": []
+  },
+  {
+   "id": "aft-national-farm-viability-grant",
+   "program": "National Farm Viability Grant (Brighter Future Fund)",
+   "slice": "industry",
+   "link": "https://farmland.org/bff-national",
+   "notes": "Official page. AFT also lists regional grants at farmland.org/grants.",
+   "merged_from": []
+  },
+  {
+   "id": "fact-fund-a-farmer",
+   "program": "Fund-a-Farmer Grants",
+   "slice": "industry",
+   "link": "https://foodanimalconcernstrust.org/grants",
+   "notes": "Official page (139 of 300 apps received as of Dec 14, 2026).",
+   "merged_from": []
+  },
+  {
+   "id": "sare-farmer-rancher-grants",
+   "program": "Farmer/Rancher Grants",
+   "slice": "industry",
+   "link": "https://northcentral.sare.org/grants/apply-for-a-grant/farmer-rancher-grant",
+   "notes": "Official NCR-SARE page; other regions have similar grants.",
+   "merged_from": []
+  },
+  {
+   "id": "ofrf-research-grants",
+   "program": "Organic research grants",
+   "slice": "industry",
+   "link": "https://ofrf.org/?p=46",
+   "notes": "Official OFRF grant page.",
+   "merged_from": []
+  },
+  {
+   "id": "st-christopher-truckers-fund",
+   "program": "Financial assistance for sick or injured truckers",
+   "slice": "industry",
+   "link": "https://www.truckersfund.org/get-help/",
+   "notes": "Official page. Relief, not business funding.",
+   "merged_from": []
+  },
+  {
+   "id": "jobber-grants",
+   "program": "Jobber Grants",
+   "slice": "industry",
+   "link": "https://getjobber.com/grants",
+   "notes": "Official page and terms. Annual since 2021.",
+   "merged_from": []
+  },
+  {
+   "id": "usa-boxing-grants4gyms",
+   "program": "Grants4Gyms",
+   "slice": "industry",
+   "link": "https://www.usaboxing.org/grants4gyms",
+   "notes": "Official page; in-kind, not cash.",
+   "merged_from": []
+  },
+  {
+   "id": "aha-empowered-to-serve",
+   "program": "EmPOWERED to Serve Business Accelerator",
+   "slice": "industry",
+   "link": "https://newsroom.heart.org/news/national-cohort-of-founders-brings-community-driven-health-solutions-to-scale",
+   "notes": "AHA newsroom (Aug 19, 2026); details at empoweredtoserve.org.",
+   "merged_from": []
+  },
+  {
+   "id": "matter-paratus-digital-health",
+   "program": "Paratus Digital Health Accelerator funding",
+   "slice": "industry",
+   "link": "https://matter.health/paratus",
+   "notes": "Official MATTER pages; deadline from MATTER's Submittable portal - confirm before applying.",
+   "merged_from": []
+  },
+  {
+   "id": "arch-grants-startup-competition",
+   "program": "Arch Grants Startup Competition",
+   "slice": "industry",
+   "link": "https://archgrants.org/programs/startup-competition/",
+   "notes": "Official page.",
+   "merged_from": []
+  },
+  {
+   "id": "pollination-project-seed-grant",
+   "program": "Seed Grants",
+   "slice": "industry",
+   "link": "https://thepollinationproject.org/apply/",
+   "notes": "Official apply page; amount not on that page - amount is from older notices, treat as approximate.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-nsf-sbir-sttr",
+   "program": "NSF SBIR/STTR (America's Seed Fund)",
+   "slice": "federal",
+   "link": "https://seedfund.nsf.gov/",
+   "notes": "Solicitation NSF 26-510/26-511 on nsf.gov (deadlines Jul 27 2026, Nov 4 2026, Mar 4 2027, Jul 7 2027). Max 2 Project Pitches per 12 months.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-nih-sbir-sttr",
+   "program": "NIH SBIR/STTR (health and biomedical research)",
+   "slice": "federal",
+   "link": "https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities",
+   "notes": "seed.nih.gov lists PA-27-100/101/102 released May 28 2026; NIH Nexus June 2026 notes 9-application limit (NOT-OD-26-073).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-sba-step-export",
+   "program": "State Trade Expansion Program (STEP) export grants",
+   "slice": "federal",
+   "link": "https://www.sba.gov/funding-programs/grants/state-trade-expansion-program-step",
+   "notes": "SBA STEP page lists state directors. FY2026 STEP NOFO posted on simpler.grants.gov (state applicants). In Illinois this runs through the state's international trade office.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-rbdg",
+   "program": "Rural Business Development Grants (RBDG)",
+   "slice": "federal",
+   "link": "https://www.rd.usda.gov/programs-services/business-programs/rural-business-development-grants",
+   "notes": "USDA RD page (updated July 2026; window shown Closed). For-profits and individuals not eligible applicants.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-scbgp",
+   "program": "Specialty Crop Block Grant Program",
+   "slice": "federal",
+   "link": "https://www.ams.usda.gov/services/grants/scbgp",
+   "notes": "AMS page: FY2026 closed; no FY2027 timing posted. Illinois Dept of Agriculture runs IL subgrants.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-doe-sbir-sttr",
+   "program": "DOE SBIR/STTR (energy and science research)",
+   "slice": "federal",
+   "link": "https://www.energy.gov/sbir",
+   "notes": "energy.gov/sbir lists 'Fall 2026 Phase I Topics' and 'FY26 Genesis Mission' both CLOSED.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-nasa-sbir",
+   "program": "NASA SBIR Phase I (Appendix 27A)",
+   "slice": "federal",
+   "link": "https://www.nasa.gov/sbir_sttr/nasa-sbir-sttr-program-program-year-2026-information-hub/",
+   "notes": "NASA info hub (updated Dec 8, 2026) says Appendix 27A open; Appendix 27A PDF issued Dec 7, 2026: due Jan 20, 2027; Phase I max $225,000, 6 months.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-prize-competitions",
+   "program": "Federal prize competitions and challenges",
+   "slice": "federal",
+   "link": "https://tts.gsa.gov/challenges/find-active-challenge",
+   "notes": "Challenge.gov homepage says it sunset Mar 30, 2026 and points to usa.gov/challenges, which redirects to tts.gsa.gov/challenges. Example: DOE Beyond the Meter Prize ($3.4M cash, deadline was Apr 30, 2026).",
+   "merged_from": []
+  },
+  {
+   "id": "us-epic-megagrants",
+   "program": "Epic MegaGrants",
+   "slice": "federal",
+   "link": "https://www.unrealengine.com/megagrants",
+   "notes": "Official page lists 2026 Cycle 1 (Jan 12-Mar 20) and Cycle 2 (Jun 29-Sep 4; notices Dec 7-11, 2026). Could not load the FAQ for eligibility/amounts. Relevant to game studios.",
+   "merged_from": [
+    {
+     "slice": "industry",
+     "id": "epic-megagrants",
+     "link": "https://www.unrealengine.com/en-US/megagrants",
+     "notes": "Official Epic page and Feb 3, 2026 Epic news post. Must use Epic tools (not Godot)."
+    }
+   ]
+  },
+  {
+   "id": "us-15pp-dream-makers",
+   "program": "Dream Makers Founder Grant",
+   "slice": "federal",
+   "link": "https://15percentpledge.org/grant-dream-makers",
+   "notes": "Official page shows 2025 timeline only; 15PP grants page (Oct 2026) lists it Closed. No fee mentioned.",
+   "merged_from": []
+  },
+  {
+   "id": "us-doordash-disaster-relief",
+   "program": "DoorDash Local Business Disaster Relief Fund",
+   "slice": "federal",
+   "link": "https://merchants.doordash.com/en-us/about/disaster-relief-fund",
+   "notes": "Official DoorDash page; no current open round shown.",
+   "merged_from": [
+    {
+     "slice": "brands",
+     "id": "doordash-disaster-grant",
+     "link": "https://helloalice.com/grants/doordash/",
+     "notes": "Confirmed on helloalice.com/grants/doordash (closed, no dates)."
+    }
+   ]
+  },
+  {
+   "id": "us-rice-business-plan-competition",
+   "program": "Rice Business Plan Competition",
+   "slice": "federal",
+   "link": "https://rbpc.rice.edu/",
+   "notes": "Official page. Part of the pool is investment, not only grants.",
+   "merged_from": []
+  },
+  {
+   "id": "us-diamond-challenge",
+   "program": "Diamond Challenge (high school)",
+   "slice": "federal",
+   "link": "https://diamondchallenge.org/competition/",
+   "notes": "Official competition page.",
+   "merged_from": [
+    {
+     "slice": "demographic",
+     "id": "us-diamond-challenge",
+     "link": "https://www.diamondchallenge.org",
+     "notes": "Official site and 2026-27 rules PDF checked. Exact student deadline not shown on official page; aggregator lists Jan 14, 2027 (not used as fact)."
+    }
+   ]
+  },
+  {
+   "id": "enthuse-foundation-grants",
+   "program": "Enthuse Foundation Grant Program",
+   "slice": "coordinator",
+   "link": "https://form.jotform.com/260648047698168",
+   "notes": "Coordinator re-check Dec 17, 2026: Enthuse Foundation's own 2026 application forms on Jotform (digital marketing, business tools, retirement grants each $2,500, deadline Apr 27, 2026). Different from the excluded Enthuse pitch competition.",
+   "merged_from": []
+  }
+ ],
+ "dropped": [
+  {
+   "slice": "industry",
+   "id": "awesome-foundation-microgrant",
+   "program": "Awesome Foundation micro-grants",
+   "why": "On the brands and federal 'excluded' lists (local chapters; not clearly for businesses)."
+  },
+  {
+   "slice": "industry",
+   "id": "echoing-green-fellowship",
+   "program": "Echoing Green Fellowship",
+   "why": "On the federal 'excluded' list (for-profit fellows get repayable 'recoverable grants')."
+  },
+  {
+   "slice": "federal",
+   "id": "us-high-five-grant-moms",
+   "program": "High Five Grant for Moms",
+   "why": "On the demographic 'excluded' list (no official program page; public voting)."
+  },
+  {
+   "slice": "demographic",
+   "id": "us-national-ace-restaurant-accelerator",
+   "program": "Restaurant Accelerator and Community Fund Grant",
+   "why": "On the industry 'excluded' list (only a 2025 round confirmed)."
+  },
+  {
+   "slice": "industry",
+   "id": "restaurant-strong-fund",
+   "program": "Restaurant Strong Fund grants",
+   "why": "Not national (only certain metro areas/states) and closed; source was a state business group notice."
+  },
+  {
+   "slice": "existing",
+   "id": "fed-nrcs-eqip-il",
+   "program": "Environmental Quality Incentives Program (EQIP) - Illinois",
+   "why": "Illinois-only listing (Illinois NRCS page and Illinois ranking date); stays on the Illinois page."
+  },
+  {
+   "slice": "existing",
+   "id": "fed-nrcs-csp-il",
+   "program": "Conservation Stewardship Program (CSP) - Illinois",
+   "why": "Illinois-only listing (Illinois NRCS page and Illinois ranking date); stays on the Illinois page."
+  },
+  {
+   "slice": "existing",
+   "id": "fed-score-chicago",
+   "program": "SCORE Chicago - Free Business Mentoring",
+   "why": "Chicago SCORE chapter: local free help, not a national grant; stays on the Illinois page."
+  },
+  {
+   "slice": "existing",
+   "id": "fed-wbdc-womens-business-center",
+   "program": "Women's Business Development Center (SBA Women's Business Centers)",
+   "why": "Illinois Women's Business Center: local free help, not a grant; stays on the Illinois page."
+  },
+  {
+   "slice": "existing",
+   "id": "fed-vboc-great-lakes",
+   "program": "Veterans Business Outreach Center (WWBIC VBOC)",
+   "why": "Great Lakes VBOC (IL/WI/MN): regional free help, not a grant; stays on the Illinois page."
+  }
+ ]
+}
