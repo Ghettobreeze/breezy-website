@@ -350,6 +350,18 @@
         "note": "Free, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. We don't sell certifications, and no program or certifier named here pays us. Not affiliated with SBA, the State of Illinois, the City of Chicago, Cook County or any certifier."
+    },
+    "protect-your-assets.html": {
+      "section": "resources",
+      "temperature": "t-warm",
+      "guide": "money",
+      "actionbar": {
+        "label": "Find your state's protections",
+        "href": "/protect-your-assets#states",
+        "note": "Free guide, no sign-up"
+      },
+      "disclaimer": "© 2026 Breezy Career Services LLC. General information, not legal, tax or financial advice. Breezy is not a law firm and doesn't sell trusts, insurance, legal services or credit repair. Not affiliated with any court, government agency, insurer or law firm.",
+      "_note": "National asset-protection guide (Dec 17, 2026). 50-state exemption table is inline HTML (no-JS safe) with a small inline <select> filter."
     }
   }
 }

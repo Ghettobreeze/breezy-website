@@ -426,7 +426,7 @@ def run_checks(names, only, browser):
                 exp.add(SITE + "/" + ("" if n == "index.html" else n[:-5]))
         rep.check(locs == exp, "sitemap", "sitemap.xml",
                   f"sitemap mismatch. missing: {sorted(exp - locs)} extra: {sorted(locs - exp)}")
-        rep.check(len(exp) == 31, "sitemap", "pages.json", f"{len(exp)} indexable pages (expected 31)")
+        rep.check(len(exp) == 32, "sitemap", "pages.json", f"{len(exp)} indexable pages (expected 32)")
     if want("contrast") and css_path.exists():
         css = css_path.read_text()
         root = re.search(r":root\s*\{(.*?)\}", css, re.S)
