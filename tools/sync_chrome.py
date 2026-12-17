@@ -12,6 +12,8 @@ Each page owns these marker pairs (write them empty the first time; the script f
     <!-- @header --><!-- /@header -->             first thing in <body>
     <!-- @actionbar --><!-- /@actionbar -->       last thing inside <main> (filled only if pages.json gives one)
     <!-- @footer --><!-- /@footer -->             right after </main>
+Optional, wherever a page wants it:
+    <!-- @tools-strip --><!-- /@tools-strip -->   the "Popular free tools" tiles (tools/partials/tools-strip.html)
 It also sets <html class="no-js"> and the page temperature class (t-warm / t-signal) on <body>.
 Idempotent. Only files in pages.json are touched, and *-offer, *-sample, maryanns*, madebykodak* and gopi*
 pages are refused even if someone lists them. Standard library only.
@@ -55,7 +57,7 @@ def render(name, cfg, version):
     cta = cfg["cta"]
     attrs, hidden = link_attrs(cta["href"], " data-open-pathfinder" if cta.get("pathfinder") else "")
     header = part["header"].replace("{{cta_href}}", esc(cta["href"])).replace("{{cta_attrs}}", attrs)
-    header = header.replace("{{cta_label}}", esc(cta["label"]) + hidden)
+    header = header.replace("{{cta_label}}", esc(cta["label"]) + hidden).replace("{{v}}", version)
     for s in SECTIONS:
         header = header.replace("{{cur:%s}}" % s, ' aria-current="page"' if cfg.get("section") == s else "")
 
@@ -68,7 +70,8 @@ def render(name, cfg, version):
         if not ab.get("note"):
             actionbar = actionbar.replace('<p class="action-bar__note"></p>\n', "")
     footer = part["footer"].replace("{{disclaimer}}", esc(cfg["disclaimer"]))
-    return {"head-common": head, "header": header, "actionbar": actionbar, "footer": footer}, temp
+    tools = part["tools-strip"].replace("{{tools_all}}", "#guides" if name == "resources.html" else "/resources")
+    return {"head-common": head, "header": header, "actionbar": actionbar, "footer": footer, "tools-strip": tools}, temp
 
 
 def fill(html, key, body):

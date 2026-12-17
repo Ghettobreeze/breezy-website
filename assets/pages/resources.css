@@ -107,3 +107,26 @@
 .planner__opts{grid-template-columns:1fr}
 .planner .sit__dot{margin:0}
 .no-js .res-filter{display:none}.no-js .planner{min-height:0}
+
+/* search box in the hero (filters the library; the top matches show right under it) */
+.res-find{display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem;margin-top:var(--s-2);max-width:32rem}
+.res-find__label{font:700 1rem var(--font-head);color:var(--heading)}
+.res-find__row{display:flex;gap:.5rem}
+.res-find input{flex:1;min-width:0;min-height:52px;padding:.6rem 1rem .6rem 2.6rem;border:1.5px solid var(--navy-800);border-radius:var(--r-pill);background:var(--white) no-repeat .95rem center/1.1rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234A5260' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E");font:400 1.02rem var(--font-body);color:var(--ink)}
+.res-find input:focus-visible{box-shadow:var(--focus-ring)}
+.res-find__go{min-height:52px;flex:none}
+.res-peek:empty{display:none}
+.res-peek{padding:.7rem .9rem;border-radius:var(--r-md);background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow-1);font-size:.92rem;color:var(--ink-2)}
+.res-peek ul{list-style:none;padding:0;margin:.2rem 0 0;display:grid}
+.res-peek li a{display:flex;align-items:center;min-height:44px;font:700 1rem var(--font-head);color:var(--navy-800)}
+.res-peek__all{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--terracotta)}
+.no-js .res-find{display:none}
+/* free tools band and the section tabs */
+.res-tools{background:var(--paper);padding-bottom:0}
+@media (max-width:39.99em){.res-subnav a{padding-inline:.6rem}.res-subnav ul{gap:0;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}}
+.res-none{padding:1rem 1.2rem;border-radius:var(--r-md);background:var(--cream-50);border:1px dashed var(--line)}
+.res-none[hidden]{display:none}
+.res-paid{margin-top:var(--s-5);color:var(--ink-2)}
+/* keep "Back to top" off the search boxes */
+html:has([data-res-search]:focus) .to-top{opacity:0;pointer-events:none}
+@media (max-width:39.99em){.res-search input{width:100%}}

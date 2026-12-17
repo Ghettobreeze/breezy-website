@@ -37,20 +37,24 @@
 <header class="site-header" data-header>
 <div class="wrap site-header__inner">
 <a class="site-header__logo" href="/"><img src="/logo-white.svg" alt="Breezy Career Services home" width="144" height="44"></a>
+<a class="site-header__search" href="/resources#guides" data-search-open aria-label="Search the site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="site-header__search-label">Search</span></a>
 <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="site-header__burger" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
 <nav class="site-nav" id="site-menu" aria-label="Main">
 <ul class="site-nav__list">
 <li><a class="site-nav__link site-nav__link--careers" href="/careers"><span class="site-nav__label">For Job Seekers</span><span class="site-nav__desc">Resumes, LinkedIn and job search help</span></a></li>
 <li><a class="site-nav__link site-nav__link--business" href="/business" aria-current="page"><span class="site-nav__label">For Businesses</span><span class="site-nav__desc">Get found on Google, websites, plans and grant help</span></a></li>
 <li><a class="site-nav__link site-nav__link--community" href="/community"><span class="site-nav__label">For Communities</span><span class="site-nav__desc">Free workshops for job seekers and small businesses</span></a></li>
-<li><a class="site-nav__link site-nav__link--resources" href="/resources"><span class="site-nav__label">Free Resources</span><span class="site-nav__desc">16 free guides. No sign-up, no catch.</span></a></li>
+<li><a class="site-nav__link site-nav__link--resources" href="/resources"><span class="site-nav__label">Free Guides &amp; Tools</span><span class="site-nav__desc">Credit score calculator, dispute letters, resume templates, budget sheet and plain-English guides. No sign-up.</span></a></li>
 <li><a class="site-nav__link site-nav__link--about" href="/about"><span class="site-nav__label">About</span><span class="site-nav__desc">Meet Shawn and why Breezy exists</span></a></li>
 </ul>
 <a class="btn btn--primary btn--sm site-nav__cta" href="/#path" data-open-pathfinder>Find my path</a>
-<p class="site-nav__extra"><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay">Pay online</a></p>
+<div class="site-nav__tools"><p class="site-nav__tools-title">Popular free tools</p>
+<ul><li><a href="/credit-simulator">Credit score calculator</a></li><li><a href="/credit#letter-builder">Dispute letter builder</a></li><li><a href="/budget#download">Budget template</a></li><li><a href="/resume-templates#templates">Resume templates</a></li><li><a href="/resources#tools">All free tools →</a></li></ul></div>
+<p class="site-nav__extra"><a href="tel:+17087623636">Call or text (708) 762-3636</a><a href="/pay">Pay online</a><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p>
 </nav>
 </div>
 </header>
+<script>addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-search-open]');if(!b||!window.HTMLDialogElement)return;e.preventDefault();if(window.BreezySearch)return BreezySearch.open(b);var s=document.createElement('script');s.src='/assets/search.js?v=20261211';s.onload=function(){BreezySearch.open(b)};s.onerror=function(){location.href=b.href};document.head.appendChild(s)})</script>
 <!-- /@header -->
 <main id="main">
 <section class="hero fm-hero">
@@ -92,35 +96,52 @@
 <p class="site-footer__place"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22s7-6.6 7-12.5A7 7 0 0 0 5 9.5C5 15.4 12 22 12 22Zm0-10a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span>Based in Homewood, working with clients everywhere. Free guides for everyone, everywhere.</span></p>
 </div>
 <div>
-<h2>Start here</h2>
+<h2>Free tools</h2>
 <ul>
-<li><a href="/start?for=first-step">First Step (graduates)</a></li>
-<li><a href="/start">Career Launch &amp; Roadmap</a></li>
-<li><a href="/visibility-check">Business intake &amp; free visibility check</a></li>
-<li><a href="/grant-help">Grant help</a></li>
-<li><a href="/government-contracts">Government contracts</a></li>
-<li><a href="/hardship">Hardship help</a></li>
-<li><a href="/community#workshops">Plan a workshop</a></li>
+<li><a href="/credit-simulator">Credit score calculator</a></li>
+<li><a href="/credit#letter-builder">Dispute letter builder</a></li>
+<li><a href="/budget#download">Budget template</a></li>
+<li><a href="/resume-templates#templates">Resume templates</a></li>
+<li><a href="/illinois-grants">Illinois grants list</a></li>
+<li><a href="/open-contracts">Open Illinois bids</a></li>
 </ul>
 </div>
 <div>
-<h2>Free resources</h2>
+<h2>Free guides</h2>
 <ul>
-<li><a href="/resume-templates">Free resume templates</a></li>
-<li><a href="/credit">Free credit help</a></li>
+<li><a href="/background-check">Your background check</a></li>
+<li><a href="/second-chances">Clear your record</a></li>
+<li><a href="/first-job">Your first job</a></li>
+<li><a href="/interview-questions">Interview questions</a></li>
 <li><a href="/job-scams">Spot a job scam</a></li>
-<li><a href="/get-found-on-google">Get found on Google</a></li>
-<li><a href="/resources">All 16 free guides →</a></li>
+<li><a href="/start-a-business">Start a business</a></li>
+<li><a href="/business-credit">Business credit</a></li>
+<li><a href="/certifications">Business certifications</a></li>
+<li><a href="/resources#guides">All free guides →</a></li>
+</ul>
+</div>
+<div>
+<h2>Get help</h2>
+<ul>
+<li><a href="/careers">Career packages</a></li>
+<li><a href="/business">Business services</a></li>
+<li><a href="/grant-help">Grant writing</a></li>
+<li><a href="/government-contracts">Government contracts help</a></li>
+<li><a href="/visibility-check">Free visibility check</a></li>
+<li><a href="/community">Workshops</a></li>
+<li><a href="/hardship">Hardship help</a></li>
 </ul>
 </div>
 <div>
 <h2>Contact</h2>
 <ul>
-<li><a href="tel:+17087623636">(708) 762-3636</a></li>
+<li><a href="tel:+17087623636">Call or text (708) 762-3636</a></li>
 <li><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></li>
+<li><a href="/pay">Pay online: PayPal, Venmo, card</a></li>
+<li><a href="/about">About Shawn and Breezy</a></li>
 <li><a href="https://www.facebook.com/BreezyCareerServices/" target="_blank" rel="noopener">Follow us on Facebook<span class="u-visually-hidden"> (opens in a new tab)</span></a></li>
-<li><a href="/pay">Pay online: PayPal, Venmo or card →</a></li>
-<li><a href="/privacy">Privacy policy</a> · <a href="/terms">Terms and refunds</a></li>
+<li><a href="/privacy">Privacy policy</a></li>
+<li><a href="/terms">Terms and refunds</a></li>
 </ul>
 </div>
 </div>

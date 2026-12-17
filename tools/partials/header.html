@@ -2,17 +2,21 @@
 <header class="site-header" data-header>
 <div class="wrap site-header__inner">
 <a class="site-header__logo" href="/"><img src="/logo-white.svg" alt="Breezy Career Services home" width="144" height="44"></a>
+<a class="site-header__search" href="/resources#guides" data-search-open aria-label="Search the site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="site-header__search-label">Search</span></a>
 <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="site-header__burger" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
 <nav class="site-nav" id="site-menu" aria-label="Main">
 <ul class="site-nav__list">
 <li><a class="site-nav__link site-nav__link--careers" href="/careers"{{cur:careers}}><span class="site-nav__label">For Job Seekers</span><span class="site-nav__desc">Resumes, LinkedIn and job search help</span></a></li>
 <li><a class="site-nav__link site-nav__link--business" href="/business"{{cur:business}}><span class="site-nav__label">For Businesses</span><span class="site-nav__desc">Get found on Google, websites, plans and grant help</span></a></li>
 <li><a class="site-nav__link site-nav__link--community" href="/community"{{cur:community}}><span class="site-nav__label">For Communities</span><span class="site-nav__desc">Free workshops for job seekers and small businesses</span></a></li>
-<li><a class="site-nav__link site-nav__link--resources" href="/resources"{{cur:resources}}><span class="site-nav__label">Free Resources</span><span class="site-nav__desc">16 free guides. No sign-up, no catch.</span></a></li>
+<li><a class="site-nav__link site-nav__link--resources" href="/resources"{{cur:resources}}><span class="site-nav__label">Free Guides &amp; Tools</span><span class="site-nav__desc">Credit score calculator, dispute letters, resume templates, budget sheet and plain-English guides. No sign-up.</span></a></li>
 <li><a class="site-nav__link site-nav__link--about" href="/about"{{cur:about}}><span class="site-nav__label">About</span><span class="site-nav__desc">Meet Shawn and why Breezy exists</span></a></li>
 </ul>
 <a class="btn btn--primary btn--sm site-nav__cta" href="{{cta_href}}"{{cta_attrs}}>{{cta_label}}</a>
-<p class="site-nav__extra"><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a><a href="/pay">Pay online</a></p>
+<div class="site-nav__tools"><p class="site-nav__tools-title">Popular free tools</p>
+<ul><li><a href="/credit-simulator">Credit score calculator</a></li><li><a href="/credit#letter-builder">Dispute letter builder</a></li><li><a href="/budget#download">Budget template</a></li><li><a href="/resume-templates#templates">Resume templates</a></li><li><a href="/resources#tools">All free tools →</a></li></ul></div>
+<p class="site-nav__extra"><a href="tel:+17087623636">Call or text (708) 762-3636</a><a href="/pay">Pay online</a><a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p>
 </nav>
 </div>
 </header>
+<script>addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-search-open]');if(!b||!window.HTMLDialogElement)return;e.preventDefault();if(window.BreezySearch)return BreezySearch.open(b);var s=document.createElement('script');s.src='/assets/search.js?v={{v}}';s.onload=function(){BreezySearch.open(b)};s.onerror=function(){location.href=b.href};document.head.appendChild(s)})</script>

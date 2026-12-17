@@ -234,6 +234,96 @@
      "Grant and loan scam red flags"
     ]
    ]
+  },
+  "score": {
+   "say": "Good question to ask before you apply for anything. The calculator shows an estimated range and the moves that help most, privately, on your phone.",
+   "go": [
+    "/credit-simulator#sim",
+    "Credit score calculator",
+    "Credit Score Calculator"
+   ],
+   "then": [
+    [
+     "/credit#reports",
+     "Get your free credit reports"
+    ],
+    [
+     "/credit#letter-builder",
+     "Fill in a dispute letter online"
+    ]
+   ]
+  },
+  "car": {
+   "say": "Know your number before you walk onto a lot. Get the loan first, then shop for the car.",
+   "go": [
+    "/car-buying#afford",
+    "What you can really afford",
+    "Car Buying Guide"
+   ],
+   "then": [
+    [
+     "/car-buying#calc",
+     "Car payment calculator"
+    ],
+    [
+     "/credit-simulator#sim",
+     "Credit score calculator"
+    ]
+   ]
+  },
+  "background": {
+   "say": "See what employers see before they do. Errors are common, and you can fix them for free.",
+   "go": [
+    "/background-check#see",
+    "See what's on your background check",
+    "Your Background Check"
+   ],
+   "then": [
+    [
+     "/background-check#errors",
+     "Fix errors on your report"
+    ],
+    [
+     "/background-check#clear",
+     "Clear or seal what qualifies"
+    ]
+   ]
+  },
+  "biz-credit": {
+   "say": "Credit in your business's name keeps your personal credit safer. It starts with a few free setup steps.",
+   "go": [
+    "/business-credit#setup",
+    "Set up your business for credit",
+    "Build Business Credit"
+   ],
+   "then": [
+    [
+     "/business-credit#net30",
+     "Starter net 30 accounts"
+    ],
+    [
+     "/business-credit#scams",
+     "Business credit scams to skip"
+    ]
+   ]
+  },
+  "certified": {
+   "say": "Certification can open doors to City, County and State contracts. First check which ones fit you.",
+   "go": [
+    "/certifications#check",
+    "Which certification fits you",
+    "Business Certifications"
+   ],
+   "then": [
+    [
+     "/certifications#local",
+     "Chicago and Cook County certifications"
+    ],
+    [
+     "/open-contracts",
+     "Open Illinois bids"
+    ]
+   ]
   }
  },
  "q1": {

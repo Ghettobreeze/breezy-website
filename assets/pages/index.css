@@ -3,7 +3,7 @@
 /* hero art: gentle float, sun glow */
 .home-hero .hero__art{max-width:460px}
 @media (max-width:55.99em){.home-hero .hero__art{max-width:300px;order:-1;margin-bottom:-1rem}}
-@media (max-width:39.99em){.home-hero .hero__art{max-width:210px}}
+@media (max-width:39.99em){.home-hero .hero__art{display:none}}
 .home-hero .pathfinder{margin-top:var(--s-2)}
 @media (prefers-reduced-motion:no-preference){
   html:not([data-motion=off]) .home-hero__float{animation:home-float 7s ease-in-out infinite;transform-box:fill-box}

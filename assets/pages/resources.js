@@ -8,7 +8,7 @@
   const $$ = (s, c = d) => [...c.querySelectorAll(s)];
   const SITE = 'https://breezycareerservices.com';
   const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches || d.documentElement.dataset.motion === 'off';
-  let dp; const data = () => (dp ||= fetch('/assets/pages/resources-data.json?v=20261204').then((r) => (r.ok ? r.json() : Promise.reject(r))).catch((e) => { dp = null; throw e; }));
+  let dp; const data = () => (dp ||= fetch('/assets/pages/resources-data.json?v=20261217').then((r) => (r.ok ? r.json() : Promise.reject(r))).catch((e) => { dp = null; throw e; }));
   const hashKey = () => (location.hash.match(/plan=([\w.]+)/) || [])[1];
 
   /* situations: a warm word, then the exact sections */
@@ -103,6 +103,52 @@
     history.replaceState(null, '', '#plan=' + o.dataset.openPlan);
     show(o.dataset.openPlan).then(() => { d.getElementById('plan').scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); stage.querySelector('.plan')?.focus({ preventScroll: true }); });
   });
+
+  /* library filter: chips + search boxes (hero and library). Any word order, synonyms and each card's hidden data-keywords,
+     using the same matcher as the site search (assets/search.js, loaded on first search). */
+  const fg = d.querySelector('[data-res-filter]'), grid = d.querySelector('[data-res-cards]');
+  if (fg && grid) {
+    const cards = $$('[data-filter-item]', grid), boxes = $$('[data-res-search]');
+    const status = d.querySelector('[data-res-status]'), peek = d.querySelector('[data-res-peek]'), none = d.querySelector('[data-res-none]');
+    let tag = 'all', q = '', syn = null, S = null;
+    const norm = (x) => ' ' + x.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ') + ' ';
+    const simple = (text, query) => { const t = norm(text); return norm(query).trim().split(' ').filter(Boolean).every((w) => t.includes(' ' + w)); };
+    const match = (c) => { const t = c.textContent + ' ' + (c.dataset.keywords || ''); return S && syn ? S.test(t, q, syn) : simple(t, q); };
+    const getS = () => (W.BreezySearch ? Promise.resolve(W.BreezySearch) : new Promise((res, rej) => {
+      const sc = d.createElement('script'); sc.src = '/assets/search.js?v=20261217'; sc.onload = () => res(W.BreezySearch); sc.onerror = rej; d.head.append(sc);
+    }));
+    let loading;
+    const ready = () => (loading ||= getS().then((s) => s.load().then((j) => { S = s; syn = j.syn; })).catch(() => {}));
+    const apply = () => {
+      const hits = [];
+      cards.forEach((c) => { const ok = (tag === 'all' || c.dataset.tags.split(' ').includes(tag)) && (!q || match(c)); c.hidden = !ok; if (ok) hits.push(c); });
+      if (status) status.textContent = q || tag !== 'all' ? `${hits.length} shown` : '';
+      if (none) none.hidden = hits.length > 0;
+      if (peek) {
+        const gs = S && syn ? S.terms(q, syn) : norm(q).trim().split(' ').filter(Boolean).map((w) => [w]);
+        const has = (t, g) => g.some((x) => t.includes(' ' + x));
+        const rank = (c) => { const h = norm(c.querySelector('h3').textContent), k = norm(c.dataset.keywords || ''); const t = norm(c.textContent); return gs.reduce((n, g) => { const o = g.slice(0, 2); return n + (has(h, o) ? 6 : has(k, o) ? 4 : has(t, o) ? 2 : has(h, g) || has(k, g) ? 1 : 0); }, 0); };
+        const top = q ? hits.map((c, i) => [c, rank(c), i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]).slice(0, 3).map((x) => x[0]) : [];
+        peek.innerHTML = !q ? '' : top.length
+          ? `<p class="res-peek__n">${hits.length} match${hits.length > 1 ? 'es' : ''}:</p><ul>${top.map((c) => `<li><a href="${esc(c.getAttribute('href'))}">${esc(c.querySelector('h3').textContent)}</a></li>`).join('')}</ul>${hits.length > 3 ? `<a class="res-peek__all" href="#guides">See all ${hits.length} below ↓</a>` : ''}`
+          : `<p class="res-peek__n">No guide matches "${esc(q)}". <a href="/resources#guides" data-search-open>Search the whole site</a> or tap a tool below.</p>`;
+      }
+    };
+    fg.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-filter]'); if (!b) return;
+      tag = b.dataset.filter; $$('[data-filter]', fg).forEach((x) => x.setAttribute('aria-pressed', x === b)); apply();
+    });
+    boxes.forEach((box) => box.addEventListener('input', () => {
+      q = box.value.trim(); boxes.forEach((o) => { if (o !== box) o.value = box.value; });
+      apply(); if (q && !S) ready().then(apply);
+    }));
+    d.querySelector('[data-res-form]')?.addEventListener('submit', (e) => {
+      e.preventDefault(); const first = peek?.querySelector('li a');
+      if (first) location.href = first.href; else d.getElementById('guides').scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' });
+    });
+    const pre = new URLSearchParams(location.search).get('q');
+    if (pre) { boxes.forEach((b) => { b.value = pre; }); q = pre.trim(); apply(); ready().then(apply); }
+  }
 
   /* guide cards: show progress if you've started one */
   function cards() {

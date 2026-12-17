@@ -9,7 +9,8 @@
     python3 tools/qa.py --only budgets --weights # print each page's gzipped weight
 
 Page-weight budget (see WEIGHT_* below): first visit <= 75 KB gzipped and HTML + page-only assets <= 35 KB
-gzipped, excluding Google Fonts, favicons and the apple-touch-icon. Plus HTML <= 60 KB raw per page, shared
+gzipped, excluding Google Fonts, favicons and the apple-touch-icon. Plus HTML <= 60 KB raw per page (not counting the
+synced chrome blocks, which have their own 4.5 KB-per-partial budget), shared
 breezy.css <= 16 KB gz and breezy.js <= 8 KB gz.
 
 Checks: prices, links, facts, anchors, faq, refs, meta, sitemap, a11y, contrast, budgets, [browser].
@@ -291,6 +292,8 @@ CONTRAST_PAIRS = [
 
 
 WEIGHTS = {}
+CHROME_BLOCK = re.compile(r"<!-- @(head-common|header|footer|tools-strip) -->.*?<!-- /@\1 -->", re.S)
+PARTIAL_RAW = 4_500  # each shared partial in tools/partials (raw bytes); it is repeated on every page
 
 
 def run_checks(names, only, browser):
@@ -382,7 +385,9 @@ def run_checks(names, only, browser):
                    if "new tab" not in (a["text"] + " " + a["label"]).lower()]
             rep.check(not bad, "a11y", name, f"{len(bad)} target=_blank links don't say '(opens in a new tab)'")
         if want("budgets"):
-            size = f.stat().st_size
+            # the synced chrome (head, header, footer, tools strip) has its own budget below, so a guide's raw-HTML
+            # budget measures the page's own content; the gzipped first-visit/own budgets still count every byte
+            size = len(CHROME_BLOCK.sub("", html).encode())
             lim = c.get("html_budget", 60_000)  # data pages (e.g. the grant list) may raise it in pages.json
             rep.check(size <= lim, "budgets", name, f"HTML {size/1000:.1f} KB > {lim/1000:.0f} KB")
             first, own = page_weight(f, p, shared)
@@ -399,6 +404,9 @@ def run_checks(names, only, browser):
             WEIGHTS[name] = (first, own)
 
     if want("budgets"):
+        for part in sorted((TOOLS / "partials").glob("*.html")):
+            n = part.stat().st_size
+            rep.check(n <= PARTIAL_RAW, "budgets", "partials/" + part.name, f"{n/1000:.1f} KB raw > {PARTIAL_RAW/1000:.1f} KB")
         # CSS: one shared, cached file for all 20 pages. The 40 KB raw target in 5.3 predates the
         # Front Porch + Signal + guide components, so the budget is enforced on transfer size (gzip) instead.
         import gzip
