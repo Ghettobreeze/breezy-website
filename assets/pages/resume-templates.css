@@ -31,3 +31,5 @@
   .mf,.ba{grid-template-columns:1fr}
   .ba .a{border-left:0;border-top:4px solid var(--gold-500)}
 }
+.say{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:.9rem 1.1rem;font-size:.97rem;max-width:52rem;margin-block:.6rem}
+.say b{color:var(--navy-800)}
