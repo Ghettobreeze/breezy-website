@@ -14,11 +14,27 @@
     "workshop.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
     "404.html links_removed": "Dec 4 2026: Google Form links replaced by the on-site forms (/start, /visibility-check, /hardship), which post to the Apps Script backend. The Google Forms stay as fallbacks inside those pages.",
     "small-business-help.html prices_added": "Funding guide expansion (Dec 2026): Kiva U.S. loans $1,000 to $15,000 and SBA 7(a)/Reg CF '$5 million' amounts, from kiva.org and sba.gov/sec.gov. Not Breezy prices.",
-    "small-business-help.html meta_changed": "Descriptions updated to cover the new business credit, bigger loans and crowdfunding sections.",
+    "small-business-help.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
     "business.html prices_added Listing Care": "Listing Care $199/month tier approved by Shawn Dec 5, 2026 (strategy review).",
     "credit.html prices_added": "$500 = medical collections threshold the bureaus say they no longer report (already in step 2), repeated in the new section 4 callout. Not a Breezy price.",
     "grant-help (Dec 6 2026)": "Grant help service launched: Grant Finder $79, Small Application $299, Full Proposal $899; linked from business.html plans and small-business-help.html.",
-    "website before/after (Dec 8 2026)": "Sample prices inside the made-up-business phone mockup (labeled sample), not Breezy prices."
+    "website before/after (Dec 8 2026)": "Sample prices inside the made-up-business phone mockup (labeled sample), not Breezy prices.",
+    "index.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "careers.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "business.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "community.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "about.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "resources.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "resume-templates.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "interview-questions.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "job-seekers-toolkit.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "job-scams.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "first-job.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "second-chances.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "credit.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "budget.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "start-a-business.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "get-found-on-google.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches."
   },
   "index.html": {
     "prices_added": [
@@ -32,21 +48,45 @@
       "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
       "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
       "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "first-job.html": {
     "prices_added": [
       "$79"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "start-a-business.html": {
     "prices_added": [
       "$250"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "resume-templates.html": {
     "prices_added": [
       "$79"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "careers.html": {
@@ -55,6 +95,12 @@
       "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
       "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
       "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "business.html": {
@@ -73,6 +119,12 @@
       "$30",
       "$35",
       "$20"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "community.html": {
@@ -81,6 +133,12 @@
       "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
       "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
       "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "about.html": {
@@ -89,6 +147,12 @@
       "https://docs.google.com/forms/d/e/1FAIpQLSdFb2eQPVQm5jY2h3ijmGggKryPRr20mlvMFcGOA8ohJTyjcQ/viewform",
       "https://docs.google.com/forms/d/e/1FAIpQLSeGZTaJJr1S1M_bq1LJ7dpctd609P0JxVbzSrBGdiMWFhGAcA/viewform",
       "https://forms.gle/dCHMiCm55a9G3hGD7"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "pay.html": {
@@ -127,7 +191,9 @@
     ],
     "meta_changed": [
       "description",
-      "og:description"
+      "og:description",
+      "og:title",
+      "title"
     ]
   },
   "credit.html": {
@@ -137,6 +203,67 @@
       "$12",
       "$15",
       "$8.34"
+    ],
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "resources.html": {
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "interview-questions.html": {
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "job-seekers-toolkit.html": {
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "job-scams.html": {
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "second-chances.html": {
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "budget.html": {
+    "meta_changed": [
+      "description",
+      "og:description",
+      "og:title",
+      "title"
+    ]
+  },
+  "get-found-on-google.html": {
+    "meta_changed": [
+      "description",
+      "og:title",
+      "title"
     ]
   }
 }
