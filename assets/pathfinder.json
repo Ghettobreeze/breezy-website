@@ -16,7 +16,7 @@
     "jobs": {
       "q": "Where are you right now?",
       "options": [
-        {"label": "Just finished high school, or looking for a first real job", "result": "first-step"},
+        {"label": "Just finished high school, or looking for a first real job", "result": "first-step-grad"},
         {"label": "Working 3+ years and underpaid", "result": "career-launch"},
         {"label": "I need a plan before I make a move", "result": "roadmap"},
         {"label": "Money is tight right now", "result": "hardship"},
@@ -29,7 +29,10 @@
         {"label": "Customers can't find me on Google", "result": "free-check"},
         {"label": "I need a website, or mine needs fixing", "result": "websites"},
         {"label": "I want someone to keep me visible every month", "result": "get-found"},
-        {"label": "I'm starting out, or need a plan for a loan or grant", "result": "biz-plan"}
+        {"label": "I'm starting out, or need a plan for a loan or grant", "result": "biz-plan"},
+        {"label": "Find grants or free money", "result": "g-grants"},
+        {"label": "Government contracts or certification", "result": "g-contracts"},
+        {"label": "Build business credit", "result": "g-bizcredit"}
       ]
     },
     "free": {
@@ -42,16 +45,26 @@
         {"label": "Is this job offer real?", "result": "g-scams"},
         {"label": "My teen wants a first job", "result": "g-first-job"},
         {"label": "I have a record and I'm job hunting", "result": "g-second"},
+        {"label": "Clean up my background check", "result": "g-background"},
+        {"label": "Check or raise my credit score", "result": "g-calc"},
         {"label": "My credit is holding me back", "result": "g-credit"},
         {"label": "Money is tight this month", "result": "g-budget"},
         {"label": "I want to start a business", "result": "g-start"},
         {"label": "Customers can't find my business", "result": "g-google"},
-        {"label": "I need funding or free business help", "result": "g-sbhelp"}
+        {"label": "Find grants or free money", "result": "g-grants"},
+        {"label": "Build business credit", "result": "g-bizcredit"},
+        {"label": "Government contracts or certification", "result": "g-contracts"}
       ]
     }
   },
   "results": {
     "first-step": {
+      "kicker": "Start here, free", "title": "Your First Job: free guide", "price": "Free", "note": "No sign-up",
+      "text": "How old you have to be, how many hours teens can work, work permits, a first resume and first paycheck basics. Want hands-on help too? First Step ($79 launch price through Jan 31, 2027) adds a first resume, a plan and 5 entry jobs picked for you. Under 18? A parent or guardian signs off before we start.",
+      "cta": {"label": "Read the free First Job guide", "href": "/first-job", "internal": true},
+      "also": [{"label": "Want help? Start the First Step form ($79)", "href": "/start?for=first-step"}, {"label": "Compare all career services", "href": "/careers"}]
+    },
+    "first-step-grad": {
       "kicker": "Your best fit", "title": "First Step", "was": "$99", "price": "$79", "note": "Launch price through Jan 31, 2027",
       "text": "Your first resume, a plan comparing jobs, trades, certifications and school, and 5 entry jobs picked for you. Under 18? A parent or guardian signs off before we start.",
       "cta": {"label": "Start the graduate form", "href": "/start?for=first-step"},
@@ -116,11 +129,16 @@
     "g-toolkit": {"kicker": "Free guide", "title": "Job Seeker Toolkit", "text": "Free job centers, training, unemployment basics and your pay rights.", "cta": {"label": "Read the guide", "href": "/job-seekers-toolkit", "internal": true}, "also": [{"label": "Next: Budget Basics", "href": "/budget"}, {"label": "Next: Free Resume Templates", "href": "/resume-templates"}]},
     "g-scams": {"kicker": "Free guide", "title": "How to Spot a Job Scam", "text": "Red flags, how to check a job, and what to do if you got hit.", "cta": {"label": "Read the guide", "href": "/job-scams", "internal": true}, "also": [{"label": "Next: Job Seeker Toolkit", "href": "/job-seekers-toolkit"}]},
     "g-first-job": {"kicker": "Free guide", "title": "Your First Job", "text": "Work permits, hours, first resume and first paycheck basics.", "cta": {"label": "Read the guide", "href": "/first-job", "internal": true}, "also": [{"label": "Next: Free Resume Templates", "href": "/resume-templates"}, {"label": "Want help? First Step from $79", "href": "/careers"}]},
-    "g-second": {"kicker": "Free guide", "title": "Clearing Your Record and Your Hiring Rights", "text": "How record clearing works and your rights when you apply.", "cta": {"label": "Read the guide", "href": "/second-chances", "internal": true}, "also": [{"label": "Next: Interview Questions", "href": "/interview-questions"}, {"label": "Money tight? Ask about hardship help", "href": "/hardship"}]},
-    "g-credit": {"kicker": "Free guide", "title": "Free Credit Help", "text": "Check your reports, dispute errors yourself and build credit. Free letters. We don't sell credit repair.", "cta": {"label": "Read the guide", "href": "/credit", "internal": true}, "also": [{"label": "Next: Budget Basics", "href": "/budget"}, {"label": "Learn it in person: free workshops", "href": "/community"}]},
+    "g-second": {"kicker": "Free guide", "title": "Clearing Your Record and Your Hiring Rights", "text": "How record clearing works and your rights when you apply.", "cta": {"label": "Read the guide", "href": "/second-chances", "internal": true}, "also": [{"label": "What's on my background check?", "href": "/background-check"}, {"label": "Next: Interview Questions", "href": "/interview-questions"}, {"label": "Money tight? Ask about hardship help", "href": "/hardship"}]},
+    "g-credit": {"kicker": "Free guide", "title": "Free Credit Help", "text": "Check your reports, dispute errors yourself and build credit. Free letters. We don't sell credit repair.", "cta": {"label": "Read the guide", "href": "/credit", "internal": true}, "also": [{"label": "Free credit score calculator", "href": "/credit-simulator"}, {"label": "Next: Budget Basics", "href": "/budget"}, {"label": "Learn it in person: free workshops", "href": "/community"}]},
     "g-budget": {"kicker": "Free guide", "title": "Budget Basics", "text": "Read your pay stub, build a simple budget and file taxes free.", "cta": {"label": "Read the guide", "href": "/budget", "internal": true}, "also": [{"label": "Next: Job Seeker Toolkit", "href": "/job-seekers-toolkit"}, {"label": "Next: Free Credit Help", "href": "/credit"}]},
     "g-start": {"kicker": "Free guide", "title": "How to Start a Business", "text": "Step by step: structure, registration, taxes, licenses and pricing.", "cta": {"label": "Read the guide", "href": "/start-a-business", "internal": true}, "also": [{"label": "Next: Free Help and Real Funding", "href": "/small-business-help"}, {"label": "Want a plan? Business Roadmap from $250", "href": "/business"}]},
     "g-google": {"kicker": "Free guide", "title": "Get Found on Google", "text": "Set up your Google Business Profile and get reviews the right way.", "cta": {"label": "Read the guide", "href": "/get-found-on-google", "internal": true}, "also": [{"label": "Or get a free visibility check", "href": "/visibility-check"}]},
+    "g-calc": {"kicker": "Free tool", "title": "Credit Score Calculator", "text": "Answer a few quick questions to see an estimated score range and the moves that would raise it most. Free and private, no sign-up.", "cta": {"label": "Try the credit score calculator", "href": "/credit-simulator", "internal": true}, "also": [{"label": "Found a mistake? Free dispute letter builder", "href": "/credit#letter-builder"}, {"label": "Next: The Road to Excellent Credit", "href": "/credit-roadmap"}]},
+    "g-background": {"kicker": "Free guide", "title": "Clean Up Your Background Check", "text": "See what employers see, fix mistakes, and learn what can be cleared or sealed. Getting bonded with a record is covered too.", "cta": {"label": "Read the guide", "href": "/background-check", "internal": true}, "also": [{"label": "Next: Clearing your record, step by step", "href": "/second-chances#steps"}, {"label": "Can you be bonded with a felony?", "href": "/second-chances#bond"}]},
+    "g-grants": {"kicker": "Free list", "title": "Illinois Small Business Grants", "text": "Real grants for Illinois businesses, checked every month, with the catches spelled out.", "cta": {"label": "See the grants list", "href": "/illinois-grants", "internal": true}, "also": [{"label": "Free guide: Free Help and Real Funding", "href": "/small-business-help"}, {"label": "Want help finding the right ones? Grant Finder $79", "href": "/grant-help"}]},
+    "g-contracts": {"kicker": "Free list and guide", "title": "Government Contracts and Certification", "text": "Open federal, Illinois, Cook County and Chicago bids, plus how to get certified as a minority-, women- or veteran-owned business.", "cta": {"label": "See open bids", "href": "/open-contracts", "internal": true}, "also": [{"label": "Free guide: Business Certifications (MBE/WBE)", "href": "/certifications"}, {"label": "Want help bidding? Contract help", "href": "/government-contracts"}]},
+    "g-bizcredit": {"kicker": "Free guide", "title": "Build Business Credit", "text": "Credit in your business's name: set up right, get a free D-U-N-S number, open starter net 30 accounts and pay early.", "cta": {"label": "Read the guide", "href": "/business-credit", "internal": true}, "also": [{"label": "Next: How to Start a Business", "href": "/start-a-business"}, {"label": "Your personal credit: free credit score calculator", "href": "/credit-simulator"}]},
     "g-sbhelp": {"kicker": "Free guide", "title": "Free Help and Real Funding", "text": "Real grants and loans, free mentoring, and the scams to avoid.", "cta": {"label": "Read the guide", "href": "/small-business-help", "internal": true}, "also": [{"label": "Next: How to Start a Business", "href": "/start-a-business"}]}
   }
 }

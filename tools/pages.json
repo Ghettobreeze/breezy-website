@@ -36,11 +36,11 @@
       "temperature": "t-signal",
       "cta": {
         "label": "Free visibility check",
-        "href": "/business#check"
+        "href": "/visibility-check"
       },
       "actionbar": {
         "label": "Free visibility check",
-        "href": "/business#check",
+        "href": "/visibility-check",
         "note": "Free, by email in 3 business days"
       }
     },
@@ -146,9 +146,9 @@
       "temperature": "t-warm",
       "guide": "teens",
       "actionbar": {
-        "label": "Get help with this",
-        "href": "/careers#match",
-        "note": "Hardship help available"
+        "label": "Clean up your background check",
+        "href": "/background-check",
+        "note": "Free guide, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Breezy is not a law firm, does not file expungement or sealing requests, and is not connected to any court, clerk or government agency."
     },
@@ -157,9 +157,9 @@
       "temperature": "t-warm",
       "guide": "teens",
       "actionbar": {
-        "label": "Get help with this",
-        "href": "/careers#match",
-        "note": "Hardship help available"
+        "label": "Clear your record, step by step",
+        "href": "/second-chances#steps",
+        "note": "Free guide, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Breezy is not a law firm, does not dispute reports or file expungement or sealing requests, and is not connected to any background check company, court or government agency."
     },
@@ -168,9 +168,9 @@
       "temperature": "t-warm",
       "guide": "money",
       "actionbar": {
-        "label": "See free workshops",
-        "href": "/community#workshops",
-        "note": "We never sell credit repair"
+        "label": "Try the credit score calculator",
+        "href": "/credit-simulator",
+        "note": "Free, private, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
     },
@@ -179,9 +179,9 @@
       "temperature": "t-warm",
       "guide": "money",
       "actionbar": {
-        "label": "See free workshops",
-        "href": "/community#workshops",
-        "note": "We never sell credit repair"
+        "label": "Try the credit score calculator",
+        "href": "/credit-simulator",
+        "note": "Free, private, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. We don't offer credit repair and don't charge to dispute anything. Not affiliated with Equifax, Experian, TransUnion or any lender."
     },
@@ -190,8 +190,8 @@
       "temperature": "t-warm",
       "guide": "money",
       "actionbar": {
-        "label": "Open the free credit guide",
-        "href": "/credit",
+        "label": "Free dispute letter builder",
+        "href": "/credit#letter-builder",
         "note": "We never sell credit repair"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Score estimates are for learning only. We don't offer credit repair and don't charge to dispute anything. Not affiliated with FICO, VantageScore, Equifax, Experian, TransUnion or any lender.",
@@ -215,9 +215,9 @@
       "temperature": "t-warm",
       "guide": "money",
       "actionbar": {
-        "label": "See free workshops",
-        "href": "/community#workshops",
-        "note": "Free to attend"
+        "label": "Try the credit score calculator",
+        "href": "/credit-simulator",
+        "note": "Free, private, no sign-up"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Not affiliated with the IRS, any state tax agency or any bank, credit union or lender."
     },
@@ -227,7 +227,7 @@
       "guide": "business",
       "actionbar": {
         "label": "Free visibility check",
-        "href": "/business#check",
+        "href": "/visibility-check",
         "note": "Business Roadmap from $250"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Not affiliated with the IRS, the SBA, any state or any government agency."
@@ -238,7 +238,7 @@
       "guide": "business",
       "actionbar": {
         "label": "Free visibility check",
-        "href": "/business#check",
+        "href": "/visibility-check",
         "note": "Free, by email in 3 business days"
       },
       "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal advice. Not affiliated with Google, Apple, Microsoft or Yelp. No one can guarantee a spot on Google."

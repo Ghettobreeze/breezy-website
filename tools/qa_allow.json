@@ -34,7 +34,8 @@
     "credit.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
     "budget.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
     "start-a-business.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
-    "get-found-on-google.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches."
+    "get-found-on-google.html meta_changed": "Dec 17, 2026 SEO pass: titles, descriptions and social titles rewritten to match common Google searches.",
+    "business.html prices_added price summary": "Dec 17 2026: one-line price summary under the /business hero says 'grant help from $79'. $79 is the Grant Finder launch price already on this page ('Grant Finder $79,') and on grant-help.html; only the trailing comma differs."
   },
   "index.html": {
     "prices_added": [
@@ -118,7 +119,8 @@
       "$15",
       "$30",
       "$35",
-      "$20"
+      "$20",
+      "$79"
     ],
     "meta_changed": [
       "description",

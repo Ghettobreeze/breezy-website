@@ -580,3 +580,12 @@ html:has(.subnav){scroll-padding-top:calc(var(--header-h) + 4.25rem)}
 .bz-biz[data-ind=care] .webba.is-near .wt__grid i:first-child{background:var(--photo) center/cover;filter:grayscale(1)}
 .bz-biz[data-ind=care] .wt__h,.bz-biz[data-ind=care] .wt__p,.bz-biz[data-ind=care] .wt__svc{text-align:left}
 .bz-biz[data-ind=care] .wt__h--contact,.bz-biz[data-ind=care] .wt__field{display:none}
+/* free do-it-yourself strip under the hero, and the one-line price summary */
+.biz-hero__prices{font-size:.92rem;line-height:1.5;color:var(--fg);max-width:44ch}
+.biz-hero__prices a{color:var(--gold-300);font-weight:650}
+.bz-diy{background:var(--paper);border-bottom:1px solid var(--line);padding-block:1.25rem 1.4rem}
+.bz-diy__title{font:750 1.1rem/1.25 var(--font-head);color:var(--navy-800);margin:0}
+.bz-diy__sub{font-size:.9rem;color:var(--ink-2);margin:.25rem 0 .8rem}
+.bz-diy ul{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:0}
+.bz-diy a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem .95rem;border-radius:var(--r-pill);background:var(--white);border:1.5px solid var(--line);color:var(--navy-800);font:650 .9rem var(--font-body);text-decoration:none}
+.bz-diy a:hover{border-color:var(--navy-600)}
