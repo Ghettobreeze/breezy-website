@@ -30,9 +30,9 @@
 <!-- /@head-common -->
 <link rel="stylesheet" href="/assets/pages/guide.css?v=20261211">
 <script src="/assets/pages/guide.js?v=20261211" defer></script>
-<link rel="stylesheet" href="/assets/pages/credit-simulator.css?v=20261217">
-<script src="/assets/pages/credit-sim-model.js?v=20261217" defer></script>
-<script src="/assets/pages/credit-simulator.js?v=20261217" defer></script>
+<link rel="stylesheet" href="/assets/pages/credit-simulator.css?v=20261218">
+<script src="/assets/pages/credit-sim-model.js?v=20261218" defer></script>
+<script src="/assets/pages/credit-simulator.js?v=20261218" defer></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this my real score?", "acceptedAnswer": {"@type": "Answer", "text": "No. This simulator shows an estimated range for learning. FICO's exact formula is secret, there are many versions of credit scores, and each lender picks which one to use. To see a real score, check your bank or card app, and get your free credit reports at AnnualCreditReport.com."}}, {"@type": "Question", "name": "How do I check my real score for free?", "acceptedAnswer": {"@type": "Answer", "text": "Many banks and credit card companies show a free score in their app or online account. Your full credit reports from Equifax, Experian and TransUnion are free every week at AnnualCreditReport.com, the only official free site. Checking your own credit never lowers your score."}}, {"@type": "Question", "name": "How fast can my score go up?", "acceptedAnswer": {"@type": "Answer", "text": "Paying down card balances can show up as soon as your cards report the new, lower balance, often within a month or two. Fixing a real error can help once the dispute is finished. Late payments and collections take longer: they count less as they age, and generally fall off after 7 years."}}, {"@type": "Question", "name": "Should I pay someone to fix my credit?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can dispute errors yourself for free, and our free letter builder writes the letter for you. Nobody can legally remove accurate, up-to-date negative information from your credit report, no matter what they promise."}}, {"@type": "Question", "name": "Does Breezy see or save my answers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. There's no sign-up and nothing is sent to us. Your answers are only saved on your own device, and the Forget me on this device button at the bottom of the page clears them."}}]}
 </script>
@@ -97,7 +97,7 @@
 <ul>
 <li><strong>Nobody outside FICO knows the exact formula.</strong> It's secret. Any site that says it calculates your exact FICO score is guessing.</li>
 <li><strong>You have many scores, not one.</strong> There are different FICO versions, plus VantageScore, and each bureau may have different information about you. Lenders pick which one to use.</li>
-<li><strong>What we do instead:</strong> we use the five parts FICO says go into a score, and how much each one counts, to show a rough <em>range</em> and which moves matter most. Use it to learn and plan. Use your real reports to make decisions.</li>
+<li><strong>What we do instead:</strong> we use the five parts FICO says go into a score, FICO's own published examples, and patterns people have observed, to show a rough <em>range</em> and which moves matter most. The math is our estimate, not FICO's formula. Use it to learn and plan. Use your real reports to make decisions.</li>
 <li><strong>Private.</strong> No sign-up and nothing is sent anywhere. Your answers are only remembered on this device so you can come back. "Forget me on this device" at the bottom clears them.</li>
 </ul>
 </section>
@@ -162,6 +162,11 @@
 <ul class="factors" data-factors></ul>
 <h3 class="res__h" data-moves-h>Your top 3 moves</h3>
 <ol class="moves" data-moves></ol>
+<div class="qwins" data-qw-box hidden>
+<h3 class="res__h">Quick wins <span class="qwins__sub">(often 30–60 days)</span></h3>
+<p class="qwins__hint">Only the ones that fit your answers, fastest first. No promises: results vary by lender and score.</p>
+<ul class="qwins__list" data-qw></ul>
+</div>
 <div class="res__actions" data-no-print>
 <button type="button" class="btn btn--primary btn--sm" data-print-plan>Print my plan</button>
 <button type="button" class="btn btn--line btn--sm" data-share>Share this tool</button>
@@ -246,12 +251,20 @@
 
 <section id="sources" class="guide-sec">
 <details><summary>Sources</summary><ul class="sources">
-<li>Information checked December 16, 2026. The simulator's math is our own rough model built on FICO's published category weights. It is not FICO's formula.</li>
+<li>Information checked December 16, 2026. The simulator's math is our own estimate, built from FICO's public information (its category weights, minimum scoring rules and published example profiles) and from patterns people have observed and shared on the myFICO forums. It is not FICO's formula, which is secret.</li>
+<li>FICO, "How credit actions impact FICO Scores" (FICO Score 9 example profiles and how a late payment, a paydown, a new loan or maxed-out cards moved each one, 2019), fico.com and myfico.com</li>
 <li>myFICO, "What's in my FICO Scores?" (payment history 35%, amounts owed 30%, length of credit history 15%, new credit 10%, credit mix 10%; inquiries count for 12 months and stay 2 years), myfico.com</li>
 <li>myFICO, "What should my credit utilization ratio be?" (below 30%; below 10% can help build and keep a good score), myfico.com</li>
 <li>myFICO, "How to manage credit inquiries" (rate-shopping window of 45 days on newer FICO versions, 14 days on older ones), myfico.com</li>
 <li>myFICO, "What are the minimum requirements for a FICO Score?" (an account open at least 6 months and one reported in the last 6 months), myfico.com</li>
 <li>Experian, "What are the credit score ranges?" (FICO ranges: Poor 300–579, Fair 580–669, Good 670–739, Very Good 740–799, Exceptional 800–850), experian.com</li>
+<li>myFICO, "How do late payments affect your credit?" (late payments are reported in 30-day steps; a 90-day late is worse than a 30-day late; getting and staying current helps), myfico.com</li>
+<li>myFICO, "How do collections affect your credit?" (FICO Score 9 and the FICO Score 10 suite disregard collections paid in full), myfico.com</li>
+<li>Experian, "Does credit utilization matter if you pay in full?" (issuers tend to report balances at the end of each billing cycle; paying before the cycle ends can lower the reported balance, May 2023), experian.com</li>
+<li>Experian, "Does requesting a credit limit increase hurt your credit score?" (a request will likely mean a hard inquiry; ask the issuer first; a higher limit can lower utilization, Nov 2025), experian.com</li>
+<li>Experian, "Will being an authorized user help my credit?" (the account's history can appear on your report; the primary's late payments or high balances can hurt; not all scoring models count it the same, Mar 2026), experian.com</li>
+<li>Experian, "What is Experian Boost?" (free; adds on-time phone, utility, streaming and online rent payments; only affects scores based on Experian data; not all lenders use them, Jul 2025), experian.com</li>
+<li>Experian, "What is a goodwill letter?" (for a single accurate late payment; creditors don't have to agree, Apr 2026), experian.com</li>
 <li>Consumer Financial Protection Bureau, "How long does information stay on my credit report?" (most negative information 7 years, bankruptcy up to 10; no one can remove accurate negative information; disputing errors is free), consumerfinance.gov</li>
 <li>Federal Trade Commission, "Only scammers say they'll remove all negative information from your credit report" (Aug 2024; free weekly reports at AnnualCreditReport.com), consumer.ftc.gov</li>
 </ul></details>

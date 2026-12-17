@@ -130,6 +130,9 @@
     var mv = M.levers(a).slice(0, 3);
     $('[data-moves-h]').textContent = mv.length === 3 ? 'Your top 3 moves' : 'Your top moves';
     $('[data-moves]').innerHTML = mv.map(moveHTML).join('');
+    var titles = mv.map(function (l) { return l.title; }), qw = (M.quickWins ? M.quickWins(a) : []).filter(function (q) { return titles.indexOf(q.title) < 0; }).slice(0, 3);
+    $('[data-qw-box]').hidden = !qw.length;
+    $('[data-qw]').innerHTML = qw.map(function (q) { return '<li><strong>' + esc(q.title) + '</strong><p>' + esc(q.text) + '</p><div class="moves__meta"><span class="qwins__t">' + esc(q.timing) + '</span><span>' + esc(q.when) + '</span></div></li>'; }).join('');
     $('[data-date]').textContent = 'on ' + new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
     renderTry(a); renderSummary(); save();
     var say = 'Estimated range ' + e.low + ' to ' + e.high + ', ' + e.band + '.';
@@ -179,7 +182,7 @@
     tOut.innerHTML = '<div class="ba"><div class="ba__c"><small>Now</small><b>' + r.before.low + '–' + r.before.high + '</b></div><span class="ba__arrow" aria-hidden="true">→</span>' +
       '<div class="ba__c ba__c--after"><small>After</small><b>' + r.after.low + '–' + r.after.high + '</b><em>' + esc(r.band) + '</em></div></div>' +
       '<p class="ba__move">' + word + '</p><p class="ba__why">' + esc(r.why) + '</p>' +
-      (r.warn === 'only-if-wrong' ? '<p class="ba__warn"><strong>Only if it\'s really wrong.</strong> Dispute errors for free with our <a href="/credit#letter-builder">letter builder</a>. Anyone who promises to remove accurate items is scamming you.</p>' : '');
+      (r.warn === 'only-if-wrong' ? '<p class="ba__warn"><strong>Only if it\'s really an error.</strong> Dispute errors for free with our <a href="/credit#letter-builder">letter builder</a>. Anyone who promises to remove accurate items is scamming you.</p>' : '');
   }
   tryBox.addEventListener('click', function (e) {
     var b = e.target.closest('[data-scen]'); if (!b) return;
@@ -277,11 +280,13 @@
 
   /* ---------- print + share ---------- */
   function printPlan() {
-    var a = model(), e = M.estimate(a), lv = M.levers(a).slice(0, 3), f = e.factors;
+    var a = model(), e = M.estimate(a), lv = M.levers(a).slice(0, 3), f = e.factors, lt = lv.map(function (l) { return l.title; });
+    var qwp = (M.quickWins ? M.quickWins(a) : []).filter(function (q) { return lt.indexOf(q.title) < 0; }).slice(0, 3);
     var n = d.createElement('div'); n.className = 'plan-print';
     n.innerHTML = '<h1>My credit plan</h1><p class="pp-small">From the free simulator at breezycareerservices.com/credit-simulator, ' + new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + '</p>' +
       '<p class="pp-range">' + e.low + '–' + e.high + '</p><p><strong>' + esc(e.band) + '.</strong> An estimate for learning, not my real score. ' + esc(e.widthReason || '') + '</p>' +
       '<h2>My top moves</h2><ol>' + lv.map(function (l) { return '<li><strong>' + esc(l.title) + '.</strong> ' + esc(l.detail) + (l.timing ? ' (' + esc(l.timing) + ')' : '') + '</li>'; }).join('') + '</ol>' +
+      (qwp.length ? '<h2>Quick wins (often 30–60 days)</h2><ul>' + qwp.map(function (q) { return '<li><strong>' + esc(q.title) + '.</strong> ' + esc(q.text) + ' (' + esc(q.timing) + ')</li>'; }).join('') + '</ul>' : '') +
       '<h2>What\'s helping and hurting</h2><ul>' + Object.keys(f).map(function (k) { return '<li><strong>' + FN[k] + ': ' + f[k].rating + '.</strong> ' + esc(f[k].note) + '</li>'; }).join('') + '</ul>' +
       '<p class="pp-small" style="margin-top:1rem">Not affiliated with FICO or any credit bureau. Get your free reports at AnnualCreditReport.com. Disputing errors is free; nobody can legally remove accurate information.</p>';
     if (W.Breezy && W.Breezy.printBlock) W.Breezy.printBlock(n); else W.print();

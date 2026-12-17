@@ -194,7 +194,9 @@
         "href": "/credit",
         "note": "We never sell credit repair"
       },
-      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Score estimates are for learning only. We don't offer credit repair and don't charge to dispute anything. Not affiliated with FICO, VantageScore, Equifax, Experian, TransUnion or any lender."
+      "disclaimer": "© 2026 Breezy Career Services LLC. General education, not legal, tax or financial advice. Score estimates are for learning only. We don't offer credit repair and don't charge to dispute anything. Not affiliated with FICO, VantageScore, Equifax, Experian, TransUnion or any lender.",
+      "own_budget_gz": 40000,
+      "_note": "own_budget_gz raised (Dec 2026): the recalibrated scoring model keeps a source-labeled comment on every number (credit-sim-model.js), plus the Quick wins block and its sources. ~37.7 KB gz."
     },
     "car-buying.html": {
       "html_budget": 80000,
