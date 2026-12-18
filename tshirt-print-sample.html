@@ -157,6 +157,13 @@ footer .by{color:var(--muted);font-size:14px;margin-top:18px}
 #editPanel .row2{display:flex;gap:8px}
 #editPanel button{font:700 14px var(--body);padding:9px 12px;border-radius:999px;border:2px solid var(--ink);background:var(--emulsion);cursor:pointer}
 #editPanel output{font-size:12px;word-break:break-all;color:var(--muted)}
+
+/* designs */
+.designs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px;list-style:none;margin:0;padding:0}
+.designs figure{margin:0}
+.designs img{width:100%;height:auto;display:block;border-radius:16px;border:2px solid var(--ink)}
+.designs figcaption{font-weight:700;margin-top:10px}
+.designs figcaption span{display:block;font-weight:400;font-size:15px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -165,7 +172,7 @@ footer .by{color:var(--muted);font-size:14px;margin-top:18px}
 <div class="wrap">
 <header class="top">
   <a class="brand" href="#"><span data-f="name">Your Shop Name</span><small>Custom printing in <span data-f="town">the Chicago Southland</span></small></a>
-  <nav aria-label="Main"><a href="#what">What we print</a><a href="#price">Price check</a><a href="#how">How it works</a><a href="#order">Start an order</a></nav>
+  <nav aria-label="Main"><a href="#what">What we print</a><a href="#designs">Designs</a><a href="#price">Price check</a><a href="#how">How it works</a><a href="#order">Start an order</a></nav>
 </header>
 
 <div class="hero">
@@ -215,6 +222,20 @@ footer .by{color:var(--muted);font-size:14px;margin-top:18px}
     <li><span class="dot" style="background:var(--magenta)"></span><div><h3>Help with the design</h3><p>No artwork? Send a sketch, a photo or just the words, and we'll lay it out for you.</p></div></li>
   </ul>
   <ul class="occ" aria-label="Popular orders"><li>Family reunions</li><li>Memorial shirts</li><li>Church events</li><li>Sports teams</li><li>Birthdays</li><li>Graduations</li><li>Business uniforms</li><li>Block parties</li></ul>
+</div>
+</section>
+
+<section id="designs" style="border-top:2px solid var(--ink)">
+<div class="wrap">
+  <h2 class="sec">Ready-to-print designs</h2>
+  <p class="sub">Made for <span data-f="name">your shop</span> by Breezy Career Services. Swap in any name, year or number and they're ready to print.</p>
+  <ul class="designs">
+    <li><figure><img src="/assets/tees/01-family-reunion-mockup.jpg" alt="Family reunion shirt with a tree, THE JOHNSON FAMILY, REUNION 2027, Rooted in love" loading="lazy" width="900" height="960"><figcaption>Family reunion<span>2 ink colors. Change the family name and year.</span></figcaption></figure></li>
+    <li><figure><img src="/assets/tees/02-in-loving-memory-mockup.jpg" alt="In Loving Memory shirt with a sunrise and dove, name and dates" loading="lazy" width="900" height="960"><figcaption>In loving memory<span>1 ink color. Change the name and dates.</span></figcaption></figure></li>
+    <li><figure><img src="/assets/tees/03-708-southland-mockup.jpg" alt="Made in the 708 Southland shirt on heather gray" loading="lazy" width="900" height="960"><figcaption>708 Southland<span>2 ink colors. A ready-made shirt to sell.</span></figcaption></figure></li>
+    <li><figure><img src="/assets/tees/03b-708-southland-dark-shirts-mockup.jpg" alt="Made in the 708 Southland shirt on black" loading="lazy" width="900" height="960"><figcaption>708 Southland, dark shirts<span>White and gold for black shirts.</span></figcaption></figure></li>
+    <li><figure><img src="/assets/tees/04-team-front-mockup.jpg" alt="Team shirt with WILDCATS, EST. 2027 and number 27" loading="lazy" width="900" height="960"><figcaption>Team front<span>2 ink colors. Change the team, year and number.</span></figcaption></figure></li>
+  </ul>
 </div>
 </section>
 
