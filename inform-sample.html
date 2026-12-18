@@ -1040,7 +1040,7 @@ var GFONTS=['Anton','Archivo Black','Fira Sans','Great Vibes','Big Shoulders Dis
 function sideOrder(side){var s=state[side];if(s.d==='none')return null;var art=artOf(side);clampPos(s,art);var tf=tfOf(s,art),d=dims(side),b=d.b;
   return {placement:s.p,design:designName(s),
     artSvg:'<g transform="'+(tf||'scale(1)')+'">'+art+'</g>',
-    printWidthIn:r2(d.w),printHeightIn:r2(d.h),
+    printWidthIn:r2(d.B.w),printHeightIn:r2(d.B.h),contentWidthIn:r2(d.w),contentHeightIn:r2(d.h),
     artboard:{widthPx:4500,heightPx:5400,widthIn:r2(d.B.w),heightIn:r2(d.B.h)},
     scale:r2(s.s),offset:{x:Math.round(s.x),y:Math.round(s.y)},
     contentBox:b?{x:Math.round(b.x+b.w/2+s.x-s.s*b.w/2),y:Math.round(b.y+b.h/2+s.y-s.s*b.h/2),w:Math.round(b.w*s.s),h:Math.round(b.h*s.s)}:null,
