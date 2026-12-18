@@ -4,8 +4,29 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- NAME PLACEHOLDER: "Inform" may not clear trademark for clothing. To rename for real, change DEF.brand in the script
+     and the static "Inform" in <title>, the description, og:/twitter: tags and the JSON-LD below. To preview a new name
+     without editing, add ?brand=NewName to the link (or use ?edit=1). The script rewrites every visible instance. -->
 <title>Inform | Conscious tees from Richton Park, IL</title>
-<meta name="description" content="Inform makes conscious tees: message shirts about knowledge, community and self-worth, from Richton Park, IL. Order by text.">
+<meta name="description" content="Inform makes conscious tees: message shirts about knowledge, community and self-worth, from Richton Park, IL. Order by text or make your own group shirt.">
+<meta name="theme-color" content="#2b3fd9">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inform">
+<meta property="og:title" content="Inform | Conscious tees from Richton Park, IL">
+<meta property="og:description" content="Message tees about knowledge, community and self-worth. Order by text, or make your own shirt for your church, school, team or reunion.">
+<meta property="og:url" content="https://breezycareerservices.com/inform-sample">
+<meta property="og:image" content="https://breezycareerservices.com/assets/inform/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three message tees on a cobalt background with the words Wear what you know.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inform | Conscious tees from Richton Park, IL">
+<meta name="twitter:description" content="Message tees about knowledge, community and self-worth. Order by text.">
+<meta name="twitter:image" content="https://breezycareerservices.com/assets/inform/share.png">
+<link rel="icon" href="/assets/inform/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/inform/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/inform/apple-touch-icon.png">
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"ClothingStore","name":"Inform","description":"Conscious message tees and custom group shirts.","address":{"@type":"PostalAddress","addressLocality":"Richton Park","addressRegion":"IL","addressCountry":"US"},"areaServed":"Richton Park, IL"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&family=Big+Shoulders+Display:wght@800;900&family=Fira+Sans:wght@900&family=Great+Vibes&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -25,7 +46,10 @@ a{color:inherit}
 .dark :focus-visible,.order :focus-visible{outline-color:var(--marker)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.sample{background:var(--ink);color:#fff;font-size:14px;padding:9px 16px;text-align:center}
+.sample{background:var(--ink);color:#fff;font-size:14px;line-height:1.5;padding:9px 16px;text-align:center}
+/* reserve the banner's wrapped height so it does not jump when the web font arrives */
+@media (max-width:899px){#editPanel{max-height:calc(100dvh - 104px)}}
+@media (max-width:520px){.sample{min-height:calc(3 * 1.5em + 18px);display:grid;align-items:center}}
 .sample b{color:var(--marker)}
 .mk{background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 62%/100% 72%;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .kicker{display:block;font:600 13px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;color:var(--cobalt)}
@@ -96,15 +120,13 @@ h2.sec{font:900 clamp(44px,7vw,80px)/.92 var(--display);letter-spacing:0;text-tr
 .tee .says{margin:4px 0 0;font-size:15px;color:var(--muted)}
 .price{margin:0;font:600 13px/1.3 var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .price.set{font:900 34px/1 var(--display);color:var(--ink);letter-spacing:0}
-.opts{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end}
-.opts .lab,.grp{min-width:0}.grp>.lab{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
-.opts select{font:700 16px var(--body);padding:9px 10px;border:2px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink)}
+.grp{min-width:0}.grp>.lab,.grp-lab{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
 .tee .btn{margin-top:auto;width:100%}
 .sws{display:flex;flex-wrap:wrap;gap:8px}
 .sw{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.2);cursor:pointer;padding:0}
 .sw[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
 .colname{font-weight:400;color:var(--muted)}
-.coll-foot{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 0;font-size:15px;color:var(--muted)}
+.coll-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;margin:10px 0 0;font-size:15px;color:var(--muted)}
 
 /* designer */
 .designer{background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
@@ -250,12 +272,15 @@ fieldset.pos legend{padding:0;margin-bottom:8px}
 .board .be{padding:24px;display:grid;gap:16px;align-content:center}
 .empty{border:2px dashed rgba(255,255,255,.6);padding:18px;font:600 14px/1.5 var(--mono);letter-spacing:.03em;text-align:center;color:#dfe2fb}
 .board .ctas{justify-content:flex-start}
+.bsub{font:600 13px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px;color:#dfe2fb}
+.howlink{margin:14px 0 0;font-weight:700}
+.howlink a{color:var(--cobalt);text-underline-offset:3px}
 
 /* story */
 .story{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
 @media (max-width:820px){.story{grid-template-columns:1fr;gap:24px}}
-@media (max-width:820px){.photo{aspect-ratio:16/10;max-width:none}}
 .photo{aspect-ratio:4/5;border:2px dashed var(--ink);display:grid;place-items:center;text-align:center;padding:20px;background:repeating-linear-gradient(-45deg,#fff 0 14px,var(--paper) 14px 28px);font:600 13px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em;max-width:420px;width:100%}
+@media (max-width:820px){.photo{aspect-ratio:16/10;max-width:none}}
 .story blockquote{margin:0;font:800 clamp(26px,3.4vw,36px)/1.2 var(--display);text-transform:none}
 .story blockquote p{margin:0 0 14px}
 .story .sig{font:600 14px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
@@ -303,11 +328,109 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
 #editPanel button{font:700 14px var(--body);padding:9px 12px;border-radius:4px;border:2px solid var(--ink);background:var(--marker);cursor:pointer}
 #editPanel button.ghost{background:#fff}
 #editPanel output{font-size:12px;word-break:break-all;color:var(--muted)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+#editPanel textarea{font:400 15px var(--body);padding:8px 10px;border:2px solid var(--ink);border-radius:4px;min-height:64px;resize:vertical}
+#editPanel small{font-weight:400;color:var(--muted)}
+#editPanel fieldset{border:0;border-top:2px solid var(--line);margin:6px 0 0;padding:8px 0 0;display:grid;gap:8px}
+#editPanel legend{font:600 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 6px 0 0}
+
+/* keyboard focus never hides behind the sticky bar (WCAG 2.4.11) */
+html{scroll-padding-top:12px;scroll-padding-bottom:96px}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--ink);color:#fff;padding:12px 16px;font-weight:700;border-radius:0 0 4px 4px;text-decoration:none}
+.skip:focus{top:0}
+
+/* notes for Henrylee/Breezy: only visible with ?edit=1 or ?notes=1 */
+.ednote{display:none}
+.notes .ednote{display:block;font:600 12px/1.45 var(--mono);letter-spacing:.03em;background:#fff6c7;color:var(--ink);border:2px dashed var(--ink);padding:8px 10px;margin:10px 0 0;text-transform:none;text-align:left}
+.notes .ednote::before{content:"\270E  Edit note: ";font-weight:700}
+.notes span.ednote{display:inline-block}
+
+/* collection cards: size buttons, chart, mockup label */
+.tee-img .mock{position:absolute;right:12px;bottom:10px;font:600 11px/1 var(--mono);letter-spacing:.06em;background:#fff;border:1.5px solid var(--ink);padding:5px 7px;border-radius:3px}
+.szrow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.szrow .lab{font-weight:700;font-size:14px}
+.linkbtn{background:none;border:0;padding:10px 2px;margin:-10px 0;min-height:44px;font:700 14px var(--body);color:var(--cobalt);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.szpick{border:0;margin:0;padding:0;min-width:0}
+.szb{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.szb label{position:relative;display:block}
+.szb input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.szb span{display:grid;place-items:center;min-height:44px;border:2px solid var(--ink);border-radius:4px;font:700 15px/1 var(--body);background:#fff}
+.szb input:checked+span{background:var(--ink);color:#fff}
+.szb input:focus-visible+span{outline:3px solid var(--cobalt);outline-offset:2px}
+.szb label:hover span{background:var(--marker)}
+.szb input:checked+span:hover,.szb label:hover input:checked+span{background:var(--ink)}
+.tee .sw{width:40px;height:40px}
+.inl{display:inline-block;padding:4px 0}
+.coll-note{font-size:15px;color:var(--muted);margin:14px 0 0;max-width:46em}
+.coll-note .linkbtn{margin:0;padding:2px 0;min-height:0;font-size:15px;display:inline}
+
+/* size chart dialog */
+dialog.chart{border:2px solid var(--ink);border-radius:6px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);box-shadow:8px 8px 0 var(--ink);color:var(--ink);background:#fff}
+dialog.chart::backdrop{background:rgba(14,15,26,.55)}
+.chart-in{padding:20px 20px 22px;display:grid;gap:14px}
+.chart-top{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.chart h2{font:900 34px/1 var(--display);text-transform:uppercase;margin:0}
+.xbtn{min-width:44px;min-height:44px;border:2px solid var(--ink);border-radius:4px;background:#fff;font:700 22px/1 var(--body);cursor:pointer;color:var(--ink)}
+.xbtn:hover{background:var(--marker)}
+.unit{display:inline-flex}
+.chart table{border-collapse:collapse;width:100%;font-size:16px}
+.chart caption{text-align:left;font-size:14px;color:var(--muted);padding:0 0 8px}
+.chart th,.chart td{border-bottom:2px solid var(--line);padding:9px 8px;text-align:left}
+.chart thead th{font:600 12px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;border-bottom-color:var(--ink)}
+.chart tbody th{font:900 22px/1 var(--display)}
+.chart tr.pick{background:#fff0f5}
+.fit{margin:0;padding:12px 14px;background:var(--paper);border-left:6px solid var(--marker);font-size:16px}
+.howto{margin:0;font-size:15px;color:var(--muted)}
+
+/* how ordering works */
+.how{padding:0 0 64px}
+.how-in{border:2px solid var(--ink);background:#fff}
+.how-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;padding:18px 22px;border-bottom:2px solid var(--ink)}
+.how-head h2{font:900 clamp(30px,4.2vw,44px)/1 var(--display);text-transform:uppercase;margin:0}
+.how-head p{margin:0;color:var(--muted);font-size:16px}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:h}
+.how li{padding:18px 22px 20px;counter-increment:h;position:relative}
+.how li+li{border-left:2px solid var(--ink)}
+.how li::before{content:counter(h);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--marker);font:600 16px/1 var(--mono);margin-bottom:10px;border:2px solid var(--ink)}
+.how h3{font:900 24px/1.05 var(--display);text-transform:uppercase;margin:0 0 6px}
+.how li p{margin:0;font-size:15.5px;line-height:1.5}
+.how-foot{border-top:2px solid var(--ink);padding:14px 22px;display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15.5px;background:var(--paper)}
+.how-foot b{font-weight:700}
+@media (max-width:860px){.how ol{grid-template-columns:1fr 1fr}.how li:nth-child(3){border-left:0}.how li:nth-child(n+3){border-top:2px solid var(--ink)}}
+@media (max-width:480px){.how ol{grid-template-columns:1fr}.how li+li{border-left:0;border-top:2px solid var(--ink)}.how li{display:grid;grid-template-columns:38px 1fr;gap:0 14px;padding:16px 18px}.how li::before{margin:0;grid-row:1/3}.how-head,.how-foot{padding-inline:18px}}
+
+/* group orders */
+.group{padding:64px 0}
+.gsteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:g}
+.gsteps li{counter-increment:g;border-top:6px solid var(--ink);padding-top:14px}
+.gsteps li::before{content:counter(g);font:900 64px/.8 var(--display);color:var(--cobalt);display:block;margin-bottom:10px}
+.gsteps h3{font:900 26px/1.05 var(--display);text-transform:uppercase;margin:0 0 6px}
+.gsteps p{margin:0}
+@media (max-width:820px){.gsteps{grid-template-columns:1fr}}
+.gfoot{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.gfoot p{margin:0;flex:1 1 280px;color:var(--muted);font-size:16px}
+
+/* community: partners, events, drops */
+.plist,.elist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plist li,.elist li{border-left:6px solid var(--marker);padding:4px 0 4px 12px;font-size:17px}
+.elist b{display:block;font:600 13px/1.4 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--marker)}
+.drops{margin-top:28px;border:2px solid #fff;display:grid;grid-template-columns:1fr auto;gap:14px 24px;align-items:center;padding:22px 24px}
+.drops h3{font:900 32px/1 var(--display);text-transform:uppercase;margin:0 0 6px}
+.drops p{margin:0;color:#dfe2fb}
+@media (max-width:640px){.drops{grid-template-columns:1fr}}
+.dark .ednote{color:var(--ink)}
+
+/* motion control (WCAG 2.2.2) */
+.pausebtn{position:absolute;right:8px;top:50%;transform:translateY(-50%);min-height:36px;min-width:44px;padding:6px 10px;border:2px solid #fff;border-radius:4px;background:var(--ink);color:#fff;font:600 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;z-index:2}
+.ticker{position:relative}
+.paused .ticker div{animation-play-state:paused}
+footer .a11y{margin-top:14px;font-size:14px;color:var(--muted)}
+footer h2{font:900 24px var(--display);text-transform:uppercase;margin:0 0 6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.pausebtn{display:none}}
 </style>
 </head>
 <body class="loading">
-<div class="sample"><b>PREVIEW</b> of your new site, made for Inform by Breezy Career Services. Sample designs to be replaced with yours.</div>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="sample"><b>PREVIEW</b> of your new site, made for <span data-f="name">Inform</span> by Breezy Career Services. Sample designs to be replaced with yours.</div>
 
 <div class="wrap">
 <header class="top">
@@ -315,12 +438,15 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
   <nav aria-label="Main"><a href="#shop">Shop</a><a href="#designer">Your message</a><a href="#community">Community</a><a href="#story">Story</a><a href="#order">Order</a></nav>
 </header>
 
+<main id="main" tabindex="-1">
 <div class="hero">
   <div>
-    <h1 class="head"><span>Wear what</span><span><span class="mk">you know.</span></span></h1>
+    <!-- one word per line: the line count stays the same before and after the web font loads (no layout shift) -->
+    <h1 class="head"><span>Wear</span><span>what</span><span><span class="mk">you</span></span><span><span class="mk">know.</span></span></h1>
     <p class="lede">Conscious tees with something to say: shirts about knowledge, community and knowing what you're worth. Every one is a conversation starter. From <span data-f="town">Richton Park</span>, IL.</p>
     <div class="ctas"><a class="btn solid" href="#shop">Shop the tees</a><a class="btn line" href="#community">Bring <span data-f="name">Inform</span> to your event</a></div>
     <ul class="facts"><li>Order by text</li><li>Sizes S to 3XL</li><li>Group orders welcome</li></ul>
+    <p class="howlink"><a href="#how">How ordering works</a></p>
   </div>
   <div>
     <div class="stage" id="stage" aria-hidden="true"></div>
@@ -329,23 +455,39 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
 </div>
 </div>
 
-<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+<div class="ticker"><div id="ticker" aria-hidden="true"></div><button type="button" class="pausebtn" id="pauseBtn" aria-pressed="false">Pause</button></div>
 
 <section id="shop">
 <div class="wrap">
-  <span class="kicker">01 / The collection</span>
+  <span class="kicker">The collection</span>
   <h2 class="sec">Tees with a message</h2>
   <p class="sub">Pick a design, a color and your size. Tap Order by text and your choices go straight to <span data-f="name">Inform</span> in a text.</p>
-  <p class="note-tag">Sample designs. Inform's real designs go here.</p>
+  <p class="note-tag">Sample designs. <span data-f="name">Inform</span>'s real designs go here.</p>
   <div class="coll" id="coll"></div>
   <noscript><p>Text <span data-f="phone">(708) 917-2327</span> to order. Turn on JavaScript to see the shirts.</p></noscript>
-  <div class="coll-foot"><span>Text us for a quote.</span><span>Ordering for a group? <a href="#order" data-for="Group or event order">Tell us about your group order.</a></span></div>
+  <p class="coll-note">Shirt pictures are digital mockups, not photos. Real photos are coming. Tees are unisex; <button type="button" class="linkbtn" data-chart>see the size chart</button>.</p>
+  <div class="coll-foot"><span>Text us for a quote.</span><span>Ordering for a group? <a class="inl" href="#group">See how group orders work</a>.</span></div>
+</div>
+</section>
+
+<section class="how" id="how" aria-labelledby="howH">
+<div class="wrap">
+  <div class="how-in">
+    <div class="how-head"><h2 id="howH">How ordering works</h2><p>No account, no checkout. You talk to a real person.</p></div>
+    <ol>
+      <li><h3>Text or send the form</h3><p>Tap Order by text on a tee, make your own design, or fill out the order form. Your choices go in the text for you.</p></li>
+      <li><h3>We confirm by text</h3><p>We text back to confirm sizes, colors, your total, and pickup or local delivery. Nothing is charged yet.</p></li>
+      <li><h3>Approve your proof</h3><p>You get a picture of your shirt to check. Nothing gets printed until you say yes.</p></li>
+      <li><h3>Printed and handed off</h3><p>Your shirts are printed, then picked up or delivered locally.</p></li>
+    </ol>
+    <div class="how-foot"><span><b>How long it takes:</b> <span data-f="turn">Most orders are ready about 1 to 2 weeks after you approve your proof. Group orders can take longer. We'll confirm your date by text.</span></span><span class="ednote">Confirm this turnaround with your printer before launch. It is not a promise. Change it with the Turnaround box in ?edit=1.</span></div>
+  </div>
 </div>
 </section>
 
 <section class="designer" id="designer">
 <div class="wrap">
-  <span class="kicker">02 / Custom group orders</span>
+  <span class="kicker">Custom shirts</span>
   <h2 class="sec">Make it your message</h2>
   <p class="sub">Shirts for your church, school, team, family reunion, memorial or community event. Pick a shirt, start from a layout or one of our tees, put in your own words or your logo, and send it to us. We'll talk it through with you by text.</p>
   <ul class="occ" aria-label="Good for"><li>Churches</li><li>Schools</li><li>Teams</li><li>Family reunions</li><li>Memorials</li><li>Community events</li><li>Fundraisers</li></ul>
@@ -438,9 +580,24 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
   </div>
 </div>
 </section>
+
+<section class="group" id="group" aria-labelledby="groupH">
+<div class="wrap">
+  <span class="kicker">Group orders</span>
+  <h2 class="sec" id="groupH">One link for the whole group</h2>
+  <p class="sub">For a church, team, class or reunion, one person runs the order. Here's how it goes.</p>
+  <ol class="gsteps">
+    <li><h3>Make the design</h3><p>The organizer makes the shirt in <a href="#designer">Make it your message</a> and copies the design link in the last step.</p></li>
+    <li><h3>Collect sizes by a deadline</h3><p>Send the link to your group so everyone sees the shirt. Ask each person for their size, and pick a deadline to have them all in.</p></li>
+    <li><h3>Send us the list</h3><p>Send the sizes and the link to us. We confirm the total and the date by text, then text you a proof to approve.</p></li>
+  </ol>
+  <div class="gfoot"><p>Set your deadline at least 2 to 3 weeks before you need the shirts, so there's time for the proof and printing.</p><a class="btn solid" href="#designer">Start a group design</a><a class="btn line" href="#order" data-for="Group or event order">Ask about a group order</a></div>
+  <p class="ednote">Group lead time above is a suggestion. Confirm it with your printer. The site has no split-payment link, so payment is worked out with the organizer by text.</p>
+</div>
+</section>
 <section class="dark" id="community">
 <div class="wrap">
-  <span class="kicker">03 / Community</span>
+  <span class="kicker">Community</span>
   <h2 class="sec">Show up. <span class="mk" style="color:var(--ink)">Speak up.</span></h2>
   <p class="sub"><span data-f="name">Inform</span> is about more than shirts. The goal is to put good messages where people gather and to help local causes stand together.</p>
   <ul class="ways">
@@ -449,21 +606,32 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
     <li><span class="n">C</span><h3>Partner with us</h3><p>Schools, churches and nonprofits: let's make a shirt that carries your message to more people.</p></li>
   </ul>
   <div class="board">
-    <div class="bh"><h3>Upcoming events</h3><p>Where to find <span data-f="name">Inform</span> next.</p></div>
+    <div class="bh"><h3>Where to find <span data-f="name">Inform</span></h3><p>Pop-ups, partners and events, listed here once they're confirmed.</p></div>
     <div class="be">
-      <p class="empty" style="margin:0">Upcoming events will be listed here.</p>
+      <div data-show="events"><h4 class="vh">Upcoming events</h4><ul class="elist" id="eventList"></ul></div>
+      <div data-show="partners"><h4 class="bsub">Working with</h4><ul class="plist" id="partnerList"></ul></div>
+      <p class="ednote">Events and partners stay hidden until you add them in ?edit=1. List only real, confirmed events, and name a partner only after they say yes in writing. No made-up partners, counts, reviews or testimonials (FTC rule, in force since Oct 21, 2024).</p>
       <div class="ctas"><a class="btn pink" href="#order" data-for="Community partnership">Partner with <span data-f="name">Inform</span></a><a class="btn ghost-w" data-f="smsEvent" href="#">Text about your event</a></div>
     </div>
   </div>
+  <div class="drops" id="drops">
+    <div><h3>Drop alerts</h3><p>Get a text when new shirts drop. Tap the button to send us a text that says "Add me to drop alerts." Text "stop" anytime to be taken off.</p></div>
+    <a class="btn pink" data-f="smsDrops" href="#">Text me drop alerts</a>
+  </div>
+  <p class="ednote">Drop alerts are a plain text to your phone. Keep a list of who asked, text them yourself, and take people off when they say stop. No sign-up system is built in.</p>
 </div>
 </section>
 
 <section id="story">
 <div class="wrap">
   <div class="story">
+    <!-- When the real photo arrives: export a JPEG and a WebP (python3 -c "from PIL import Image; Image.open('henrylee.jpg').save('henrylee.webp',quality=80)")
+         and swap the placeholder for:
+         <picture><source srcset="/assets/inform/henrylee.webp" type="image/webp"><img src="/assets/inform/henrylee.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Henrylee Ruff wearing a ... tee in Richton Park"></picture>
+         (below the fold, so lazy. Use the photo's real width/height.) -->
     <div class="photo" role="img" aria-label="Placeholder for a photo of Henrylee">Photo of Henrylee<br>goes here</div>
     <div>
-      <span class="kicker">04 / Our story</span>
+      <span class="kicker">Our story</span>
       <h2 class="sec">Why <span data-f="name">Inform</span></h2>
       <p class="note-tag">Draft: Henrylee will write this</p>
       <blockquote>
@@ -478,7 +646,7 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
 
 <section class="order" id="order">
 <div class="wrap">
-  <span class="kicker">05 / Order</span>
+  <span class="kicker">Order</span>
   <h2 class="sec">Order or ask</h2>
   <p class="sub">We'll text you a proof to approve before printing. Fill this out and it opens a text to <span data-f="name">Inform</span> with everything filled in. You'll get a text back to confirm your total, payment, and pickup or local delivery.</p>
   <form class="oform" id="of">
@@ -498,35 +666,39 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
 
 <section id="faq">
 <div class="wrap">
-  <span class="kicker">06 / Questions</span>
+  <span class="kicker">Questions</span>
   <h2 class="sec">Good to know</h2>
-  <details><summary>What sizes do you have?</summary><p>The tees on this page come in S through 3XL. Need a different size? Ask in your text.</p></details>
+  <details><summary>What sizes do you have?</summary><p>The tees on this page come in S through 3XL and are unisex. <button type="button" class="linkbtn" data-chart>Open the size chart</button> for chest and length. Need a different size? Ask in your text.</p></details>
+  <details><summary>How long does it take?</summary><p><span data-f="turn">Most orders are ready about 1 to 2 weeks after you approve your proof. Group orders can take longer. We'll confirm your date by text.</span></p></details>
   <details><summary>How does ordering work?</summary><p>Pick a design, color and size, then tap Order by text. It opens a text to <span data-f="name">Inform</span> with your choices filled in. You'll get a text back to confirm your order, your total, and pickup or local delivery.</p></details>
-  <details><summary>Can I order shirts for a group?</summary><p>Yes. Use Make it your message above or the order form, and tell us how many you need. We'll confirm your total by text.</p></details>
+  <details><summary>Can I order shirts for a group?</summary><p>Yes. Make the design in Make it your message, send the design link to your group, collect everyone's size by a deadline, then send us the list. We'll confirm your total and date by text. <a href="#group">How group orders work</a>.</p></details>
   <details><summary>Do you make shirts for fundraisers and causes?</summary><p>Yes. Tell us about the cause and the date in the order form, and pick Fundraiser or Community partnership. Text us for a quote.</p></details>
   <details><summary>Can <span data-f="name">Inform</span> come to our event?</summary><p>Ask us. Tap Partner with <span data-f="name">Inform</span> in the Community section and tell us about your event.</p></details>
   <details><summary>How do I pay?</summary><p>Payment options are being set up and will be confirmed with you when you order.</p></details>
 </div>
 </section>
 
+</main>
+
 <footer>
 <div class="wrap">
   <div class="cols">
-    <div><h3 data-f="name">Inform</h3><p>Conscious tees from <span data-f="town">Richton Park</span>, IL</p></div>
-    <div><h3>Contact</h3><p>Call or text <a data-f="phoneLink" href="#"><span data-f="phone">(708) 917-2327</span></a></p><p data-show="email"><a data-f="emailLink" href="#"><span data-f="email"></span></a></p></div>
-    <div data-show="hours"><h3>Hours</h3><p data-f="hours"></p></div>
-    <div data-show="social"><h3>Follow</h3><p class="soc"><a data-f="igLink" data-show="ig" href="#" target="_blank" rel="noopener">Instagram</a><a data-f="fbLink" data-show="fb" href="#" target="_blank" rel="noopener">Facebook</a><a data-f="tiktokLink" data-show="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></p></div>
+    <div><h2 data-f="name">Inform</h2><p>Conscious tees from <span data-f="town">Richton Park</span>, IL</p></div>
+    <div><h2>Contact</h2><p>Call or text <a data-f="phoneLink" href="#"><span data-f="phone">(708) 917-2327</span></a></p><p data-show="email"><a data-f="emailLink" href="#"><span data-f="email"></span></a></p></div>
+    <div data-show="hours"><h2>Hours</h2><p data-f="hours"></p></div>
+    <div data-show="social"><h2>Follow</h2><p class="soc"><a data-f="igLink" data-show="ig" href="#" target="_blank" rel="noopener">Instagram</a><a data-f="fbLink" data-show="fb" href="#" target="_blank" rel="noopener">Facebook</a><a data-f="tiktokLink" data-show="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></p></div>
   </div>
+  <p class="a11y">Trouble using this site? Call or text <a data-f="phoneLink" href="#"><span data-f="phone">(708) 917-2327</span></a> and we'll take your order another way.</p>
   <p class="by">Website by Breezy Career Services</p>
 </div>
 </footer>
 
 <div class="bar"><a class="call" data-f="phoneLink" href="#">Call</a><a data-f="smsLink" href="#">Text</a><a class="shop" href="#shop">Shop</a></div>
 
-<div id="editPanel" aria-label="Personalize this page">
-  <h2>Personalize this page</h2>
-  <p>Only Breezy sees this box. Fill in what you know and tap Update.</p>
-  <label>Brand name<input id="e_name" placeholder="Inform"></label>
+<aside id="editPanel" aria-labelledby="epH">
+  <h2 id="epH">Personalize this page</h2>
+  <p>Only Breezy sees this box. Fill in what you know and tap Update. Empty boxes keep the default or stay hidden.</p>
+  <label>Brand name <small>Changes every place the name shows</small><input id="e_brand" placeholder="Inform"></label>
   <label>Phone<input id="e_phone" inputmode="tel" placeholder="7089172327"></label>
   <label>Town<input id="e_town" placeholder="Richton Park"></label>
   <label>Email<input id="e_email" inputmode="email"></label>
@@ -534,10 +706,37 @@ footer .by{color:var(--muted);font-size:14px;margin-top:22px}
   <label>Instagram link<input id="e_ig"></label>
   <label>Facebook link<input id="e_fb"></label>
   <label>TikTok link<input id="e_tiktok"></label>
+  <fieldset><legend>Fit and timing</legend>
+    <label>Fit note<textarea id="e_fit" placeholder="Unisex, true to size; size down for a closer fit."></textarea></label>
+    <label>Turnaround<textarea id="e_turn" placeholder="Most orders are ready about 1 to 2 weeks after you approve your proof..."></textarea></label>
+  </fieldset>
+  <fieldset><legend>Community (real ones only)</legend>
+    <label>Upcoming events <small>One per line: date | place | what</small><textarea id="e_events" placeholder="Sat, Jun 6 | Richton Park Library | Pop-up table"></textarea></label>
+    <label>Partners <small>One per line, only with their OK</small><textarea id="e_partners"></textarea></label>
+  </fieldset>
   <label>Tee price (optional) <input id="e_price" inputmode="decimal" placeholder="Leave empty to show Text us for a quote"></label>
   <div class="row2"><button type="button" id="eApply">Update page</button><button type="button" class="ghost" id="eCopy">Copy link</button></div>
   <output id="eLink"></output>
-</div>
+</aside>
+
+<dialog class="chart" id="sizeChart" aria-labelledby="chartH">
+  <!-- Size chart: Bella+Canvas 3001 Unisex Jersey Tee, the brand's published spec sheet (bellacanvas.com; copy at
+       https://www.sfbbo.org/uploads/1/1/6/7/116792187/bella___canvas_3001_spec_sheet.pdf.pdf, read Dec 18, 2026).
+       Body length / chest width laid flat, inches, tolerance +/- 1 in. cm = inches x 2.54, rounded.
+       CONFIRM WITH YOUR PRINTER: if they print on a different blank (Gildan, Comfort Colors...), replace these numbers. -->
+  <div class="chart-in">
+    <div class="chart-top"><h2 id="chartH">Size chart</h2><button type="button" class="xbtn" id="chartX" aria-label="Close size chart">&#215;</button></div>
+    <p class="fit"><b>Fit:</b> <span data-f="fit">Unisex, true to size; size down for a closer fit.</span></p>
+    <p class="ednote">The fit note is a placeholder in your own words: change it in ?edit=1 once you've worn the real shirt. Measurements are Bella+Canvas 3001. Confirm with your printer which blank they use.</p>
+    <div class="seg unit" role="group" aria-label="Units"><button type="button" data-unit="in" aria-pressed="true">Inches</button><button type="button" data-unit="cm" aria-pressed="false">Centimeters</button></div>
+    <table>
+      <caption>Shirt measured flat. Chest is armpit to armpit; length is from the top of the shoulder to the bottom hem. Each can vary by about 1 inch.</caption>
+      <thead><tr><th scope="col">Size</th><th scope="col">Chest width</th><th scope="col">Length</th></tr></thead>
+      <tbody id="chartBody"></tbody>
+    </table>
+    <p class="howto">Not sure? Lay a tee you like flat and measure it, then pick the closest size here.</p>
+  </div>
+</dialog>
 
 <script>
 (function(){
@@ -547,21 +746,31 @@ var q=new URLSearchParams(location.search);
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- brand details (defaults = Inform; override from the link) ---------- */
-var KEYS=['name','phone','town','email','hours','ig','fb','tiktok','price'];
-var DEF={name:'Inform',phone:'7089172327',town:'Richton Park'};
+/* NAME PLACEHOLDER: the brand name lives in DEF.brand. ?brand=NewName (or the ?edit=1 panel) previews another name
+   everywhere it shows: wordmark, headings, buttons, texts, title, meta and JSON-LD. ?name= still works as an alias. */
+var KEYS=['brand','phone','town','email','hours','ig','fb','tiktok','price','fit','turn','events','partners'];
+var LONG={fit:300,turn:300,events:900,partners:600};
+var DEF={brand:'Inform',phone:'7089172327',town:'Richton Park',
+  fit:'Unisex, true to size; size down for a closer fit.',
+  turn:'Most orders are ready about 1 to 2 weeks after you approve your proof. Group orders can take longer. We\'ll confirm your date by text.'};
 var cfg={};
-function readCfg(src){KEYS.forEach(function(k){cfg[k]=(src[k]||'').toString().trim().slice(0,90)});
+function readCfg(src){KEYS.forEach(function(k){var v=(src[k]||(k==='brand'?src.name:'')||'').toString();
+    cfg[k]=LONG[k]?v.split(/\r?\n/).map(function(x){return x.trim()}).filter(Boolean).join('\n').slice(0,LONG[k]):v.trim().slice(0,90)});
   cfg.phone=cfg.phone.replace(/\D/g,'').slice(-10);cfg.price=cfg.price.replace(/[^\d.]/g,'').slice(0,7);}
 readCfg(Object.fromEntries(q.entries()));
+if(q.get('edit')==='1'||q.get('notes')==='1')document.documentElement.classList.add('notes');
 function fmt(p){return '('+p.slice(0,3)+') '+p.slice(3,6)+'-'+p.slice(6)}
 function safeUrl(u){return /^https?:\/\//i.test(u)?u:(u?'https://'+u.replace(/^\/+/,''):'')}
-function nm(){return cfg.name||DEF.name}
+function nm(){return cfg.brand||DEF.brand}
 function ph(){return cfg.phone.length===10?cfg.phone:DEF.phone}
 function sms(body){return 'sms:+1'+ph()+(body?'?&body='+encodeURIComponent(body):'')}
 function applyCfg(){
   var set=function(f,fn){document.querySelectorAll('[data-f="'+f+'"]').forEach(fn)};
   set('name',function(e){e.textContent=nm()});
   set('brand',function(e){var n=nm();e.innerHTML=n.toLowerCase()==='inform'?'In<i>form</i>':esc(n)});
+  set('fit',function(e){e.textContent=cfg.fit||DEF.fit});
+  set('turn',function(e){e.textContent=cfg.turn||DEF.turn});
+  set('smsDrops',function(e){e.href=sms('Add me to drop alerts');e.setAttribute('aria-label','Text me drop alerts (opens your text app)')});
   set('town',function(e){e.textContent=cfg.town||DEF.town});
   set('phone',function(e){e.textContent=fmt(ph())});
   set('phoneLink',function(e){e.href='tel:+1'+ph()});
@@ -573,10 +782,25 @@ function applyCfg(){
   set('igLink',function(e){e.href=safeUrl(cfg.ig)});
   set('fbLink',function(e){e.href=safeUrl(cfg.fb)});
   set('tiktokLink',function(e){e.href=safeUrl(cfg.tiktok)});
-  var show={email:!!cfg.email,hours:!!cfg.hours,ig:!!cfg.ig,fb:!!cfg.fb,tiktok:!!cfg.tiktok,social:!!(cfg.ig||cfg.fb||cfg.tiktok)};
+  var lines=function(v){return v?v.split('\n'):[]};
+  document.getElementById('eventList').innerHTML=lines(cfg.events).map(function(l){var p=l.split('|').map(function(x){return x.trim()});
+    return '<li>'+(p.length>1?'<b>'+esc(p[0])+'</b>'+esc(p.slice(1).filter(Boolean).join(', ')):esc(p[0]))+'</li>'}).join('');
+  document.getElementById('partnerList').innerHTML=lines(cfg.partners).map(function(l){return '<li>'+esc(l)+'</li>'}).join('');
+  var show={email:!!cfg.email,hours:!!cfg.hours,ig:!!cfg.ig,fb:!!cfg.fb,tiktok:!!cfg.tiktok,social:!!(cfg.ig||cfg.fb||cfg.tiktok),events:!!cfg.events,partners:!!cfg.partners};
   document.querySelectorAll('[data-show]').forEach(function(e){e.hidden=!show[e.dataset.show]});
   document.getElementById('emailAlt').hidden=!cfg.email;
-  document.title=nm()+' | Conscious tees from '+(cfg.town||DEF.town)+', IL';
+  var town=cfg.town||DEF.town,ttl=nm()+' | Conscious tees from '+town+', IL',
+    desc=nm()+' makes conscious tees: message shirts about knowledge, community and self-worth, from '+town+', IL. Order by text or make your own group shirt.';
+  document.title=ttl;
+  var meta=function(sel,v){var m=document.querySelector(sel);if(m)m.setAttribute('content',v)};
+  meta('meta[name="description"]',desc);meta('meta[property="og:title"]',ttl);meta('meta[name="twitter:title"]',ttl);meta('meta[property="og:site_name"]',nm());
+  /* JSON-LD: only true fields. Phone and social links only when set in the link (edit keys). */
+  var ld={'@context':'https://schema.org','@type':'ClothingStore',name:nm(),description:'Conscious message tees and custom group shirts.',
+    address:{'@type':'PostalAddress',addressLocality:town,addressRegion:'IL',addressCountry:'US'},areaServed:town+', IL'};
+  if(cfg.phone.length===10)ld.telephone='+1-'+cfg.phone.slice(0,3)+'-'+cfg.phone.slice(3,6)+'-'+cfg.phone.slice(6);
+  if(cfg.email)ld.email=cfg.email;
+  var same=[cfg.ig,cfg.fb,cfg.tiktok].filter(Boolean).map(safeUrl);if(same.length)ld.sameAs=same;
+  document.getElementById('ld').textContent=JSON.stringify(ld);
   if(typeof buildColl==='function')document.querySelectorAll('.tee').forEach(function(t){t._sync&&t._sync()});
 }
 
@@ -780,23 +1004,41 @@ function cname(hex){return (COLORS.filter(function(x){return x[1]===hex})[0]||['
 var coll=document.getElementById('coll');
 function buildColl(){coll.innerHTML='';
   COLL.forEach(function(t,i){var a=document.createElement('article');a.className='tee';a.id='tee-'+t.id;
-    var st={color:t.colors[0]};
+    var st={color:t.colors[0],size:'M'};
     a.innerHTML='<div class="tee-img" role="img"></div><div class="tee-body"><div><h3>'+esc(t.name)+'</h3><p class="says">Says: \u201C'+esc(t.says)+'\u201D</p></div>'+
       '<p class="price"></p>'+
-      '<div class="opts"><div><span class="lab" id="cl-'+t.id+'">Color: <span class="colname"></span></span><div class="sws" role="group" aria-labelledby="cl-'+t.id+'"></div></div>'+
-      '<label><span class="lab">Size</span><select aria-label="Size for '+esc(t.name)+'">'+SIZES.map(function(s){return '<option'+(s==='M'?' selected':'')+'>'+s+'</option>'}).join('')+'</select></label></div>'+
+      '<div><span class="lab grp-lab" id="cl-'+t.id+'">Color: <span class="colname"></span></span><div class="sws" role="group" aria-labelledby="cl-'+t.id+'"></div></div>'+
+      '<div><div class="szrow"><span class="lab" aria-hidden="true">Size: <span class="szname">M</span></span><button type="button" class="linkbtn" data-chart="'+t.id+'" aria-label="Size chart for '+esc(t.name)+'">Size chart</button></div>'+
+      '<fieldset class="szpick"><legend class="vh">Size for '+esc(t.name)+'</legend>'+
+      '<div class="szb">'+SIZES.map(function(z){return '<label><input type="radio" name="sz-'+t.id+'" value="'+z+'"'+(z==='M'?' checked':'')+'><span>'+z+'</span></label>'}).join('')+'</div></fieldset></div>'+
       '<a class="btn solid" href="#">Order by text</a></div>';
-    var img=a.querySelector('.tee-img'),sws=a.querySelector('.sws'),sel=a.querySelector('select'),btn=a.querySelector('.btn');
+    var img=a.querySelector('.tee-img'),sws=a.querySelector('.sws'),btn=a.querySelector('.btn');
     var no=document.createElement('span');no.className='no';no.setAttribute('aria-hidden','true');no.textContent='No. 0'+(i+1);
-    function sync(){renderTee(img,t,st.color);img.appendChild(no);var pr=teePrice(t),pe=a.querySelector('.price');pe.textContent=pr||'Text us for a quote';pe.classList.toggle('set',!!pr);
-      img.setAttribute('aria-label',t.name+' tee, '+cname(st.color).toLowerCase()+'. Sample design that says '+t.says);
-      a.querySelector('.colname').textContent=cname(st.color);
+    var mk=document.createElement('span');mk.className='mock';mk.setAttribute('aria-hidden','true');mk.textContent='Mockup';
+    function sync(){renderTee(img,t,st.color);img.appendChild(no);img.appendChild(mk);var pr=teePrice(t),pe=a.querySelector('.price');pe.textContent=pr||'Text us for a quote';pe.classList.toggle('set',!!pr);
+      img.setAttribute('aria-label','Mockup of the '+t.name+' tee in '+cname(st.color).toLowerCase()+'. Sample design that says '+t.says);
+      a.querySelector('.colname').textContent=cname(st.color);a.querySelector('.szname').textContent=st.size;
       sws.querySelectorAll('.sw').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===st.color)});
-      btn.href=sms('Hi '+nm()+'! I\'d like to order:\n'+t.name+' tee\nColor: '+cname(st.color)+'\nSize: '+sel.value+'\nHow many: 1\n(From your website)');
-      btn.setAttribute('aria-label','Order '+t.name+', '+cname(st.color)+', size '+sel.value+' by text')}
+      btn.href=sms('Hi '+nm()+'! I\'d like to order:\n'+t.name+' tee\nColor: '+cname(st.color)+'\nSize: '+st.size+'\nHow many: 1\n(From your website)');
+      btn.setAttribute('aria-label','Order '+t.name+', '+cname(st.color)+', size '+st.size+' by text')}
     t.colors.forEach(function(c){var b=document.createElement('button');b.type='button';b.className='sw';b.dataset.c=c;b.style.background=c;b.title=cname(c);b.setAttribute('aria-label',cname(c));
       b.onclick=function(){st.color=c;sync()};sws.appendChild(b)});
-    sel.onchange=sync;a._sync=sync;a._set=function(c){if(t.colors.indexOf(c)>-1){st.color=c;sync()}};sync();coll.appendChild(a)})}
+    a.querySelectorAll('.szb input').forEach(function(r){r.onchange=function(){st.size=r.value;sync()}});
+    a._sync=sync;a._set=function(c){if(t.colors.indexOf(c)>-1){st.color=c;sync()}};a._size=function(){return st.size};sync();coll.appendChild(a)})}
+
+/* ---------- size chart (Bella+Canvas 3001, see the comment in the dialog) ---------- */
+var CHART={S:[18,28],M:[20,29],L:[22,30],XL:[24,31],'2XL':[26,32],'3XL':[28,33]},unit='in',chartFrom=null,chartPick=null;
+function chartRows(){var cm=unit==='cm',f=function(n){return cm?Math.round(n*2.54)+' cm':n+' in'};
+  document.getElementById('chartBody').innerHTML=SIZES.map(function(z){var m=CHART[z];return '<tr'+(z===chartPick?' class="pick"':'')+'><th scope="row">'+z+(z===chartPick?' <span class="vh">(your pick)</span>':'')+'</th><td>'+f(m[0])+'</td><td>'+f(m[1])+'</td></tr>'}).join('')}
+var dlg=document.getElementById('sizeChart');
+document.addEventListener('click',function(e){var b=e.target.closest('[data-chart]');if(!b)return;chartFrom=b;
+  var card=b.dataset.chart&&document.getElementById('tee-'+b.dataset.chart);chartPick=card&&card._size?card._size():null;chartRows();
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')});
+document.getElementById('chartX').onclick=function(){dlg.close?dlg.close():dlg.removeAttribute('open')};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',function(){if(chartFrom&&document.contains(chartFrom))chartFrom.focus()});
+dlg.querySelectorAll('[data-unit]').forEach(function(b){b.onclick=function(){unit=b.dataset.unit;dlg.querySelectorAll('[data-unit]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});chartRows()}});
+chartRows();
 
 /* ---------- hero: Inform tees that rotate ---------- */
 var stage=document.getElementById('stage'),cap=document.getElementById('stageCap');
@@ -1049,7 +1291,7 @@ function sideOrder(side){var s=state[side];if(s.d==='none')return null;var art=a
 function getOrder(){if(pend)commit();var v=function(id){return $(id).value.trim()},sz={};SIZES.forEach(function(k){sz[k]=state.sizes[k]||0});
   var sides={front:sideOrder('front'),back:sideOrder('back')},all=(sides.front?sides.front.artSvg:'')+(sides.back?sides.back.artSvg:''),fonts=[],other=[],m,re=/font-family="'([^']+)'/g;
   while((m=re.exec(all))){var f=m[1];if(GFONTS.indexOf(f)>-1){if(fonts.indexOf(f)<0)fonts.push(f)}else if(other.indexOf(f)<0)other.push(f)}
-  return {brand:'Inform',customer:{name:v('oName'),phone:v('oPhone'),notes:v('oDesc')},
+  return {brand:nm(),customer:{name:v('oName'),phone:v('oPhone'),notes:v('oDesc')},
     shirt:{style:GARB[state.g].label,styleId:state.g,colorName:cname(state.color),colorHex:state.color},
     sizes:sz,total:total(),needBy:v('dNeed')||v('oDate'),sides:sides,fonts:fonts,otherFonts:other,designLink:designLink()}}
 window.InformDesigner={getOrder:getOrder,getLink:designLink};
@@ -1119,10 +1361,16 @@ document.getElementById('of').addEventListener('submit',function(e){e.preventDef
 
 /* ---------- edit panel: add ?edit=1 ---------- */
 if(q.get('edit')==='1'){var P=document.getElementById('editPanel');P.classList.add('on');
-  KEYS.forEach(function(k){document.getElementById('e_'+k).value=q.get(k)||''});
+  KEYS.forEach(function(k){document.getElementById('e_'+k).value=cfg[k]||''});
   var link=function(){var u=new URL(location.origin+location.pathname);KEYS.forEach(function(k){var x=document.getElementById('e_'+k).value.trim();if(k==='phone')x=x.replace(/\D/g,'');if(x)u.searchParams.set(k,x)});return u.toString()};
   document.getElementById('eApply').onclick=function(){var o={};KEYS.forEach(function(k){o[k]=document.getElementById('e_'+k).value});readCfg(o);applyCfg();document.getElementById('eLink').textContent=link()};
   document.getElementById('eCopy').onclick=function(){var l=link();document.getElementById('eLink').textContent=l;if(navigator.clipboard)navigator.clipboard.writeText(l).then(function(){document.getElementById('eLink').textContent='Copied: '+l}).catch(function(){})}}
+
+/* ---------- keep keyboard focus clear of the sticky Call/Text/Shop bar (WCAG 2.4.11) ---------- */
+var bar=document.querySelector('.bar');
+document.addEventListener('focusin',function(e){var t=e.target;if(!t||bar.contains(t)||t.closest('dialog,#editPanel'))return;
+  var r=t.getBoundingClientRect(),b=bar.getBoundingClientRect();
+  if(r.bottom>b.top-8&&r.top<b.bottom&&r.right>b.left&&r.left<b.right)window.scrollBy({top:r.bottom-b.top+24,behavior:'instant'})});
 
 /* ---------- start ---------- */
 function start(){buildColl();applyCfg();drawHero();initDesigner()}
@@ -1131,7 +1379,11 @@ var FACES=['400 40px "Anton"','400 40px "Archivo Black"','400 40px "Great Vibes"
 var fontsDone=document.fonts&&document.fonts.load?Promise.all(FACES.map(function(f){return document.fonts.load(f)})):Promise.resolve();
 fontsDone.then(function(){bbC={};drawHero();draw();buildTiles();buildCollTiles();buildGarments();document.querySelectorAll('.tee').forEach(function(t){t._sync()})}).catch(function(){});
 requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.remove('loading')})});
-if(!reduce)setInterval(step,3800);
+var paused=false,rot=reduce?null:setInterval(step,3800),pb=document.getElementById('pauseBtn');
+pb.onclick=function(){paused=!paused;document.body.classList.toggle('paused',paused);pb.setAttribute('aria-pressed',paused);pb.textContent=paused?'Play':'Pause';
+  pb.setAttribute('aria-label',paused?'Play the moving banner and shirt slideshow':'Pause the moving banner and shirt slideshow');
+  if(paused){clearInterval(rot);rot=null}else if(!reduce&&!rot)rot=setInterval(step,3800)};
+pb.setAttribute('aria-label','Pause the moving banner and shirt slideshow');
 })();
 </script>
 </body>
