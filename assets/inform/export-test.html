@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Inform print export test</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Fira+Sans:wght@900&display=swap" rel="stylesheet">
+<style>
+  body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:24px;background:#f6f5f1;color:#0e0f1a}
+  h1{font-size:22px;margin:0 0 4px}
+  p{margin:0 0 16px;color:#555}
+  .row{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+  .card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:16px}
+  #preview{width:240px;height:288px;background:#1d1d1f;border-radius:6px}
+  button{font:inherit;font-weight:600;padding:10px 16px;border-radius:8px;border:0;background:#2b3fd9;color:#fff;cursor:pointer;margin:0 8px 8px 0}
+  button:disabled{opacity:.5}
+  #log{font:13px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;max-width:640px;margin:0}
+</style>
+</head>
+<body>
+<h1>Inform: print-ready export test</h1>
+<p>Internal test page for <code>assets/inform/print-export.js</code>. It builds a sample order and downloads the production files.</p>
+<div class="row">
+  <div class="card"><svg id="preview" viewBox="0 0 4500 5400" aria-label="Artwork preview"></svg></div>
+  <div class="card">
+    <button id="btnPng" type="button">Download front PNG</button>
+    <button id="btnSvg" type="button">Download front SVG</button>
+    <button id="btnZip" type="button">Download full package (ZIP)</button>
+    <pre id="log" aria-live="polite"></pre>
+  </div>
+</div>
+<script src="print-export.js"></script>
+<script>
+var SHIRT = '#1d1d1f';
+var FAM = "'Big Shoulders Display',Impact,sans-serif", FIRA = "'Fira Sans','Arial Black',sans-serif";
+var FRONT =
+  '<text x="2250" y="1700" font-family="' + FAM.replace(/'/g, '&apos;') + '" font-weight="900" font-size="1300" text-anchor="middle" fill="#ffffff" letter-spacing="40">STAY</text>' +
+  '<path d="M600 2000 L3900 1950 L3860 3250 L640 3300 Z" fill="#ff9ec0"/>' +
+  '<text x="2250" y="3050" font-family="' + FAM.replace(/'/g, '&apos;') + '" font-weight="900" font-size="1150" text-anchor="middle" fill="#0e0f1a">INFORMED</text>' +
+  '<circle cx="2250" cy="4100" r="380" fill="none" stroke="#ffffff" stroke-width="70"/>' +
+  '<rect x="1750" y="3980" width="1000" height="240" fill="' + SHIRT + '"/>' +
+  '<text x="2250" y="4900" font-family="' + FIRA.replace(/'/g, '&apos;') + '" font-weight="900" font-size="220" text-anchor="middle" fill="#2b3fd9" letter-spacing="50">READ · ASK · SHARE</text>';
+var BACK =
+  '<text x="2250" y="900" font-family="' + FIRA.replace(/'/g, '&apos;') + '" font-weight="900" font-size="420" text-anchor="middle" fill="#ffffff">INFORM</text>';
+
+function mock(art, side) {
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320"><path d="M96 22 L60 34 L12 74 L40 118 L66 102 L66 304 L234 304 L234 102 L260 118 L288 74 L240 34 L204 22 C196 44 176 56 150 56 C124 56 104 44 96 22 Z" fill="' + SHIRT + '"/>' +
+    '<svg x="90" y="' + (side === 'back' ? 54 : 68) + '" width="120" height="144" viewBox="0 0 4500 5400" preserveAspectRatio="xMidYMin meet" overflow="hidden">' + art + '</svg></svg>';
+}
+
+var ORDER = {
+  brand: 'Inform',
+  customer: { name: 'Sample Customer', phone: '(555) 010-0000', notes: 'Test order from export-test.html. Match the pink to PMS 196 C if screen printing.' },
+  shirt: { style: 'T-shirt', colorName: 'Black', colorHex: SHIRT },
+  sizes: { S: 4, M: 8, L: 8, XL: 4, '2XL': 2, '3XL': 0 },
+  needBy: '2027-01-15',
+  sides: {
+    front: { artSvg: FRONT, placement: 'full-front', printWidthIn: 15, printHeightIn: 18, mockupSvg: mock(FRONT, 'front') },
+    back: { artSvg: BACK, placement: 'full-front', printWidthIn: 15, printHeightIn: 18 }
+  },
+  fonts: ['Big Shoulders Display', 'Fira Sans']
+};
+
+document.getElementById('preview').innerHTML = FRONT;
+var logEl = document.getElementById('log');
+function log(s) { logEl.textContent += s + '\n'; }
+function dl(blob, name) { var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 30000); }
+function busy(on) { document.querySelectorAll('button').forEach(function (b) { b.disabled = on; }); }
+
+log('Ink colors (front): ' + InformPrint.inkColors(FRONT, SHIRT).join(', '));
+
+document.getElementById('btnPng').onclick = async function () {
+  busy(true); var t = performance.now();
+  try { var b = await InformPrint.renderPNG(FRONT, { fonts: ORDER.fonts }); dl(b, 'front-print.png'); log('PNG ' + (b.size / 1e6).toFixed(2) + ' MB in ' + Math.round(performance.now() - t) + ' ms'); }
+  catch (e) { log('Error: ' + e.message); } finally { busy(false); }
+};
+document.getElementById('btnSvg').onclick = async function () {
+  busy(true);
+  try { var s = await InformPrint.renderSVG(FRONT, { fonts: ORDER.fonts }); dl(new Blob([s], { type: 'image/svg+xml' }), 'front-print.svg'); log('SVG ' + (s.length / 1e3).toFixed(0) + ' KB'); }
+  catch (e) { log('Error: ' + e.message); } finally { busy(false); }
+};
+document.getElementById('btnZip').onclick = async function () {
+  busy(true); var t = performance.now();
+  try { var r = await InformPrint.exportPackage(ORDER, { onProgress: log }); log(r.filename + ' (' + (r.blob.size / 1e6).toFixed(2) + ' MB) in ' + Math.round(performance.now() - t) + ' ms\n' + r.files.join('\n') + '\nMethod: ' + r.method.method); }
+  catch (e) { log('Error: ' + e.message); } finally { busy(false); }
+};
+</script>
+</body>
+</html>
