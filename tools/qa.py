@@ -33,6 +33,10 @@ PAGES = json.loads((TOOLS / "pages.json").read_text())
 BASELINE = TOOLS / "baseline.json"
 ALLOW = TOOLS / "qa_allow.json"
 OUT_OF_SCOPE = re.compile(r"(-offer|-sample)\.html$|^maryanns|^madebykodak|^gopi")
+# Multi-page client sites in their own folder (noindex previews, not part of the Breezy chrome or sitemap).
+# They get their own lighter checks in client_checks(): refs resolve, one <h1>, noindex, title/description/canonical,
+# img alt, new-tab links say so, and the shared CSS/JS stay within budget.
+CLIENT_DIRS = ["inform"]
 CHROME_IDS = {"links", "main", "site-menu"}  # ids owned by the header chrome, not content anchors
 PRICE_RE = re.compile(r"\$\d[\d,]*(?:\.\d+)?K?")
 CRITICAL_LINK = re.compile(r"docs\.google\.com/forms|forms\.gle|paypal\.com|^mailto:|facebook\.com")
@@ -439,9 +443,50 @@ def run_checks(names, only, browser):
             else:
                 rep.check(False, "contrast", f"{fg} on {bg}", "token missing from :root", warn=True)
         # gold text must only sit on navy: flag 'color: var(--gold-500|400)' outside dark contexts is reviewed by hand
+    if want("clients") and (only is None or "clients" in only) and len(names) == len(page_list()):
+        client_checks(rep, browser)
     if browser:
         browser_checks(names, rep)
     return rep
+
+
+def client_pages():
+    return sorted(f.relative_to(ROOT).as_posix() for d in CLIENT_DIRS for f in (ROOT / d).glob("*.html"))
+
+
+def client_checks(rep, browser=False):
+    """Checks for client sites that live in a folder (see CLIENT_DIRS). Links are resolved relative to the page."""
+    import gzip
+    from urllib.parse import urljoin
+    pages = client_pages()
+    for name in pages:
+        p = parse((ROOT / name).read_text())
+        base = SITE + "/" + name
+        rep.check(p.h1 == 1, "clients", name, f"{p.h1} <h1> elements (want exactly 1)")
+        rep.check("noindex" in p.meta.get("robots", ""), "clients", name, "client preview page should be noindex")
+        rep.check(bool(p.title.strip()), "clients", name, "missing <title>")
+        for k in ("description", "canonical", "og:title", "og:image"):
+            rep.check(bool(p.meta.get(k)), "clients", name, f"missing {k}")
+        for img in p.imgs:
+            rep.check("alt" in img, "clients", name, f"<img> without alt: {img.get('src')}")
+        bad = [a["href"] for a in p.blank_links if "new tab" not in (a["text"] + " " + a["label"]).lower()]
+        rep.check(not bad, "clients", name, f"{len(bad)} target=_blank links don't say '(opens in a new tab)'")
+        for u in set(p.hrefs + p.srcs):
+            if re.search(r"localhost|127\.0\.0\.1", u):
+                rep.check(False, "clients", name, f"dev URL: {u}")
+            if u.startswith(("http:", "https:", "mailto:", "tel:", "sms:", "#", "data:", "javascript:", "//")) and not u.startswith(SITE):
+                continue
+            path = urljoin(base, u.split("#")[0].split("?")[0])
+            if path.startswith(SITE):
+                path = path[len(SITE):] or "/"
+                rep.check(resolve(path) is not None, "clients", name, f"broken internal link/asset: {u}")
+    for d in CLIENT_DIRS:
+        for f in sorted((ROOT / d / "assets").glob("*.*")):
+            if f.suffix in (".css", ".js"):
+                gz = len(gzip.compress(f.read_bytes(), 9))
+                rep.check(gz <= 25_000, "clients", f.relative_to(ROOT).as_posix(), f"{gz/1000:.1f} KB gzip > 25 KB")
+    if browser and pages:
+        browser_checks(pages, rep)
 
 
 def browser_checks(names, rep):
@@ -463,7 +508,7 @@ def browser_checks(names, rep):
         for w in (390, 1280):
             pg = b.new_page(viewport={"width": w, "height": 900})
             for n in names:
-                url = f"http://127.0.0.1:{port}/" + ("" if n == "index.html" else n[:-5])
+                url = f"http://127.0.0.1:{port}/" + ("" if n == "index.html" else n[:-10] if n.endswith("/index.html") else n[:-5])
                 pg.goto(url, wait_until="load")
                 sw = pg.evaluate("document.documentElement.scrollWidth")
                 rep.check(sw <= w, "browser", n, f"horizontal scroll at {w}px (scrollWidth {sw})")

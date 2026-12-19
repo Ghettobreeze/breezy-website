@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- NAME PLACEHOLDER: "Inform" may not clear trademark for clothing. To rename for real, change DEF.brand in assets/inform.js
+     and the static "Inform" in each page's <title>, description and og:/twitter: tags. To preview a new name without editing,
+     add ?brand=NewName to the link (or use ?edit=1). The script rewrites every visible instance on every page. -->
+<title>Design your own shirt | Inform</title>
+<meta name="description" content="Make a custom shirt with Inform for your church, school, team, family reunion, memorial or community event. Pick a design, add your words or logo, and send it by text.">
+<link rel="canonical" href="https://breezycareerservices.com/inform/design">
+<meta name="theme-color" content="#1b1510">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inform">
+<meta property="og:title" content="Design your own shirt | Inform">
+<meta property="og:description" content="Pick a design, put in your own words or logo, and send it to us. We text you a proof before anything is printed.">
+<meta property="og:url" content="https://breezycareerservices.com/inform/design">
+<meta property="og:image" content="https://breezycareerservices.com/assets/inform/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three message tees on a gold placard with the words Wear what you know, under a woven red, green and gold stripe.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Design your own shirt | Inform">
+<meta name="twitter:description" content="Pick a design, put in your own words or logo, and send it to us. We text you a proof before anything is printed.">
+<meta name="twitter:image" content="https://breezycareerservices.com/assets/inform/share.png">
+<link rel="icon" href="/assets/inform/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/inform/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/inform/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js',/^#d=/.test(location.hash)?'d-link':'js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Big+Shoulders+Display:wght@900&family=Fira+Sans:wght@400;700;800;900&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/inform.css">
+</head>
+<body class="loading" data-page="design">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="sample"><b>PREVIEW</b> of your new site, made for <span data-f="name">Inform</span> by Breezy Career Services. Sample designs to be replaced with yours.</div>
+
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="./"><b data-f="brand">Inform</b><small>Conscious tees from <span data-f="town">Richton Park</span></small></a>
+  <button type="button" class="menubtn" id="menuBtn" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="mtxt">Menu</span></button>
+  <nav aria-label="Main" id="site-nav"><a href="shop.html">Shop</a><a href="design.html" aria-current="page">Design your shirt</a><a href="groups.html">Groups</a><a href="community.html">Community</a><a href="story.html">Story</a><a href="order.html">Order</a></nav>
+</header>
+</div>
+
+<main id="main" tabindex="-1">
+<section class="designer page" id="designer">
+<div class="wrap">
+  <div class="dpick-view" id="dPickView">
+    <span class="kicker">Custom shirts</span>
+    <h1 class="sec">Make it your message</h1>
+    <p class="sub">Shirts for your church, school, team, family reunion, memorial or community event. Tap a design to open it, put in your own words or your logo, and send it to us.</p>
+    <ul class="occ" aria-label="Good for"><li>Churches</li><li>Schools</li><li>Teams</li><li>Family reunions</li><li>Memorials</li><li>Community events</li><li>Fundraisers</li></ul>
+    <p class="dresume" id="dResume" hidden><span>Your design: <b id="dResumeName"></b></span><button type="button" class="btn line" id="dResumeBtn">Keep working on it</button></p>
+    <p class="dgrp-lab" id="dPickLab">Pick a design to start</p>
+    <div class="dpick" id="dPick" role="group" aria-labelledby="dPickLab"></div>
+    <noscript><p>The designer needs JavaScript. Text <span data-f="phone">(708) 917-2327</span> and describe the shirt you want.</p></noscript>
+  </div>
+
+  <div class="deditor" id="dEditor" hidden aria-labelledby="dEdTitle">
+    <div class="dbar">
+      <button type="button" class="backbtn" id="dBack"><span aria-hidden="true">&#8592;</span> Back to designs <kbd aria-hidden="true">Esc</kbd></button>
+      <h2 id="dEdTitle" tabindex="-1"><small>Your shirt</small><span id="dEdName"></span></h2>
+    </div>
+    <div class="dgrid">
+      <div class="dprev" id="dprev">
+        <div class="panes">
+          <div class="pane on" data-side="front"><button type="button" class="ptag" data-side="front" aria-pressed="true">Front</button><div class="dshirt" id="dshirtF" role="img" aria-label="Front of your shirt"></div></div>
+          <div class="pane" data-side="back"><button type="button" class="ptag" data-side="back" aria-pressed="false">Back</button><div class="dshirt" id="dshirtB" role="img" aria-label="Back of your shirt"></div></div>
+        </div>
+        <div class="ptools">
+          <div class="seg" role="group" aria-label="Side of shirt" id="sideSeg"><button type="button" data-side="front" aria-pressed="true">Front</button><button type="button" data-side="back" aria-pressed="false">Back</button></div>
+          <div class="hist"><button type="button" class="tbtn" id="dUndo" aria-keyshortcuts="Control+Z"><span aria-hidden="true">&#8630;</span> Undo</button><button type="button" class="tbtn" id="dRedo" aria-keyshortcuts="Control+Shift+Z">Redo <span aria-hidden="true">&#8631;</span></button><button type="button" class="tbtn" id="dReset">Reset</button></div>
+        </div>
+        <p class="dhint" id="dHint">Drag the design to move it</p>
+      </div>
+      <div class="panel">
+        <p class="note" id="dSaved" hidden>We brought back the design you were working on. Tap Reset to start over.</p>
+        <p class="note" id="dLoaded" hidden>This design was opened from a shared link. Change anything you like.</p>
+        <div class="tabs" id="steps" role="tablist" aria-label="Design options">
+          <button type="button" role="tab" id="tab1" aria-controls="dstep1" data-step="1"><span class="n" aria-hidden="true">1</span>Shirt</button>
+          <button type="button" role="tab" id="tab2" aria-controls="dstep2" data-step="2"><span class="n" aria-hidden="true">2</span>Design</button>
+          <button type="button" role="tab" id="tab3" aria-controls="dstep3" data-step="3"><span class="n" aria-hidden="true">3</span>Words</button>
+          <button type="button" role="tab" id="tab4" aria-controls="dstep4" data-step="4"><span class="n" aria-hidden="true">4</span>Place</button>
+          <button type="button" role="tab" id="tab5" aria-controls="dstep5" data-step="5"><span class="n" aria-hidden="true">5</span>Sizes</button>
+          <button type="button" role="tab" id="tab6" aria-controls="dstep6" data-step="6"><span class="n" aria-hidden="true">6</span>Send</button>
+        </div>
+
+        <div class="dstep" data-step="1" id="dstep1" role="tabpanel" aria-labelledby="tab1">
+          <h3 tabindex="-1">Pick your shirt</h3>
+          <div class="grp"><span class="lab" id="gLab">Style</span><div class="tiles gtiles" id="gtiles" role="group" aria-labelledby="gLab"></div></div>
+          <div class="grp"><span class="lab" id="cLab">Shirt color: <span class="colname" id="colName">White</span></span><div class="sws" id="sws" role="group" aria-labelledby="cLab"></div></div>
+          <div class="snav"><span></span><button type="button" class="btn solid" data-go="2">Next: Design</button></div>
+        </div>
+
+        <div class="dstep" data-step="2" id="dstep2" role="tabpanel" aria-labelledby="tab2" hidden>
+          <h3 tabindex="-1" id="dHead">Pick a design for the front</h3>
+          <div class="grp"><span class="lab" id="dLab">Layouts</span><div class="tiles" id="tiles" role="group" aria-labelledby="dLab"></div></div>
+          <div class="grp"><span class="lab" id="ccLab">Or start from a collection tee</span><div class="ctiles" id="ctiles" role="group" aria-labelledby="ccLab"></div></div>
+          <p class="note" id="sideNote"></p>
+          <div class="snav"><span></span><button type="button" class="btn solid" data-go="3">Next: Words</button></div>
+        </div>
+
+        <div class="dstep" data-step="3" id="dstep3" role="tabpanel" aria-labelledby="tab3" hidden>
+          <h3 tabindex="-1" id="fHead">Make it yours</h3>
+          <div class="fields" id="fields"></div>
+          <div class="snav"><span></span><button type="button" class="btn solid" data-go="4">Next: Place</button></div>
+        </div>
+
+        <div class="dstep" data-step="4" id="dstep4" role="tabpanel" aria-labelledby="tab4" hidden>
+          <h3 tabindex="-1">Where it goes</h3>
+          <fieldset class="pos" id="posGrp"><legend class="lab">Placement</legend>
+            <div class="chips" id="placeChips"></div>
+            <div><label class="rlab" for="dScale">Size <output id="scaleOut" for="dScale"></output></label><input type="range" class="rng" id="dScale" min="30" max="100" step="1" value="100"></div>
+            <div class="moverow">
+              <div class="pad" role="group" aria-label="Move the design">
+                <button type="button" class="u" data-nudge="0,-1" aria-label="Move up"><span aria-hidden="true">&#8593;</span></button>
+                <button type="button" class="l" data-nudge="-1,0" aria-label="Move left"><span aria-hidden="true">&#8592;</span></button>
+                <button type="button" class="c" data-nudge="center" aria-label="Center it">MID</button>
+                <button type="button" class="r" data-nudge="1,0" aria-label="Move right"><span aria-hidden="true">&#8594;</span></button>
+                <button type="button" class="d" data-nudge="0,1" aria-label="Move down"><span aria-hidden="true">&#8595;</span></button>
+              </div>
+              <p class="note" id="printInfo"></p>
+            </div>
+          </fieldset>
+          <div class="checks" id="checks3" aria-live="polite"></div>
+          <div class="snav"><span></span><button type="button" class="btn solid" data-go="5">Next: Sizes</button></div>
+        </div>
+
+        <div class="dstep" data-step="5" id="dstep5" role="tabpanel" aria-labelledby="tab5" hidden>
+          <h3 tabindex="-1">Sizes and how many</h3>
+          <p class="note">Tees are unisex. <button type="button" class="linkbtn" data-chart>See the size chart</button></p>
+          <div class="sizes" id="sizeGrid"></div>
+          <p class="tot"><span id="sizeTotal">0 shirts</span></p>
+          <p class="note" id="groupHint"></p>
+          <label class="need">Need them by <span class="note">Optional</span><input type="date" id="dNeed"></label>
+          <div class="snav"><span></span><button type="button" class="btn solid" data-go="6">Next: Send</button></div>
+        </div>
+
+        <div class="dstep" data-step="6" id="dstep6" role="tabpanel" aria-labelledby="tab6" hidden>
+          <h3 tabindex="-1">Send it to us</h3>
+          <dl class="dsum" id="dSum"></dl>
+          <div class="checks" id="checks5"></div>
+          <p class="proof"><b>We'll text you a proof to approve before printing.</b> Nothing gets printed until you say yes.</p>
+          <div class="grp"><label class="lab" for="dLink">Your design link</label>
+            <div class="lrow"><input id="dLink" readonly><button type="button" class="btn line" id="dCopy">Copy design link</button></div>
+            <p class="note">Anyone with the link can open this design. Logos aren't in the link, so send your logo file separately.</p></div>
+          <div class="send"><a class="btn solid" href="#" id="sendDesign">Send this design to us</a><a class="btn line" href="order.html#order-form" id="toForm">Use the order form instead</a></div>
+          <div class="grp"><button type="button" class="btn line" id="dPrint">Download print files (for your printer)</button><p class="note" id="dPrintMsg" role="status"></p></div>
+          <p class="note">We'll confirm your total by text, along with payment and pickup or local delivery.</p>
+        </div>
+        <p class="vh" aria-live="polite" id="dLive"></p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="group gshort" aria-labelledby="groupH">
+<div class="wrap">
+  <span class="kicker">Group orders</span>
+  <h2 class="sec" id="groupH">One link for the whole group</h2>
+  <p class="sub">Make the shirt once, send the design link to your group, collect sizes by a deadline, then send us the list. Set your deadline at least 2 to 3 weeks before you need the shirts.</p>
+  <div class="ctas"><a class="btn line" href="groups.html">How group orders work</a><a class="btn line" href="order.html?for=Group%20or%20event%20order#order-form">Ask about a group order</a></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+  <div class="cols">
+    <div><h2 data-f="name">Inform</h2><p>Conscious tees from <span data-f="town">Richton Park</span>, IL</p></div>
+    <nav aria-label="Footer"><h2>Pages</h2><ul class="fnav"><li><a href="./">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="design.html" aria-current="page">Design your shirt</a></li><li><a href="groups.html">Groups</a></li><li><a href="community.html">Community</a></li><li><a href="story.html">Story</a></li><li><a href="order.html">Order</a></li><li><a href="faq.html">Questions</a></li></ul></nav>
+    <div><h2>Contact</h2><p>Call or text <a data-f="phoneLink" href="#"><span data-f="phone">(708) 917-2327</span></a></p><p data-show="email" hidden><a data-f="emailLink" href="#"><span data-f="email"></span></a></p><p data-show="hours" hidden><span data-f="hours"></span></p></div>
+    <div data-show="social" hidden><h2>Follow</h2><p class="soc"><a data-f="igLink" data-show="ig" href="#" target="_blank" rel="noopener">Instagram <span class="vh">(opens in a new tab)</span></a> <a data-f="fbLink" data-show="fb" href="#" target="_blank" rel="noopener">Facebook <span class="vh">(opens in a new tab)</span></a> <a data-f="tiktokLink" data-show="tiktok" href="#" target="_blank" rel="noopener">TikTok <span class="vh">(opens in a new tab)</span></a></p></div>
+  </div>
+  <p class="a11y">Trouble using this site? Call or text <a data-f="phoneLink" href="#"><span data-f="phone">(708) 917-2327</span></a> and we'll take your order another way.</p>
+  <p class="by">Website by Breezy Career Services</p>
+</div>
+</footer>
+
+<div class="bar"><a class="call" data-f="phoneLink" href="#">Call</a><a data-f="smsLink" href="#">Text</a><a class="shop" href="shop.html">Shop</a></div>
+
+<dialog class="chart" id="sizeChart" aria-labelledby="chartH">
+  <!-- Size chart: Bella+Canvas 3001 Unisex Jersey Tee, the brand's published spec sheet (bellacanvas.com; copy at
+       https://www.sfbbo.org/uploads/1/1/6/7/116792187/bella___canvas_3001_spec_sheet.pdf.pdf, read Dec 18, 2026).
+       Body length / chest width laid flat, inches, tolerance +/- 1 in. cm = inches x 2.54, rounded.
+       CONFIRM WITH YOUR PRINTER: if they print on a different blank (Gildan, Comfort Colors...), replace these numbers in assets/inform.js (CHART). -->
+  <div class="chart-in">
+    <div class="chart-top"><h2 id="chartH">Size chart</h2><button type="button" class="xbtn" id="chartX" aria-label="Close size chart">&#215;</button></div>
+    <p class="fit"><b>Fit:</b> <span data-f="fit">Unisex, true to size; size down for a closer fit.</span></p>
+    <p class="ednote">The fit note is a placeholder in your own words: change it in ?edit=1 once you've worn the real shirt. Measurements are Bella+Canvas 3001. Confirm with your printer which blank they use.</p>
+    <div class="seg unit" role="group" aria-label="Units"><button type="button" data-unit="in" aria-pressed="true">Inches</button><button type="button" data-unit="cm" aria-pressed="false">Centimeters</button></div>
+    <table>
+      <caption>Shirt measured flat. Chest is armpit to armpit; length is from the top of the shoulder to the bottom hem. Each can vary by about 1 inch.</caption>
+      <thead><tr><th scope="col">Size</th><th scope="col">Chest width</th><th scope="col">Length</th></tr></thead>
+      <tbody id="chartBody"></tbody>
+    </table>
+    <p class="howto">Not sure? Lay a tee you like flat and measure it, then pick the closest size here.</p>
+  </div>
+</dialog>
+<script src="assets/inform.js" defer></script>
+<script src="assets/design.js" defer></script>
+</body>
+</html>

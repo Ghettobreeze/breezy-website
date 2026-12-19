@@ -42,7 +42,7 @@ def main():
                 pg.on("pageerror", lambda e: errs.append(str(e)))
                 pg.goto(f"http://127.0.0.1:{port}/" + ("" if name == "index" else name), wait_until="load")
                 if nojs:  # evaluate() can't run without JavaScript: capture as-is
-                    f = out / f"{name}-{w}-nojs.png"
+                    f = out / f"{name.replace('/', '-')}-{w}-nojs.png"
                     pg.screenshot(path=str(f), full_page=True)
                     print(f, "errors=", errs or "none"); pg.close(); continue
                 h = pg.evaluate("document.documentElement.scrollHeight")
@@ -53,7 +53,7 @@ def main():
                 pg.add_style_tag(content="html.sd [data-reveal]{animation:none!important;opacity:1!important;translate:none!important}")
                 pg.evaluate("window.scrollTo(0,0)"); pg.wait_for_timeout(400)
                 sw = pg.evaluate("document.documentElement.scrollWidth")
-                f = out / f"{name}-{w}{'-reduced' if reduced else ''}{'-nojs' if nojs else ''}.png"
+                f = out / f"{name.replace('/', '-')}-{w}{'-reduced' if reduced else ''}{'-nojs' if nojs else ''}.png"
                 pg.screenshot(path=str(f), full_page=True)
                 errs = [e for e in errs if "fonts.g" not in e and "ERR_FAILED" not in e]
                 print(f"{f}  height={h}  scrollWidth={sw}{' OVERFLOW' if sw > w else ''}  errors={errs or 'none'}")
