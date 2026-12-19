@@ -250,12 +250,12 @@ function buildColl(){if(!coll)return;coll.innerHTML='';
   COLL.forEach(function(t,i){var a=document.createElement('article');a.className='tee';a.id='tee-'+t.id;
     var st={color:t.colors[0],size:'M'};
     a.innerHTML='<div class="tee-img" role="img"></div><div class="tee-body"><div><h2>'+esc(t.name)+'</h2><p class="says">Says: \u201C'+esc(t.says)+'\u201D</p></div>'+
-      '<p class="price"></p>'+
+      '<button type="button" class="tee-more" aria-expanded="false" aria-controls="opts-'+t.id+'">Choose size &amp; order</button><div class="tee-opts" id="opts-'+t.id+'">'+'<p class="price"></p>'+
       '<div><span class="lab grp-lab" id="cl-'+t.id+'">Color: <span class="colname"></span></span><div class="sws" role="group" aria-labelledby="cl-'+t.id+'"></div></div>'+
       '<div><div class="szrow"><span class="lab" aria-hidden="true">Size: <span class="szname">M</span></span><button type="button" class="linkbtn" data-chart="'+t.id+'" aria-label="Size chart for '+esc(t.name)+'">Size chart</button></div>'+
       '<fieldset class="szpick"><legend class="vh">Size for '+esc(t.name)+'</legend>'+
       '<div class="szb">'+SIZES.map(function(z){return '<label><input type="radio" name="sz-'+t.id+'" value="'+z+'"'+(z==='M'?' checked':'')+'><span>'+z+'</span></label>'}).join('')+'</div></fieldset></div>'+
-      '<a class="btn solid" href="#">Order by text</a></div>';
+      '<a class="btn solid" href="#">Order by text</a></div></div>';
     var img=a.querySelector('.tee-img'),sws=a.querySelector('.sws'),btn=a.querySelector('.btn');
     var no=document.createElement('span');no.className='no';no.setAttribute('aria-hidden','true');no.textContent='No. 0'+(i+1);
     var mk=document.createElement('span');mk.className='mock';mk.setAttribute('aria-hidden','true');mk.textContent='Mockup';
@@ -268,10 +268,12 @@ function buildColl(){if(!coll)return;coll.innerHTML='';
     t.colors.forEach(function(c){var b=document.createElement('button');b.type='button';b.className='sw';b.dataset.c=c;b.style.background=c;b.title=cname(c);b.setAttribute('aria-label',cname(c));
       b.onclick=function(){st.color=c;sync()};sws.appendChild(b)});
     a.querySelectorAll('.szb input').forEach(function(r){r.onchange=function(){st.size=r.value;sync()}});
+    var more=a.querySelector('.tee-more');a._open=function(){a.classList.add('open');more.setAttribute('aria-expanded','true');more.textContent='Hide options'};
+    more.onclick=function(){if(a.classList.contains('open')){a.classList.remove('open');more.setAttribute('aria-expanded','false');more.textContent='Choose size & order'}else{a._open();a.scrollIntoView({block:'nearest'})}};
     a._sync=sync;a._set=function(c){if(t.colors.indexOf(c)>-1){st.color=c;sync()}};a._size=function(){return st.size};sync();coll.appendChild(a)});
   /* came from a "Shop it" link: show that tee in the color that was on screen */
   try{var pk=JSON.parse(sessionStorage.getItem('inform-pick')||'null');sessionStorage.removeItem('inform-pick');
-    if(pk&&location.hash==='#tee-'+pk.id){var card=$('tee-'+pk.id);if(card&&card._set)card._set(pk.c)}}catch(e){}}
+    if(pk&&location.hash==='#tee-'+pk.id){var card=$('tee-'+pk.id);if(card&&card._set){card._set(pk.c);card._open()}}}catch(e){}}
 
 /* ---------- featured strip (home): three tees that link to the shop ---------- */
 function buildFeat(){var el=$('feat');if(!el)return;
