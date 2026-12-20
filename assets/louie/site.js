@@ -36,4 +36,5 @@
   });
 })();
 
+(function(){document.querySelectorAll('.yt[data-yt]').forEach(function(box){var b=box.querySelector('.yt-play');if(!b)return;b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+box.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';f.title=box.getAttribute('data-title')||'YouTube video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;box.innerHTML='';box.appendChild(f)})})})();
 (function(){var a=document.querySelector('.top nav a[aria-current=page]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth){a.parentNode.scrollLeft=a.offsetLeft-20}})();

@@ -265,6 +265,30 @@ footer a{color:var(--pink-2)}
 .band .btn:hover{background:#2c1420}
 .nextup{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(217,221,226,.1);padding-top:24px;margin-top:10px}
 .nextup a{font-weight:700;color:var(--pink-2);text-decoration:none}
+/* youtube facade player */
+.yt-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center;margin-bottom:34px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 30px 60px -35px rgba(0,0,0,.9)}
+.yt-play{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.yt-play img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.yt-play:hover img{transform:scale(1.03)}
+.yt-play:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}
+.yt-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--pink);color:#1a0b12;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.yt-btn svg{width:34px;height:34px;margin-left:4px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-info .meta,.album .meta{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--pink)}
+.yt-info h3{font-size:clamp(44px,5vw,64px);color:#fff;margin:8px 0 10px}
+.yt-info p{color:rgba(217,221,226,.78)}
+.yt-info .links,.album .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media (max-width:860px){.yt-grid{grid-template-columns:1fr}}
+.album{display:grid;grid-template-columns:.8fr 1.2fr;background:var(--slab);border-radius:24px;overflow:hidden;margin-bottom:22px}
+.album .art img{width:100%;height:100%;object-fit:cover}
+.album .body{padding:30px 32px}
+.album h3{font-size:clamp(44px,5vw,64px);color:#fff;margin:8px 0 14px}
+.tl{margin:0;padding-left:1.4em;columns:2;column-gap:28px;color:#fff;font-weight:500}
+.tl li{padding:4px 0;break-inside:avoid}
+.tl li::marker{color:var(--pink);font-weight:700}
+.tl span{color:var(--concrete);font-weight:400;font-size:15px}
+@media (max-width:760px){.album{grid-template-columns:1fr}.album .body{padding:24px}.tl{columns:1}}
 .book h1{font-size:clamp(56px,8vw,110px);color:#fff}
 .gang .txt h1{font-size:clamp(56px,7vw,96px);color:#fff}
 .gang .txt h1 span{color:var(--pink)}
