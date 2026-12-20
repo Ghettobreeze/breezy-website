@@ -35,3 +35,5 @@
     toast('Opening your email app');
   });
 })();
+
+(function(){var a=document.querySelector('.top nav a[aria-current=page]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth){a.parentNode.scrollLeft=a.offsetLeft-20}})();

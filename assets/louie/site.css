@@ -236,7 +236,15 @@ footer a{color:var(--pink-2)}
 .menu .drop a[aria-current=page]{background:rgba(255,79,154,.16);color:#fff}
 .menu .drop a:hover{background:rgba(217,221,226,.08)}
 .top .bk{min-height:42px;padding:0 18px;font-size:14px}
-@media (max-width:860px){.menu{display:block}.top .bk{display:none}}
+@media (max-width:860px){
+  .top .wrap{flex-wrap:wrap;gap:0 12px;min-height:0;padding-top:8px}
+  .top .mark{flex:1}
+  .top .bk{min-height:38px;padding:0 16px;font-size:13px}
+  .top nav{display:flex;order:3;flex:0 0 100%;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:8px 0 10px;margin:0 -20px;padding-inline:20px;scroll-padding-inline:20px;mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 26px),transparent)}
+  .top nav::-webkit-scrollbar{display:none}
+  .top nav a{flex:none;padding:9px 15px;border-radius:999px;background:rgba(217,221,226,.08);font-weight:700;font-size:14px;color:rgba(217,221,226,.85)}
+  .top nav a[aria-current=page]{background:var(--pink);color:#1a0b12;box-shadow:none}
+}
 /* home teasers */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .tcard{position:relative;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--slab);text-decoration:none;transition:transform .25s}
