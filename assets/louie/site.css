@@ -260,3 +260,13 @@ footer a{color:var(--pink-2)}
 .book h1{font-size:clamp(56px,8vw,110px);color:#fff}
 .gang .txt h1{font-size:clamp(56px,7vw,96px);color:#fff}
 .gang .txt h1 span{color:var(--pink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.acro{padding:40px 0 90px}
+.acro-grid{display:grid;grid-template-columns:5fr 4fr;gap:22px}
+.acro-card{border-radius:26px;padding:34px 32px;background:var(--slab);position:relative;overflow:hidden}
+.acro-card .word{font:400 clamp(70px,9vw,130px)/.85 var(--display);color:transparent;-webkit-text-stroke:2px rgba(255,79,154,.55);letter-spacing:.02em;margin-bottom:22px}
+.acro-card ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.acro-card li{display:flex;align-items:baseline;gap:0;font:400 clamp(30px,3.4vw,44px)/1.05 var(--display);text-transform:uppercase;color:#fff}
+.acro-card li b{font-weight:400;color:var(--pink)}
+.acro-card .line{margin-top:20px;color:var(--concrete);font-size:15px}
+@media (max-width:860px){.acro-grid{grid-template-columns:1fr}}
