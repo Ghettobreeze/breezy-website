@@ -375,6 +375,61 @@
       "html_budget": 300000,
       "own_budget_gz": 45000,
       "_note": "National grant list (Dec 17, 2026). html_budget raised like illinois-grants: ~106 baked grant cards; gzipped weight still within budget. Source of truth is tools/national-grants.json (no Google Sheet); tools/build_grants.py bakes the cards and hero counts. Research notes per row: tools/national-grants-sources.json."
+    },
+    "kit/job-search-starter-kit-45ddf6.html": {
+      "section": "",
+      "temperature": "t-warm",
+      "robots": "noindex, nofollow",
+      "sitemap": false,
+      "cta": {
+        "label": "Get help with your kit",
+        "href": "#help"
+      },
+      "_note": "Unlisted buyer help page (D3). Link only from inside the product files."
+    },
+    "kit/website-templates-0tdkzy.html": {
+      "section": "",
+      "temperature": "t-warm",
+      "robots": "noindex, nofollow",
+      "sitemap": false,
+      "cta": {
+        "label": "Get help with your kit",
+        "href": "#help"
+      },
+      "_note": "Unlisted buyer help page (D3). Link only from inside the product files."
+    },
+    "kit/start-your-llc-kit-megjrc.html": {
+      "section": "",
+      "temperature": "t-warm",
+      "robots": "noindex, nofollow",
+      "sitemap": false,
+      "cta": {
+        "label": "Get help with your kit",
+        "href": "#help"
+      },
+      "_note": "Unlisted buyer help page (D3). Link only from inside the product files."
+    },
+    "kit/money-tracker-16fgoe.html": {
+      "section": "",
+      "temperature": "t-warm",
+      "robots": "noindex, nofollow",
+      "sitemap": false,
+      "cta": {
+        "label": "Get help with your kit",
+        "href": "#help"
+      },
+      "_note": "Unlisted buyer help page (D3). Link only from inside the product files."
+    },
+    "kit/paycheck-budget-d80b6k.html": {
+      "section": "",
+      "temperature": "t-warm",
+      "robots": "noindex, nofollow",
+      "sitemap": false,
+      "cta": {
+        "label": "Get help with your kit",
+        "href": "#help"
+      },
+      "_note": "Unlisted buyer help page (D3). Link only from inside the product files."
     }
   }
 }
