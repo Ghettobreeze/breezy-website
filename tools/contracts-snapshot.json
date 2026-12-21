@@ -14,6 +14,17 @@
    "src": "cta"
   },
   {
+   "title": "Bagged deicing products",
+   "buyer": "City of Chicago",
+   "level": "City of Chicago",
+   "cat": "Supplies & products",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2026-12-29",
+   "ref": "1331443A",
+   "src": "chicago"
+  },
+  {
    "title": "Building structural support project (rebid)",
    "buyer": "Illinois Department of Military Affairs",
    "level": "Illinois",
@@ -78,6 +89,18 @@
    "due": "2026-12-29",
    "ref": "27-416CMS-BOPM4-B-55048",
    "src": "bidbuy"
+  },
+  {
+   "title": "Comprehensive landscaping services (Target Market)",
+   "buyer": "City of Chicago",
+   "level": "City of Chicago",
+   "cat": "Grounds, snow & events",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2026-12-30",
+   "ref": "1291989",
+   "src": "chicago",
+   "note": "Target Market: open only to certified MBE and WBE firms."
   },
   {
    "title": "Fire pump engine replacement and inspection",
