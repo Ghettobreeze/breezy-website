@@ -123,54 +123,22 @@ function inks(shirt){var dark=lum(shirt)<140,s=shirt.toLowerCase(),warm=s==='#e8
 function swipe(x,y,w,h,fill){var j=h*.08;return '<path d="M'+(x).toFixed(0)+' '+(y+j).toFixed(0)+' L'+(x+w).toFixed(0)+' '+(y).toFixed(0)+' L'+(x+w-40).toFixed(0)+' '+(y+h-j).toFixed(0)+' L'+(x+30).toFixed(0)+' '+(y+h).toFixed(0)+' Z" fill="'+fill+'"/>'}
 var CX=2250;
 
-/* ---------- the collection: SAMPLE message designs (placeholders for Inform's real art) ---------- */
+/* ---------- the collection: Henry's real designs (photo mockups from his files, Dec 2026).
+   price/big = his own price sheet ("Spread Sheet" 1-3): $25 S-XL, $27 2XL-3XL; colors Black, Red, Blue, White.
+   The two designs not on his sheet (Inform logo tee, Alone Men) have no price yet: "Text us for a quote". */
+var HC=['#ffffff','#1d1d1f','#b3241b','#2346a0'];
 var COLL=[
-  {id:'stay',price:'',name:'Stay Informed',says:'STAY INFORMED',colors:['#1d1d1f','#ece3cf','#b3241b'],
-   draw:function(sh){var c=inks(sh),o='',s=fitSize('INFORMED','block',1500,3900),w=mw('INFORMED','block',s);
-     o+=T('STAY','block',1500,CX,1650,c.ink,'letter-spacing="60"');
-     var base=1650+480+s*.76;o+=swipe(CX-w/2-140,base-s*.76,w+280,s*.88,c.mk);
-     o+=T('INFORMED','block',s.toFixed(0),CX,base.toFixed(0),c.onmk);
-     o+=T('READ  \u00B7  ASK  \u00B7  SHARE','fira',220,CX,(base+650).toFixed(0),c.ink,'letter-spacing="50"');return o}},
-  {id:'define',price:'',name:'The Definition',says:'in\u00B7form, verb: 1. to share what you know 2. to help someone see clearly 3. to show up, then speak up',colors:['#ece3cf','#ffffff','#1f2a4d'],
-   draw:function(sh){var c=inks(sh),o='',L=420,s=fitSize('in\u00B7form','classic',1250,3600,'italic');
-     o+=T('in\u00B7form','classic',s.toFixed(0),L,1500,c.ink,'font-style="italic"','start');
-     o+=T('/ in-FORM /   verb','fira',200,L+20,1950,c.acc,'letter-spacing="24"','start');
-     o+='<rect x="'+L+'" y="2140" width="3660" height="26" fill="'+c.ink+'"/>';
-     [['1.','to share what you know'],['2.','to help someone see clearly'],['3.','to show up, then speak up']].forEach(function(d,i){var y=2700+i*620;
-       o+=T(d[0],'archivo',280,L,y,c.acc,'','start');o+=T(d[1],'serif',fitSize(d[1],'serif',330,3260).toFixed(0),L+400,y,c.ink,'','start')});
-     return o}},
-  {id:'worth',price:'',name:'Not Up for Debate',says:'MY WORTH IS NOT UP FOR DEBATE',colors:['#b3241b','#ffffff','#1d1d1f'],
-   draw:function(sh){var c=inks(sh),o='',s1=fitSize('MY WORTH','block',1400,3900),s2=fitSize('DEBATE','block',1400,3900),w2=mw('DEBATE','block',s2);
-     o+=T('MY WORTH','block',s1.toFixed(0),CX,(700+s1*.74).toFixed(0),c.ink);
-     var by=700+s1*.74+200;o+='<rect x="450" y="'+by.toFixed(0)+'" width="3600" height="520" fill="'+c.ink+'"/>';
-     o+=T('IS NOT UP FOR','fira',fitSize('IS NOT UP FOR','fira',300,3200).toFixed(0),CX,(by+370).toFixed(0),sh,'letter-spacing="40"');
-     var b2=by+520+260+s2*.8;o+=T('DEBATE','block',s2.toFixed(0),CX,b2.toFixed(0),c.ink);
-     o+='<rect x="'+(CX-w2/2-120).toFixed(0)+'" y="'+(b2-s2*.42).toFixed(0)+'" width="'+(w2+240).toFixed(0)+'" height="130" fill="'+c.acc+'" transform="rotate(-4 '+CX+' '+(b2-s2*.36).toFixed(0)+')"/>';return o}},
-  {id:'questions',price:'',name:'Better Questions',says:'ASK BETTER QUESTIONS',colors:['#cc8a2e','#ffffff','#6d1f2e'],
-   draw:function(sh){var c=inks(sh),o='';
-     o+='<path d="M520 900 H3980 Q4180 900 4180 1100 V4100 Q4180 4300 3980 4300 H1500 L900 4900 L1000 4300 H520 Q320 4300 320 4100 V1100 Q320 900 520 900 Z" fill="none" stroke="'+c.ink+'" stroke-width="70" stroke-linejoin="round"/>';
-     o+=T('ASK','block',1050,CX,1950,c.acc,'letter-spacing="80"');
-     var s=fitSize('BETTER','block',1250,3900);s=Math.min(s,1000);o+=T('BETTER','block',s.toFixed(0),CX,3000,c.ink);
-     var s2=Math.min(fitSize('QUESTIONS','block',1250,3500),1000);o+=T('QUESTIONS','block',s2.toFixed(0),CX,(3000+130+s2*.78).toFixed(0),c.ink);return o}},
-  {id:'neighbors',price:'',name:'Neighbors First',says:'NEIGHBORS FIRST, EVERY BLOCK, EVERY DAY',colors:['#0a6a3b','#ece3cf','#1d1d1f'],
-   draw:function(sh){var c=inks(sh),o='',cy=2500;
-     o+='<circle cx="'+CX+'" cy="'+cy+'" r="1720" fill="none" stroke="'+c.ink+'" stroke-width="70"/><circle cx="'+CX+'" cy="'+cy+'" r="1560" fill="none" stroke="'+c.ink+'" stroke-width="22"/>';
-     o+=arc('NEIGHBORS FIRST','archivo',330,1250,cy,c.ink,true,26,'',2.3);
-     o+=arc('EVERY BLOCK \u00B7 EVERY DAY','fira',210,1330,cy,c.acc,false,30,'',2.1);
-     [[-760,560,620],[0,760,800],[760,560,620]].forEach(function(h){var x=CX+h[0],w=h[1],ht=h[2],gy=cy+520;
-       o+='<rect x="'+(x-w/2)+'" y="'+(gy-ht)+'" width="'+w+'" height="'+ht+'" fill="'+c.ink+'"/>';
-       o+='<path d="M'+(x-w/2-80)+' '+(gy-ht+10)+' L'+x+' '+(gy-ht-w*.55)+' L'+(x+w/2+80)+' '+(gy-ht+10)+' Z" fill="'+c.acc+'"/>';
-       o+='<rect x="'+(x-w*.13)+'" y="'+(gy-ht*.48)+'" width="'+(w*.26)+'" height="'+(ht*.48)+'" fill="'+sh+'"/>';
-       o+='<rect x="'+(x-w*.13)+'" y="'+(gy-ht*.86)+'" width="'+(w*.26)+'" height="'+(w*.2)+'" fill="'+c.mk+'"/>'});
-     o+='<rect x="'+(CX-1250)+'" y="'+(cy+520)+'" width="2500" height="40" fill="'+c.ink+'"/>';return o}},
-  {id:'pass',price:'',name:'Pass It On',says:'LEARN IT. LIVE IT. PASS IT ON.',colors:['#e8b51c','#ffffff','#1d1d1f'],
-   draw:function(sh){var c=inks(sh),o='',lines=['LEARN IT.','LIVE IT.','PASS IT ON.'];
-     var s=Math.min(fitSize('PASS IT ON.','block',1000,3700),1000);
-     lines.forEach(function(t,i){var y=1450+i*1320,w=mw(t,'block',s);
-       if(i===2)o+=swipe(CX-w/2-140,y-s*.76,w+280,s*.88,c.mk);
-       o+=T(t,'block',s.toFixed(0),CX,y,i===2?c.onmk:c.ink);
-       if(i<2)o+='<path d="M'+(CX-150)+' '+(y+190)+' L'+CX+' '+(y+310)+' L'+(CX+150)+' '+(y+190)+'" fill="none" stroke="'+c.acc+'" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>'});
-     return o}}
+  {id:'inform',img:'inform-logo-tee.jpg',price:'',name:'Inform Logo',says:'Inform (hat logo)',colors:HC},
+  {id:'ask',img:'beware-ask.jpg',price:'25',big:'27',name:'Bee Aware: Ask',says:'Bee-ware: You have not because U ask not',colors:HC},
+  {id:'hand',img:'hand-out.jpg',price:'25',big:'27',name:'Hand Out',says:'You said you love me but you always have your hand out',colors:HC},
+  {id:'think',img:'think.jpg',price:'25',big:'27',name:'Think',says:'Think: not thinking is dangerous',colors:HC},
+  {id:'snitch',img:'snitch-season.jpg',price:'25',big:'27',name:'Summer Snitch Season',says:'Summer Snitch Season. Stop the killing!!! End the silence, stop the violence',colors:HC},
+  {id:'over400',img:'over-400.jpg',price:'25',big:'27',name:'Over 400',says:'Over 400. Devine Judgment. Genesis 15:13',colors:HC},
+  {id:'everybody',img:'everybody.jpg',price:'25',big:'27',name:'Bee Aware: Everybody',says:'Bee-ware: If everybody do a little, a lot get\u2019s done',colors:HC},
+  {id:'stop',img:'stop-shooting.jpg',price:'25',big:'27',name:'Stop Senseless Shooting',says:'Stop Senseless Shooting. Stop the killing!!! End the silence, stop the violence',colors:HC},
+  {id:'mothers',img:'save-mothers.jpg',price:'25',big:'27',name:'Save the Mothers',says:'Chicago: save the mothers from the tears. Let the kids live!!',colors:HC},
+  {id:'blacktastic',img:'blacktastic.jpg',price:'25',big:'27',name:'Blacktastic',says:'Blacktastic',colors:HC},
+  {id:'alone',img:'alone-men.jpg',price:'',name:'Alone Men',says:'Alone Men. Chicago. Peace in the world',colors:HC}
 ];
 var SIZES=['S','M','L','XL','2XL','3XL'];
 /* prices: none yet. Set a tee's price:'25' above, or one price for every tee with ?price=25 (see ?edit=1). Empty shows "Text us for a quote". */
@@ -220,9 +188,9 @@ function shirtSVG(color,side,art,o){o=o||{};var G=GARB[o.g]||GARB.tee,u='s'+(uid
      '<rect class="hit" x="'+f(R.x)+'" y="'+f(R.y)+'" width="'+f(R.w)+'" height="'+f(R.h)+'" fill="none" pointer-events="all"/>':'')+
    '</svg>';
 }
-function renderTee(el,t,color){el.innerHTML=shirtSVG(color,'front',t.draw(color))}
+function renderTee(el,t,color){el.innerHTML=t.img?'<img src="/assets/inform/tees/'+t.img+'" alt="" width="640" height="800" loading="lazy" decoding="async">':shirtSVG(color,'front',t.draw(color))}
 /* shirt blanks: everyday colors plus Pan-African red, green and gold and earth tones (natural, ochre, clay) */
-var COLORS=[['White','#ffffff'],['Natural','#ece3cf'],['Heather gray','#b9b8b4'],['Black','#1d1d1f'],['Red','#b3241b'],['Kelly green','#0a6a3b'],['Gold','#e8b51c'],['Ochre','#cc8a2e'],['Clay','#8e3b22'],['Forest green','#1f5b3a'],['Maroon','#6d1f2e'],['Navy','#1f2a4d'],['Sand','#e6d6b8']];
+var COLORS=[['White','#ffffff'],['Natural','#ece3cf'],['Heather gray','#b9b8b4'],['Black','#1d1d1f'],['Red','#b3241b'],['Kelly green','#0a6a3b'],['Gold','#e8b51c'],['Ochre','#cc8a2e'],['Clay','#8e3b22'],['Forest green','#1f5b3a'],['Maroon','#6d1f2e'],['Navy','#1f2a4d'],['Sand','#e6d6b8'],['Blue','#2346a0']];
 function cname(hex){return (COLORS.filter(function(x){return x[1]===hex})[0]||['Custom'])[0]}
 
 
@@ -250,17 +218,17 @@ function buildColl(){if(!coll)return;coll.innerHTML='';
   COLL.forEach(function(t,i){var a=document.createElement('article');a.className='tee';a.id='tee-'+t.id;
     var st={color:t.colors[0],size:'M'};
     a.innerHTML='<div class="tee-img" role="img"></div><div class="tee-body"><div><h2>'+esc(t.name)+'</h2><p class="says">Says: \u201C'+esc(t.says)+'\u201D</p></div>'+
-      '<button type="button" class="tee-more" aria-expanded="false" aria-controls="opts-'+t.id+'">Choose size &amp; order</button><div class="tee-opts" id="opts-'+t.id+'">'+'<p class="price"></p>'+
+      '<button type="button" class="tee-more" aria-expanded="false" aria-controls="opts-'+t.id+'">Choose size &amp; order</button><div class="tee-opts" id="opts-'+t.id+'">'+'<p class="price"></p>'+(t.img?'<p class="shown">'+(t.big?'2XL and 3XL are $'+t.big+'. ':'')+'Pictured in white; pick your color below.</p>':'')+
       '<div><span class="lab grp-lab" id="cl-'+t.id+'">Color: <span class="colname"></span></span><div class="sws" role="group" aria-labelledby="cl-'+t.id+'"></div></div>'+
       '<div><div class="szrow"><span class="lab" aria-hidden="true">Size: <span class="szname">M</span></span><button type="button" class="linkbtn" data-chart="'+t.id+'" aria-label="Size chart for '+esc(t.name)+'">Size chart</button></div>'+
       '<fieldset class="szpick"><legend class="vh">Size for '+esc(t.name)+'</legend>'+
       '<div class="szb">'+SIZES.map(function(z){return '<label><input type="radio" name="sz-'+t.id+'" value="'+z+'"'+(z==='M'?' checked':'')+'><span>'+z+'</span></label>'}).join('')+'</div></fieldset></div>'+
       '<a class="btn solid" href="#">Order by text</a></div></div>';
     var img=a.querySelector('.tee-img'),sws=a.querySelector('.sws'),btn=a.querySelector('.btn');
-    var no=document.createElement('span');no.className='no';no.setAttribute('aria-hidden','true');no.textContent='No. 0'+(i+1);
+    var no=document.createElement('span');no.className='no';no.setAttribute('aria-hidden','true');no.textContent='No. '+(i<9?'0':'')+(i+1);
     var mk=document.createElement('span');mk.className='mock';mk.setAttribute('aria-hidden','true');mk.textContent='Mockup';
     function sync(){renderTee(img,t,st.color);img.appendChild(no);img.appendChild(mk);var pr=teePrice(t),pe=a.querySelector('.price');pe.textContent=pr||'Text us for a quote';pe.classList.toggle('set',!!pr);
-      img.setAttribute('aria-label','Mockup of the '+t.name+' tee in '+cname(st.color).toLowerCase()+'. Sample design that says '+t.says);
+      img.setAttribute('aria-label',t.img?'Mockup of the '+t.name+' tee, shown in white. It says: '+t.says:'Mockup of the '+t.name+' tee in '+cname(st.color).toLowerCase()+'. Sample design that says '+t.says);
       a.querySelector('.colname').textContent=cname(st.color);a.querySelector('.szname').textContent=st.size;
       sws.querySelectorAll('.sw').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===st.color)});
       btn.href=sms('Hi '+nm()+'! I\'d like to order:\n'+t.name+' tee\nColor: '+cname(st.color)+'\nSize: '+st.size+'\nHow many: 1\n(From your website)');
@@ -302,7 +270,7 @@ if(dlg){
 
 /* ---------- hero (home): Inform tees that rotate ---------- */
 var stage=$('stage'),cap=$('stageCap');
-var SHOW=[['stay','#1d1d1f'],['worth','#b3241b'],['define','#ece3cf'],['neighbors','#0a6a3b'],['questions','#ffffff'],['pass','#1d1d1f']];
+var SHOW=[['inform','#ffffff'],['stop','#ffffff'],['ask','#ffffff'],['snitch','#ffffff'],['think','#ffffff'],['everybody','#ffffff']];
 var shots=[],cur=0;
 function capHTML(){var s=SHOW[cur];return esc(teeById(s[0]).name)+' \u00B7 <a href="shop.html#tee-'+s[0]+'" data-load="'+cur+'">Shop it</a>'}
 function drawHero(){if(!stage)return;stage.innerHTML='';shots=SHOW.map(function(s,i){var div=document.createElement('div');div.className='shot'+(i===cur?' on':'');renderTee(div,teeById(s[0]),s[1]);stage.appendChild(div);return div});cap.innerHTML=capHTML();carryAll()}
@@ -373,7 +341,7 @@ BASE.ogd=(document.querySelector('meta[property="og:description"]')||{}).content
 var FACES=['400 40px "Anton"','400 40px "Archivo Black"','400 40px "Great Vibes"','900 40px "Big Shoulders Display"','900 40px "Fira Sans"'];
 var fontsDone=document.fonts&&document.fonts.load?Promise.all(FACES.map(function(f){return document.fonts.load(f)})):Promise.resolve();
 window.Inform={NS:NS,q:q,reduce:reduce,cfg:cfg,DEF:DEF,KEYS:KEYS,nm:nm,ph:ph,sms:sms,esc:esc,fmt:fmt,applyCfg:applyCfg,carryAll:carryAll,
-  FONTS:FONTS,fam:fam,mw:mw,T:T,fitSize:fitSize,arc:arc,lum:lum,inks:inks,swipe:swipe,CX:CX,COLL:COLL,SIZES:SIZES,teeById:teeById,
+  FONTS:FONTS,fam:fam,mw:mw,T:T,fitSize:fitSize,arc:arc,lum:lum,inks:inks,swipe:swipe,CX:CX,COLL:COLL.filter(function(t){return t.draw}),SIZES:SIZES,teeById:function(id){var t=teeById(id);return t&&t.draw?t:undefined},
   GARB:GARB,shirtSVG:shirtSVG,lineCol:lineCol,guideCol:guideCol,renderTee:renderTee,COLORS:COLORS,cname:cname,fontsDone:fontsDone,onCfg:[]};
 buildColl();buildFeat();buildTeaser();applyCfg();drawHero();
 fontsDone.then(function(){drawHero();buildFeat();buildTeaser();document.querySelectorAll('.tee').forEach(function(t){t._sync()})}).catch(function(){});

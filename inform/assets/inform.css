@@ -592,3 +592,12 @@ footer .soc a{display:inline-block;padding:8px 0}
 .js #coll:empty{min-height:150vh}
 .js .dpick:empty{min-height:110vh}
 .js.d-link #dPickView{visibility:hidden}
+
+/* real photo mockups (Dec 2026) */
+.tee-img:has(img){padding:0;background:#efeeec}
+.tee-img img,.fimg img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.fimg:has(img){padding:0;aspect-ratio:4/5;overflow:hidden}
+.stage .shot img{position:relative;display:block;width:76%;height:auto;aspect-ratio:4/5;object-fit:cover;margin:4% auto 0;border:3px solid var(--ink);background:#fff}
+.tee .shown{margin:0;font-size:14px;color:var(--muted)}
+@media (max-width:600px){.tee.open .tee-img:has(img){padding:0}}
+@media (max-width:600px){.coll{grid-template-columns:repeat(2,minmax(0,1fr))}}
