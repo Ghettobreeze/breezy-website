@@ -3,7 +3,7 @@
 --display:'Fraunces',Georgia,serif;--sans:'Nunito Sans','Nunito',system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font:400 18px/1.65 var(--sans);color:var(--ink);background:var(--paper)}
-a{color:inherit}img{display:block;max-width:100%}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--plum-2);outline-offset:3px;border-radius:4px}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em;color:var(--plum)}
