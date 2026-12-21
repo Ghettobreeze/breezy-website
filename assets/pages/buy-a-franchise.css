@@ -1,0 +1,22 @@
+/* page: buy-a-franchise. Cost trio, budget-filtered listings, funding paths. Loaded after guide.css. */
+.fr-cost{display:grid;gap:var(--s-3);margin:var(--s-4) 0}
+@media (min-width:40em){.fr-cost{grid-template-columns:repeat(3,1fr)}}
+.fr-cost>div{padding:1rem 1.1rem;border-radius:var(--r-md);background:var(--card);border:1.5px solid var(--rule)}
+.fr-cost b{display:block;font:700 1.05rem/1.3 var(--font-head);color:var(--navy-800);margin-bottom:.3rem}
+.fr-cost span{font-size:.95rem;color:var(--fg-2)}
+.fr-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:var(--s-3) 0 .4rem}
+.fr-list{list-style:none;padding:0;margin:var(--s-3) 0 !important;margin-inline:0;display:grid;gap:var(--s-3)}
+@media (min-width:40em){.fr-list{grid-template-columns:repeat(2,1fr)}}
+.fr-list>li{padding:1rem 1.1rem;border-radius:var(--r-md);background:var(--card);border:1.5px solid var(--rule)}
+.fr-list>li[hidden]{display:none}
+.fr-list h3{margin:0;font-size:1.12rem}
+.fr-what{margin:.15rem 0 .45rem;font-size:.9rem;color:var(--fg-2)}
+.fr-money{margin:0 0 .45rem;font:700 1.25rem/1.2 var(--font-head);color:var(--terracotta);font-variant-numeric:tabular-nums}
+.fr-list li p:last-child{margin:0;font-size:.95rem}
+.fr-items{padding-left:1.3rem}.fr-items li{margin:.4rem 0}
+.fr-paths{display:grid;gap:var(--s-3)}
+.fr-path{padding:1.1rem 1.2rem;border-radius:var(--r-md);background:var(--card);border:1.5px solid var(--rule);border-left:5px solid var(--sage)}
+.fr-path--warn{border-left-color:var(--terracotta)}
+.fr-path h3{margin:0 0 .35rem;font-size:1.12rem}
+.fr-path p,.fr-path ul{margin:.3rem 0}.fr-path li{margin:.25rem 0}
+@media print{.fr-filter,[data-filter-status]{display:none}.fr-list>li[hidden]{display:block}}

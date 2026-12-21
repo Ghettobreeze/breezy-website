@@ -222,9 +222,11 @@
       const status = d.querySelector(`[data-filter-status="${name}"]`); let tag = 'all';
       const apply = () => {
         const q = (search?.value || '').trim().toLowerCase(); let n = 0;
-        const go = () => items.forEach((it) => { const ok = (tag === 'all' || it.dataset.tags.split(' ').includes(tag)) && (!q || it.textContent.toLowerCase().includes(q)); it.hidden = !ok; n += ok; });
+        const oks = items.map((it) => (tag === 'all' || it.dataset.tags.split(' ').includes(tag)) && (!q || it.textContent.toLowerCase().includes(q)));
+        oks.forEach((ok) => { n += ok; });
+        const go = () => items.forEach((it, i) => { it.hidden = !oks[i]; });
         d.startViewTransition && !still() ? d.startViewTransition(go) : go();
-        if (status) setTimeout(() => { status.textContent = `${n} shown`; }, 0);
+        if (status) status.textContent = `${n} shown`;
       };
       g.addEventListener('click', (e) => {
         const b = e.target.closest('[data-filter]'); if (!b) return;
