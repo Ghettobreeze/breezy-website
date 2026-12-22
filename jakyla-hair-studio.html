@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jakyla's Hair Studio | Hair stylist in Joliet, IL</title>
+<!-- STYLIST FLYER TEMPLATE (Breezy Career Services)
+     Fill it with URL keys, or open /stylist-sample?edit=1 for the form. Every key is listed in KEYS in the script below.
+     exp=YYYY-MM-DD makes a sample expire after that day. The bare template (no exp) never expires.
+     No invented reviews, stats or prices: everything shown comes from her own details. -->
+<script>window.BAKED={"name": "Jakyla's Hair Studio", "tag": "Hair styling in Joliet. Now taking bookings by text.", "phone": "8155829298", "town": "Joliet, IL", "menu": "# Styles\nSilk press\nWash and style\nBraids\nPonytails\nUpdos\nNatural styles\nKids styles", "prep": "Text me a photo of the style you want and your hair now, so I can plan your time.\nCome with your hair clean and detangled unless your style includes a wash.\nRunning late? Text me as soon as you know.", "care": "Sleep on a satin pillowcase or in a bonnet or scarf.\nKeep heat low between visits.\nText me to book your next appointment before your style grows out."};</script>
+<script>
+/* expiry: runs before anything paints. Baked downloads carry their values in window.BAKED. */
+(function(){try{var e=(window.BAKED&&window.BAKED.exp)||new URLSearchParams(location.search).get('exp')||'';
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(e))return;var d=new Date(),t=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  if(t>e){window.EXPIRED=true;document.documentElement.innerHTML='<head><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>This sample has expired</title></head><body style="margin:0;font:18px/1.6 Arial,sans-serif;background:#fdf0ec;color:#2b1a17;padding:48px 24px;text-align:center"><h1 style="font-size:28px;margin:0 0 12px">This sample has expired</h1><p>Want a site like it? Email <a style="color:#9e2a4f;font-weight:700" href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></body>'}}catch(x){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;1,6..96,500&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#3a1030;     /* hero + footer ground */
+  --plum2:#4d1a40;
+  --gold:#f2b33d;     /* marigold: book buttons, braid highlights */
+  --blush:#fdf0ec;    /* page ground */
+  --cocoa:#2b1a17;    /* text */
+  --rose:#9e2a4f;     /* links, prices */
+  --muted:#6a4840;
+  --line:#e8cfc6;
+  --display:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;
+  --body:Figtree,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:16px;scroll-padding-bottom:96px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--blush);color:var(--cocoa);font:17px/1.6 var(--body);-webkit-text-size-adjust:100%}
+a{color:var(--rose)}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.hero :focus-visible,.foot :focus-visible,.bar :focus-visible{outline-color:var(--gold)}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.sample{background:var(--gold);color:var(--plum);font-size:14px;line-height:1.4;padding:8px 16px;text-align:center}
+.sample b{font-weight:800}
+
+/* ---------- hero ---------- */
+.hero{background:var(--plum);color:var(--blush);position:relative;overflow:hidden}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:12px;align-items:end;min-height:560px;padding-top:40px;padding-bottom:56px}
+.jump{display:flex;gap:20px;font-weight:600;font-size:15px;margin:0 0 56px;padding:0;list-style:none}
+.jump a{color:var(--blush);text-decoration:none;display:inline-block;padding:10px 0}
+.jump a:hover{text-decoration:underline}
+.where{margin:0 0 14px;font-weight:600;color:var(--gold);font-size:16px}
+.name{font:700 clamp(54px,9.5vw,112px)/.92 var(--display);letter-spacing:-.02em;margin:0;overflow-wrap:anywhere}
+.name.long{font-size:clamp(44px,7vw,84px)}
+.tag{font:italic 500 clamp(22px,3.2vw,30px)/1.25 var(--display);margin:16px 0 30px;max-width:22em;color:#f6d9cf}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;font:800 18px/1 var(--body);padding:15px 28px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.book{background:var(--gold);color:var(--plum);font-size:20px;min-height:60px;padding:18px 38px}
+.btn.book:hover{background:#ffc75a}
+.btn.ghost{border-color:var(--blush);color:var(--blush)}
+.btn.ghost:hover{background:var(--plum2)}
+.via{font-size:14px;color:#e8c5bb;margin:12px 0 0}
+.braids{position:absolute;inset:0;z-index:0;pointer-events:none}
+.braids svg{position:absolute;right:-4%;top:0;height:100%;width:58%}
+@media (max-width:820px){
+  .hero-in{grid-template-columns:1fr;min-height:0;padding-top:22px;padding-bottom:236px}
+  .jump{display:none}
+  .braids svg{right:0;left:0;top:auto;bottom:0;width:100%;height:210px}
+}
+
+/* ---------- sections ---------- */
+section{padding:72px 0}
+.sec{font:700 clamp(36px,5.4vw,56px)/1.02 var(--display);letter-spacing:-.015em;margin:0 0 10px}
+.lead{max-width:36em;margin:0 0 32px;color:var(--muted)}
+
+/* menu */
+.menu{columns:3 280px;column-gap:56px}
+.grp{break-inside:avoid;margin-bottom:32px}
+.grp h3{display:flex;align-items:center;gap:10px;font:italic 500 26px/1.2 var(--display);margin:0 0 6px;color:var(--rose)}
+.grp h3 svg{flex:none}
+.grp ul{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.item .n{font-weight:600;display:flex;align-items:baseline;gap:8px;min-width:0}
+.item .n::after{content:"";flex:1;border-bottom:2px dotted #d3b1a6;transform:translateY(-4px);min-width:16px}
+.item .p{font-weight:800;color:var(--rose);white-space:nowrap}
+.item .p small{font-weight:600;font-size:13px;color:var(--muted)}
+.item .d{grid-column:1/-1;font-size:14px;color:var(--muted)}
+.item.np .n::after{display:none}
+.quote{margin:8px 0 0;font-weight:600}
+
+/* gallery */
+.work{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gal figure{margin:0;position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--plum)}
+.gal.sp figure:first-child{grid-row:span 2;aspect-ratio:auto}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal svg{width:100%;height:100%;display:block}
+.gal .ph figcaption{position:absolute;left:10px;bottom:10px;background:var(--blush);color:var(--cocoa);font-size:13px;font-weight:800;padding:5px 10px;border-radius:999px}
+.galnote{margin:14px 0 0;font-size:15px;color:var(--muted)}
+@media (max-width:560px){.gal{grid-template-columns:1fr 1fr;gap:8px}.gal figure:first-child{grid-row:auto!important;aspect-ratio:4/5!important}.gal.mo figure:first-child{grid-column:span 2;aspect-ratio:4/3!important}}
+
+/* reviews */
+.rev{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.score{font:700 64px/1 var(--display)}
+.stars{display:flex;gap:3px}
+.rev p{margin:0;font-weight:600}
+.rev .btn{background:var(--plum);color:var(--blush)}
+.rev .btn:hover{background:var(--plum2)}
+
+/* policies + prep */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media (max-width:820px){.two{grid-template-columns:1fr;gap:56px}}
+.two.solo{grid-template-columns:1fr}
+.two.solo .tw{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+@media (max-width:820px){.two.solo .tw{grid-template-columns:1fr}}
+.two .sec{font-size:clamp(32px,4.4vw,44px)}
+dl.pol{margin:20px 0 0}
+dl.pol div{padding:14px 0;border-top:1px solid var(--line)}
+dl.pol dt{font-weight:800}
+dl.pol dd{margin:2px 0 0}
+ol.tips{margin:20px 0 0;padding:0;list-style:none;counter-reset:t}
+ol.tips li{position:relative;padding:12px 0 12px 44px;border-top:1px solid var(--line);counter-increment:t}
+ol.tips li::before{content:counter(t);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--plum);color:var(--gold);font:700 15px/30px var(--display);text-align:center}
+.tw h3{font:italic 500 24px/1.2 var(--display);margin:26px 0 0;color:var(--rose)}
+
+/* visit */
+.visit{background:var(--plum);color:var(--blush)}
+.visit .sec{color:var(--blush)}
+.vgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr;gap:28px}}
+.inside{display:inline-block;background:var(--gold);color:var(--plum);font-weight:800;padding:6px 14px;border-radius:999px;margin:0 0 16px}
+.addr{font:500 24px/1.35 var(--display);margin:0 0 18px;white-space:pre-line}
+.park{color:#efd2c9;margin:18px 0 0}
+.visit .btn.ghost{margin-top:4px}
+table.hrs{border-collapse:collapse;width:100%;max-width:380px}
+.hrs caption{text-align:left;font:italic 500 24px/1.2 var(--display);color:var(--gold);padding-bottom:6px}
+.hrs th,.hrs td{text-align:left;padding:9px 0;border-bottom:1px solid #6a3a5e;font-weight:400}
+.hrs th{font-weight:800;padding-right:20px;white-space:nowrap}
+
+/* footer */
+.foot{background:var(--cocoa);color:#f1ddd6;padding:40px 0 48px;font-size:15px}
+.foot a{color:var(--blush)}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding:0;list-style:none}
+.soc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:2px solid #6d524b;border-radius:999px;text-decoration:none;font-weight:600}
+.soc a:hover{border-color:var(--gold)}
+.foot p{margin:4px 0}
+
+/* sticky bar (phones) */
+.bar{display:none}
+@media (max-width:820px){
+  body{padding-bottom:78px}
+  .bar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--plum);border-top:2px solid var(--gold)}
+  .bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;font-weight:800;text-decoration:none;color:var(--blush);border:2px solid #7a4a6c}
+  .bar a.b{background:var(--gold);color:var(--plum);border-color:var(--gold)}
+}
+
+/* ---------- edit panel (?edit=1) ---------- */
+#editPanel{display:none}
+body.editing #editPanel{display:flex;flex-direction:column;position:fixed;z-index:60;background:#fff;color:var(--cocoa);box-shadow:0 0 0 2px var(--plum);font-size:15px;
+  right:12px;top:12px;bottom:12px;width:min(400px,calc(100vw - 24px));border-radius:16px}
+@media (min-width:821px){body.editing{padding-right:424px}}
+@media (max-width:820px){body.editing #editPanel{left:0;right:0;bottom:0;top:auto;width:auto;height:66vh;border-radius:16px 16px 0 0}
+  body.editing{padding-bottom:68vh}
+  body.editing .bar{display:none}
+  body.editing #editPanel.min{height:60px}}
+.ep-h{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px 8px 16px;border-bottom:2px solid var(--line)}
+.ep-h h2{font:800 17px/1.2 var(--body);margin:0}
+.ep-b{overflow:auto;padding:12px 16px 24px;display:grid;gap:12px;align-content:start;flex:1}
+#editPanel.min .ep-b{display:none}
+#editPanel p{margin:0;font-size:14px;color:var(--muted)}
+#editPanel fieldset{border:2px solid var(--line);border-radius:12px;padding:10px 12px 12px;margin:0;display:grid;gap:10px}
+#editPanel legend{font-weight:800;padding:0 6px}
+#editPanel label{display:grid;gap:4px;font-weight:700;font-size:14px}
+#editPanel label span{font-weight:400;color:var(--muted);font-size:13px}
+#editPanel input,#editPanel textarea{font:400 16px/1.4 var(--body);padding:10px;border:2px solid #b89a91;border-radius:10px;width:100%;background:#fff;color:var(--cocoa)}
+#editPanel textarea{min-height:96px;resize:vertical}
+#editPanel textarea.big{min-height:220px;font-size:15px}
+#editPanel button{font:800 15px/1.1 var(--body);min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid var(--plum);background:var(--gold);color:var(--plum);cursor:pointer}
+#editPanel button.alt{background:#fff}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#eLink{font-size:12px;color:var(--muted);min-height:1em}
+#eMsg,#pMsg{font-weight:700;color:var(--rose);font-size:14px}
+.ep-share{padding:10px 16px;display:grid;gap:6px;border-bottom:2px solid var(--line)}
+#editPanel.min .ep-share{display:none}
+.share3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#editPanel .share3 button{padding:6px 8px;font-size:13px;line-height:1.15}
+#eLink{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+</head>
+<body>
+<div class="sample" role="note"><b>PREVIEW</b> made for <span data-f="name">Jakyla's Hair Studio</span> by Breezy Career Services. Styles, photos and details to be confirmed with you.</div>
+
+<header class="hero" id="top">
+  <div class="braids" aria-hidden="true"><svg id="heroBraids" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice"></svg></div>
+  <div class="wrap hero-in">
+    <div>
+      <ul class="jump"><li><a href="#styles">Styles</a></li><li><a href="#work">My work</a></li><li data-show="policies"><a href="#policies">Policies</a></li><li data-show="visit"><a href="#visit">Find me</a></li></ul>
+      <p class="where" data-show="inside" data-f="insideTown"></p>
+      <h1 class="name" data-f="name">Your Name</h1>
+      <p class="tag" data-f="tag">Braids, locs and protective styles</p>
+      <div class="ctas">
+        <a class="btn book" data-f="bookLink" href="#">Book now</a>
+        <a class="btn ghost" data-f="smsLink" data-show="phone" href="#">Text me</a>
+      </div>
+      <p class="via" data-f="via"></p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="styles" data-show="menu">
+  <div class="wrap">
+    <h2 class="sec">Styles</h2>
+    <p class="lead" data-f="menuLead">Pick your style, then book or text me with any questions about size, length or hair.</p>
+    <div class="menu" id="menu"></div>
+    <p class="quote" data-show="noprices">Text me for a price on any style.</p>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="wrap">
+    <h2 class="sec">My work</h2>
+    <p class="lead" data-show="ig">More on my Instagram, <a data-f="igLink" href="#" target="_blank" rel="noopener" data-f2="igHandle"></a>.</p>
+    <div class="gal" id="gal"></div>
+    <p class="galnote" data-show="nophotos">These are pattern placeholders. Your own photos go here.</p>
+  </div>
+</section>
+
+<section id="reviews" data-show="reviews" style="padding:40px 0">
+  <div class="wrap">
+    <h2 class="vh">Reviews</h2>
+    <div class="rev">
+      <div class="score" data-f="rating" data-show="rating"></div>
+      <div>
+        <div class="stars" id="stars" data-show="rating" aria-hidden="true"></div>
+        <p data-f="revLine"></p>
+      </div>
+      <a class="btn" data-f="revLink" data-show="reviewsurl" href="#" target="_blank" rel="noopener">Read my reviews</a>
+    </div>
+  </div>
+</section>
+
+<section id="policies">
+  <div class="wrap two">
+    <div data-show="policies">
+      <h2 class="sec">Before you book</h2>
+      <dl class="pol" id="pol"></dl>
+    </div>
+    <div data-show="tips">
+      <h2 class="sec">Prep and aftercare</h2>
+      <div class="tw">
+      <div data-show="prep"><h3>Before your appointment</h3><ol class="tips" id="prep"></ol></div>
+      <div data-show="care"><h3>After</h3><ol class="tips" id="care"></ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit" data-show="visit">
+  <div class="wrap">
+    <h2 class="sec">Find me</h2>
+    <div class="vgrid">
+      <div>
+        <p class="inside" data-show="salon" data-f="inside"></p>
+        <p class="addr" data-show="addr" data-f="addr"></p>
+        <a class="btn ghost" data-show="addr" data-f="mapLink" href="#" target="_blank" rel="noopener">Get directions</a>
+        <p class="park" data-show="parking" data-f="parking"></p>
+      </div>
+      <table class="hrs" data-show="hours"><caption>Hours</caption><tbody id="hrs"></tbody></table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <ul class="soc" data-show="social">
+      <li data-show="ig"><a data-f="igLink" href="#" target="_blank" rel="noopener">Instagram</a></li>
+      <li data-show="tiktok"><a data-f="ttLink" href="#" target="_blank" rel="noopener">TikTok</a></li>
+      <li data-show="fb"><a data-f="fbLink" href="#" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+    <p><span data-f="name">Your Name</span><span data-show="salon">, inside <span data-f="salon"></span></span></p>
+    <p>Website by <a href="https://breezycareerservices.com">Breezy Career Services</a>. Want one? <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a> or <a href="tel:+17083947489">(708) 394-7489</a></p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions"><a class="b" data-f="bookLink" href="#">Book</a><a data-f="smsLink" data-show="phone" href="#">Text</a><a data-f="mapLink" data-show="addr" href="#" target="_blank" rel="noopener">Directions</a></nav>
+
+<div id="editPanel" role="region" aria-label="Fill in this sample">
+  <div class="ep-h"><h2>Fill in her page</h2><button type="button" class="alt" id="eMin" aria-expanded="true">Hide form</button></div>
+  <div class="ep-share">
+      <div class="share3"><button type="button" id="eCopy">Copy share link</button><button type="button" class="alt" id="eText">Text her the link</button><button type="button" class="alt" id="eDown">Download as file</button></div>
+      <p id="eMsg" role="status"></p>
+      <output id="eLink"></output>
+    </div>
+  <div class="ep-b">
+    <p>Only Breezy sees this form. The page updates as you type. Leave a box empty to hide it. Questions: Shawn, (708) 394-7489.</p>
+    <fieldset><legend>Her basics</legend>
+      <label>Her name or business name<input id="e_name" autocomplete="off" placeholder="Jade Example"></label>
+      <label>Short line under her name<input id="e_tag" placeholder="Braids, locs and protective styles"></label>
+      <label>Her cell (for texts)<input id="e_phone" inputmode="tel" autocomplete="off" placeholder="708 555 0100"></label>
+      <label>Booking link <span>Booksy, Vagaro or StyleSeat. Empty: Book now opens a text to her.</span><input id="e_book" inputmode="url" placeholder="https://booksy.com/en-us/..."></label>
+      <label>Town <span>Shown above her name with the salon</span><input id="e_town" placeholder="Homewood"></label>
+    </fieldset>
+    <fieldset><legend>Styles and prices</legend>
+      <label>Menu <span>One style per line: name | starting price | time. Start a group with # Braids. Leave the price out to hide it.</span><textarea id="e_menu" class="big" placeholder="# Braids&#10;Knotless braids (medium) | 180 | 5 hr&#10;# Locs&#10;Loc retwist | 85 | 2 hr"></textarea></label>
+      <div class="row"><button type="button" class="alt" id="eDefMenu">Start from the default list</button></div>
+      <label>Paste her Booksy text <span>On her Booksy page, select the services list, copy, paste here. Check the result before you use it.</span><textarea id="p_in" placeholder="Knotless Braids Medium&#10;$180.00+&#10;5h 30min&#10;Book"></textarea></label>
+      <div class="row"><button type="button" class="alt" id="pRead">Read the pasted text</button></div>
+      <p id="pMsg" role="status"></p>
+      <label hidden id="p_outL">What I found <span>Fix anything wrong, then tap Use this menu.</span><textarea id="p_out" class="big"></textarea></label>
+      <div class="row" hidden id="p_btns"><button type="button" id="pUse">Use this menu</button><button type="button" class="alt" id="pAdd">Add to current menu</button></div>
+    </fieldset>
+    <fieldset><legend>Photos</legend>
+      <label>Photo links, one per line (up to 9) <span>Use https links to her own photos. Empty shows pattern placeholders.</span><textarea id="e_photos" placeholder="https://example.com/knotless-1.jpg"></textarea></label>
+    </fieldset>
+    <fieldset><legend>Reviews (only what she has)</legend>
+      <label>Star rating<input id="e_rating" inputmode="decimal" placeholder="4.9"></label>
+      <label>Number of reviews<input id="e_reviewcount" inputmode="numeric" placeholder="120"></label>
+      <label>Where the reviews are<input id="e_reviewsource" placeholder="Booksy"></label>
+      <label>Link to her reviews<input id="e_reviewsurl" inputmode="url" placeholder="https://booksy.com/en-us/...#reviews"></label>
+    </fieldset>
+    <fieldset><legend>Policies (shown only when filled)</legend>
+      <label>Deposit<input id="e_deposit" placeholder="$25 deposit to book, goes toward your total"></label>
+      <label>Hair<input id="e_hair" placeholder="Hair included for knotless and box braids. Bring your own for twists."></label>
+      <label>Lateness<input id="e_late" placeholder="15 minute grace period. After that a $15 late fee or a reschedule."></label>
+      <label>Cancellations<input id="e_cancel" placeholder="Cancel or move at least 24 hours ahead to keep your deposit."></label>
+      <label>Kids<input id="e_kids" placeholder="Kids 12 and under welcome. No extra guests, please."></label>
+      <label>Hair prep<input id="e_washed" placeholder="Come with your hair washed, blow-dried and detangled."></label>
+    </fieldset>
+    <fieldset><legend>Prep and aftercare (one tip per line)</legend>
+      <label>Before<textarea id="e_prep"></textarea></label>
+      <label>After<textarea id="e_care"></textarea></label>
+    </fieldset>
+    <fieldset><legend>Where she works</legend>
+      <label>Salon or suite name<input id="e_salon" placeholder="MA Beauty Suites, Suite 12"></label>
+      <label>Address<input id="e_addr" placeholder="123 Example St, Homewood, IL 60430"></label>
+      <label>Parking note<input id="e_parking" placeholder="Free lot in back. Use the side door and text me when you're here."></label>
+      <label>Hours, one line per day<textarea id="e_hours" placeholder="Tue 9am to 6pm&#10;Wed 9am to 6pm&#10;Sat 7am to 4pm&#10;Sun Closed"></textarea></label>
+    </fieldset>
+    <fieldset><legend>Socials (handle or link)</legend>
+      <label>Instagram<input id="e_ig" placeholder="@herhandle"></label>
+      <label>TikTok<input id="e_tiktok" placeholder="@herhandle"></label>
+      <label>Facebook<input id="e_fb" placeholder="facebook.com/herpage"></label>
+    </fieldset>
+    <fieldset><legend>Sample settings</legend>
+      <label>Expires after (YYYY-MM-DD) <span>After this day the link shows "This sample has expired". Empty never expires.</span><input id="e_exp" placeholder="2027-01-31"></label>
+    </fieldset>
+    <div class="row"><button type="button" class="alt" id="eReset">Clear everything</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+if(window.EXPIRED)return;
+var NS='http://www.w3.org/2000/svg';
+var q=new URLSearchParams(location.search);
+var KEYS=['name','tag','phone','book','town','menu','photos','rating','reviewcount','reviewsource','reviewsurl',
+  'deposit','hair','late','cancel','kids','washed','prep','care','salon','addr','parking','hours','ig','tiktok','fb','exp'];
+var LONG={menu:5000,photos:3000,prep:900,care:900,hours:400};
+var DEF={
+  tag:'Braids, locs and protective styles',
+  menu:'# Braids\nKnotless braids\nBox braids\nBoho knotless\nStitch braids\nFeed-in cornrows\nFulani braids\n# Twists\nPassion twists\nSenegalese twists\n# Locs\nLoc retwist\nStarter locs\n# Natural hair\nSilk press\nCrochet styles\nKids styles',
+  prep:'Wash, condition and fully detangle your hair before you come.\nCome with your hair dry and free of heavy oils.\nBring a snack and something to keep you busy for longer styles.',
+  care:'Sleep with a satin scarf or bonnet.\nKeep your scalp moisturized with a light oil or mousse.\nMost braid styles look best for 4 to 6 weeks. Book your takedown or next style before then.'
+};
+var POL=[['deposit','Deposit'],['hair','Hair'],['late','Running late'],['cancel','Cancellations'],['kids','Kids'],['washed','Hair prep']];
+var cfg={};
+function clean(k,v){v=(v==null?'':String(v)).replace(/\r/g,'');var m=LONG[k]||300;v=v.slice(0,m);return /^(menu|photos|prep|care|hours)$/.test(k)?v.trim():v.replace(/\s+/g,' ').trim()}
+function readCfg(src){KEYS.forEach(function(k){cfg[k]=clean(k,src[k])})}
+var src=window.BAKED||Object.fromEntries(q.entries());
+readCfg(src);
+
+function digits(p){p=(p||'').replace(/\D/g,'');if(p.length===11&&p[0]==='1')p=p.slice(1);return p.length===10?p:''}
+function fmt(p){return '('+p.slice(0,3)+') '+p.slice(3,6)+'-'+p.slice(6)}
+function safeUrl(u){u=(u||'').trim();if(!u)return '';if(/^https?:\/\//i.test(u))return u;if(/^[a-z]+:/i.test(u))return '';return 'https://'+u.replace(/^\/+/,'')}
+function social(v,base,at){v=(v||'').trim();if(!v)return '';if(/^https?:\/\//i.test(v)||/\.(com|net)\//i.test(v))return safeUrl(v);return base+(at?'@':'')+encodeURIComponent(v.replace(/^@/,''))}
+function handle(v){v=(v||'').trim();var m=v.match(/instagram\.com\/([^/?#]+)/i);return '@'+(m?m[1]:v.replace(/^@/,''))}
+function lines(s){return (s||'').split('\n').map(function(x){return x.trim()}).filter(Boolean)}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function sv(tag,a){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);return e}
+
+/* ---------- menu: "# Group" heading lines, items "name | price | time" ---------- */
+function parseMenu(txt){var groups=[],g=null;
+  lines(txt).forEach(function(l){
+    if(l[0]==='#'){g={name:l.replace(/^#+\s*/,'')||'Styles',items:[]};groups.push(g);return}
+    var p=l.split('|').map(function(x){return x.trim()});if(!p[0])return;
+    if(!g){g={name:'Styles',items:[]};groups.push(g)}
+    var price=(p[1]||'').replace(/^\$/,'').replace(/\+$/,'').trim();
+    g.items.push({name:p[0],price:price,dur:p[2]||''})});
+  return groups.filter(function(x){return x.items.length})}
+function priceText(p){if(!p)return '';return /^\d+(\.\d+)?$/.test(p)?'$'+(+p%1?(+p).toFixed(2):+p):p}
+
+/* ---------- braid drawing: plaited rows (chevron stitches) along a curve ---------- */
+function bez(p,t){var u=1-t;return [u*u*u*p[0]+3*u*u*t*p[2]+3*u*t*t*p[4]+t*t*t*p[6],u*u*u*p[1]+3*u*u*t*p[3]+3*u*t*t*p[5]+t*t*t*p[7]]}
+function plait(g,p,w,step,cA,cB,sw){
+  /* a 3-strand plait reads as a chain of slanted ovals that lean left, then right */
+  var len=0,prev=bez(p,0),N=200;for(var i=1;i<=N;i++){var c=bez(p,i/N);len+=Math.hypot(c[0]-prev[0],c[1]-prev[1]);prev=c}
+  var n=Math.max(2,Math.round(len/step)),out=sw>4?'#3a1030':'none';
+  for(var j=0;j<=n;j++){var t=j/n,a=bez(p,t),b=bez(p,Math.min(1,t+.002)),z=bez(p,Math.max(0,t-.002)),tx=b[0]-z[0],ty=b[1]-z[1];
+    var ang=Math.atan2(ty,tx)*180/Math.PI,side=j%2?1:-1,nx=-ty/(Math.hypot(tx,ty)||1),ny=tx/(Math.hypot(tx,ty)||1);
+    g.appendChild(sv('ellipse',{cx:(a[0]+nx*w*.24*side).toFixed(1),cy:(a[1]+ny*w*.24*side).toFixed(1),rx:(step*.95).toFixed(1),ry:(w*.62).toFixed(1),
+      transform:'rotate('+(ang+side*38).toFixed(1)+' '+(a[0]+nx*w*.24*side).toFixed(1)+' '+(a[1]+ny*w*.24*side).toFixed(1)+')',
+      fill:j%2?cA:cB,stroke:out,'stroke-width':sw>4?2.5:0}))}}
+function drawHero(){var s=document.getElementById('heroBraids');s.textContent='';var g=sv('g',{});s.appendChild(g);
+  var cols=[['#f2b33d','#c98a1e'],['#9e2a4f','#7a1d3c'],['#f6d9cf','#d9b3a7'],['#f2b33d','#c98a1e'],['#9e2a4f','#7a1d3c'],['#f6d9cf','#d9b3a7'],['#f2b33d','#c98a1e']];
+  for(var i=0;i<7;i++){var x=120+i*62;
+    plait(g,[x-40,-30, x+150,170, x-90,380, x+60,640],20,16,cols[i][0],cols[i][1],9)}
+  /* fulani-style beads on two rows */
+  [[1,'#f2b33d'],[4,'#f6d9cf']].forEach(function(r){var x=120+r[0]*62;[[.32],[.62]].forEach(function(t){var c=bez([x-40,-30,x+150,170,x-90,380,x+60,640],t[0]);g.appendChild(sv('circle',{cx:c[0].toFixed(1),cy:c[1].toFixed(1),r:13,fill:r[1],stroke:'#3a1030','stroke-width':4}))})})}
+
+/* placeholder tiles: six braid patterns in the page palette */
+var PH=[
+  function(g){for(var i=0;i<6;i++)plait(g,[-20+i*48,-10,40+i*48,120,-30+i*48,260,30+i*48,410],14,12,'#f2b33d','#c98a1e',7)},
+  function(g){for(var i=0;i<5;i++){var x=30+i*60;plait(g,[x,-10,x,120,x,260,x,410],16,13,'#f6d9cf','#d9b3a7',8)}},
+  function(g){for(var i=0;i<5;i++){var x=30+i*60,a='',b='';for(var y=-10;y<=410;y+=4){var o=Math.sin(y/14)*13;a+=(y<0?'M':'L')+(x+o).toFixed(1)+' '+y;b+=(y<0?'M':'L')+(x-o).toFixed(1)+' '+y}
+    g.appendChild(sv('path',{d:a,fill:'none',stroke:'#f2b33d','stroke-width':11,'stroke-linecap':'round'}));g.appendChild(sv('path',{d:b,fill:'none',stroke:'#9e2a4f','stroke-width':11,'stroke-linecap':'round'}))}},
+  function(g){for(var i=0;i<6;i++){var x=25+i*50;g.appendChild(sv('rect',{x:x-17,y:-20,width:34,height:440,rx:17,fill:i%2?'#7a3a2a':'#8f4a33'}));for(var y=10;y<400;y+=22)g.appendChild(sv('path',{d:'M'+(x-12)+' '+y+'q12 9 24 0',fill:'none',stroke:'#3a1030','stroke-width':3,opacity:.45}))}},
+  function(g){for(var i=0;i<5;i++)plait(g,[-60,40+i*70,90,0+i*70,200,110+i*70,360,60+i*70],13,12,i%2?'#9e2a4f':'#f2b33d',i%2?'#7a1d3c':'#c98a1e',7);
+    [[80,80],[220,150],[130,230],[250,300]].forEach(function(c){g.appendChild(sv('circle',{cx:c[0],cy:c[1],r:11,fill:'#f6d9cf',stroke:'#3a1030','stroke-width':4}))})},
+  function(g){for(var i=0;i<7;i++){var y=20+i*56;plait(g,[-20,y,100,y-40,200,y+40,320,y],11,11,'#f6d9cf','#9e2a4f',6)}}
+];
+function phTile(i){var s=sv('svg',{viewBox:'0 0 300 400',preserveAspectRatio:'xMidYMid slice','aria-hidden':'true',focusable:'false'});
+  s.appendChild(sv('rect',{width:300,height:400,fill:i%3===1?'#4d1a40':'#3a1030'}));var g=sv('g',{});s.appendChild(g);PH[i%PH.length](g);return s}
+
+/* ---------- render ---------- */
+var drawn=false;
+function apply(){
+  var name=cfg.name||'Your Name',ph=digits(cfg.phone),phone=ph||'7085550100';
+  var sms='sms:+1'+phone;
+  var bookUrl=safeUrl(cfg.book),bookSms=sms+'?&body='+encodeURIComponent('Hi '+(cfg.name||'')+'! I found your website and I\'d like to book. Style: ');
+  var set=function(f,fn){document.querySelectorAll('[data-f="'+f+'"]').forEach(fn)};
+  set('name',function(e){e.textContent=name});
+  document.querySelectorAll('h1.name').forEach(function(e){e.classList.toggle('long',name.length>16)});
+  set('tag',function(e){e.textContent=cfg.tag||DEF.tag});
+  set('smsLink',function(e){e.href=sms});
+  set('bookLink',function(e){e.href=bookUrl||bookSms;if(bookUrl){e.target='_blank';e.rel='noopener'}else{e.removeAttribute('target')}});
+  var host=bookUrl?(bookUrl.match(/booksy|vagaro|styleseat|square|glossgenius|schedulicity/i)||[''])[0]:'';
+  var nice={booksy:'Booksy',vagaro:'Vagaro',styleseat:'StyleSeat',square:'Square',glossgenius:'GlossGenius',schedulicity:'Schedulicity'}[host.toLowerCase()];
+  set('via',function(e){e.textContent=bookUrl?(nice?'Book online with '+nice+'.':'Book online.'):'Book now opens a text to '+(ph?fmt(ph):'me')+'.'});
+  var inside=cfg.salon?'Inside '+cfg.salon:'';
+  set('inside',function(e){e.textContent=inside});
+  set('insideTown',function(e){e.textContent=[inside,cfg.town].filter(Boolean).join(', ')});
+  set('salon',function(e){e.textContent=cfg.salon});
+  set('addr',function(e){e.textContent=cfg.addr});
+  set('parking',function(e){e.textContent=cfg.parking});
+  set('mapLink',function(e){e.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((cfg.salon?cfg.salon.replace(/,?\s*suite.*$/i,'')+', ':'')+cfg.addr)});
+  var ig=social(cfg.ig,'https://www.instagram.com/',false),tt=social(cfg.tiktok,'https://www.tiktok.com/',true),fb=social(cfg.fb,'https://www.facebook.com/',false);
+  set('igLink',function(e){e.href=ig;if(e.dataset.f2)e.textContent=handle(cfg.ig)});
+  set('ttLink',function(e){e.href=tt});set('fbLink',function(e){e.href=fb});
+
+  /* menu */
+  var groups=parseMenu(cfg.menu||DEF.menu),M=document.getElementById('menu'),anyPrice=false;M.textContent='';
+  groups.forEach(function(gr){var d=el('div','grp'),h=el('h3');var ic=sv('svg',{width:26,height:26,viewBox:'0 0 26 26','aria-hidden':'true',focusable:'false'});
+    plait(ic,[13,0,13,9,13,17,13,26],6,8,'#9e2a4f','#c06a86',3.2);h.appendChild(ic);h.appendChild(document.createTextNode(gr.name));d.appendChild(h);
+    var ul=el('ul');gr.items.forEach(function(it){var li=el('li','item'+(it.price?'':' np'));li.appendChild(el('span','n',it.name));
+      var p=el('span','p');if(it.price){anyPrice=true;p.appendChild(el('small',null,'from '));p.appendChild(document.createTextNode(priceText(it.price)))}li.appendChild(p);
+      if(it.dur)li.appendChild(el('span','d',it.dur));ul.appendChild(li)});d.appendChild(ul);M.appendChild(d)});
+  set('menuLead',function(e){e.textContent=anyPrice?'Starting prices. Your final price depends on size, length and hair. Book or text me with any questions.':'Pick your style, then book or text me with any questions about size, length or hair.'});
+
+  /* photos */
+  var G=document.getElementById('gal'),ph9=lines(cfg.photos).map(safeUrl).filter(Boolean).slice(0,9);G.textContent='';
+  ph9.forEach(function(u,i){var f=el('figure'),im=el('img');im.src=u;im.alt='Hair style by '+name+', photo '+(i+1);im.loading=i<3?'eager':'lazy';im.decoding='async';f.appendChild(im);G.appendChild(f)});
+  var nG=ph9.length||5;G.classList.toggle('sp',nG%3===2);G.classList.toggle('mo',nG%2===1);
+  if(!ph9.length)for(var i=0;i<5;i++){var f=el('figure','ph');f.appendChild(phTile(i));f.appendChild(el('figcaption',null,'Your photos here'));G.appendChild(f)}
+
+  /* reviews: only what she gives */
+  var r=parseFloat(cfg.rating);r=isFinite(r)?Math.max(0,Math.min(5,r)):NaN;
+  set('rating',function(e){e.textContent=isFinite(r)?String(cfg.rating).replace(/[^\d.]/g,''):''});
+  var S=document.getElementById('stars');S.textContent='';
+  if(isFinite(r))for(var k=0;k<5;k++){var fill=Math.max(0,Math.min(1,r-k)),st=sv('svg',{width:24,height:24,viewBox:'0 0 24 24'}),id='sg'+k;
+    var lg=sv('linearGradient',{id:id});lg.appendChild(sv('stop',{offset:fill,'stop-color':'#9e2a4f'}));lg.appendChild(sv('stop',{offset:fill,'stop-color':'#e8cfc6'}));var df=sv('defs',{});df.appendChild(lg);st.appendChild(df);
+    st.appendChild(sv('path',{d:'M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7L2 9.2l7.1-.6z',fill:'url(#'+id+')'}));S.appendChild(st)}
+  var cnt=(cfg.reviewcount||'').replace(/[^\d,]/g,''),srcN=cfg.reviewsource;
+  set('revLine',function(e){e.textContent=(isFinite(r)?cfg.rating.replace(/[^\d.]/g,'')+' out of 5 stars':'My reviews')+(cnt?' from '+cnt+' review'+(cnt==='1'?'':'s'):'')+(srcN?' on '+srcN:'')});
+  set('revLink',function(e){e.href=safeUrl(cfg.reviewsurl);e.textContent='Read my reviews'+(srcN?' on '+srcN:'')});
+
+  /* policies + tips */
+  var P=document.getElementById('pol');P.textContent='';var anyPol=false;
+  POL.forEach(function(p){if(!cfg[p[0]])return;anyPol=true;var d=el('div');d.appendChild(el('dt',null,p[1]));d.appendChild(el('dd',null,cfg[p[0]]));P.appendChild(d)});
+  ['prep','care'].forEach(function(k){var o=document.getElementById(k);o.textContent='';lines(cfg[k]||DEF[k]).forEach(function(l){o.appendChild(el('li',null,l))})});
+
+  /* hours */
+  var H=document.getElementById('hrs');H.textContent='';
+  lines(cfg.hours).forEach(function(l){var m=l.match(/^([A-Za-z][A-Za-z.\-– ]*?)(?::\s*|\s+)(?=[\dCcBb])(.*)$/),tr=el('tr');
+    if(m){var th=el('th',null,m[1]);th.scope='row';tr.appendChild(th);tr.appendChild(el('td',null,m[2]))}else{var td=el('td',null,l);td.colSpan=2;tr.appendChild(td)}H.appendChild(tr)});
+
+  document.querySelector('.two').classList.toggle('solo',!anyPol);
+  var show={phone:!!ph||!cfg.book,inside:!!(cfg.salon||cfg.town),salon:!!cfg.salon,addr:!!cfg.addr,parking:!!cfg.parking,hours:!!cfg.hours,
+    visit:!!(cfg.salon||cfg.addr||cfg.hours||cfg.parking),menu:groups.length>0,noprices:!anyPrice&&groups.length>0,nophotos:!ph9.length,
+    rating:isFinite(r),reviewsurl:!!safeUrl(cfg.reviewsurl),reviews:isFinite(r)||!!safeUrl(cfg.reviewsurl),
+    policies:anyPol,prep:true,care:true,tips:true,ig:!!ig,tiktok:!!tt,fb:!!fb,social:!!(ig||tt||fb)};
+  document.querySelectorAll('[data-show]').forEach(function(e){e.hidden=!show[e.dataset.show]});
+  document.title=(cfg.name?cfg.name+' | ':'')+(cfg.tag||DEF.tag)+(cfg.town?' in '+cfg.town:'');
+  if(!drawn){drawHero();drawn=true}
+}
+apply();
+
+/* ---------- keep keyboard focus clear of the sticky bar (WCAG 2.4.11) ---------- */
+var bar=document.querySelector('.bar');
+document.addEventListener('focusin',function(e){var t=e.target;if(!t||bar.contains(t)||t.closest('#editPanel'))return;
+  var b=bar.getBoundingClientRect();if(!b.height)return;var rr=t.getBoundingClientRect();
+  if(rr.bottom>b.top-8)window.scrollBy({top:rr.bottom-b.top+24,behavior:'instant'})});
+
+/* ---------- edit panel: add ?edit=1 ---------- */
+if(q.get('edit')!=='1'||window.BAKED)return;
+document.body.classList.add('editing');
+var $=function(id){return document.getElementById(id)},msg=$('eMsg');
+KEYS.forEach(function(k){$('e_'+k).value=cfg[k]||''});
+$('e_prep').placeholder=DEF.prep;$('e_care').placeholder=DEF.care;
+function vals(){var o={};KEYS.forEach(function(k){o[k]=$('e_'+k).value});return o}
+function link(){var u=new URL(location.origin+location.pathname);KEYS.forEach(function(k){var x=clean(k,$('e_'+k).value);if(k==='phone')x=digits(x)||x.replace(/\D/g,'');if(x)u.searchParams.set(k,x)});return u.toString()}
+function showLink(){var l=link();$('eLink').textContent=l+'  ('+l.length+' characters)';
+  if(l.length>1800){msg.textContent='This link is long. If it gets cut off in a text, use Download as file and send the file instead.';$('eDown').className=''}else{$('eDown').className='alt';if(/long/.test(msg.textContent))msg.textContent=''}return l}
+var tmr;document.querySelector('.ep-b').addEventListener('input',function(e){if(!/^e_/.test(e.target.id))return;clearTimeout(tmr);tmr=setTimeout(function(){readCfg(vals());apply();showLink()},150)});
+function copyText(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);
+  return new Promise(function(ok,no){var ta=el('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')?ok():no()}catch(x){no()}ta.remove()})}
+$('eCopy').onclick=function(){var l=showLink();copyText(l).then(function(){msg.textContent='Copied. Paste it in a text to her.'},function(){msg.textContent='Could not copy. Press and hold the link below to copy it.'})};
+$('eText').onclick=function(){var l=showLink(),p=digits($('e_phone').value);location.href='sms:'+(p?'+1'+p:'')+'?&body='+encodeURIComponent('Here is the sample page I made for you: '+l)};
+$('eMin').onclick=function(){var P=$('editPanel'),m=P.classList.toggle('min');this.textContent=m?'Show form':'Hide form';this.setAttribute('aria-expanded',!m)};
+$('eDefMenu').onclick=function(){if($('e_menu').value.trim()&&!confirm('Replace the current menu with the default list?'))return;$('e_menu').value=DEF.menu;$('e_menu').dispatchEvent(new Event('input',{bubbles:true}))};
+$('eReset').onclick=function(){if(!confirm('Clear every box?'))return;KEYS.forEach(function(k){$('e_'+k).value=''});readCfg({});apply();showLink()};
+$('eDown').onclick=function(){msg.textContent='Building the file...';
+  fetch(location.pathname,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(html){
+    var o={};KEYS.forEach(function(k){var x=clean(k,$('e_'+k).value);if(k==='phone')x=digits(x)||x;if(x)o[k]=x});
+    var js='<script>window.BAKED='+JSON.stringify(o).replace(/</g,'\\u003c')+';<\/script>';
+    html=html.replace('<meta charset="utf-8">','<meta charset="utf-8">\n'+js);
+    var a=el('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+    a.download=((o.name||'stylist').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'stylist')+'-sample.html';document.body.appendChild(a);a.click();a.remove();
+    msg.textContent='Saved '+a.download+'. Send that file, or open it on any phone.'}).catch(function(){msg.textContent='Could not build the file here. Check your connection and try again.'})};
+
+/* ---------- Booksy paste helper (best effort) ---------- */
+var PRICE=/\$\s?(\d[\d,]*(?:\.\d{1,2})?)\s*(\+)?/,DUR=/(\d+)\s*(?:h|hr|hrs|hour|hours)\b\.?(?:\s*(\d+)\s*(?:m|min|mins|minutes)\b)?|(\d+)\s*(?:m|min|mins|minutes)\b/i;
+var JUNK=/^(book|book now|show more|show less|see all|show all|services|popular services|select|free|varies|reviews?|\d+(\.\d+)?|\d+ reviews?|about|portfolio|.*\bstaff\b.*|from)$/i;
+var GROUPS=[['Add-ons',/add[- ]?on|extra length|\bbeads?\b|curls? add|hair add|take ?down|removal|wash\b/i],['Locs',/\blocs?\b|retwist|interlock|sister ?loc|faux loc|butterfly loc/i],
+  ['Twists',/twist/i],['Natural hair',/silk press|press\b|natural|crochet|wash and go|blow ?out|trim|ponytail|wig|sew[- ]?in|quick ?weave|frontal|closure/i],['Braids',/braid|cornrow|feed[- ]?in|stitch|fulani|knotless|lemonade|tribal|plait|goddess|boho|bohemian/i],['Kids',/kid|child|little/i]];
+function fmtDur(m){var h=+(m[1]||0),mi=+(m[2]||m[3]||0);if(m[3]&&!m[1]){h=Math.floor(mi/60);mi=mi%60}return (h?h+' hr':'')+(h&&mi?' ':'')+(mi?mi+' min':'')}
+function parseBooksy(t){var out=[],cur=null,pend=[];
+  t.replace(/\r/g,'').split('\n').map(function(l){return l.replace(/\s+/g,' ').trim()}).filter(Boolean).forEach(function(l){
+    var pm=l.match(PRICE),dm=l.match(DUR),rest=l.replace(PRICE,'').replace(DUR,'').replace(/[\s,·•|\-–]+$/,'').replace(/^[\s,·•|\-–]+/,'').trim();
+    var isName=rest.length>=3&&rest.length<=70&&/[a-z]/i.test(rest)&&!JUNK.test(rest)&&!/^(and|or)\b/i.test(rest);
+    if(!pm&&!dm){if(isName){if(cur&&(cur.price||cur.dur)){out.push(cur);cur=null}pend.push(rest)}return}
+    if(!cur||((pm&&cur.price)||(dm&&cur.dur))&&(isName||pend.length)){if(cur&&(cur.price||cur.dur))out.push(cur);cur={name:'',price:'',dur:''}}
+    if(!cur.name){cur.name=isName?rest:(pend[0]||'');}
+    pend=[];
+    if(pm&&!cur.price)cur.price=pm[1].replace(/,/g,'').replace(/\.00$/,'');
+    if(dm&&!cur.dur)cur.dur=fmtDur(dm)});
+  if(cur&&(cur.price||cur.dur))out.push(cur);
+  out=out.filter(function(x){return x.name});
+  var seen={};out=out.filter(function(x){var k=x.name.toLowerCase()+'|'+x.price;if(seen[k])return false;seen[k]=1;return true});
+  var by={};out.forEach(function(x){var g='Other styles';for(var i=0;i<GROUPS.length;i++)if(GROUPS[i][1].test(x.name)){g=GROUPS[i][0];break}(by[g]=by[g]||[]).push(x)});
+  var order=['Braids','Twists','Locs','Natural hair','Kids','Other styles','Add-ons'],txt='';
+  order.forEach(function(g){if(!by[g])return;txt+='# '+g+'\n';by[g].forEach(function(x){txt+=x.name+(x.price||x.dur?' | '+x.price:'')+(x.dur?' | '+x.dur:'')+'\n'})});
+  return {count:out.length,text:txt.trim()}}
+window.__parseBooksy=parseBooksy;
+$('pRead').onclick=function(){var r=parseBooksy($('p_in').value),pm=$('pMsg');
+  if(!r.count){pm.textContent=$('p_in').value.trim()?'I could not find any services with a price or time in that text. Try copying just the services list, or type the menu in the Menu box.':'Paste her Booksy text first.';$('p_outL').hidden=$('p_btns').hidden=true;return}
+  pm.textContent='Found '+r.count+' service'+(r.count>1?'s':'')+'. Check the names, prices and times below.';$('p_out').value=r.text;$('p_outL').hidden=$('p_btns').hidden=false;$('p_out').focus()};
+function useMenu(add){var v=$('p_out').value.trim();if(!v)return;$('e_menu').value=add&&$('e_menu').value.trim()?$('e_menu').value.trim()+'\n'+v:v;$('e_menu').dispatchEvent(new Event('input',{bubbles:true}));$('pMsg').textContent=add?'Added to the menu.':'Menu updated.'}
+$('pUse').onclick=function(){useMenu(false)};$('pAdd').onclick=function(){useMenu(true)};
+showLink();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script>(function(){try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem('breezy_notrack','1');if(/[?&]notrack=0/.test(q))localStorage.removeItem('breezy_notrack');if(localStorage.getItem('breezy_notrack'))return}catch(e){}var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "026a8223f097485a8e2ca4d846d76994"}');document.body.appendChild(s)})();</script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
