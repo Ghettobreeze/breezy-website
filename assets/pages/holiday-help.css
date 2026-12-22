@@ -1,0 +1,29 @@
+/* Holiday Help Guide (Dec 2026) */
+.hh-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 1rem}
+.hh-tabs button{font:inherit;font-weight:650;padding:.6rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;min-height:44px}
+.hh-tabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hh-tabs button:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.no-js .hh-tabs{display:none}
+.js .hh-panel[hidden]{display:none}
+.hh-panel{margin-bottom:1.5rem}
+.hh-panel:focus-visible{outline:none;box-shadow:var(--focus-ring);border-radius:12px}
+.hh-panel__title{font-size:var(--step-1);margin:0 0 .75rem;display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.hh-panel__title span{font-size:.85rem;font-weight:600;color:var(--fg-2)}
+.hh-evlist{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr))}
+.hh-ev{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold-500);border-radius:14px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem}
+.hh-ev--meal{border-left-color:var(--sage,#5f7f5a)}
+.hh-ev--fun{border-left-color:var(--navy-600,#24466e)}
+.hh-ev p{margin:0}
+.hh-ev__top{display:flex;justify-content:space-between;gap:.5rem;align-items:center;flex-wrap:wrap}
+.hh-ev__time{font-weight:700;font-size:.95rem}
+.hh-ev__name{font-size:1.06rem;line-height:1.3;margin:.1rem 0}
+.hh-ev__where a{font-weight:600}
+.hh-ev__what{color:var(--fg)}
+.hh-ev__req{font-size:.93rem;background:var(--cream-50,#fbf8f1);border-radius:8px;padding:.45rem .6rem}
+.hh-ev__src{font-size:.8rem;color:var(--fg-2)}
+.hh-tag{font-size:.75rem;font-weight:700;letter-spacing:.01em;padding:.2rem .55rem;border-radius:999px;background:var(--gold-100);color:#5a4300}
+.hh-tag--meal{background:var(--sage-100,#e6efe3);color:#2f4a2b}
+.hh-tag--fun{background:var(--navy-100,#e3eaf3);color:#1d3557}
+.hh-note{font-size:.95rem;color:var(--fg-2);margin:.5rem 0 1rem}
+#tonight .card ul,#heat .card ul{margin:0;padding-left:1.1rem;display:grid;gap:.55rem}
+@media print{.hh-tabs{display:none}.js .hh-panel[hidden]{display:block}.hh-ev{break-inside:avoid}}
