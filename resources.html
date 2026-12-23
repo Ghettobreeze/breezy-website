@@ -28,8 +28,8 @@
 <script>document.documentElement.classList.replace('no-js','js');try{if(localStorage.getItem('breezy:motion')==='"off"')document.documentElement.dataset.motion='off'}catch(e){}</script>
 <script src="/assets/breezy.js?v=20261221" defer></script>
 <!-- /@head-common -->
-<link rel="stylesheet" href="/assets/pages/resources.css?v=20261211">
-<script src="/assets/pages/resources.js?v=20261211" defer></script>
+<link rel="stylesheet" href="/assets/pages/resources.css?v=20261223">
+<script src="/assets/pages/resources.js?v=20261223" defer></script>
 <script src="/assets/pages/letter-count.js?v=1" defer></script>
 </head>
 <body class="t-warm">
@@ -70,7 +70,9 @@
 <div class="res-find__row"><input id="res-q" type="search" data-res-search autocomplete="off" enterkeyhint="search" placeholder="Try: credit score, resume"><button class="btn btn--dark res-find__go" type="submit">Search</button></div>
 <div class="res-peek" data-res-peek aria-live="polite"></div>
 </form>
-<ul class="hero__trust"><li>Free tools and templates</li><li>No sign-up</li><li>Checked Dec 2026</li></ul>
+<p class="res-tools" id="tools"><span class="res-tools__label">Popular tools:</span>
+<a href="/credit-simulator">Credit score calculator</a><a href="/credit#letter-builder">Dispute letter builder</a><a href="/budget#download">Budget template</a><a href="/resume-templates#templates">Resume templates</a><a href="/illinois-grants">Illinois grants</a><a href="/open-contracts">Open bids</a></p>
+<ul class="hero__trust"><li>No sign-up</li><li>Every guide lists its sources</li></ul>
 </div>
 <div class="hero__art" aria-hidden="true">
 <svg viewBox="0 0 360 340" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -95,360 +97,48 @@
 </section>
 <nav class="subnav res-subnav" aria-label="On this page" data-scrollspy>
 <ul class="wrap">
-<li><a href="#tools">Free tools</a></li>
-<li><a href="#start">Situations</a></li>
-<li><a href="#plan">Plan</a></li>
+<li><a href="#start">Start here</a></li>
 <li><a href="#guides">All guides</a></li>
-<li><a href="#downloads">Downloads</a></li>
+<li><a href="#ask">Ask Shawn</a></li>
 </ul>
 </nav>
 
-<section class="section section--tight tools-band res-tools" id="tools" aria-labelledby="tools-title">
+<div class="wrap res-season-wrap"><!-- @res-season -->
+<a class="res-season" href="/holiday-help" data-expires="2026-12-26"><span class="res-season__badge">Right now</span><span class="res-season__title">Free Holiday Help in Chicago</span><span class="res-season__what">Free events Dec 23 to 25, plus shelter, food, heat-bill help and support lines.</span><span class="res-season__go" aria-hidden="true">→</span></a>
+<!-- /@res-season --></div>
+
+<section class="section section--tight res-start" id="start" aria-labelledby="start-title">
 <div class="wrap">
-<!-- @tools-strip -->
-<div class="tools-strip__head"><h2 class="tools-strip__title" id="tools-title">Popular free tools</h2><p class="tools-strip__sub">Free, no sign-up. Use them on your phone.</p></div>
-<ul class="tools-strip">
-<li><a class="tool-tile" href="/credit-simulator"><span class="tool-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 1116 0"/><path d="M12 18l4-5"/><circle cx="12" cy="18" r="1.2"/></svg></span><span class="tool-tile__name">Credit score calculator</span><span class="tool-tile__what">See what raises your score</span></a></li>
-<li><a class="tool-tile" href="/credit#letter-builder"><span class="tool-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8 6 8-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></span><span class="tool-tile__name">Dispute letter builder</span><span class="tool-tile__what">Fix credit report errors</span></a></li>
-<li><a class="tool-tile" href="/budget#download"><span class="tool-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/></svg></span><span class="tool-tile__name">Budget template</span><span class="tool-tile__what">Excel or printable PDF</span></a></li>
-<li><a class="tool-tile" href="/resume-templates#templates"><span class="tool-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="tool-tile__name">Resume templates</span><span class="tool-tile__what">Word or PDF</span></a></li>
-<li><a class="tool-tile" href="/illinois-grants"><span class="tool-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></span><span class="tool-tile__name">Illinois grants list</span><span class="tool-tile__what">Updated monthly</span></a></li>
-<li><a class="tool-tile" href="/open-contracts"><span class="tool-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M8 21v-7h8v7M4 21h16"/></svg></span><span class="tool-tile__name">Open Illinois bids</span><span class="tool-tile__what">Contracts to bid on</span></a></li>
-</ul>
-<p class="tools-strip__all"><a href="#guides">All free guides &amp; tools →</a></p>
-<!-- /@tools-strip -->
+<div class="section-head"><h2 id="start-title">What's going on for you?</h2><p>Pick a topic, then tap what sounds closest. We'll take you straight to the part of the guide that helps.</p></div>
+<!-- @res-start -->
+<div class="topics">
+<details class="topic topic--work" name="topic"><summary><span class="topic__dot" aria-hidden="true"></span><span class="topic__label">Work</span><span class="topic__n">7</span></summary><ul class="topic__list"><li><a href="/job-seekers-toolkit#ui">I just lost my job</a></li><li><a href="/resume-templates#bullets">I&#x27;m applying but nobody calls back</a></li><li><a href="/interview-questions#before">I have an interview coming up</a></li><li><a href="/training-jobs">I want free job training</a></li><li><a href="/remote-jobs#where">I want to work from home</a></li><li><a href="/job-scams#flags">Is this job offer real?</a></li><li><a href="/first-job#rules">My teen wants a job</a></li></ul></details>
+<details class="topic topic--money" name="topic"><summary><span class="topic__dot" aria-hidden="true"></span><span class="topic__label">Money &amp; credit</span><span class="topic__n">6</span></summary><ul class="topic__list"><li><a href="/credit-simulator#sim">What&#x27;s my credit score? What raises it?</a></li><li><a href="/credit#reports">I&#x27;m worried about my credit</a></li><li><a href="/credit#collectors">A debt collector keeps calling</a></li><li><a href="/budget#budget">Money is tight this month</a></li><li><a href="/car-buying#afford">I need a car</a></li><li><a href="/job-seekers-toolkit#pay">My paycheck doesn&#x27;t look right</a></li></ul></details>
+<details class="topic topic--housing" name="topic"><summary><span class="topic__dot" aria-hidden="true"></span><span class="topic__label">Housing &amp; second chances</span><span class="topic__n">4</span></summary><ul class="topic__list"><li><a href="/rent-after-eviction#see">I have an eviction and need a place</a></li><li><a href="/second-chances#rights">I have a record and I&#x27;m job hunting</a></li><li><a href="/background-check#see">Clean up my background check</a></li><li><a href="/holiday-help">I need food, toys or heat help this season</a></li></ul></details>
+<details class="topic topic--biz" name="topic"><summary><span class="topic__dot" aria-hidden="true"></span><span class="topic__label">My business</span><span class="topic__n">7</span></summary><ul class="topic__list"><li><a href="/start-a-business#structure">I want to start a business</a></li><li><a href="/get-found-on-google#setup">Customers can&#x27;t find my business</a></li><li><a href="/small-business-help#grants">I need money for my business</a></li><li><a href="/illinois-grants">Show me Illinois grants</a></li><li><a href="/business-credit#setup">Credit in my business&#x27;s name</a></li><li><a href="/certifications#check">Get certified (minority or women-owned)</a></li><li><a href="/open-contracts">Show me open government contracts</a></li></ul></details>
 </div>
-</section>
-
-
-<section class="section section--tight res-sits" id="start" aria-labelledby="sits-title">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">Start with you</p><h2 id="sits-title">What's going on for you right now?</h2><p>Tap whatever sounds closest. We'll take you straight to the part of the guide that helps.</p></div>
-<ul class="sits" data-sits>
-<li><a class="sit" href="/job-seekers-toolkit#ui" data-sit="lost-job"><span class="sit__dot sit__dot--work" aria-hidden="true"></span>I just lost my job</a></li>
-<li><a class="sit" href="/resume-templates#bullets" data-sit="no-calls"><span class="sit__dot sit__dot--work" aria-hidden="true"></span>I'm applying but nobody calls back</a></li>
-<li><a class="sit" href="/interview-questions#before" data-sit="interview"><span class="sit__dot sit__dot--work" aria-hidden="true"></span>I have an interview coming up</a></li>
-<li><a class="sit" href="/remote-jobs#where" data-sit="remote"><span class="sit__dot sit__dot--work" aria-hidden="true"></span>I want to work from home</a></li>
-<li><a class="sit" href="/job-scams#flags" data-sit="scam"><span class="sit__dot sit__dot--work" aria-hidden="true"></span>Is this job offer real?</a></li>
-<li><a class="sit" href="/second-chances#rights" data-sit="record"><span class="sit__dot sit__dot--family" aria-hidden="true"></span>I have a record and I'm job hunting</a></li>
-<li><a class="sit" href="/background-check#see" data-sit="background"><span class="sit__dot sit__dot--family" aria-hidden="true"></span>Clean up my background check</a></li>
-<li><a class="sit" href="/rent-after-eviction#see" data-sit="eviction"><span class="sit__dot sit__dot--family" aria-hidden="true"></span>I have an eviction and need a place</a></li>
-<li><a class="sit" href="/first-job#rules" data-sit="teen"><span class="sit__dot sit__dot--family" aria-hidden="true"></span>My teen wants a job</a></li>
-<li><a class="sit" href="/credit-simulator#sim" data-sit="score"><span class="sit__dot sit__dot--money" aria-hidden="true"></span>What's my credit score? What raises it?</a></li>
-<li><a class="sit" href="/credit#reports" data-sit="credit"><span class="sit__dot sit__dot--money" aria-hidden="true"></span>I'm worried about my credit</a></li>
-<li><a class="sit" href="/credit#collectors" data-sit="collector"><span class="sit__dot sit__dot--money" aria-hidden="true"></span>A debt collector keeps calling</a></li>
-<li><a class="sit" href="/budget#budget" data-sit="tight"><span class="sit__dot sit__dot--money" aria-hidden="true"></span>Money is tight this month</a></li>
-<li><a class="sit" href="/car-buying#afford" data-sit="car"><span class="sit__dot sit__dot--money" aria-hidden="true"></span>I need a car</a></li>
-<li><a class="sit" href="/job-seekers-toolkit#pay" data-sit="paid-wrong"><span class="sit__dot sit__dot--money" aria-hidden="true"></span>My paycheck doesn't look right</a></li>
-<li><a class="sit" href="/start-a-business#structure" data-sit="start"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>I want to start a business</a></li>
-<li><a class="sit" href="/get-found-on-google#setup" data-sit="found"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>Customers can't find my business</a></li>
-<li><a class="sit" href="/small-business-help#grants" data-sit="funding"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>I need money for my business</a></li>
-<li><a class="sit" href="/business-credit#setup" data-sit="biz-credit"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>Credit in my business's name</a></li>
-<li><a class="sit" href="/certifications#check" data-sit="certified"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>Get certified (minority or women-owned)</a></li>
-<li><a class="sit" href="/illinois-grants" data-sit="grant-list"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>Show me Illinois grants</a></li>
-<li><a class="sit" href="/open-contracts" data-sit="contract-list"><span class="sit__dot sit__dot--biz" aria-hidden="true"></span>Show me open government contracts</a></li>
-</ul>
-<div class="route" data-route hidden></div>
-<p class="sits__more"><a href="#plan">Not sure? Take the 30-second check <span aria-hidden="true">↓</span></a><a href="#guides">Or browse all free guides <span aria-hidden="true">↓</span></a></p>
-</div>
-</section>
-
-<section class="section section--cream res-plan" id="plan" aria-labelledby="plan-title">
-<div class="wrap split" style="--split:.85fr 1.15fr">
-<div class="stack res-plan__copy">
-<p class="eyebrow">30 seconds · 3 taps</p>
-<h2 id="plan-title">Get a plan that's made for <span class="u-scribble">you</span></h2>
-<p class="lede">Answer three quick questions and you'll get three steps, in order, with a link to the exact part of each guide. Save it, print it, or send it to yourself.</p>
-<ul class="res-promise">
-<li>Nothing is sent anywhere. Your answers stay on this device.</li>
-<li>Only saved if you tap "Save," and "Forget me" erases it.</li>
-<li>Free, always. No email, no account.</li>
-</ul>
-</div>
-<div class="planner" data-planner>
-<div class="planner__stage" data-plan-stage aria-live="polite">
-<p class="planner__nojs">The 30-second check needs JavaScript. Every guide is listed below, and the situations above work as plain links.</p>
-</div>
-</div>
+<!-- /@res-start -->
 </div>
 </section>
 
 <section class="section res-guides" id="guides" aria-labelledby="guides-title">
 <div class="wrap">
-<div class="res-guides__head">
-<div class="section-head"><p class="eyebrow">The library</p><h2 id="guides-title">All free guides and tools</h2><p>Each one is written in plain English, lists its sources and tells you the date it was checked.</p></div>
-<div class="res-filter">
-<div class="cluster" data-res-filter role="group" aria-label="Show guides for">
-<button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-<button class="chip" type="button" data-filter="tools" aria-pressed="false">Tools &amp; calculators</button>
-<button class="chip" type="button" data-filter="jobs" aria-pressed="false">Finding work</button>
-<button class="chip" type="button" data-filter="money" aria-pressed="false">Money</button>
-<button class="chip" type="button" data-filter="family" aria-pressed="false">Teens &amp; families</button>
-<button class="chip" type="button" data-filter="second" aria-pressed="false">Second chances</button>
-<button class="chip" type="button" data-filter="biz" aria-pressed="false">Business owners</button>
-</div>
-<label class="res-search"><span class="u-visually-hidden">Search the guides</span><input type="search" data-res-search autocomplete="off" placeholder="Search: credit score, LLC, record…"></label>
-<p class="u-small u-muted res-status" data-res-status aria-live="polite"></p>
-</div>
-</div>
-
-<div class="gcards" data-res-cards>
-<a class="gcard" href="/holiday-help" data-filter-item data-tags="money jobs" data-guide="/holiday-help" data-keywords="holiday christmas free toys meals dinner shelter warming food pantry heat bill liheap chicago">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l3 5h-2l3 5h-2l3 5H7l3-5H8l3-5H9z"/><path d="M12 18v3"/></svg></span>
-<span class="tag tag--careers">Holiday help</span>
-<h3>Free Holiday Help in Chicago</h3>
-<p class="gcard__when">For when the holidays are tight and you need a meal, toys or a warm place.</p>
-<p class="gcard__desc">Free events Dec 23 to 25, plus shelter, food, heat-bill help and support lines.</p>
-<ul class="gcard__meta"><li>24+ events</li><li>Chicago and Cook County</li><li>Checked Dec 22, 2026</li></ul>
-<span class="gcard__go">See the guide →</span>
-</a>
-<a class="gcard" href="/resume-templates" data-filter-item data-tags="jobs tools" data-guide="/resume-templates" data-keywords="resume cv template word pdf ats cover letter download tools">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
-<span class="tag tag--careers">Job seekers</span>
-<h3>Free Resume Templates</h3>
-<p class="gcard__when">For when you've sent a pile of applications and heard nothing back.</p>
-<p class="gcard__desc">Two ATS-friendly templates and a before-and-after bullet guide.</p>
-<ul class="gcard__meta"><li>12 min</li><li>3 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/interview-questions" data-filter-item data-tags="jobs tools" data-guide="/interview-questions" data-keywords="interview questions answers star planner tell me about yourself">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 012 2v6a2 2 0 01-2 2H9l-4 3v-3H4a2 2 0 01-2-2V7a2 2 0 012-2z"/><path d="M19 9h1a2 2 0 012 2v5a2 2 0 01-2 2h-1v3l-3-3h-3"/></svg></span>
-<span class="tag tag--careers">Job seekers</span>
-<h3>Interview Questions and Answer Formulas</h3>
-<p class="gcard__when">For when you got the call and your stomach dropped a little.</p>
-<p class="gcard__desc">The questions you'll hear, simple answer formulas and a STAR planner.</p>
-<ul class="gcard__meta"><li>16 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/job-seekers-toolkit" data-filter-item data-tags="jobs money tools" data-guide="/job-seekers-toolkit" data-keywords="unemployment ides lost my job laid off fired american job center training tracker spreadsheet paycheck wage">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 12h18M10 12v2h4v-2"/></svg></span>
-<span class="tag tag--careers">Job seekers</span>
-<h3>Job Seeker Toolkit</h3>
-<p class="gcard__when">For when you just lost a job, or need free help finding the next one.</p>
-<p class="gcard__desc">Free job centers, training, unemployment basics and your pay rights.</p>
-<ul class="gcard__meta"><li>13 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/job-scams" data-filter-item data-tags="jobs" data-guide="/job-scams" data-keywords="scam fake job offer fraud check red flags">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg></span>
-<span class="tag tag--careers">Job seekers</span>
-<h3>How to Spot a Job Scam</h3>
-<p class="gcard__when">For when a job offer feels too good, too fast or too strange.</p>
-<p class="gcard__desc">Red flags, how to check a job, and what to do if you got hit.</p>
-<ul class="gcard__meta"><li>14 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/first-job" data-filter-item data-tags="family jobs" data-guide="/first-job" data-keywords="teen how old age work permit hours parent student summer">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11C12 7 9 5 5 5c0 4 3 6 7 6zM12 13c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M7 21h10"/></svg></span>
-<span class="tag tag--community">Teens and parents</span>
-<h3>Your First Job</h3>
-<p class="gcard__when">For when your teen is ready to earn their own money.</p>
-<p class="gcard__desc">Work permits, hours, first resume and first paycheck basics.</p>
-<ul class="gcard__meta"><li>14 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/second-chances" data-filter-item data-tags="second jobs" data-guide="/second-chances" data-keywords="record felony conviction expunge expungement seal clear ban the box fair chance hire felons bonding bonded">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l2 2M15 7l2 2"/></svg></span>
-<span class="tag tag--community">Second chances</span>
-<h3>Clearing Your Record and Your Hiring Rights</h3>
-<p class="gcard__when">For when a record keeps walking in the door before you do.</p>
-<p class="gcard__desc">How record clearing works and your rights when you apply.</p>
-<ul class="gcard__meta"><li>15 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/background-check" data-filter-item data-tags="second jobs" data-guide="/background-check" data-keywords="background check criminal record felony bonded bonding what employers see report errors">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8.5 11l2 2 3.5-3.5"/></svg></span>
-<span class="tag tag--community">Second chances</span>
-<h3>What's On Your Background Check</h3>
-<p class="gcard__when">For when you want to see what employers see before they do.</p>
-<p class="gcard__desc">Get your report, dispute errors, how far back checks go, and what you can clear or seal.</p>
-<ul class="gcard__meta"><li>6 steps</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/training-jobs" data-filter-item data-tags="jobs" data-guide="/training-jobs" data-keywords="job training free training job fair hiring event cdl cna healthcare trades apprenticeship welding it culinary youth jobs wioa second chance chicago south suburbs">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span>
-<span class="tag tag--careers">Job seekers</span>
-<h3>Free Job Training &amp; Job Fairs</h3>
-<p class="gcard__when">For when you want training that leads to a real job, or paid while you learn.</p>
-<p class="gcard__desc">Healthcare, trades, CDL, tech, culinary and youth programs, plus upcoming job fairs. Chicago and south suburbs.</p>
-<ul class="gcard__meta"><li>90+ programs</li><li>Updated weekly</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">See the list →</span>
-</a>
-<a class="gcard" href="/remote-jobs" data-filter-item data-tags="jobs" data-guide="/remote-jobs" data-keywords="remote work from home jobs online jobs no degree customer service data entry scam task scam fake check flexjobs upwork">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
-<span class="tag tag--careers">Job seekers</span>
-<h3>Find a Real Remote Job</h3>
-<p class="gcard__when">For when you want to work from home without getting scammed.</p>
-<p class="gcard__desc">Where the real remote jobs are, no-degree options, home setup, and how to spot a scam.</p>
-<ul class="gcard__meta"><li>12 min</li><li>Scam checklist</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/rent-after-eviction" data-filter-item data-tags="second money" data-guide="/rent-after-eviction" data-keywords="eviction rent apartment record landlord tenant screening report seal vacate second chance housing explanation letter">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
-<span class="tag tag--community">Second chances</span>
-<h3>Rent With an Eviction on Your Record</h3>
-<p class="gcard__when">For when an old eviction keeps getting your applications denied.</p>
-<p class="gcard__desc">See what landlords see, fix errors, clear what you can, and get approved.</p>
-<ul class="gcard__meta"><li>6 steps</li><li>Letter template</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/credit-simulator" data-filter-item data-tags="money tools" data-guide="/credit-simulator" data-keywords="credit score calculator simulator estimator checker fico what if raise score points">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span>
-<span class="tag tag--guides">Money</span>
-<h3>Credit Score Calculator</h3>
-<p class="gcard__when">For when you want to know which move helps your score most.</p>
-<p class="gcard__desc">Move a few sliders, see an estimated range and your biggest levers, then try what-if changes. Private, nothing to sign up for.</p>
-<ul class="gcard__meta"><li>5 min</li><li>Calculator</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Try the calculator →</span>
-</a>
-<a class="gcard" href="/credit" data-filter-item data-tags="money tools" data-guide="/credit" data-keywords="credit repair fix dispute letter builder errors wrong item collections report equifax experian transunion debt collector">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span>
-<span class="tag tag--guides">Money</span>
-<h3>Free Credit Help</h3>
-<p class="gcard__when">For when your credit is holding you back.</p>
-<p class="gcard__desc">Check your reports, dispute errors yourself and build credit. Free letters.</p>
-<ul class="gcard__meta"><li>13 min</li><li>4 free downloads</li><li>Letter builder</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/credit-roadmap" data-filter-item data-tags="money tools" data-guide="/credit-roadmap" data-keywords="build credit excellent 700 740 secured card bad credit no credit card balance calculator utilization">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20l6-6 4 4 8-9"/><path d="M15 9h6v6"/></svg></span>
-<span class="tag tag--guides">Money</span>
-<h3>The Road to Excellent Credit</h3>
-<p class="gcard__when">For when you want great credit, not just okay credit.</p>
-<p class="gcard__desc">A stage-by-stage plan from no credit or bad credit to 740+: starter cards, old debt, student loans, Illinois medical debt rules and a balance calculator.</p>
-<ul class="gcard__meta"><li>22 min</li><li>Calculator</li><li>24-month checklist</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/protect-your-assets" data-filter-item data-tags="money biz" data-guide="/protect-your-assets" data-keywords="asset protection creditors lawsuit sued judgment garnishment exemptions homestead trust llc umbrella insurance bankruptcy">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-<span class="tag tag--guides">Money</span>
-<h3>Protect Your Assets</h3>
-<p class="gcard__when">For when you want to protect your home, pay and savings from creditors or a lawsuit.</p>
-<p class="gcard__desc">What the law already protects, a 50-state table, insurance, LLCs and trusts that work.</p>
-<ul class="gcard__meta"><li>18 min</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/car-buying" data-filter-item data-tags="money family tools" data-guide="/car-buying" data-keywords="car auto loan payment calculator down payment dealer used car financing">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-5a2 2 0 012-1.4h7a2 2 0 012 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></span>
-<span class="tag tag--guides">Money</span>
-<h3>The Car Buying Guide</h3>
-<p class="gcard__when">For when you need a car and don't want to get played or empty your savings.</p>
-<p class="gcard__desc">The whole deal, start to finish: credit prep, getting the loan first, checking the car, out-the-door negotiating, add-ons, Illinois taxes, your rights and what to do if you fall behind.</p>
-<ul class="gcard__meta"><li>30 min</li><li>Calculator</li><li>Step-by-step checklist</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/budget" data-filter-item data-tags="money family tools" data-guide="/budget" data-keywords="budget template spreadsheet excel worksheet pay stub taxes save money bills">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h13v4"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M16 13h2"/></svg></span>
-<span class="tag tag--guides">Money</span>
-<h3>Budget Basics</h3>
-<p class="gcard__when">For when the money runs out before the month does.</p>
-<p class="gcard__desc">Read your pay stub, build a simple budget and file taxes free.</p>
-<ul class="gcard__meta"><li>13 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/illinois-grants" data-filter-item data-tags="biz money tools" data-guide="/illinois-grants" data-keywords="grants list free money funding illinois chicago cook county women minority">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>Illinois Grants List</h3>
-<p class="gcard__when">For when you need money for your business and don't want to dig.</p>
-<p class="gcard__desc">100+ small business grants in Illinois, filtered by who you are. Updated monthly.</p>
-<ul class="gcard__meta"><li>Free list</li><li>Updated monthly</li></ul>
-<span class="gcard__go">See the list →</span>
-</a>
-<a class="gcard" href="/small-business-grants" data-filter-item data-tags="biz money tools" data-guide="/small-business-grants" data-keywords="grants list free money funding national nationwide usa women minority veteran startup">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>National Grants List</h3>
-<p class="gcard__when">For when you need money for your business, wherever you are in the U.S.</p>
-<p class="gcard__desc">100+ small business grants anyone in the U.S. can apply for, with scam red flags. Updated monthly.</p>
-<ul class="gcard__meta"><li>Free list</li><li>Updated monthly</li></ul>
-<span class="gcard__go">See the list →</span>
-</a>
-<a class="gcard" href="/open-contracts" data-filter-item data-tags="biz tools" data-guide="/open-contracts" data-keywords="bids rfp rfq government contracts open bids city county state">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M8 21v-7h8v7M4 21h16"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>Open Illinois Bids</h3>
-<p class="gcard__when">For when you want to sell to the City, County or State.</p>
-<p class="gcard__desc">Open government contracts small businesses can bid on: State, Cook County and Chicago.</p>
-<ul class="gcard__meta"><li>Free list</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">See open bids →</span>
-</a>
-<a class="gcard" href="/start-a-business" data-filter-item data-tags="biz" data-guide="/start-a-business" data-keywords="start a business llc register illinois ein sole proprietor side hustle license">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 01-6 0 3 3 0 01-6 0 3 3 0 01-6 0z"/><path d="M5 13v7h14v-7M10 20v-4h4v4"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>How to Start a Business</h3>
-<p class="gcard__when">For when the side hustle is ready to be a real business.</p>
-<p class="gcard__desc">Step by step: structure, registration, taxes, licenses and pricing.</p>
-<ul class="gcard__meta"><li>15 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/buy-a-franchise" data-filter-item data-tags="biz money" data-guide="/buy-a-franchise" data-keywords="franchise buy a franchise fdd franchise disclosure document sba franchise directory loan cost listings veteran discount vetfran illinois">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6M4 20h16"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>How to Buy a Franchise</h3>
-<p class="gcard__when">For when you'd rather start with a proven brand.</p>
-<p class="gcard__desc">Real costs for 13 current brands, the FDD, your Illinois rights and how to pay for it.</p>
-<ul class="gcard__meta"><li>12 min</li><li>13 listings</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/get-found-on-google" data-filter-item data-tags="biz" data-guide="/get-found-on-google" data-keywords="google maps business profile reviews local seo">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>Get Found on Google</h3>
-<p class="gcard__when">For when customers can find the shop down the street, but not yours.</p>
-<p class="gcard__desc">Set up your Google Business Profile and get reviews the right way.</p>
-<ul class="gcard__meta"><li>18 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/small-business-help" data-filter-item data-tags="biz money" data-guide="/small-business-help" data-keywords="funding loans grants free money sba sbdc mentor kiva">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>Free Help and Real Funding</h3>
-<p class="gcard__when">For when you need money to grow and can't afford to get scammed.</p>
-<p class="gcard__desc">Real grants and loans, free mentoring, and the scams to avoid.</p>
-<ul class="gcard__meta"><li>12 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/business-credit" data-filter-item data-tags="biz money" data-guide="/business-credit" data-keywords="business credit net 30 duns vendor tradelines ein">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>Build Business Credit</h3>
-<p class="gcard__when">For when you want credit in your business's name, even with rough personal credit.</p>
-<p class="gcard__desc">Free D-U-N-S number, starter net 30 accounts, and the scams to skip.</p>
-<ul class="gcard__meta"><li>8 min</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-<a class="gcard" href="/certifications" data-filter-item data-tags="biz" data-guide="/certifications" data-keywords="certification certified minority women owned mbe wbe dbe sbe veteran">
-<span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5 4.5 2.5-1.5-7.5"/></svg></span>
-<span class="tag tag--business">Business owners</span>
-<h3>Business Certifications</h3>
-<p class="gcard__when">For when you want to sell to the City, County, State or big companies.</p>
-<p class="gcard__desc">MBE, WBE, DBE, SBE and more: who qualifies, costs, and what changed.</p>
-<ul class="gcard__meta"><li>12 min</li><li>Checked Dec 2026</li></ul>
-<span class="gcard__go">Read the guide →</span>
-</a>
-</div>
+<div class="section-head"><h2 id="guides-title">All free guides and tools</h2><p>Plain English, with sources and the date we checked them. Free templates and checklists are inside each guide.</p>
+<p class="res-jump" aria-label="Jump to a shelf"><a href="#shelf-work">Work</a><a href="#shelf-money">Money &amp; credit</a><a href="#shelf-housing">Housing &amp; second chances</a><a href="#shelf-biz">Business</a></p>
+<p class="u-small u-muted res-status" data-res-status aria-live="polite"></p></div>
+<!-- @res-shelves -->
+<section class="shelf shelf--work" id="shelf-work" aria-labelledby="shelf-work-t" data-shelf><div class="shelf__head"><h3 class="shelf__title" id="shelf-work-t"><span class="topic__dot" aria-hidden="true"></span>Finding work <span class="shelf__n">7</span></h3><p class="shelf__intro">Resumes, interviews, training, remote jobs and spotting scams.</p></div><div class="gcards" data-res-cards><a class="gcard gcard--work" href="/resume-templates" data-filter-item data-guide="/resume-templates" data-keywords="resume cv template word pdf ats cover letter download tools"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="gcard__tags"><span class="gcard__tool">Tool</span></span><h3>Free Resume Templates</h3><p class="gcard__when">For when you&#x27;ve sent a pile of applications and heard nothing back.</p><p class="gcard__desc">Two ATS-friendly templates and a before-and-after bullet guide.</p><ul class="gcard__meta"><li>12 min</li><li>3 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Free Resume Templates</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--work" href="/interview-questions" data-filter-item data-guide="/interview-questions" data-keywords="interview questions answers star planner tell me about yourself"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 012 2v6a2 2 0 01-2 2H9l-4 3v-3H4a2 2 0 01-2-2V7a2 2 0 012-2z"/><path d="M19 9h1a2 2 0 012 2v5a2 2 0 01-2 2h-1v3l-3-3h-3"/></svg></span><h3>Interview Questions and Answer Formulas</h3><p class="gcard__when">For when you got the call and your stomach dropped a little.</p><p class="gcard__desc">The questions you&#x27;ll hear, simple answer formulas and a STAR planner.</p><ul class="gcard__meta"><li>16 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Interview Questions and Answer Formulas</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--work" href="/job-seekers-toolkit" data-filter-item data-guide="/job-seekers-toolkit" data-keywords="unemployment ides lost my job laid off fired american job center training tracker spreadsheet paycheck wage"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 12h18M10 12v2h4v-2"/></svg></span><h3>Job Seeker Toolkit</h3><p class="gcard__when">For when you just lost a job, or need free help finding the next one.</p><p class="gcard__desc">Free job centers, training, unemployment basics and your pay rights.</p><ul class="gcard__meta"><li>13 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Job Seeker Toolkit</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--work" href="/job-scams" data-filter-item data-guide="/job-scams" data-keywords="scam fake job offer fraud check red flags" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg></span><h3>How to Spot a Job Scam</h3><p class="gcard__when">For when a job offer feels too good, too fast or too strange.</p><p class="gcard__desc">Red flags, how to check a job, and what to do if you got hit.</p><ul class="gcard__meta"><li>14 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">How to Spot a Job Scam</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--work" href="/first-job" data-filter-item data-guide="/first-job" data-keywords="teen how old age work permit hours parent student summer" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11C12 7 9 5 5 5c0 4 3 6 7 6zM12 13c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M7 21h10"/></svg></span><h3>Your First Job</h3><p class="gcard__when">For when your teen is ready to earn their own money.</p><p class="gcard__desc">Work permits, hours, first resume and first paycheck basics.</p><ul class="gcard__meta"><li>14 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Your First Job</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--work" href="/training-jobs" data-filter-item data-guide="/training-jobs" data-keywords="job training free training job fair hiring event cdl cna healthcare trades apprenticeship welding it culinary youth jobs wioa second chance chicago south suburbs" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span><h3>Free Job Training &amp; Job Fairs</h3><p class="gcard__when">For when you want training that leads to a real job, or paid while you learn.</p><p class="gcard__desc">Healthcare, trades, CDL, tech, culinary and youth programs, plus upcoming job fairs. Chicago and south suburbs.</p><ul class="gcard__meta"><li>90+ programs</li><li>Updated weekly</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Free Job Training &amp; Job Fairs</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--work" href="/remote-jobs" data-filter-item data-guide="/remote-jobs" data-keywords="remote work from home jobs online jobs no degree customer service data entry scam task scam fake check flexjobs upwork" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>Find a Real Remote Job</h3><p class="gcard__when">For when you want to work from home without getting scammed.</p><p class="gcard__desc">Where the real remote jobs are, no-degree options, home setup, and how to spot a scam.</p><ul class="gcard__meta"><li>12 min</li><li>Scam checklist</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Find a Real Remote Job</span><span aria-hidden="true">→</span></span></a></div><button type="button" class="shelf__more" data-shelf-more aria-expanded="false">See all 7 in finding work</button></section>
+<section class="shelf shelf--money" id="shelf-money" aria-labelledby="shelf-money-t" data-shelf><div class="shelf__head"><h3 class="shelf__title" id="shelf-money-t"><span class="topic__dot" aria-hidden="true"></span>Money &amp; credit <span class="shelf__n">6</span></h3><p class="shelf__intro">Credit, budgets, cars and protecting what you have.</p></div><div class="gcards" data-res-cards><a class="gcard gcard--money" href="/credit-simulator" data-filter-item data-guide="/credit-simulator" data-keywords="credit score calculator simulator estimator checker fico what if raise score points"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span><span class="gcard__tags"><span class="gcard__tool">Tool</span></span><h3>Credit Score Calculator</h3><p class="gcard__when">For when you want to know which move helps your score most.</p><p class="gcard__desc">Move a few sliders, see an estimated range and your biggest levers, then try what-if changes. Private, nothing to sign up for.</p><ul class="gcard__meta"><li>Calculator</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Credit Score Calculator</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--money" href="/credit" data-filter-item data-guide="/credit" data-keywords="credit repair fix dispute letter builder errors wrong item collections report equifax experian transunion debt collector"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span><h3>Free Credit Help</h3><p class="gcard__when">For when your credit is holding you back.</p><p class="gcard__desc">Check your reports, dispute errors yourself and build credit. Free letters.</p><ul class="gcard__meta"><li>13 min</li><li>6 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Free Credit Help</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--money" href="/credit-roadmap" data-filter-item data-guide="/credit-roadmap" data-keywords="build credit excellent 700 740 secured card bad credit no credit card balance calculator utilization"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20l6-6 4 4 8-9"/><path d="M15 9h6v6"/></svg></span><h3>The Road to Excellent Credit</h3><p class="gcard__when">For when you want great credit, not just okay credit.</p><p class="gcard__desc">A stage-by-stage plan from no credit or bad credit to 740+: starter cards, old debt, student loans, Illinois medical debt rules and a balance calculator.</p><ul class="gcard__meta"><li>22 min</li><li>Score calculator</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">The Road to Excellent Credit</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--money" href="/protect-your-assets" data-filter-item data-guide="/protect-your-assets" data-keywords="asset protection creditors lawsuit sued judgment garnishment exemptions homestead trust llc umbrella insurance bankruptcy" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Protect Your Assets</h3><p class="gcard__when">For when you want to protect your home, pay and savings from creditors or a lawsuit.</p><p class="gcard__desc">What the law already protects, a 50-state table, insurance, LLCs and trusts that work.</p><ul class="gcard__meta"><li>18 min</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Protect Your Assets</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--money" href="/car-buying" data-filter-item data-guide="/car-buying" data-keywords="car auto loan payment calculator down payment dealer used car financing" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-5a2 2 0 012-1.4h7a2 2 0 012 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></span><h3>The Car Buying Guide</h3><p class="gcard__when">For when you need a car and don&#x27;t want to get played or empty your savings.</p><p class="gcard__desc">The whole deal, start to finish: credit prep, getting the loan first, checking the car, out-the-door negotiating, add-ons, Illinois taxes, your rights and what to do if you fall behind.</p><ul class="gcard__meta"><li>30 min</li><li>Payment calculator</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">The Car Buying Guide</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--money" href="/budget" data-filter-item data-guide="/budget" data-keywords="budget template spreadsheet excel worksheet pay stub taxes save money bills" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h13v4"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M16 13h2"/></svg></span><span class="gcard__tags"><span class="gcard__tool">Tool</span></span><h3>Budget Basics</h3><p class="gcard__when">For when the money runs out before the month does.</p><p class="gcard__desc">Read your pay stub, build a simple budget and file taxes free.</p><ul class="gcard__meta"><li>13 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Budget Basics</span><span aria-hidden="true">→</span></span></a></div><button type="button" class="shelf__more" data-shelf-more aria-expanded="false">See all 6 in money &amp; credit</button></section>
+<section class="shelf shelf--housing" id="shelf-housing" aria-labelledby="shelf-housing-t" data-shelf><div class="shelf__head"><h3 class="shelf__title" id="shelf-housing-t"><span class="topic__dot" aria-hidden="true"></span>Housing, help &amp; second chances <span class="shelf__n">3</span></h3><p class="shelf__intro">Renting after an eviction, clearing a record, and help right now.</p></div><div class="gcards" data-res-cards><a class="gcard gcard--housing" href="/second-chances" data-filter-item data-guide="/second-chances" data-keywords="record felony conviction expunge expungement seal clear ban the box fair chance hire felons bonding bonded"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l2 2M15 7l2 2"/></svg></span><h3>Clearing Your Record and Your Hiring Rights</h3><p class="gcard__when">For when a record keeps walking in the door before you do.</p><p class="gcard__desc">How record clearing works and your rights when you apply.</p><ul class="gcard__meta"><li>15 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Clearing Your Record and Your Hiring Rights</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--housing" href="/background-check" data-filter-item data-guide="/background-check" data-keywords="background check criminal record felony bonded bonding what employers see report errors"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8.5 11l2 2 3.5-3.5"/></svg></span><h3>What&#x27;s On Your Background Check</h3><p class="gcard__when">For when you want to see what employers see before they do.</p><p class="gcard__desc">Get your report, dispute errors, how far back checks go, and what you can clear or seal.</p><ul class="gcard__meta"><li>8 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">What&#x27;s On Your Background Check</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--housing" href="/rent-after-eviction" data-filter-item data-guide="/rent-after-eviction" data-keywords="eviction rent apartment record landlord tenant screening report seal vacate second chance housing explanation letter"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><h3>Rent With an Eviction on Your Record</h3><p class="gcard__when">For when an old eviction keeps getting your applications denied.</p><p class="gcard__desc">See what landlords see, fix errors, clear what you can, and get approved.</p><ul class="gcard__meta"><li>9 min</li><li>Letter template</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Rent With an Eviction on Your Record</span><span aria-hidden="true">→</span></span></a></div></section>
+<section class="shelf shelf--biz" id="shelf-biz" aria-labelledby="shelf-biz-t" data-shelf><div class="shelf__head"><h3 class="shelf__title" id="shelf-biz-t"><span class="topic__dot" aria-hidden="true"></span>Business owners <span class="shelf__n">9</span></h3><p class="shelf__intro">Starting up, getting found, funding, credit and contracts.</p></div><div class="gcards" data-res-cards><a class="gcard gcard--biz" href="/illinois-grants" data-filter-item data-guide="/illinois-grants" data-keywords="grants list free money funding illinois chicago cook county women minority"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="gcard__tags"><span class="gcard__tool">Tool</span></span><h3>Illinois Grants List</h3><p class="gcard__when">For when you need money for your business and don&#x27;t want to dig.</p><p class="gcard__desc">100+ small business grants in Illinois, filtered by who you are. Updated monthly.</p><ul class="gcard__meta"><li>Grants list</li><li>Updated monthly</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Illinois Grants List</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/small-business-grants" data-filter-item data-guide="/small-business-grants" data-keywords="grants list free money funding national nationwide usa women minority veteran startup"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="gcard__tags"><span class="gcard__tool">Tool</span></span><h3>National Grants List</h3><p class="gcard__when">For when you need money for your business, wherever you are in the U.S.</p><p class="gcard__desc">100+ small business grants anyone in the U.S. can apply for, with scam red flags. Updated monthly.</p><ul class="gcard__meta"><li>Grants list</li><li>Updated monthly</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">National Grants List</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/open-contracts" data-filter-item data-guide="/open-contracts" data-keywords="bids rfp rfq government contracts open bids city county state"><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M8 21v-7h8v7M4 21h16"/></svg></span><span class="gcard__tags"><span class="gcard__tool">Tool</span></span><h3>Open Illinois Bids</h3><p class="gcard__when">For when you want to sell to the City, County or State.</p><p class="gcard__desc">Open government contracts small businesses can bid on: State, Cook County and Chicago.</p><ul class="gcard__meta"><li>Bids list</li><li>Updated weekly</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Open Illinois Bids</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/start-a-business" data-filter-item data-guide="/start-a-business" data-keywords="start a business llc register illinois ein sole proprietor side hustle license" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 01-6 0 3 3 0 01-6 0 3 3 0 01-6 0z"/><path d="M5 13v7h14v-7M10 20v-4h4v4"/></svg></span><h3>How to Start a Business</h3><p class="gcard__when">For when the side hustle is ready to be a real business.</p><p class="gcard__desc">Step by step: structure, registration, taxes, licenses and pricing.</p><ul class="gcard__meta"><li>15 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">How to Start a Business</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/buy-a-franchise" data-filter-item data-guide="/buy-a-franchise" data-keywords="franchise buy a franchise fdd franchise disclosure document sba franchise directory loan cost listings veteran discount vetfran illinois" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6M4 20h16"/></svg></span><h3>How to Buy a Franchise</h3><p class="gcard__when">For when you&#x27;d rather start with a proven brand.</p><p class="gcard__desc">Real costs for 13 current brands, the FDD, your Illinois rights and how to pay for it.</p><ul class="gcard__meta"><li>12 min</li><li>13 listings</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">How to Buy a Franchise</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/get-found-on-google" data-filter-item data-guide="/get-found-on-google" data-keywords="google maps business profile reviews local seo" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><h3>Get Found on Google</h3><p class="gcard__when">For when customers can find the shop down the street, but not yours.</p><p class="gcard__desc">Set up your Google Business Profile and get reviews the right way.</p><ul class="gcard__meta"><li>18 min</li><li>2 free downloads</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Get Found on Google</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/small-business-help" data-filter-item data-guide="/small-business-help" data-keywords="funding loans grants free money sba sbdc mentor kiva" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></span><h3>Free Help and Real Funding</h3><p class="gcard__when">For when you need money to grow and can&#x27;t afford to get scammed.</p><p class="gcard__desc">Real grants and loans, free mentoring, and the scams to avoid.</p><ul class="gcard__meta"><li>20 min</li><li>1 free download</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Free Help and Real Funding</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/business-credit" data-filter-item data-guide="/business-credit" data-keywords="business credit net 30 duns vendor tradelines ein" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Build Business Credit</h3><p class="gcard__when">For when you want credit in your business&#x27;s name, even with rough personal credit.</p><p class="gcard__desc">Free D-U-N-S number, starter net 30 accounts, and the scams to skip.</p><ul class="gcard__meta"><li>8 min</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Build Business Credit</span><span aria-hidden="true">→</span></span></a><a class="gcard gcard--biz" href="/certifications" data-filter-item data-guide="/certifications" data-keywords="certification certified minority women owned mbe wbe dbe sbe veteran" data-more><span class="gcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5 4.5 2.5-1.5-7.5"/></svg></span><h3>Business Certifications</h3><p class="gcard__when">For when you want to sell to the City, County, State or big companies.</p><p class="gcard__desc">MBE, WBE, DBE, SBE and more: who qualifies, costs, and what changed.</p><ul class="gcard__meta"><li>12 min</li><li>Checked Dec 2026</li></ul><span class="gcard__go">Open <span class="u-visually-hidden">Business Certifications</span><span aria-hidden="true">→</span></span></a></div><button type="button" class="shelf__more" data-shelf-more aria-expanded="false">See all 9 in business owners</button></section>
+<!-- /@res-shelves -->
 <p class="res-none" data-res-none hidden>Nothing here matches. <a href="/resources#guides" data-search-open>Search the whole site</a> or email <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a>.</p>
-<p class="res-paid">Want someone to do it for you? <a href="/grant-help">Grant writing</a> and <a href="/government-contracts">government contracts help</a> are paid services, with prices on each page.</p>
-<p class="u-small u-muted u-mt-5">General education, not legal, tax or financial advice. Every guide lists its sources and the date it was checked.</p>
+<p class="res-paid">Want someone to do it for you? <a href="/careers">Career help</a>, <a href="/grant-help">grant writing</a> and <a href="/government-contracts">government contracts help</a> are paid services, with prices on each page.</p>
+<p class="u-small u-muted">General education, not legal, tax or financial advice.</p>
 </div>
 </section>
 
-<section class="section section--tight res-dl" id="downloads" aria-labelledby="dl-title">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">Grab and go</p><h2 id="dl-title">The six downloads people use most</h2><p>Print them, fill them in, keep them. They're free, like everything here.</p></div>
-<ul class="dl-list">
-<li><span class="dl-list__name">Resume template (Classic)</span><span class="dl-list__from">from <a href="/resume-templates">Free Resume Templates</a></span><span class="dl-list__fmts"><a class="fmt-link" href="/downloads/Resume-Template-Classic.docx" download>Word</a><a class="fmt-link" href="/downloads/Resume-Template-Classic.pdf" download>PDF</a></span></li>
-<li><span class="dl-list__name">Simple monthly budget</span><span class="dl-list__from">from <a href="/budget">Budget Basics</a></span><span class="dl-list__fmts"><a class="fmt-link" href="/downloads/Simple-Monthly-Budget.xlsx" download>Excel</a><a class="fmt-link" href="/downloads/Simple-Monthly-Budget.pdf" download>PDF</a></span></li>
-<li><span class="dl-list__name">Job search tracker</span><span class="dl-list__from">from <a href="/job-seekers-toolkit">Job Seeker Toolkit</a></span><span class="dl-list__fmts"><a class="fmt-link" href="/downloads/Job-Search-Tracker.xlsx" download>Excel</a><a class="fmt-link" href="/downloads/Job-Search-Tracker.pdf" download>PDF</a></span></li>
-<li><span class="dl-list__name">Dispute letter to a credit bureau</span><span class="dl-list__from">from <a href="/credit">Free Credit Help</a> · or <a href="/credit#letter-builder">fill it in online</a></span><span class="dl-list__fmts"><a class="fmt-link" href="/downloads/Credit-Dispute-Letter-to-Credit-Bureau.docx" download>Word</a><a class="fmt-link" href="/downloads/Credit-Dispute-Letter-to-Credit-Bureau.pdf" download>PDF</a></span></li>
-<li><span class="dl-list__name">Startup checklist</span><span class="dl-list__from">from <a href="/start-a-business">How to Start a Business</a></span><span class="dl-list__fmts"><a class="fmt-link" href="/downloads/Startup-Checklist.docx" download>Word</a><a class="fmt-link" href="/downloads/Startup-Checklist.pdf" download>PDF</a></span></li>
-<li><span class="dl-list__name">Google profile scorecard</span><span class="dl-list__from">from <a href="/get-found-on-google">Get Found on Google</a></span><span class="dl-list__fmts"><a class="fmt-link" href="/downloads/Google-Profile-Scorecard.docx" download>Word</a><a class="fmt-link" href="/downloads/Google-Profile-Scorecard.pdf" download>PDF</a></span></li>
-</ul>
-</div>
-</section>
-
-<section class="section res-close" aria-labelledby="ask-title">
+<section class="section res-close" id="ask" aria-labelledby="ask-title">
 <div class="wrap res-close__grid">
 <div class="ask">
 <!-- PHOTO SLOT (Shawn): replace the initials span with <img class="ask__photo" src="/assets/img/resources/shawn-ask.jpg" alt="" width="120" height="120" loading="lazy">: a warm, natural head-and-shoulders photo, square, at least 240x240. Keep alt empty: the caption names him. -->
@@ -460,16 +150,6 @@
 <p class="ask__sign">Shawn Breeze, Breezy Career Services</p>
 <div class="copy-row"><code>breezycareerservices@gmail.com</code><button class="btn btn--sm btn--dark" type="button" data-copy="breezycareerservices@gmail.com">Copy email</button></div>
 <p><a class="btn btn--text" href="mailto:breezycareerservices@gmail.com?subject=A%20question%20from%20the%20free%20guides">Or email me now <span class="btn__arrow" aria-hidden="true">→</span></a></p>
-</div>
-</div>
-<div class="res-close__side">
-<div class="cta-band">
-<div class="cta-band__copy"><h2>Want this taught in person?</h2><p>We bring free workshops on these topics to libraries, churches, banks and community groups.</p></div>
-<a class="btn btn--warm" href="/community">See community workshops <span class="btn__arrow" aria-hidden="true">→</span></a>
-</div>
-<div class="cta-band cta-band--navy">
-<div class="cta-band__copy"><h2>Want us to do it with you?</h2><p>Resumes, job search help and small business visibility, done with you by a real person.</p></div>
-<a class="btn btn--primary" href="/#path" data-open-pathfinder>Find my path <span class="btn__arrow" aria-hidden="true">→</span></a>
 </div>
 </div>
 </div>
