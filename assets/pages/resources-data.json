@@ -342,6 +342,24 @@
      "Write your explanation letter"
     ]
    ]
+  },
+  "remote": {
+   "say": "Real remote jobs exist, but they're competitive and scammers target people looking. Start with where the real ones are.",
+   "go": [
+    "/remote-jobs#where",
+    "Where to find real remote jobs",
+    "Find a Real Remote Job"
+   ],
+   "then": [
+    [
+     "/remote-jobs#jobs",
+     "Remote jobs without a degree"
+    ],
+    [
+     "/remote-jobs#check",
+     "Check a job before you share"
+    ]
+   ]
   }
  },
  "q1": {
