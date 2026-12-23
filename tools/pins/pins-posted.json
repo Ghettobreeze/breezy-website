@@ -309,7 +309,7 @@
   "slug": "small-business-grants",
   "url": "https://breezycareerservices.com/small-business-grants",
   "board": "Grants & Government Contracts",
-  "kicker": "FREE LIST · UPDATED MONTHLY",
+  "kicker": "FREE LIST \u00b7 UPDATED MONTHLY",
   "headline": "100+ small business grants anyone in the U.S. can apply for",
   "sub": "Every grant checked on the funder's own website.",
   "bullets": [
@@ -326,7 +326,7 @@
   "slug": "illinois-grants",
   "url": "https://breezycareerservices.com/illinois-grants",
   "board": "Grants & Government Contracts",
-  "kicker": "FREE LIST · UPDATED MONTHLY",
+  "kicker": "FREE LIST \u00b7 UPDATED MONTHLY",
   "headline": "Illinois small business grants, all in one place",
   "sub": "State, Chicago, Cook County and suburban programs.",
   "bullets": [
@@ -343,7 +343,7 @@
   "slug": "open-contracts",
   "url": "https://breezycareerservices.com/open-contracts",
   "board": "Grants & Government Contracts",
-  "kicker": "FREE LIST · UPDATED WEEKLY",
+  "kicker": "FREE LIST \u00b7 UPDATED WEEKLY",
   "headline": "Open government bids for small businesses",
   "sub": "State of Illinois, Cook County, Chicago, CTA and federal.",
   "bullets": [
@@ -355,5 +355,56 @@
   "title": "Open Government Bids for Small Businesses (Illinois, Free List)",
   "description": "A free list of open government contracts small businesses can bid on: State of Illinois, Cook County, City of Chicago, CTA and federal bids in Illinois, sorted by type of work with real due dates. Updated weekly. #governmentcontracts #smallbusiness #chicago #illinois",
   "posted": "2026-12-17"
+ },
+ {
+  "slug": "buy-a-franchise-2026-12-22",
+  "url": "https://breezycareerservices.com/buy-a-franchise",
+  "board": "Small Business Help",
+  "kicker": "FREE GUIDE \u00b7 ILLINOIS RIGHTS TOO",
+  "headline": "Thinking about buying a franchise? Read this first.",
+  "sub": "Real costs, the FDD and how to pay for it.",
+  "bullets": [
+   "Fee vs. total cost to open",
+   "6 FDD items to read first",
+   "SBA loans and veteran discounts",
+   "Red flags that mean walk away"
+  ],
+  "title": "How to Buy a Franchise: Real Costs, FDD Checklist and Funding",
+  "description": "Thinking about buying a franchise? This free guide explains the franchise fee vs. the total cost to open, the six parts of the Franchise Disclosure Document (FDD) to read first, and ways to pay for it, from SBA loans to veteran discounts. Includes your rights under Illinois law and red flags that mean walk away. #franchise #smallbusiness #entrepreneur #businessowner",
+  "posted": "2026-12-22"
+ },
+ {
+  "slug": "interview-star-2026-12-22",
+  "url": "https://breezycareerservices.com/interview-questions",
+  "board": "Job Search & Resumes",
+  "kicker": "FREE INTERVIEW PLANNER",
+  "headline": "Freeze on \"Tell me about a time...\"?",
+  "sub": "Use the STAR method to tell a short, true story.",
+  "bullets": [
+   "Situation, Task, Action, Result",
+   "Make the Action the biggest part",
+   "Plan 3 to 5 stories, not 50 answers",
+   "Free printable STAR Story Planner"
+  ],
+  "title": "STAR Method Interview Answers: Free Story Planner and Examples",
+  "description": "Freeze when they say \"Tell me about a time...\"? The STAR method (Situation, Task, Action, Result) keeps your answer short and in order. Prepare 3 to 5 true stories, make the Action the biggest part, and use the free printable STAR Story Planner to match your stories to common questions. #interviewtips #starmethod #jobinterview #jobsearch",
+  "posted": "2026-12-22"
+ },
+ {
+  "slug": "grant-scams-2026-12-22",
+  "url": "https://breezycareerservices.com/small-business-grants",
+  "board": "Grants & Government Contracts",
+  "kicker": "STAY SAFE \u00b7 FREE GUIDE",
+  "headline": "How to spot a business grant scam",
+  "sub": "Red flags from the FTC, HHS and the SBA.",
+  "bullets": [
+   "Never pay to receive a grant",
+   "Surprise grant offers are a red flag",
+   "Federal grants are free at Grants.gov",
+   "Plus a free list of real grants"
+  ],
+  "title": "Small Business Grant Scams: Red Flags to Know Before You Apply",
+  "description": "How to spot a grant scam, with red flags from the FTC, HHS and the SBA: never pay a fee to receive a grant, be wary of surprise grant offers by call, text or social media, and know that every federal grant is listed free at Grants.gov. The same page has a free, monthly-updated list of real small business grants. #smallbusinessgrants #grantscams #smallbusiness #scamawareness",
+  "posted": "2026-12-22"
  }
 ]
