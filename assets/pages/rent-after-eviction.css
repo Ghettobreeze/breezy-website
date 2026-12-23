@@ -1,0 +1,4 @@
+.tpl{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--gold-500);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1rem;font-size:.98rem;line-height:1.6;color:var(--ink)}
+.tpl p{margin:0 0 .8em}.tpl p:last-child{margin:0}
+.tpl-status{margin-left:.6rem;font-size:.9rem;color:var(--ink-2)}
+@media print{.tpl{border-left-width:2px}[data-copy],.tpl-status{display:none}}

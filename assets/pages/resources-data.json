@@ -324,6 +324,24 @@
      "Open Illinois bids"
     ]
    ]
+  },
+  "eviction": {
+   "say": "An eviction makes renting harder, not impossible. Start by seeing what landlords see, then fix what's wrong.",
+   "go": [
+    "/rent-after-eviction#see",
+    "See what landlords see",
+    "Rent With an Eviction"
+   ],
+   "then": [
+    [
+     "/rent-after-eviction#fix",
+     "Get errors and old cases taken off"
+    ],
+    [
+     "/rent-after-eviction#letter",
+     "Write your explanation letter"
+    ]
+   ]
   }
  },
  "q1": {
