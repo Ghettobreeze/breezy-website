@@ -1,0 +1,95 @@
+{
+  "id": "client-agreement",
+  "title": "Flyer Special Agreement",
+  "tab": "Agreements",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Flyer%20Special%20agreement",
+  "intro": "Sign here to keep your Flyer Special website. It takes about 2 minutes. Your signed copy is saved with the date and time, and we'll email you a copy.",
+  "done": {
+    "title": "Signed. Thank you!",
+    "body": "We've got your signed agreement and just emailed a copy to the address you gave (check spam if you don't see it). We'll email you within 1 business day with your payment link and the steps to get your own web address."
+  },
+  "steps": [
+    {
+      "title": "About you",
+      "fields": [
+        {
+          "name": "full_name",
+          "label": "Your full legal name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "business_name",
+          "label": "Business name (as it should appear on your site)",
+          "type": "text",
+          "required": true,
+          "autocomplete": "organization"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel"
+        }
+      ]
+    },
+    {
+      "title": "Your plan",
+      "fields": [
+        {
+          "name": "services",
+          "label": "How do you want to pay?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Flyer Special: pay once, $199",
+            "Flyer Special: $40 a month for 5 months ($200 total)"
+          ]
+        },
+        {
+          "name": "agreed_changes",
+          "label": "Your trial site address, and anything you want changed before it moves to your own address (optional)",
+          "type": "textarea",
+          "required": false,
+          "max": 1500
+        }
+      ]
+    },
+    {
+      "title": "Review and sign",
+      "fields": [
+        {
+          "name": "agreement",
+          "label": "Please confirm each item",
+          "type": "consent",
+          "required": true,
+          "options": [
+            "I've read the Flyer Special terms on this page and agree to them.",
+            "I understand payments aren't refundable once my site is moved to my own address.",
+            "On the monthly plan, I understand my site may be paused if a payment is more than 7 days late.",
+            "I understand I buy and own my domain, and it costs about $10 to $20 a year, paid to the domain company.",
+            "I understand that once I've paid in full, Breezy walks me through moving my site to my own hosting account so I own it, and Breezy keeps it online until then.",
+            "I have the right to use everything on my flyer, including logos and photos.",
+            "I'm 18 or older. Typing my name below is my electronic signature and is the same as signing on paper. I agree to get this agreement and notices by email."
+          ]
+        },
+        {
+          "name": "signature",
+          "label": "Signature (type your full name)",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        }
+      ]
+    }
+  ]
+}
