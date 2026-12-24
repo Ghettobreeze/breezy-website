@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dee's Kitchen | Soul Food Plates</title>
+<meta name="description" content="Soul food plates every Sunday. Fried chicken, oxtails, fish and spaghetti, mac and cheese and peach cobbler. Call or text to order.">
+<meta name="trial-built" content="2026-12-24">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Pacifico&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--hot:#ff2d75;--orange:#ff7a00;--sun:#ffd400;--ink:#140726;--deep:#1d0b36;--text:#fff;--muted:#cdbfe3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 Inter,system-ui,sans-serif;background:var(--ink);color:var(--text);padding-bottom:76px}
+a{color:inherit}
+.trial{background:var(--sun);color:var(--ink);font-size:14px;font-weight:600;text-align:center;padding:8px 14px}
+.trial a{font-weight:800}
+.hero{background:linear-gradient(160deg,var(--hot) 0%,var(--orange) 58%,var(--sun) 100%);padding:44px 20px 52px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -60px -90px auto;width:260px;height:260px;border:34px solid rgba(255,255,255,.18);border-radius:50%}
+.wrap{max-width:960px;margin:0 auto}
+.burst{display:inline-block;background:#00e0ff;color:var(--ink);font-family:Anton,Impact,sans-serif;font-size:18px;letter-spacing:.5px;padding:6px 14px;transform:rotate(-3deg);border-radius:6px}
+h1{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(48px,13vw,88px);line-height:1.05;margin:14px 0 6px;text-shadow:4px 4px 0 #7a0033}
+.tag{font-family:Anton,Impact,sans-serif;font-size:clamp(22px,6vw,32px);color:var(--ink);background:#fff;display:inline-block;padding:2px 14px;transform:rotate(-1.5deg)}
+.lead{font-size:19px;font-weight:600;max-width:560px;margin:18px 0 0;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:17px}
+.btn--dark{background:var(--ink);color:var(--sun)}
+.btn--light{background:#fff;color:var(--ink)}
+.btn:focus-visible,.add:focus-visible,button:focus-visible{outline:3px solid #00e0ff;outline-offset:3px}
+section{padding:40px 20px}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;letter-spacing:.5px;color:var(--sun);margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.menu{display:grid;gap:12px}
+@media(min-width:720px){.menu{grid-template-columns:1fr 1fr}}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--deep);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:14px 16px}
+.item h3{margin:0;font-size:18px}
+.item p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.price{font-weight:800;color:var(--sun);font-size:19px;white-space:nowrap}
+.add{background:var(--hot);color:#fff;border:0;border-radius:10px;font-weight:800;font-size:15px;padding:10px 14px;cursor:pointer;min-height:44px}
+.right{display:flex;align-items:center;gap:10px}
+.info{background:linear-gradient(180deg,var(--deep),var(--ink))}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:rgba(255,255,255,.06);border-radius:16px;padding:18px}
+.card strong{display:block;color:var(--sun);font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.4px}
+.note{background:rgba(255,212,0,.12);border:1px solid rgba(255,212,0,.4);border-radius:14px;padding:12px 14px;color:#fff;font-size:15px;margin-top:16px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:28px 20px}
+footer a{color:var(--sun)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0b0b12;border-top:1px solid #2a2a38;z-index:10}
+.bar a,.bar button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;color:#fff;text-decoration:none;font:800 14px Inter,sans-serif;background:none;border:0;cursor:pointer}
+.bar .pay{background:var(--sun);color:var(--ink)}
+.count{background:var(--hot);color:#fff;border-radius:999px;font-size:12px;padding:0 7px;margin-left:4px}
+dialog{border:0;border-radius:20px;padding:22px;max-width:420px;width:calc(100% - 32px);background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h2{color:var(--ink);font-size:28px}
+dialog ul{padding:0;list-style:none;margin:12px 0}
+dialog li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eee}
+.total{font-weight:800;font-size:19px;display:flex;justify-content:space-between;margin:10px 0 14px}
+.soon{font-size:14px;background:#fff6cc;border-radius:10px;padding:10px 12px}
+.ended{position:fixed;inset:0;background:#13263F;color:#fff;display:grid;place-items:center;text-align:center;padding:24px;z-index:99}
+.ended a{color:#C9A24A;font-weight:800}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="trial" role="note">Free 10-day trial site made by Breezy Career Services. <a href="https://breezycareerservices.com/flyer-special">Keep it for $199</a></div>
+
+<header class="hero"><div class="wrap">
+<span class="burst">SUNDAYS ONLY!</span>
+<h1>Dee's Kitchen</h1>
+<span class="tag">SOUL FOOD PLATES</span>
+<p class="lead">Home-cooked soul food plates every Sunday. Call or text your order and we'll have it hot and ready.</p>
+<div class="ctas">
+<a class="btn btn--dark" href="#menu">See the menu</a>
+<a class="btn btn--light" href="sms:+17085550142?&body=Hi%20Dee%27s%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20">Text your order</a>
+</div>
+</div></header>
+
+<main>
+<section id="menu"><div class="wrap">
+<h2>THIS SUNDAY'S MENU</h2>
+<p class="sub">Tap "+ Add" to build your order, then send it by text.</p>
+<div class="menu">
+<div class="item"><div><h3>Fried Chicken Plate</h3><p>With 2 sides and cornbread</p></div><div class="right"><span class="price">$15</span><button class="add" data-add="Fried Chicken Plate" data-price="15" aria-label="Add Fried Chicken Plate to order">+ Add</button></div></div>
+<div class="item"><div><h3>Oxtail Plate</h3><p>With rice, cabbage and yams</p></div><div class="right"><span class="price">$25</span><button class="add" data-add="Oxtail Plate" data-price="25" aria-label="Add Oxtail Plate to order">+ Add</button></div></div>
+<div class="item"><div><h3>Fish &amp; Spaghetti</h3><p>Fried whiting with spaghetti</p></div><div class="right"><span class="price">$18</span><button class="add" data-add="Fish & Spaghetti" data-price="18" aria-label="Add Fish and Spaghetti to order">+ Add</button></div></div>
+<div class="item"><div><h3>Mac &amp; Cheese</h3><p>Side</p></div><div class="right"><span class="price">$6</span><button class="add" data-add="Mac & Cheese" data-price="6" aria-label="Add Mac and Cheese to order">+ Add</button></div></div>
+<div class="item"><div><h3>Peach Cobbler</h3><p>Dessert</p></div><div class="right"><span class="price">$5</span><button class="add" data-add="Peach Cobbler" data-price="5" aria-label="Add Peach Cobbler to order">+ Add</button></div></div>
+</div>
+</div></section>
+
+<section class="info"><div class="wrap">
+<h2>HOW TO ORDER</h2>
+<div class="grid">
+<div class="card"><strong>WHEN</strong>Sundays, while plates last.</div>
+<div class="card"><strong>ORDER</strong>Call or text <a href="tel:+17085550142">(708) 555-0142</a>.</div>
+<div class="card"><strong>CATERING</strong>Ask about trays for parties and events.</div>
+</div>
+<p class="note">This is a demo site for a made-up business, built to show what Breezy can make from a flyer.</p>
+</div></section>
+</main>
+
+<footer>Website by <a href="https://breezycareerservices.com">Breezy Career Services</a></footer>
+
+<nav class="bar" aria-label="Quick actions">
+<a href="tel:+17085550142"><span aria-hidden="true">📞</span>Call</a>
+<a href="sms:+17085550142"><span aria-hidden="true">💬</span>Text</a>
+<button type="button" data-open-cart><span aria-hidden="true">🛒</span><span>Cart<span class="count" data-count hidden>0</span></span></button>
+<button type="button" class="pay" data-open-cart><span aria-hidden="true">💳</span>Pay</button>
+</nav>
+
+<dialog id="cart" aria-labelledby="cart-title">
+<h2 id="cart-title">YOUR ORDER</h2>
+<ul data-lines></ul>
+<p class="total"><span>Total</span><span data-total>$0</span></p>
+<a class="btn btn--dark" data-send href="#">Text this order</a>
+<p class="soon">Online payment and booking connect to the owner's own Square, PayPal or Cash App account when they keep this site.</p>
+<button type="button" class="btn btn--light" data-close style="margin-top:8px">Close</button>
+</dialog>
+
+<script>
+(function(){
+  // 10-day trial: built date from meta
+  try{var b=document.querySelector('meta[name="trial-built"]').content.split('-');var end=Date.UTC(+b[0],+b[1]-1,+b[2])+11*864e5+6*36e5;
+  if(Date.now()>end){document.body.innerHTML='<div class="ended"><div><h1 style="font-family:Inter;text-shadow:none;font-size:28px">This free trial has ended</h1><p>Want a website like this for your business?</p><p><a href="https://breezycareerservices.com/flyer-special">See how it works</a> · <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></div></div>';return;}}catch(e){}
+  var PHONE='+17085550142', cart=[];
+  var dlg=document.getElementById('cart'), lines=dlg.querySelector('[data-lines]'), tot=dlg.querySelector('[data-total]'), send=dlg.querySelector('[data-send]'), count=document.querySelector('[data-count]');
+  function render(){lines.innerHTML='';var t=0,msg=[];cart.forEach(function(i){t+=i.p;var li=document.createElement('li');li.textContent=i.n;var s=document.createElement('span');s.textContent='$'+i.p;li.appendChild(s);lines.appendChild(li);msg.push(i.n+' $'+i.p)});
+    if(!cart.length){var li=document.createElement('li');li.textContent='Nothing yet. Tap "+ Add" on the menu.';lines.appendChild(li)}
+    tot.textContent='$'+t;count.textContent=cart.length;count.hidden=!cart.length;
+    send.href='sms:'+PHONE+'?&body='+encodeURIComponent("Hi Dee's Kitchen, I'd like to order: "+msg.join(', ')+'. Total $'+t);}
+  document.querySelectorAll('[data-add]').forEach(function(b){b.addEventListener('click',function(){cart.push({n:b.dataset.add,p:+b.dataset.price});render();b.textContent='Added ✓';setTimeout(function(){b.textContent='+ Add'},1200)})});
+  document.querySelectorAll('[data-open-cart]').forEach(function(b){b.addEventListener('click',function(){render();dlg.showModal?dlg.showModal():dlg.setAttribute('open','')})});
+  dlg.querySelector('[data-close]').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+  render();
+})();
+</script>
+</body>
+</html>
