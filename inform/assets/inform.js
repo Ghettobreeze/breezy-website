@@ -138,7 +138,11 @@ var COLL=[
   {id:'stop',img:'stop-shooting.jpg',price:'25',big:'27',name:'Stop Senseless Shooting',says:'Stop Senseless Shooting. Stop the killing!!! End the silence, stop the violence',colors:HC},
   {id:'mothers',img:'save-mothers.jpg',price:'25',big:'27',name:'Save the Mothers',says:'Chicago: save the mothers from the tears. Let the kids live!!',colors:HC},
   {id:'blacktastic',img:'blacktastic.jpg',price:'25',big:'27',name:'Blacktastic',says:'Blacktastic',colors:HC},
-  {id:'alone',img:'alone-men.jpg',price:'',name:'Alone Men',says:'Alone Men. Chicago. Peace in the world',colors:HC}
+  {id:'alone',img:'alone-men.jpg',price:'',name:'Alone Men',says:'Alone Men. Chicago. Peace in the world',colors:HC},
+  /* added Dec 25 2026 from Henry's new photos: price not given yet, so "Text us for a quote" */
+  {id:'excuses',img:'bee-excuses.jpg',price:'',name:'Bee Aware: Excuses',says:'Be Aware: Excuses will keep you broke!!!',colors:['#b3241b','#1d1d1f','#ffffff','#2346a0'],pic:'red (photo of the printed shirt)',real:true},
+  {id:'stopbling',img:'stop-rhinestone.jpg',price:'',name:'Stop Senseless Shooting (Rhinestone)',says:'Stop Senseless Shooting, with the awareness ribbon',colors:['#ffffff','#1d1d1f']},
+  {id:'stopcap',img:'stop-cap.jpg',price:'',name:'Stop Senseless Shooting Cap',says:'Stop Senseless Shooting',colors:['#ffffff','#1d1d1f'],kind:'cap',sizes:['One size']}
 ];
 var SIZES=['S','M','L','XL','2XL','3XL'];
 /* prices: none yet. Set a tee's price:'25' above, or one price for every tee with ?price=25 (see ?edit=1). Empty shows "Text us for a quote". */
@@ -216,22 +220,22 @@ function teeById(id){return COLL.filter(function(t){return t.id===id})[0]}
 var coll=$('coll');
 function buildColl(){if(!coll)return;coll.innerHTML='';
   COLL.forEach(function(t,i){var a=document.createElement('article');a.className='tee';a.id='tee-'+t.id;
-    var st={color:t.colors[0],size:'M'};
+    var SZ=t.sizes||SIZES,KIND=t.kind||'tee';var st={color:t.colors[0],size:SZ.indexOf('M')>=0?'M':SZ[0]};
     a.innerHTML='<div class="tee-img" role="img"></div><div class="tee-body"><div><h2>'+esc(t.name)+'</h2><p class="says">Says: \u201C'+esc(t.says)+'\u201D</p></div>'+
-      '<button type="button" class="tee-more" aria-expanded="false" aria-controls="opts-'+t.id+'">Choose size &amp; order</button><div class="tee-opts" id="opts-'+t.id+'">'+'<p class="price"></p>'+(t.img?'<p class="shown">'+(t.big?'2XL and 3XL are $'+t.big+'. ':'')+'Pictured in white; pick your color below.</p>':'')+
+      '<button type="button" class="tee-more" aria-expanded="false" aria-controls="opts-'+t.id+'">Choose size &amp; order</button><div class="tee-opts" id="opts-'+t.id+'">'+'<p class="price"></p>'+(t.img?'<p class="shown">'+(t.big?'2XL and 3XL are $'+t.big+'. ':'')+'Pictured in '+(t.pic||'white')+'; pick your color below.</p>':'')+
       '<div><span class="lab grp-lab" id="cl-'+t.id+'">Color: <span class="colname"></span></span><div class="sws" role="group" aria-labelledby="cl-'+t.id+'"></div></div>'+
-      '<div><div class="szrow"><span class="lab" aria-hidden="true">Size: <span class="szname">M</span></span><button type="button" class="linkbtn" data-chart="'+t.id+'" aria-label="Size chart for '+esc(t.name)+'">Size chart</button></div>'+
+      '<div><div class="szrow"><span class="lab" aria-hidden="true">Size: <span class="szname">M</span></span>'+(KIND==='tee'?'<button type="button" class="linkbtn" data-chart="'+t.id+'" aria-label="Size chart for '+esc(t.name)+'">Size chart</button>':'')+'</div>'+
       '<fieldset class="szpick"><legend class="vh">Size for '+esc(t.name)+'</legend>'+
-      '<div class="szb">'+SIZES.map(function(z){return '<label><input type="radio" name="sz-'+t.id+'" value="'+z+'"'+(z==='M'?' checked':'')+'><span>'+z+'</span></label>'}).join('')+'</div></fieldset></div>'+
+      '<div class="szb">'+SZ.map(function(z){return '<label><input type="radio" name="sz-'+t.id+'" value="'+z+'"'+(z===st.size?' checked':'')+'><span>'+z+'</span></label>'}).join('')+'</div></fieldset></div>'+
       '<a class="btn solid" href="#">Order by text</a></div></div>';
     var img=a.querySelector('.tee-img'),sws=a.querySelector('.sws'),btn=a.querySelector('.btn');
     var no=document.createElement('span');no.className='no';no.setAttribute('aria-hidden','true');no.textContent='No. '+(i<9?'0':'')+(i+1);
-    var mk=document.createElement('span');mk.className='mock';mk.setAttribute('aria-hidden','true');mk.textContent='Mockup';
+    var mk=document.createElement('span');mk.className='mock';mk.setAttribute('aria-hidden','true');mk.textContent=t.real?'Real shirt':'Mockup';
     function sync(){renderTee(img,t,st.color);img.appendChild(no);img.appendChild(mk);var pr=teePrice(t),pe=a.querySelector('.price');pe.textContent=pr||'Text us for a quote';pe.classList.toggle('set',!!pr);
-      img.setAttribute('aria-label',t.img?'Mockup of the '+t.name+' tee, shown in white. It says: '+t.says:'Mockup of the '+t.name+' tee in '+cname(st.color).toLowerCase()+'. Sample design that says '+t.says);
+      img.setAttribute('aria-label',t.img?'Picture of the '+t.name+(KIND==='tee'?' tee':'')+', shown in '+(t.pic||'white')+'. It says: '+t.says:'Mockup of the '+t.name+' tee in '+cname(st.color).toLowerCase()+'. Sample design that says '+t.says);
       a.querySelector('.colname').textContent=cname(st.color);a.querySelector('.szname').textContent=st.size;
       sws.querySelectorAll('.sw').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===st.color)});
-      btn.href=sms('Hi '+nm()+'! I\'d like to order:\n'+t.name+' tee\nColor: '+cname(st.color)+'\nSize: '+st.size+'\nHow many: 1\n(From your website)');
+      btn.href=sms('Hi '+nm()+'! I\'d like to order:\n'+t.name+(KIND==='tee'?' tee':'')+'\nColor: '+cname(st.color)+'\nSize: '+st.size+'\nHow many: 1\n(From your website)');
       btn.setAttribute('aria-label','Order '+t.name+', '+cname(st.color)+', size '+st.size+' by text')}
     t.colors.forEach(function(c){var b=document.createElement('button');b.type='button';b.className='sw';b.dataset.c=c;b.style.background=c;b.title=cname(c);b.setAttribute('aria-label',cname(c));
       b.onclick=function(){st.color=c;sync()};sws.appendChild(b)});
