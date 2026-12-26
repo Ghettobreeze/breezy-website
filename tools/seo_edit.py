@@ -63,3 +63,22 @@ def add_faqs(t, faqs, before_question=None):
 def insert_before(t, marker, block):
     i = t.find(marker); assert i >= 0, marker
     return t[:i] + block + t[i:]
+
+def replace_faq(t, question, answer, new_question=None):
+    nq = new_question or question
+    qe = html.escape(question, quote=False)
+    pat = re.compile(r'<details class="faq__item"><summary>' + re.escape(qe) + r'</summary><div class="faq__a"><p>.*?</p></div></details>', re.S)
+    rep = f'<details class="faq__item"><summary>{html.escape(nq, quote=False)}</summary><div class="faq__a"><p>{html.escape(answer, quote=False)}</p></div></details>'
+    t, n = pat.subn(lambda m: rep, t, 1); assert n, question
+    for m in re.finditer(r'(<script type="application/ld\+json">)(.*?)(</script>)', t, re.S):
+        try: data = json.loads(m.group(2))
+        except Exception: continue
+        if not (isinstance(data, dict) and data.get('@type') == 'FAQPage'): continue
+        hit = False
+        for e in data['mainEntity']:
+            if e.get('name') == question:
+                e['name'] = nq; e['acceptedAnswer']['text'] = answer; hit = True
+        assert hit, 'schema ' + question
+        out = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+        return t[:m.start(2)] + out + t[m.end(2):]
+    raise AssertionError('no schema')
