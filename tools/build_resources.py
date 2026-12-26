@@ -43,7 +43,7 @@ TOPICS = [  # key, button label, situations [(text, href)]
         ("I have an eviction and need a place", "/rent-after-eviction#see"),
         ("I have a record and I'm job hunting", "/second-chances#rights"),
         ("Clean up my background check", "/background-check#see"),
-        ("I need food, toys or heat help this season", "/holiday-help"),
+        ("I need a warm place or heat help this winter", "/winter-help"),
     ]),
     ("biz", "My business", [
         ("I want to start a business", "/start-a-business#structure"),

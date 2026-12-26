@@ -118,7 +118,7 @@ EXTRA = [
 # query synonyms: a word typed on the left also matches the words on the right
 SYN = {
     "evicted": ["eviction", "rent"], "eviction": ["evicted", "rent", "landlord"], "evict": ["eviction"], "landlord": ["eviction", "rent"], "apartment": ["rent", "eviction"], "housing": ["rent", "eviction"],
-    "christmas": ["holiday", "toys"], "toys": ["holiday", "toy"], "holiday": ["christmas", "toys"], "heat": ["heating", "liheap", "holiday"],
+    "christmas": ["holiday", "toys"], "toys": ["holiday", "toy"], "holiday": ["christmas", "toys"], "heat": ["heating", "liheap", "winter"], "winter": ["cold", "warming", "heat"], "warming": ["winter", "cold"], "shutoff": ["disconnection", "heat"],
     "remote": ["work from home", "online"], "wfh": ["remote", "work from home"], "online": ["remote"],
     "training": ["job training", "apprenticeship", "program"], "cdl": ["truck", "training"], "cna": ["nursing assistant", "training"], "apprenticeship": ["training", "trades"], "fair": ["job fair", "hiring event"],
     "calculator": ["simulator", "estimator", "calc"], "simulator": ["calculator"], "calc": ["calculator"],

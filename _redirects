@@ -5,3 +5,5 @@
 
 # Group tracking links: URL stays the same, so Web Analytics counts the path
 /rj1             /remote-jobs        200
+/holiday-help /winter-help 301
+/holiday-help.html /winter-help 301
