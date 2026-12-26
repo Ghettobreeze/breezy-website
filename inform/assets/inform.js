@@ -15,7 +15,7 @@ function $(id){return document.getElementById(id)}
 var KEYS=['brand','phone','town','email','hours','ig','fb','tiktok','price','fit','turn','events','partners'];
 var FLAGS=['edit','notes'];  /* carried on internal links while present, never saved */
 var LONG={fit:300,turn:300,events:900,partners:600};
-var DEF={brand:'Inform',phone:'7089172327',town:'Richton Park',
+var DEF={brand:'Conscious Tees',phone:'7089172327',town:'Richton Park',
   fit:'Unisex, true to size; size down for a closer fit.',
   turn:'Most orders are ready about 1 to 2 weeks after you approve your proof. Group orders can take longer. We\'ll confirm your date by text.'};
 var CFGK='inform-cfg-v1';
@@ -304,7 +304,7 @@ if(oDesign){
 /* ---------- edit panel: add ?edit=1 to any page ---------- */
 var EDIT_HTML='<h2 id="epH">Personalize this site</h2>'+
   '<p>Only Breezy sees this box. Fill in what you know and tap Update. Empty boxes keep the default or stay hidden. Your changes are remembered on this device and carried to every page.</p>'+
-  '<label>Brand name <small>Changes every place the name shows</small><input id="e_brand" placeholder="Inform"></label>'+
+  '<label>Brand name <small>Changes every place the name shows</small><input id="e_brand" placeholder="Conscious Tees"></label>'+
   '<label>Phone<input id="e_phone" inputmode="tel" placeholder="7089172327"></label>'+
   '<label>Town<input id="e_town" placeholder="Richton Park"></label>'+
   '<label>Email<input id="e_email" inputmode="email"></label>'+
