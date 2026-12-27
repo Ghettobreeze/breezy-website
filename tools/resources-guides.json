@@ -16,6 +16,20 @@
    "expires": "2027-04-01"
   },
   {
+   "href": "/section-8",
+   "title": "Section 8: Open Waitlists + How to Apply",
+   "cat": "housing",
+   "when": "For when you need help paying rent and want to know which voucher lists are open.",
+   "desc": "Open Section 8 waiting lists in every state, how to apply, keeping your voucher, your rights and 2027 changes.",
+   "icon": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 11l9-7 9 7\"/><path d=\"M5 10v10h14V10\"/><path d=\"M10 20v-6h4v6\"/></svg>",
+   "keywords": "section 8 housing choice voucher waitlist waiting list open apply hud public housing authority rent assistance landlord portability income limits cha chicago cook county",
+   "kind": "",
+   "extra": "All 50 states and DC",
+   "tool": false,
+   "checked": "",
+   "expires": ""
+  },
+  {
    "href": "/resume-templates",
    "title": "Free Resume Templates",
    "cat": "work",

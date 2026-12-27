@@ -23,6 +23,7 @@ SITE = "https://breezycareerservices.com"
 # short display names (the <title> tags are written for Google and are long)
 NAMES = {
     "/": "Breezy Career Services home",
+    "/section-8": "Section 8: open waitlists + how to apply",
     "/careers": "Career services for job seekers",
     "/business": "Business services: Google, websites, plans",
     "/illinois-grants": "Illinois small business grants list",
@@ -63,6 +64,7 @@ OTHER = {"/", "/about", "/privacy", "/terms", "/resources", "/community", "/visi
 
 # hidden keywords: words people type that the page itself may not use
 KEYWORDS = {
+    "/section-8": "section 8 housing choice voucher waitlist waiting list open apply hud rent help landlord portability income limits public housing",
     "/credit-simulator": "credit score calculator simulator estimator checker fico what if raise my score improve score points",
     "/credit": "credit repair fix my credit dispute letter errors wrong item collections credit report equifax experian transunion debt collector",
     "/credit-roadmap": "build credit excellent credit 700 740 800 secured card bad credit no credit card balance calculator utilization",
@@ -118,7 +120,7 @@ EXTRA = [
 # query synonyms: a word typed on the left also matches the words on the right
 SYN = {
     "evicted": ["eviction", "rent"], "eviction": ["evicted", "rent", "landlord"], "evict": ["eviction"], "landlord": ["eviction", "rent"], "apartment": ["rent", "eviction"], "housing": ["rent", "eviction"],
-    "christmas": ["holiday", "toys"], "toys": ["holiday", "toy"], "holiday": ["christmas", "toys"], "heat": ["heating", "liheap", "winter"], "winter": ["cold", "warming", "heat"], "warming": ["winter", "cold"], "shutoff": ["disconnection", "heat"],
+    "christmas": ["holiday", "toys"], "toys": ["holiday", "toy"], "holiday": ["christmas", "toys"], "heat": ["heating", "liheap", "winter"], "winter": ["cold", "warming", "heat"], "section 8": ["voucher", "housing choice", "waitlist"], "voucher": ["section 8", "housing choice"], "waitlist": ["waiting list", "section 8"], "hud": ["section 8", "voucher", "public housing"], "warming": ["winter", "cold"], "shutoff": ["disconnection", "heat"],
     "remote": ["work from home", "online"], "wfh": ["remote", "work from home"], "online": ["remote"],
     "training": ["job training", "apprenticeship", "program"], "cdl": ["truck", "training"], "cna": ["nursing assistant", "training"], "apprenticeship": ["training", "trades"], "fair": ["job fair", "hiring event"],
     "calculator": ["simulator", "estimator", "calc"], "simulator": ["calculator"], "calc": ["calculator"],
