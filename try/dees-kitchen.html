@@ -64,7 +64,7 @@ dialog li{display:flex;justify-content:space-between;padding:6px 0;border-bottom
 </style>
 </head>
 <body>
-<div class="trial" role="note">Free 10-day trial site made by Breezy Career Services. <a href="https://breezycareerservices.com/flyer-special">Keep it for $199</a></div>
+<div class="trial" role="note">Sample site made by Breezy Career Services. <a href="https://breezycareerservices.com/business#flyer-site">Get a Flyer Site for $199</a></div>
 
 <header class="hero"><div class="wrap">
 <span class="burst">SUNDAYS ONLY!</span>
@@ -123,7 +123,7 @@ dialog li{display:flex;justify-content:space-between;padding:6px 0;border-bottom
 (function(){
   // 10-day trial: built date from meta
   try{var b=document.querySelector('meta[name="trial-built"]').content.split('-');var end=Date.UTC(+b[0],+b[1]-1,+b[2])+11*864e5+6*36e5;
-  if(Date.now()>end){document.body.innerHTML='<div class="ended"><div><h1 style="font-family:Inter;text-shadow:none;font-size:28px">This free trial has ended</h1><p>Want a website like this for your business?</p><p><a href="https://breezycareerservices.com/flyer-special">See how it works</a> · <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></div></div>';return;}}catch(e){}
+  if(Date.now()>end){document.body.innerHTML='<div class="ended"><div><h1 style="font-family:Inter;text-shadow:none;font-size:28px">This sample has ended</h1><p>Want a website like this for your business?</p><p><a href="https://breezycareerservices.com/business#flyer-site">See the Flyer Site</a> · <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a></p></div></div>';return;}}catch(e){}
   var PHONE='+17085550142', cart=[];
   var dlg=document.getElementById('cart'), lines=dlg.querySelector('[data-lines]'), tot=dlg.querySelector('[data-total]'), send=dlg.querySelector('[data-send]'), count=document.querySelector('[data-count]');
   function render(){lines.innerHTML='';var t=0,msg=[];cart.forEach(function(i){t+=i.p;var li=document.createElement('li');li.textContent=i.n;var s=document.createElement('span');s.textContent='$'+i.p;li.appendChild(s);lines.appendChild(li);msg.push(i.n+' $'+i.p)});

@@ -9,3 +9,10 @@
 /holiday- /winter-help 301
 /holiday /winter-help 301
 /holiday-help.html /winter-help 301
+
+# Flyer special paused 2026-12-28. The pages are still in the repo: to bring the offer back,
+# update its dates in flyer-special.html, delete these four lines, and revert try/dees-kitchen.html if wanted.
+/flyer-special /business#flyer-site 302
+/flyer-special.html /business#flyer-site 302
+/flyer-agreement /business#flyer-site 302
+/flyer-agreement.html /business#flyer-site 302
