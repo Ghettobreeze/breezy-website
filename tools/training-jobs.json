@@ -1728,28 +1728,6 @@
    "source": "https://apps.illinoisworknet.com/Calendar/Home/EventDetails/60000"
   },
   {
-   "id": "d-harper-apprenticeship-lunch-learn",
-   "cat": "fairs",
-   "name": "Harper College Apprenticeship Program Lunch and Learn",
-   "org": "Harper College",
-   "what": "Online info session for employers about starting an apprenticeship program with Harper College.",
-   "cost": "",
-   "pay": "",
-   "length": "",
-   "who": "Employers and businesses interested in apprenticeships",
-   "when": "Fridays Jan 29, Feb 26, Mar 26 and Apr 30, 2027, 12\u20131 p.m.",
-   "date": "",
-   "end": "2027-04-30",
-   "where": "Online",
-   "area": "online",
-   "phone": "(847) 925-6630",
-   "url": "https://apps.illinoisworknet.com/Calendar/Home/EventDetails/60429",
-   "apply": "RSVP on Harper's events page: https://harpercollege.my.salesforce-sites.com/events#/search; questions to apprenticeships@harpercollege.edu",
-   "note": "Aimed at employers, not job seekers. Cost not stated; call to confirm.",
-   "verified": "2026-12-27",
-   "source": "https://apps.illinoisworknet.com/Calendar/Home/EventDetails/60429 ; https://apps.illinoisworknet.com/Calendar/Home/EventDetails/60430 ; https://apps.illinoisworknet.com/Calendar/Home/EventDetails/60431"
-  },
-  {
    "id": "d-ccwp-american-job-centers",
    "cat": "help",
    "name": "American Job Centers \u2014 \"I Am Ready for a Career\" form",
