@@ -1,140 +1,7 @@
 {
- "_note": "Open government contracts for small businesses in Illinois. Checked by hand on Dec 21, 2026 from SAM.gov (place of performance Illinois), Illinois BidBuy (open bids), Cook County Bonfire (open opportunities) and City of Chicago eProcurement. Bake with tools/build_contracts.py.",
- "checked": "2026-12-21",
+ "_note": "Open government contracts for small businesses in Illinois. Checked by hand on Dec 28, 2026 from SAM.gov (place of performance Illinois), Illinois BidBuy (open bids), Cook County Bonfire (open opportunities) and City of Chicago eProcurement. Bake with tools/build_contracts.py.",
+ "checked": "2026-12-28",
  "rows": [
-  {
-   "title": "Automobile and truck leasing",
-   "buyer": "Chicago Transit Authority",
-   "level": "CTA",
-   "cat": "Moving, delivery & transport",
-   "where": "Chicago, IL",
-   "kind": "Proposal",
-   "due": "2026-12-29",
-   "ref": "B26OP03708",
-   "src": "cta"
-  },
-  {
-   "title": "Bagged deicing products",
-   "buyer": "City of Chicago",
-   "level": "City of Chicago",
-   "cat": "Supplies & products",
-   "where": "Chicago, IL",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "1331443A",
-   "src": "chicago"
-  },
-  {
-   "title": "Building structural support project (rebid)",
-   "buyer": "Illinois Department of Military Affairs",
-   "level": "Illinois",
-   "cat": "Construction & trades",
-   "where": "Illinois",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "27-466MIL-PROCU-B-54504",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Hazardous and non-hazardous waste cleanup and disposal",
-   "buyer": "Chicago Transit Authority",
-   "level": "CTA",
-   "cat": "Cleaning & janitorial",
-   "where": "Chicago, IL",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "B25OP80046",
-   "src": "cta"
-  },
-  {
-   "title": "Network equipment, migration and maintenance",
-   "buyer": "Chicago Transit Authority",
-   "level": "CTA",
-   "cat": "Tech & professional services",
-   "where": "Chicago, IL",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "C26HS103296790",
-   "src": "cta"
-  },
-  {
-   "title": "Roof hood, damper and fan coil repair, small purchase (rebid)",
-   "buyer": "Illinois Department of Human Services",
-   "level": "Illinois",
-   "cat": "Building systems & repair",
-   "where": "Illinois",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "27-444DHS-MENTH-B-55054",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Secondary metro ethernet, Springfield",
-   "buyer": "Illinois Department of Innovation and Technology",
-   "level": "Illinois",
-   "cat": "Tech & professional services",
-   "where": "Springfield, IL",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "27-448DOIT-TELEC-B-55114",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Snow removal, Michael A. Bilandic Building and Chicago Medical Center",
-   "buyer": "Illinois Central Management Services",
-   "level": "Illinois",
-   "cat": "Grounds, snow & events",
-   "where": "Chicago, IL",
-   "kind": "Bid",
-   "due": "2026-12-29",
-   "ref": "27-416CMS-BOPM4-B-55048",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Comprehensive landscaping services (Target Market)",
-   "buyer": "City of Chicago",
-   "level": "City of Chicago",
-   "cat": "Grounds, snow & events",
-   "where": "Chicago, IL",
-   "kind": "Bid",
-   "due": "2026-12-30",
-   "ref": "1291989",
-   "src": "chicago",
-   "note": "Target Market: open only to certified MBE and WBE firms."
-  },
-  {
-   "title": "Fire pump engine replacement and inspection",
-   "buyer": "Illinois Department of Corrections",
-   "level": "Illinois",
-   "cat": "Building systems & repair",
-   "where": "Sheridan, IL",
-   "kind": "Bid",
-   "due": "2026-12-30",
-   "ref": "27-426DOC-SHERI-B-55027",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Generator repair and maintenance by region",
-   "buyer": "Illinois Central Management Services",
-   "level": "Illinois",
-   "cat": "Building systems & repair",
-   "where": "Statewide",
-   "kind": "Bid",
-   "due": "2026-12-30",
-   "ref": "27-416CMS-BOPM4-B-54714",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Pest control services, Logan Correctional Center",
-   "buyer": "Illinois Department of Corrections",
-   "level": "Illinois",
-   "cat": "Grounds, snow & events",
-   "where": "Lincoln, IL",
-   "kind": "Bid",
-   "due": "2026-12-30",
-   "ref": "27-426DOC-LOGAN-B-55071",
-   "src": "bidbuy"
-  },
   {
    "title": "Airlock doors at Rock Island Arsenal",
    "buyer": "U.S. Army Contracting Command, Rock Island",
@@ -195,11 +62,12 @@
    "buyer": "Illinois Department of Natural Resources",
    "level": "Illinois",
    "cat": "Construction & trades",
-   "where": "Illinois",
+   "where": "Statewide, IL",
    "kind": "Bid",
    "due": "2027-01-05",
    "ref": "27-422DNR-WTRRE-B-55002",
-   "src": "bidbuy"
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside only. Due Jan 5, before the Jan 7 cutoff for new rows; site town not stated on the BidBuy page."
   },
   {
    "title": "Fiber optic cable (12 miles, 288 ribbon) – rebid",
@@ -255,18 +123,20 @@
    "kind": "Quote",
    "due": "2027-01-06",
    "ref": "W9132T27QA003",
-   "src": "sam"
+   "src": "sam",
+   "note": "Small business set-aside"
   },
   {
    "title": "Emergency repairs, North and South water towers",
    "buyer": "VA Network Contracting Office 12",
    "level": "Federal",
    "cat": "Construction & trades",
-   "where": "Illinois",
+   "where": "Danville, IL",
    "kind": "Bid",
    "due": "2027-01-06",
    "ref": "36C25227B0008",
-   "src": "sam"
+   "src": "sam",
+   "note": "Service-disabled veteran-owned small business set-aside (per presolicitation notice)"
   },
   {
    "title": "HVAC supplies, fittings and valves",
@@ -284,11 +154,12 @@
    "buyer": "Illinois Army National Guard (USPFO)",
    "level": "Federal",
    "cat": "Food & catering",
-   "where": "Illinois",
+   "where": "Murphysboro, IL",
    "kind": "Quote",
    "due": "2027-01-06",
    "ref": "W91SMC27QA003",
-   "src": "sam"
+   "src": "sam",
+   "note": "Small business set-aside"
   },
   {
    "title": "Non-revenue fleet vehicles (rebid)",
@@ -300,18 +171,6 @@
    "due": "2027-01-06",
    "ref": "B24OP04884R3",
    "src": "cta"
-  },
-  {
-   "title": "Office technology equipment",
-   "buyer": "Cook County Enterprise Technology",
-   "level": "Cook County",
-   "cat": "Supplies & products",
-   "where": "Cook County, IL",
-   "kind": "Proposal",
-   "due": "2027-01-06",
-   "ref": "2610-07140",
-   "src": "cook",
-   "note": "Listed as an RFP"
   },
   {
    "title": "Central Utility Building addition and renovation",
@@ -330,11 +189,69 @@
    "buyer": "Illinois Department of Innovation and Technology",
    "level": "Illinois",
    "cat": "Tech & professional services",
-   "where": "Illinois",
+   "where": "Statewide, IL",
    "kind": "Proposal",
    "due": "2027-01-07",
    "ref": "26-448DOIT-INFOT-B-53319",
    "src": "bidbuy"
+  },
+  {
+   "title": "Fire alarm maintenance and inspection at the Quincy Veterans Home (5 years)",
+   "buyer": "Illinois Department of Veterans Affairs",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Quincy, IL",
+   "kind": "Quote",
+   "due": "2027-01-07",
+   "ref": "27-497DVA-QUINC-B-55028",
+   "src": "bidbuy",
+   "note": "Mandatory walkthrough Dec 29, 2026."
+  },
+  {
+   "title": "Hidex 600 liquid scintillation counters (brand name only)",
+   "buyer": "Illinois Emergency Management Agency",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Springfield, IL",
+   "kind": "Bid",
+   "due": "2027-01-07",
+   "ref": "27-588IEMA-MGMTA-B-55282",
+   "src": "bidbuy"
+  },
+  {
+   "title": "High-voltage electrical repair and maintenance at East Moline Correctional Center",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "East Moline, IL",
+   "kind": "Quote",
+   "due": "2027-01-07",
+   "ref": "27-426DOC-EMOLI-B-55196",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Office space wanted in downtown Chicago: 45,000 to 46,350 square feet (RLP 26NAT02)",
+   "buyer": "GSA Public Buildings Service (leasing)",
+   "level": "Federal",
+   "cat": "Property & leasing",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-07",
+   "ref": "6IL",
+   "src": "sam",
+   "note": "For property owners with office space to lease to the government."
+  },
+  {
+   "title": "Office space wanted in downtown Chicago: 6,750 to 6,953 square feet (RLP 26NAT02)",
+   "buyer": "GSA Public Buildings Service (leasing)",
+   "level": "Federal",
+   "cat": "Property & leasing",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-07",
+   "ref": "6IL0",
+   "src": "sam",
+   "note": "For property owners with office space to lease to the government."
   },
   {
    "title": "Block-level lead service line replacement, District 1",
@@ -360,6 +277,18 @@
    "src": "chicago"
   },
   {
+   "title": "British-spec stainless steel (CRES) for the Rock Island Arsenal",
+   "buyer": "U.S. Army Contracting Command, Rock Island",
+   "level": "Federal",
+   "cat": "Supplies & products",
+   "where": "Rock Island, IL",
+   "kind": "Quote",
+   "due": "2027-01-08",
+   "ref": "W519TC27QA038",
+   "src": "sam",
+   "note": "Drawings require Joint Certification Program (JCP) access."
+  },
+  {
    "title": "Carpet floor mats, carpet and vinyl tiles",
    "buyer": "City of Chicago",
    "level": "City of Chicago",
@@ -371,15 +300,62 @@
    "src": "chicago"
   },
   {
+   "title": "Cost allocation plan and indirect cost analysis",
+   "buyer": "Illinois Community College Board",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Springfield, IL",
+   "kind": "Quote",
+   "due": "2027-01-08",
+   "ref": "27-684ICCB-ILCOM-B-55317",
+   "src": "bidbuy"
+  },
+  {
    "title": "Debt collection services for defaulted loans",
    "buyer": "Illinois Student Assistance Commission",
    "level": "Illinois",
    "cat": "Tech & professional services",
-   "where": "Illinois",
+   "where": "Statewide, IL",
    "kind": "Bid",
    "due": "2027-01-08",
    "ref": "27-691ISAC-FINAN-B-54865",
    "src": "bidbuy"
+  },
+  {
+   "title": "Dual sump pump and control system, Damen Building at Jesse Brown VA",
+   "buyer": "VA Network Contracting Office 12",
+   "level": "Federal",
+   "cat": "Building systems & repair",
+   "where": "Chicago, IL",
+   "kind": "Quote",
+   "due": "2027-01-08",
+   "ref": "36C25227Q0089",
+   "src": "sam",
+   "note": "Small business set-aside"
+  },
+  {
+   "title": "Environmental health and safety (EHS) management software",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Tech & professional services",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-08",
+   "ref": "B26OP04834",
+   "src": "cta",
+   "note": "Web-based system with implementation and support for 3 years plus options."
+  },
+  {
+   "title": "Hazardous and non-hazardous waste cleanup, removal and disposal",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Cleaning & janitorial",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-08",
+   "ref": "B25OP80046",
+   "src": "cta",
+   "note": "Clean up, transport and disposal for up to 36 months."
   },
   {
    "title": "Temporary staffing for the Law Department",
@@ -404,15 +380,40 @@
    "src": "chicago"
   },
   {
-   "title": "Advanced traffic management system",
-   "buyer": "Illinois Department of Transportation",
-   "level": "Illinois",
-   "cat": "Tech & professional services",
-   "where": "Illinois",
-   "kind": "Proposal",
+   "title": "Vacuum condensate system rebuild, Damen Building at Jesse Brown VA",
+   "buyer": "VA Network Contracting Office 12",
+   "level": "Federal",
+   "cat": "Building systems & repair",
+   "where": "Chicago, IL",
+   "kind": "Quote",
+   "due": "2027-01-08",
+   "ref": "36C25227Q0096",
+   "src": "sam",
+   "note": "Small business set-aside"
+  },
+  {
+   "title": "Vegetation management at Rend Lake (mowing, planting, brush and debris removal)",
+   "buyer": "U.S. Army Corps of Engineers, St. Louis District",
+   "level": "Federal",
+   "cat": "Grounds, snow & events",
+   "where": "Benton, IL",
+   "kind": "Quote",
+   "due": "2027-01-08",
+   "ref": "W912P927QA008",
+   "src": "sam",
+   "note": "Small business set-aside"
+  },
+  {
+   "title": "Bearing sleeves for the Rock Island Arsenal",
+   "buyer": "U.S. Army Mission & Installation Contracting Command (MICC Fort Drum)",
+   "level": "Federal",
+   "cat": "Supplies & products",
+   "where": "Rock Island, IL",
+   "kind": "Quote",
    "due": "2027-01-11",
-   "ref": "26-494DOT-FINAD-B-51607",
-   "src": "bidbuy"
+   "ref": "W911S227U0272",
+   "src": "sam",
+   "note": "Small business set-aside"
   },
   {
    "title": "Capacitors for the PIP-II project",
@@ -424,17 +425,6 @@
    "due": "2027-01-11",
    "ref": "390084swk",
    "src": "sam"
-  },
-  {
-   "title": "Elevator modernization and replacement services",
-   "buyer": "Chicago Transit Authority",
-   "level": "CTA",
-   "cat": "Building systems & repair",
-   "where": "Chicago, IL",
-   "kind": "Proposal",
-   "due": "2027-01-11",
-   "ref": "B25OP04788",
-   "src": "cta"
   },
   {
    "title": "Office space wanted: 5,383 to 6,190 square feet",
@@ -449,11 +439,46 @@
    "note": "For property owners with office space to lease to the government."
   },
   {
+   "title": "Risk management information system hosting and maintenance",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Tech & professional services",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-11",
+   "ref": "B26OP04192",
+   "src": "cta",
+   "note": "Web-based RMIS solution and services for up to 5 years plus options."
+  },
+  {
+   "title": "Snow removal at Decatur Correctional Center",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Grounds, snow & events",
+   "where": "Decatur, IL",
+   "kind": "Quote",
+   "due": "2027-01-11",
+   "ref": "27-426DOC-DECAT-B-55357",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Asbestos floor tile removal and epoxy floor at Chester Mental Health Center (rebid)",
+   "buyer": "Illinois Department of Human Services",
+   "level": "Illinois",
+   "cat": "Construction & trades",
+   "where": "Chester, IL",
+   "kind": "Bid",
+   "due": "2027-01-12",
+   "ref": "27-444DHS-PROCU-B-55227",
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside: only small businesses registered in the Illinois Procurement Gateway can bid. The mandatory pre-bid was Dec 29, 2026."
+  },
+  {
    "title": "I-PASS retail distribution services",
    "buyer": "Illinois Tollway",
    "level": "Illinois",
    "cat": "Supplies & products",
-   "where": "Illinois",
+   "where": "Statewide, IL",
    "kind": "Proposal",
    "due": "2027-01-12",
    "ref": "26-557THA-OPERA-B-52890",
@@ -470,6 +495,65 @@
    "due": "2027-01-12",
    "ref": "390397-RK",
    "src": "sam"
+  },
+  {
+   "title": "Medical call light system replacement at East Moline Correctional Center",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "East Moline, IL",
+   "kind": "Quote",
+   "due": "2027-01-12",
+   "ref": "27-426DOC-EMOLI-B-55064",
+   "src": "bidbuy",
+   "note": "Mandatory site visit on Jan 5, 2027. No subcontracting allowed."
+  },
+  {
+   "title": "Metro Ethernet circuit for the Canton prison site",
+   "buyer": "Illinois Department of Innovation and Technology",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Canton, IL",
+   "kind": "Quote",
+   "due": "2027-01-12",
+   "ref": "27-448DOIT-TELEC-B-55347",
+   "src": "bidbuy",
+   "note": "Fiber-based last-mile network connection."
+  },
+  {
+   "title": "Network equipment, migration and maintenance support",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Tech & professional services",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-12",
+   "ref": "C26HS103296790",
+   "src": "cta",
+   "note": "Includes 60 months of maintenance support."
+  },
+  {
+   "title": "Project closeout process consulting",
+   "buyer": "Illinois Department of Transportation",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Springfield, IL",
+   "kind": "Proposal",
+   "due": "2027-01-12",
+   "ref": "27-494DOT-FINAD-B-50135",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Sprinkler head replacement at Elgin Mental Health Center",
+   "buyer": "Illinois Department of Human Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Elgin, IL",
+   "kind": "Bid",
+   "due": "2027-01-12",
+   "ref": "27-444DHS-MENTH-B-55381",
+   "src": "bidbuy",
+   "note": "Mandatory pre-bid meeting on Jan 5, 2027."
   },
   {
    "title": "Annual fire pump testing",
@@ -514,7 +598,8 @@
    "kind": "Bid",
    "due": "2027-01-13",
    "ref": "36C25226B0011-1",
-   "src": "sam"
+   "src": "sam",
+   "note": "Service-disabled veteran-owned small business set-aside"
   },
   {
    "title": "Escalator upgrades, County Administration Building and Bridgeview Courthouse",
@@ -528,6 +613,42 @@
    "src": "cook"
   },
   {
+   "title": "Farm lease at Hanover Bluff State Natural Area",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Property & leasing",
+   "where": "Hanover, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "27-422DNR-DIREC-B-54959",
+   "src": "bidbuy",
+   "note": "For farmers bidding to farm state-owned land."
+  },
+  {
+   "title": "Farm lease at Horseshoe Lake State Park",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Property & leasing",
+   "where": "Granite City, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "27-422DNR-REALT-B-55058",
+   "src": "bidbuy",
+   "note": "For farmers bidding to farm state-owned land."
+  },
+  {
+   "title": "Farm lease at Rend Lake State Fish and Wildlife Area",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Property & leasing",
+   "where": "Bonnie, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "27-422DNR-REALT-B-55059",
+   "src": "bidbuy",
+   "note": "For farmers bidding to farm state-owned land."
+  },
+  {
    "title": "Furnish and deliver aggregate materials",
    "buyer": "Cook County Highway Department",
    "level": "Cook County",
@@ -539,15 +660,109 @@
    "src": "cook"
   },
   {
-   "title": "Certified halal prepackaged meals (rebid)",
+   "title": "Medical and chemical waste disposal for the Medical Examiner",
+   "buyer": "Cook County Medical Examiner",
+   "level": "Cook County",
+   "cat": "Cleaning & janitorial",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "2672-10051",
+   "src": "cook",
+   "note": "Solicitation type (bid vs. proposal) not shown in the public listing data; check the Bonfire page"
+  },
+  {
+   "title": "Office technology equipment",
+   "buyer": "Cook County Enterprise Technology",
+   "level": "Cook County",
+   "cat": "Supplies & products",
+   "where": "Cook County, IL",
+   "kind": "Proposal",
+   "due": "2027-01-13",
+   "ref": "2610-07140",
+   "src": "cook",
+   "note": "Listed as an RFP"
+  },
+  {
+   "title": "Parking lot expansion at the Treatment and Detention Facility",
+   "buyer": "Illinois Department of Human Services",
+   "level": "Illinois",
+   "cat": "Construction & trades",
+   "where": "Rushville, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "27-444DHS-MENTH-B-55359",
+   "src": "bidbuy",
+   "note": "The mandatory pre-bid meeting was Dec 30, 2026. Only firms that attended can bid."
+  },
+  {
+   "title": "Pest control at Menard Correctional Center",
    "buyer": "Illinois Department of Corrections",
    "level": "Illinois",
-   "cat": "Food & catering",
-   "where": "Statewide",
+   "cat": "Cleaning & janitorial",
+   "where": "Menard, IL",
+   "kind": "Quote",
+   "due": "2027-01-13",
+   "ref": "27-426DOC-MENAR-B-54795",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Pest control services at the Army engineering research lab (CERL)",
+   "buyer": "U.S. Army Corps of Engineers, ERDC",
+   "level": "Federal",
+   "cat": "Cleaning & janitorial",
+   "where": "Champaign, IL",
+   "kind": "Quote",
+   "due": "2027-01-13",
+   "ref": "W9132T27QA004",
+   "src": "sam",
+   "note": "Small business set-aside"
+  },
+  {
+   "title": "Prepaid gift cards (multiyear contract)",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "27-426DOC-SOURC-B-55382",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Translation and related services (statewide contract)",
+   "buyer": "Illinois Central Management Services",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-13",
+   "ref": "27-416CMS-BOSS4-B-54620",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Abandoned mine land reclamation: slope repair and drainage (Prairie State site)",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Construction & trades",
+   "where": "Mark, IL",
    "kind": "Bid",
    "due": "2027-01-14",
-   "ref": "27-426DOC-CENTO-B-53675",
-   "src": "bidbuy"
+   "ref": "26-422DNR-MINES-B-55096",
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside: only small businesses registered in the Illinois Procurement Gateway can bid. The optional pre-bid meeting is in Mark, IL."
+  },
+  {
+   "title": "Contractor laydown area and security upgrades at Jesse Brown VA",
+   "buyer": "VA Network Contracting Office 12",
+   "level": "Federal",
+   "cat": "Construction & trades",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-14",
+   "ref": "36C25226B0030",
+   "src": "sam",
+   "note": "Due date extended by Amendment 0008."
   },
   {
    "title": "Flag re-roping and repair services (Target Market)",
@@ -560,6 +775,51 @@
    "ref": "1291557A",
    "src": "chicago",
    "note": "Target Market: open only to certified MBE and WBE firms."
+  },
+  {
+   "title": "High-mast stadium lighting repair at Chester Mental Health Center (rebid)",
+   "buyer": "Illinois Department of Human Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Chester, IL",
+   "kind": "Bid",
+   "due": "2027-01-14",
+   "ref": "27-444DHS-PROCU-B-55230",
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside: only small businesses registered in the Illinois Procurement Gateway can bid. The mandatory pre-bid was Dec 30, 2026."
+  },
+  {
+   "title": "Identity resolution and unique ID software/services (market research)",
+   "buyer": "U.S. Railroad Retirement Board",
+   "level": "Federal",
+   "cat": "Tech & professional services",
+   "where": "Chicago, IL",
+   "kind": "Sources sought",
+   "due": "2027-01-14",
+   "ref": "60RRBH27S0001",
+   "src": "sam"
+  },
+  {
+   "title": "Prepared frozen meals for the Kiley Center",
+   "buyer": "Illinois Department of Human Services",
+   "level": "Illinois",
+   "cat": "Food & catering",
+   "where": "Waukegan, IL",
+   "kind": "Bid",
+   "due": "2027-01-14",
+   "ref": "28-444DHS-DEVDI-B-55383",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Three-year pest control at Lincoln Correctional Center",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Cleaning & janitorial",
+   "where": "Lincoln, IL",
+   "kind": "Quote",
+   "due": "2027-01-14",
+   "ref": "27-426DOC-LINCO-B-55121",
+   "src": "bidbuy"
   },
   {
    "title": "Block-level lead service line replacement, District 3",
@@ -592,7 +852,43 @@
    "kind": "Quote",
    "due": "2027-01-15",
    "ref": "1232SA27Q0003",
+   "src": "sam",
+   "note": "Small business set-aside"
+  },
+  {
+   "title": "Chicago Harbor Lock power distribution upgrade (market research, $1M-$5M)",
+   "buyer": "U.S. Army Corps of Engineers, Chicago District",
+   "level": "Federal",
+   "cat": "Construction & trades",
+   "where": "Chicago, IL",
+   "kind": "Sources sought",
+   "due": "2027-01-15",
+   "ref": "W912P627X1D1D",
    "src": "sam"
+  },
+  {
+   "title": "EPDM roof replacement on the dietary building at Menard Correctional Center",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Construction & trades",
+   "where": "Menard, IL",
+   "kind": "Bid",
+   "due": "2027-01-15",
+   "ref": "27-426DOC-MENAR-B-55072",
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside: only small businesses registered in the Illinois Procurement Gateway can bid. Mandatory pre-bid conference on Jan 7, 2027."
+  },
+  {
+   "title": "Janitorial services at Rivers Project recreation sites (Illinois and Missouri)",
+   "buyer": "U.S. Army Corps of Engineers, St. Louis District",
+   "level": "Federal",
+   "cat": "Cleaning & janitorial",
+   "where": "Alton area, IL/MO",
+   "kind": "Quote",
+   "due": "2027-01-15",
+   "ref": "W912P927QA010",
+   "src": "sam",
+   "note": "Small business set-aside. Run from the Rivers Project Office in West Alton, MO."
   },
   {
    "title": "Signal controller modernization #1",
@@ -630,15 +926,84 @@
    "note": "Online access to Cook County and Illinois court and public records."
   },
   {
+   "title": "5-day janitorial service at the Sycamore state facility",
+   "buyer": "Illinois Central Management Services",
+   "level": "Illinois",
+   "cat": "Cleaning & janitorial",
+   "where": "Sycamore, IL",
+   "kind": "Bid",
+   "due": "2027-01-19",
+   "ref": "27-416CMS-BOPM4-B-55183",
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside: only small businesses registered in the Illinois Procurement Gateway can bid. Mandatory walk-through."
+  },
+  {
    "title": "Court reporting services (statewide contract)",
    "buyer": "Illinois Central Management Services",
    "level": "Illinois",
    "cat": "Tech & professional services",
-   "where": "Statewide",
+   "where": "Statewide, IL",
    "kind": "Bid",
    "due": "2027-01-19",
    "ref": "26-416CMS-BOSS4-B-54478",
    "src": "bidbuy"
+  },
+  {
+   "title": "Dishwasher replacement at Chicago-Read Mental Health Center (rebid)",
+   "buyer": "Illinois Department of Human Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-19",
+   "ref": "27-444DHS-PROCU-B-55232",
+   "src": "bidbuy",
+   "note": "Mandatory pre-bid conference on Jan 5, 2027."
+  },
+  {
+   "title": "Elevator maintenance and repair at the Lovell Federal Health Care Center",
+   "buyer": "VA Network Contracting Office 12",
+   "level": "Federal",
+   "cat": "Building systems & repair",
+   "where": "North Chicago, IL",
+   "kind": "Quote",
+   "due": "2027-01-19",
+   "ref": "36C25227Q0036",
+   "src": "sam",
+   "note": "Service-disabled veteran-owned small business set-aside"
+  },
+  {
+   "title": "Elevator modernization and replacement services",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Building systems & repair",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-19",
+   "ref": "B25OP04788",
+   "src": "cta"
+  },
+  {
+   "title": "Universal mental health screening tool for students",
+   "buyer": "Illinois State Board of Education",
+   "level": "Illinois",
+   "cat": "People & health services",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-19",
+   "ref": "27-586SBE-FINAN-B-55314",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Crab Orchard Dam rehabilitation (market research)",
+   "buyer": "U.S. Army Corps of Engineers, St. Louis District",
+   "level": "Federal",
+   "cat": "Construction & trades",
+   "where": "Marion, IL",
+   "kind": "Sources sought",
+   "due": "2027-01-20",
+   "ref": "W912P927Z2654",
+   "src": "sam"
   },
   {
    "title": "Fall protection anchorages and suspended scaffolding services",
@@ -665,6 +1030,77 @@
    "note": "Cook County Fiber Network (CCFN); good for IT subcontractors"
   },
   {
+   "title": "Fire pump engine replacement at Sheridan Correctional Center",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Sheridan, IL",
+   "kind": "Bid",
+   "due": "2027-01-20",
+   "ref": "27-426DOC-SHERI-B-55027",
+   "src": "bidbuy",
+   "note": "Optional site visit on Jan 13, 2027."
+  },
+  {
+   "title": "HVAC and chiller services, Central region (Regions 5-7)",
+   "buyer": "Illinois Central Management Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-20",
+   "ref": "27-416CMS-BOPM4-B-54972",
+   "src": "bidbuy",
+   "note": "4-year contract. Multiple awards are expected."
+  },
+  {
+   "title": "HVAC and chiller services, North region (Regions 3-4)",
+   "buyer": "Illinois Central Management Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-20",
+   "ref": "27-416CMS-BOPM4-B-54971",
+   "src": "bidbuy",
+   "note": "4-year contract. Multiple awards are expected."
+  },
+  {
+   "title": "HVAC and chiller services, Northeast region (Region 1)",
+   "buyer": "Illinois Central Management Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-20",
+   "ref": "27-416CMS-BOPM4-B-54970",
+   "src": "bidbuy",
+   "note": "4-year contract. Multiple awards are expected."
+  },
+  {
+   "title": "HVAC and chiller services, South region (Regions 8-10)",
+   "buyer": "Illinois Central Management Services",
+   "level": "Illinois",
+   "cat": "Building systems & repair",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-20",
+   "ref": "27-416CMS-BOPM4-B-54973",
+   "src": "bidbuy",
+   "note": "4-year contract. Multiple awards are expected."
+  },
+  {
+   "title": "Certified halal prepackaged meals (rebid)",
+   "buyer": "Illinois Department of Corrections",
+   "level": "Illinois",
+   "cat": "Food & catering",
+   "where": "Statewide, IL",
+   "kind": "Bid",
+   "due": "2027-01-21",
+   "ref": "27-426DOC-CENTO-B-53675",
+   "src": "bidbuy"
+  },
+  {
    "title": "Hegewisch sewer improvement project",
    "buyer": "City of Chicago",
    "level": "City of Chicago",
@@ -676,15 +1112,39 @@
    "src": "chicago"
   },
   {
+   "title": "ServiceNow products and services reseller (statewide master contract)",
+   "buyer": "Illinois Department of Innovation and Technology",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Statewide, IL",
+   "kind": "Proposal",
+   "due": "2027-01-21",
+   "ref": "27-448DOIT-ADMIN-B-55201",
+   "src": "bidbuy",
+   "note": "For authorized ServiceNow resellers."
+  },
+  {
+   "title": "Training and technical help for English learner and special education instruction",
+   "buyer": "Illinois State Board of Education",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Statewide, IL",
+   "kind": "Proposal",
+   "due": "2027-01-21",
+   "ref": "27-586SBE-CHFED-B-55344",
+   "src": "bidbuy"
+  },
+  {
    "title": "Tri-State Tollway drainage improvements and ramp removal",
    "buyer": "Illinois Tollway",
    "level": "Illinois",
    "cat": "Construction & trades",
-   "where": "Tollway system",
+   "where": "Chicago, IL",
    "kind": "Bid",
    "due": "2027-01-21",
    "ref": "27-557THA-ENGCO-B-54920",
-   "src": "bidbuy"
+   "src": "bidbuy",
+   "note": "Small Business Set-Aside. Removes the Archer Ave ramps to southbound I-294 and adds drainage work in the southwest Chicago suburbs."
   },
   {
    "title": "Block-level lead service line replacement, District 5",
@@ -752,29 +1212,19 @@
    "due": "2027-01-22",
    "ref": "36C10F26R0085",
    "src": "sam",
-   "note": "Large project. Smaller firms can look for subcontracting with the winning contractor."
+   "note": "Service-disabled veteran-owned small business set-aside. Large project; smaller firms can also look for subcontracting."
   },
   {
    "title": "Systemwide communication tower repairs",
    "buyer": "Illinois Tollway",
    "level": "Illinois",
    "cat": "Construction & trades",
-   "where": "Tollway system",
+   "where": "Statewide, IL",
    "kind": "Bid",
    "due": "2027-01-22",
    "ref": "27-557THA-ENGCO-B-55135",
-   "src": "bidbuy"
-  },
-  {
-   "title": "Residential reentry and home confinement services",
-   "buyer": "Federal Bureau of Prisons",
-   "level": "Federal",
-   "cat": "People & health services",
-   "where": "Springfield, IL",
-   "kind": "Proposal",
-   "due": "2027-01-25",
-   "ref": "15BRRC27R00000013",
-   "src": "sam"
+   "src": "bidbuy",
+   "note": "Covers communication towers across the whole Tollway system."
   },
   {
    "title": "Bridge lifting construction services, Division St. and Chicago Ave.",
@@ -786,6 +1236,72 @@
    "due": "2027-01-26",
    "ref": "1327180",
    "src": "chicago"
+  },
+  {
+   "title": "Firewood supply at Argyle Lake State Park",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Colchester, IL",
+   "kind": "Bid",
+   "due": "2027-01-26",
+   "ref": "27-422DNR-REALT-B-55272",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Firewood supply at Eagle Creek State Park",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Findlay, IL",
+   "kind": "Bid",
+   "due": "2027-01-26",
+   "ref": "27-422DNR-REALT-B-55275",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Firewood supply at Kickapoo State Recreation Area",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Oakwood, IL",
+   "kind": "Bid",
+   "due": "2027-01-26",
+   "ref": "27-422DNR-REALT-B-55276",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Firewood supply at Lincoln Trail State Park",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Marshall, IL",
+   "kind": "Bid",
+   "due": "2027-01-26",
+   "ref": "27-422DNR-REALT-B-55274",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Firewood supply at Wolf Creek State Park",
+   "buyer": "Illinois Department of Natural Resources",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Windsor, IL",
+   "kind": "Bid",
+   "due": "2027-01-26",
+   "ref": "27-422DNR-REALT-B-55273",
+   "src": "bidbuy"
+  },
+  {
+   "title": "Six single-axle dump trucks with loaders for IDOT District 1 (rebid)",
+   "buyer": "Illinois Department of Transportation",
+   "level": "Illinois",
+   "cat": "Supplies & products",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-26",
+   "ref": "27-494DOT-FINAD-B-54312",
+   "src": "bidbuy"
   },
   {
    "title": "Ammunition and simunitions",
@@ -834,6 +1350,42 @@
    "src": "cook"
   },
   {
+   "title": "Sale of surplus property for transit-oriented development (North Clark frontage)",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Property & leasing",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-27",
+   "ref": "B27RG04918",
+   "src": "cta",
+   "note": "CTA is selling land along 3330-3348 N. Clark St. for development."
+  },
+  {
+   "title": "Sale of surplus property for transit-oriented development (Roscoe & Clark)",
+   "buyer": "Chicago Transit Authority",
+   "level": "CTA",
+   "cat": "Property & leasing",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-27",
+   "ref": "B27RG04917",
+   "src": "cta",
+   "note": "CTA is selling land at the SW corner of W. Roscoe St. and N. Clark St. for development."
+  },
+  {
+   "title": "Tollway engineering and professional services bulletin (PSB 26-5, multiple contracts)",
+   "buyer": "Illinois Tollway",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Statewide, IL",
+   "kind": "Qualifications",
+   "due": "2027-01-27",
+   "ref": "27-557THA-ENGCO-B-55260",
+   "src": "bidbuy",
+   "note": "Bundles about 15 engineering contracts. Smaller firms can go after the smaller contracts or team up as subconsultants."
+  },
+  {
    "title": "Block-level lead service line replacement, District 7",
    "buyer": "City of Chicago",
    "level": "City of Chicago",
@@ -856,6 +1408,18 @@
    "src": "chicago"
   },
   {
+   "title": "Fabricated steel spare parts for Illinois Waterway locks and dams",
+   "buyer": "U.S. Army Corps of Engineers, Rock Island District",
+   "level": "Federal",
+   "cat": "Supplies & products",
+   "where": "Peoria, IL",
+   "kind": "Presolicitation",
+   "due": "2027-02-01",
+   "ref": "W912EK22R0099",
+   "src": "sam",
+   "note": "Small business set-aside (bid to follow)."
+  },
+  {
    "title": "Grants management and strategy services",
    "buyer": "City of Chicago",
    "level": "City of Chicago",
@@ -865,6 +1429,17 @@
    "due": "2027-02-01",
    "ref": "166666",
    "src": "chicago"
+  },
+  {
+   "title": "Advanced traffic management system",
+   "buyer": "Illinois Department of Transportation",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Statewide, IL",
+   "kind": "Proposal",
+   "due": "2027-02-02",
+   "ref": "26-494DOT-FINAD-B-51607",
+   "src": "bidbuy"
   },
   {
    "title": "Sewer main lining program, Far North area",
@@ -909,6 +1484,18 @@
    "due": "2027-02-05",
    "ref": "1338921",
    "src": "chicago"
+  },
+  {
+   "title": "Clean fleet and freight concierge services, Southern Illinois",
+   "buyer": "Illinois Environmental Protection Agency",
+   "level": "Illinois",
+   "cat": "Tech & professional services",
+   "where": "Statewide, IL",
+   "kind": "Proposal",
+   "due": "2027-02-09",
+   "ref": "27-532EPA-FISCP-B-54253",
+   "src": "bidbuy",
+   "note": "Fleet assessments and electrification plans for fleets in southern Illinois."
   },
   {
    "title": "Sewer main lining program, Central area",
@@ -999,6 +1586,17 @@
    "src": "chicago"
   },
   {
+   "title": "Residential reentry and home confinement services",
+   "buyer": "Federal Bureau of Prisons",
+   "level": "Federal",
+   "cat": "People & health services",
+   "where": "Springfield, IL",
+   "kind": "Proposal",
+   "due": "2027-02-24",
+   "ref": "15BRRC27R00000013",
+   "src": "sam"
+  },
+  {
    "title": "Individual lead service line replacement, District 7",
    "buyer": "City of Chicago",
    "level": "City of Chicago",
@@ -1021,6 +1619,18 @@
    "src": "chicago"
   },
   {
+   "title": "Multiple-award construction contract (repairs, HVAC, plumbing, electrical) at Jesse Brown VA",
+   "buyer": "VA Network Contracting Office 12",
+   "level": "Federal",
+   "cat": "Construction & trades",
+   "where": "Chicago, IL",
+   "kind": "Presolicitation",
+   "due": "2027-03-12",
+   "ref": "36C25227R0021",
+   "src": "sam",
+   "note": "Service-disabled veteran-owned small business set-aside"
+  },
+  {
    "title": "Electrical components",
    "buyer": "U.S. Army Contracting Command, Rock Island",
    "level": "Federal",
@@ -1029,7 +1639,8 @@
    "kind": "Quote",
    "due": "2027-07-22",
    "ref": "W519TC26QA164",
-   "src": "sam"
+   "src": "sam",
+   "note": "Small business set-aside"
   }
  ]
 }
