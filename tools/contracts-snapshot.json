@@ -15,7 +15,7 @@
   },
   {
    "title": "Concrete and maintenance at O'Hare and Midway",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Department of Aviation",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -26,7 +26,7 @@
   },
   {
    "title": "Power tools, hand tools, fasteners and supplies",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Department of Aviation",
    "level": "City of Chicago",
    "cat": "Supplies & products",
    "where": "Chicago, IL",
@@ -37,7 +37,7 @@
   },
   {
    "title": "Repair, replacement and fabrication of signs",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Department of Aviation",
    "level": "City of Chicago",
    "cat": "Building systems & repair",
    "where": "Chicago, IL",
@@ -255,7 +255,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 1",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -267,7 +267,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 2",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -290,7 +290,7 @@
   },
   {
    "title": "Carpet floor mats, carpet and vinyl tiles",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Department of Aviation",
    "level": "City of Chicago",
    "cat": "Supplies & products",
    "where": "Chicago, IL",
@@ -358,6 +358,18 @@
    "note": "Clean up, transport and disposal for up to 36 months."
   },
   {
+   "title": "Neighborhood clean-up reentry transitional jobs program",
+   "buyer": "Department of Family and Support Services",
+   "level": "City of Chicago",
+   "cat": "People & health services",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-08",
+   "ref": "1360290",
+   "src": "chicago",
+   "note": "Delegate agency RFP from DFSS for reentry workforce providers."
+  },
+  {
    "title": "Temporary staffing for the Law Department",
    "buyer": "Chicago Transit Authority",
    "level": "CTA",
@@ -370,7 +382,7 @@
   },
   {
    "title": "Third-party liability claims administrator",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Law",
    "level": "City of Chicago",
    "cat": "Tech & professional services",
    "where": "Chicago, IL",
@@ -402,6 +414,18 @@
    "ref": "W912P927QA008",
    "src": "sam",
    "note": "Small business set-aside"
+  },
+  {
+   "title": "Workforce transitional jobs program, Animal Care & Control",
+   "buyer": "Department of Family and Support Services",
+   "level": "City of Chicago",
+   "cat": "People & health services",
+   "where": "Chicago, IL",
+   "kind": "Proposal",
+   "due": "2027-01-08",
+   "ref": "1360287",
+   "src": "chicago",
+   "note": "Delegate agency RFP from DFSS for workforce/transitional jobs providers."
   },
   {
    "title": "Bearing sleeves for the Rock Island Arsenal",
@@ -766,7 +790,7 @@
   },
   {
    "title": "Flag re-roping and repair services (Target Market)",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Fleet and Facility Management",
    "level": "City of Chicago",
    "cat": "Building systems & repair",
    "where": "Chicago, IL",
@@ -823,7 +847,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 3",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -834,7 +858,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 4",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -892,7 +916,7 @@
   },
   {
    "title": "Signal controller modernization #1",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Department of Transportation",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -903,7 +927,7 @@
   },
   {
    "title": "Window-mounted and portable air conditioners (Target Market)",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Fleet and Facility Management",
    "level": "City of Chicago",
    "cat": "Supplies & products",
    "where": "Chicago, IL",
@@ -936,6 +960,18 @@
    "ref": "27-416CMS-BOPM4-B-55183",
    "src": "bidbuy",
    "note": "Small Business Set-Aside: only small businesses registered in the Illinois Procurement Gateway can bid. Mandatory walk-through."
+  },
+  {
+   "title": "Airport waste disposal, recycling and equipment rental",
+   "buyer": "Chicago Department of Aviation",
+   "level": "City of Chicago",
+   "cat": "Cleaning & janitorial",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-01-19",
+   "ref": "1301191",
+   "src": "chicago",
+   "note": "O'Hare and Midway. Goals: 25% MBE, 5% WBE, 1% VBE."
   },
   {
    "title": "Court reporting services (statewide contract)",
@@ -1102,7 +1138,7 @@
   },
   {
    "title": "Hegewisch sewer improvement project",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1148,7 +1184,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 5",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1159,7 +1195,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 6",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1170,7 +1206,7 @@
   },
   {
    "title": "Compressed natural gas",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Fleet and Facility Management",
    "level": "City of Chicago",
    "cat": "Supplies & products",
    "where": "Chicago, IL",
@@ -1181,7 +1217,7 @@
   },
   {
    "title": "Jardine water plant surface infrastructure rehab",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1228,7 +1264,7 @@
   },
   {
    "title": "Bridge lifting construction services, Division St. and Chicago Ave.",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Department of Transportation",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1305,7 +1341,7 @@
   },
   {
    "title": "Ammunition and simunitions",
-   "buyer": "City of Chicago",
+   "buyer": "Chicago Police Department",
    "level": "City of Chicago",
    "cat": "Supplies & products",
    "where": "Chicago, IL",
@@ -1316,7 +1352,7 @@
   },
   {
    "title": "Mattresses, bedding and accessories (Target Market)",
-   "buyer": "City of Chicago",
+   "buyer": "Office of Public Safety Administration",
    "level": "City of Chicago",
    "cat": "Supplies & products",
    "where": "Chicago, IL",
@@ -1387,7 +1423,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 7",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1398,7 +1434,7 @@
   },
   {
    "title": "Block-level lead service line replacement, District 8",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1421,7 +1457,7 @@
   },
   {
    "title": "Grants management and strategy services",
-   "buyer": "City of Chicago",
+   "buyer": "Office of Budget & Management",
    "level": "City of Chicago",
    "cat": "Tech & professional services",
    "where": "Chicago, IL",
@@ -1442,8 +1478,20 @@
    "src": "bidbuy"
   },
   {
+   "title": "Comdial telephone equipment, products and technical services (dealer)",
+   "buyer": "Office of Public Safety Administration",
+   "level": "City of Chicago",
+   "cat": "Tech & professional services",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-02-02",
+   "ref": "1262679B",
+   "src": "chicago",
+   "note": "For an authorized Comdial Vertical tier 1 dealer. Goals: 25% MBE, 5% WBE."
+  },
+  {
    "title": "Sewer main lining program, Far North area",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1454,7 +1502,7 @@
   },
   {
    "title": "Sewer main lining program, North area",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1465,7 +1513,7 @@
   },
   {
    "title": "Individual lead service line replacement, District 1",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1476,7 +1524,7 @@
   },
   {
    "title": "Individual lead service line replacement, District 2",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1498,8 +1546,20 @@
    "note": "Fleet assessments and electrification plans for fleets in southern Illinois."
   },
   {
+   "title": "Pavement sawing, cold milling and grinding",
+   "buyer": "Department of Water Management",
+   "level": "City of Chicago",
+   "cat": "Construction & trades",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-02-09",
+   "ref": "1316432",
+   "src": "chicago",
+   "note": "Goals: 25% MBE, 5% WBE, 1% VBE."
+  },
+  {
    "title": "Sewer main lining program, Central area",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1510,7 +1570,7 @@
   },
   {
    "title": "Sewer main lining program, South area",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1532,7 +1592,7 @@
   },
   {
    "title": "Individual lead service line replacement, District 3",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1543,7 +1603,7 @@
   },
   {
    "title": "Individual lead service line replacement, District 4",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1553,8 +1613,20 @@
    "src": "chicago"
   },
   {
+   "title": "Lakeview sewer improvement project",
+   "buyer": "Department of Water Management",
+   "level": "City of Chicago",
+   "cat": "Construction & trades",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-02-12",
+   "ref": "1238740",
+   "src": "chicago",
+   "note": "Large prime contract; subcontracting goals 26.37% MBE, 6.31% WBE, 1.10% VBE."
+  },
+  {
    "title": "Individual lead service line replacement, District 5",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1565,7 +1637,7 @@
   },
   {
    "title": "Individual lead service line replacement, District 6",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1576,7 +1648,7 @@
   },
   {
    "title": "Sewer main lining program, Far South area",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1597,8 +1669,20 @@
    "src": "sam"
   },
   {
+   "title": "Bronzeville corridor improvements, 43rd Street (Section 2)",
+   "buyer": "Chicago Department of Transportation",
+   "level": "City of Chicago",
+   "cat": "Construction & trades",
+   "where": "Chicago, IL",
+   "kind": "Bid",
+   "due": "2027-02-26",
+   "ref": "1302434",
+   "src": "chicago",
+   "note": "Protected market: MBI I (Mid-Sized Business Initiative). Goals: 30% MBE, 7% WBE, 3% VBE."
+  },
+  {
    "title": "Individual lead service line replacement, District 7",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
@@ -1609,7 +1693,7 @@
   },
   {
    "title": "Individual lead service line replacement, District 8",
-   "buyer": "City of Chicago",
+   "buyer": "Department of Water Management",
    "level": "City of Chicago",
    "cat": "Construction & trades",
    "where": "Chicago, IL",
