@@ -2,7 +2,7 @@
   if(window.EXPIRED)return;
   var CONFIG={
     premiere:null,              // set to e.g. '2027-01-10T19:00:00-06:00' once the date is confirmed
-    bookingEmail:'breezycareerservices@gmail.com'  // swap to Louie's booking email once he picks one
+    bookingEmail:'louiesantana324@gmail.com'  // Louie's own email (Shawn, Dec 29, 2026)
   };
   var toastEl=document.getElementById('toast'),tt;
   function toast(m){toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove('on')},2200)}
