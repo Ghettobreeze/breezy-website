@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tax Office Website Sample | Breezy Career Services</title>
+<!-- Fill for one office with URL keys: name, phone, addr, hours. Nothing here is a claim about a real office. -->
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12372a;--paper:#f6f8f3;--line:#b9cbbd;--tint:#e4eee4;--red:#c23b22;--text:#1c2a23;--mute:#4c5f54}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font:18px/1.55 "Public Sans",Arial,sans-serif;padding-bottom:76px}
+a{color:var(--ink)}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.note{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:9px 16px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.lab{font:500 13px/1.3 "IBM Plex Mono",monospace;color:var(--mute);display:block;margin-bottom:6px}
+header{padding:44px 0 34px}
+header .n{font-weight:800;font-size:20px;margin-bottom:34px}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:0 0 18px;max-width:13ch;color:var(--ink)}
+header p{font-size:20px;max-width:46ch;margin:0 0 26px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:800;padding:16px 26px;border-radius:6px;margin:0 10px 10px 0}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.form{border:2px solid var(--ink);background:#fff;display:grid;grid-template-columns:repeat(3,1fr)}
+.form>div{padding:18px 20px;border-right:1px solid var(--line)}.form>div:last-child{border:0}
+.form b{font-size:19px;line-height:1.35;display:block}
+section{padding:56px 0 0}h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;line-height:1.1;margin:0 0 10px;color:var(--ink)}
+.pick{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);background:#fff;margin-top:22px}
+.pick>div{padding:24px}.pick>div+div{background:var(--tint)}
+label{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;font-weight:600}
+input{width:22px;height:22px;accent-color:var(--ink);flex:none}
+#list{margin:0;padding:0 0 0 20px}#list li{padding:5px 0}
+.sv{border-top:2px solid var(--ink);margin-top:22px}.sv div{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding:16px 0}
+.sv span{color:var(--mute);text-align:right}
+footer{margin-top:60px;border-top:2px solid var(--ink);padding:24px 0;font-size:15px;color:var(--mute)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--red)}.bar a{flex:1;color:#fff;text-align:center;font-weight:800;text-decoration:none;padding:18px 0}.bar a+a{border-left:1px solid #ffffff55}
+@media(min-width:760px){.bar{display:none}body{padding-bottom:0}}
+@media(max-width:759px){.form,.pick{grid-template-columns:1fr}.form>div{border-right:0;border-bottom:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="note">SAMPLE made by Breezy Career Services. Not this office's website. All details, including how the office works, to be confirmed. Expires January 31, 2027.</div>
+<div class="w"><header><div class="n" data-k="name">Your Tax Office</div>
+<h1>Get your taxes done by someone you can call back.</h1>
+<p>Bring your papers or drop them off. We'll go over your return with you before anything is filed.</p>
+<a class="btn" data-tel href="tel:">Call to book</a><a class="btn o" href="#bring">What to bring</a></header>
+<div class="form"><div><span class="lab">1 Office</span><b data-k="addr">Your street address</b></div><div><span class="lab">2 Hours</span><b data-k="hours">Your tax season hours</b></div><div><span class="lab">3 Federal deadline</span><b>Thursday, April 15, 2027</b></div></div>
+<section id="bring"><h2>What should you bring?</h2><p>Check what fits you. The list builds itself.</p>
+<div class="pick"><div id="q"></div><div><span class="lab">Your list</span><ul id="list" aria-live="polite"></ul><p style="font-size:15px;color:var(--mute);margin:14px 0 0">General checklist, not tax advice. Your preparer may ask for more.</p></div></div></section>
+<section><h2>What we do</h2><div class="sv"><div><b>Personal tax returns</b><span>Your price here</span></div><div><b>Self-employed and side work</b><span>Your price here</span></div><div><b>Past years not filed yet</b><span>Your price here</span></div><div><b>Letters from the IRS or the state</b><span>Your price here</span></div></div></section>
+<section><h2>Find us</h2><p><b data-k="name">Your Tax Office</b><br><span data-k="addr">Your street address</span><br><a data-tel data-k="phone" href="tel:">Your phone number</a></p></section>
+<footer>Sample prepared by Breezy Career Services. Services, prices and hours are placeholders until the office confirms them.</footer></div>
+<div class="bar"><a data-tel href="tel:">Call</a><a href="#bring">What to bring</a></div>
+<script>
+const P=new URLSearchParams(location.search);
+document.querySelectorAll('[data-k]').forEach(e=>{const v=P.get(e.dataset.k);if(v)e.textContent=v});
+const ph=(P.get('phone')||'').replace(/\D/g,'');document.querySelectorAll('[data-tel]').forEach(a=>a.href=ph?'tel:+1'+ph.slice(-10):'#');
+const base=['Photo ID','Social Security cards or ITIN letters for everyone on the return',"Last year's tax return",'Bank routing and account number for direct deposit','IRS Identity Protection PIN, if you have one','Any other tax forms you received, such as 1099-G or 1099-INT'];
+const Q=[['I had a job',['W-2 from every employer']],['I had side work or my own business',['1099-NEC and 1099-K forms','Records of all income, even without a 1099','Expense records','Mileage log']],['I have kids or dependents',["Dependents' birth dates","Childcare provider's name, address and tax ID"]],['I bought insurance on the Marketplace',['Form 1095-A']],['I own a home',['Form 1098 for mortgage interest','Property tax bill']],['I paid for college',['Form 1098-T']],['I got Social Security or a pension',['SSA-1099 and any 1099-R']]];
+const q=document.getElementById('q'),l=document.getElementById('list');
+Q.forEach(([t],i)=>{const a=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.dataset.i=i;if(i==0)c.checked=true;c.addEventListener('change',draw);a.append(c,t);q.append(a)});
+function draw(){l.replaceChildren(...base.concat(...[...q.querySelectorAll('input:checked')].map(c=>Q[c.dataset.i][1])).map(t=>{const x=document.createElement('li');x.textContent=t;return x}))}draw();
+if(Date.now()>Date.UTC(2027,1,1,6,0)){document.body.innerHTML='<div style="max-width:520px;margin:80px auto;padding:24px;text-align:center"><h1>This sample has expired</h1><p>Want a page like it? Email breezycareerservices@gmail.com or call (708) 394-7489.</p></div>'}
+</script></body></html>
