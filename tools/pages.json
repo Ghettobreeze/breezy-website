@@ -302,6 +302,20 @@
       "own_budget_gz": 45000,
       "_note": "Grant list (html_budget raised: ~130 baked grant cards; gzipped weight still within budget). Data lives in the Breezy Illinois Grants List Google Sheet; tools/build_grants.py bakes tools/grants-snapshot.json in as a fallback."
     },
+    "website-design.html": {
+      "section": "business",
+      "temperature": "t-signal",
+      "cta": {
+        "label": "Free visibility check",
+        "href": "/visibility-check"
+      },
+      "actionbar": {
+        "label": "Get a free check",
+        "href": "/visibility-check",
+        "note": "Free, by email in 3 business days"
+      },
+      "_note": "Local service page for website design searches. Prices copied from business.html; change both together."
+    },
     "grant-help.html": {
       "section": "business",
       "temperature": "t-signal",
