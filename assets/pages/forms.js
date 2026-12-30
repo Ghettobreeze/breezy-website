@@ -10,7 +10,7 @@
     turnstileSiteKey: '0x4AAAAAAGgMYpIOObWiHVRg',
     maxFiles: 3,
     maxBytes: 10 * 1024 * 1024,
-    version: '5'
+    version: '6'
   };
 
   var EXT = { pdf: 'pdf', docx: 'docx', jpg: 'jpg', jpeg: 'jpg', png: 'png' };
