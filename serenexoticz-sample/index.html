@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SerenExoticz Website Sample | Breezy Career Services</title>
+<meta name="description" content="A sample website made by Breezy Career Services: home-cooked plates in the south suburbs, plus the End of Year Raffle.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Breezy Career Services">
+<meta property="og:url" content="https://breezycareerservices.com/serenexoticz-sample/">
+<meta property="og:title" content="SerenExoticz Website Sample | Breezy Career Services">
+<meta property="og:description" content="A sample website made by Breezy Career Services: home-cooked plates in the south suburbs, plus the End of Year Raffle.">
+<meta property="og:image" content="https://breezycareerservices.com/serenexoticz-sample/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SerenExoticz sample website by Breezy Career Services">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;0,600;1,800;1,900&family=Kaushan+Script&display=swap">
+<style>
+:root{--ink:#fff;--soft:#d5dcf5;--blue:#1747e0;--deep:#071445;--gold:#ffd02e;--paper:#f6dfa6;--brown:#2a1804}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{color-scheme:dark;margin:0;background:#03050f;color:var(--ink);font:17px/1.55 Kanit,"Trebuchet MS",sans-serif;overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol{margin:0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{max-width:1140px;margin:auto;padding-inline:max(16px,4vw)}
+.sample{background:var(--gold);color:#1c1300;text-align:center;font-size:14px;padding:6px 16px}
+nav{position:sticky;top:0;z-index:5;background:#03050ff2;border-bottom:2px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding-inline:9px;text-decoration:none;font-weight:600}
+nav .wrap>a{font:22px "Kaushan Script",cursive;color:var(--gold);padding-left:0}
+nav a:hover{text-decoration:underline}
+.gold{font-weight:900;font-style:italic;line-height:1;color:var(--gold);background:linear-gradient(#fff3a8,#ffd02e 45%,#d98f00);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 0 #0b2aa8)}
+.script{font-family:"Kaushan Script",cursive;font-weight:400;line-height:1.15}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 24px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--gold);color:#1c1300;border:2px solid var(--gold)}
+.btn.b{background:var(--blue);color:#fff}
+.btn:hover{filter:brightness(1.12)}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(80% 90% at 50% 100%,#0b2690,#050b2c 60%,#03050f)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.top{position:relative;width:min(100%,1152px);margin:auto}
+.top img{width:100%;-webkit-mask:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000),linear-gradient(#000 95%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000),linear-gradient(#000 95%,#0000);mask-composite:intersect}
+.pitch{position:relative;text-align:center;padding:22px 16px 64px;max-width:660px;margin:auto}
+.pitch h1{font-size:clamp(34px,5.6vw,58px)}
+.pitch::before{content:'';position:absolute;inset:0 -10% 120px;background:radial-gradient(closest-side,#050b2ce6 55%,#050b2c00);z-index:-1}.pitch{z-index:0}.pitch p{margin:14px auto 22px;font-size:19px;max-width:30em}
+.pitch .btns{justify-content:center}
+.pl{position:absolute;bottom:6px;height:370px;width:auto}
+.pl.l{left:0}.pl.r{right:0}
+
+.raffle{background:linear-gradient(160deg,#1747e0,#0a2596 55%,#071445);border-block:4px solid var(--gold);padding-block:52px}
+.raffle .wrap{display:grid;grid-template-columns:5fr 6fr;gap:40px;align-items:center}
+.raffle .script{font-size:clamp(30px,4vw,44px)}
+.raffle .big{font-size:clamp(56px,8.6vw,104px);margin:6px 0 14px;line-height:.92}
+.raffle p{max-width:28em}
+.raffle .btns{margin-top:24px}
+.date{margin-top:16px;font-size:15px;color:var(--soft)}
+.scroll{background:radial-gradient(#fdeec2,#f1cf85);color:var(--brown);padding:34px clamp(22px,4vw,44px) 38px;clip-path:polygon(1% 2%,14% 0,31% 1.4%,52% 0,70% 1.6%,88% .2%,99% 1.6%,100% 17%,98.6% 34%,100% 52%,98.8% 71%,100% 87%,98.6% 99%,82% 98.4%,64% 100%,45% 98.6%,27% 100%,11% 98.6%,.6% 100%,1.6% 82%,0 66%,1.4% 47%,0 29%,1.4% 14%)}
+.scroll h2{color:#0d2fae;font-size:clamp(32px,4vw,42px);margin-bottom:12px}
+.scroll ol{list-style:none;padding:0;counter-reset:n}
+.scroll li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:10px 0;line-height:1.35}
+.scroll li::before{content:counter(n);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#0c2689;color:#fff;font-weight:800;font-style:italic;font-size:21px;border:2px solid #b67d10}
+.scroll b{font-weight:600;font-size:18px}.scroll small{display:block;font-size:15px}
+
+.plates{padding-block:56px;background:#03050f}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 32px;margin-bottom:26px}
+h2.t{font-size:clamp(36px,5vw,52px)}
+.head p{color:var(--soft);max-width:32em}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.menu article{background:var(--deep);border:2px solid #2b56ee;border-radius:20px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-content:start}
+.menu h3{font-size:23px;font-weight:600;line-height:1.2}
+.menu .gold{font-size:44px;padding-right:4px}
+.menu p{grid-column:1/-1}.menu p+p{color:var(--soft);font-size:15px}
+.also{margin-top:18px;border:2px solid var(--gold);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}
+.also h3{font-size:30px;color:var(--gold)}
+
+.order{background:linear-gradient(20deg,#0a2596,#1747e0);border-top:4px solid var(--gold);padding-block:52px}
+.order .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:44px;align-items:center}
+.order img{border:4px solid var(--gold);border-radius:28px;width:100%}
+.phone{display:inline-block;font-size:clamp(38px,6.4vw,68px);text-decoration:none;margin:10px 0 8px;white-space:nowrap;padding-right:6px}
+.order ul{padding:0;list-style:none;margin:0 0 22px}
+.order li{padding:3px 0}
+.about{margin-top:22px;color:#e8edff;max-width:38em}
+footer{background:#03050f;padding-block:26px;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+footer a{display:inline-block;padding-block:8px}
+@media(max-width:800px){
+ .raffle .wrap,.menu{grid-template-columns:minmax(0,1fr)}
+ .pitch{padding-bottom:196px}
+ .pl{height:210px;bottom:-6px}
+ .order .wrap{grid-template-columns:minmax(0,1fr);gap:24px}.order img{width:180px}
+}
+@media(max-width:480px){.top{width:112%;margin-left:-6%}nav a{font-size:15px;padding-inline:6px}nav .wrap>a{font-size:19px}.pitch .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE made by Breezy Career Services. Not SerenExoticz's official website. Details to be confirmed. Expires January 31, 2027.</div>
+<nav aria-label="Main"><div class="wrap"><a href="#home">SerenExoticz</a><div><a href="#raffle">Raffle</a><a href="#plates">Plates</a><a href="#order">Order</a></div></div></nav>
+
+<header class="hero" id="home">
+<canvas aria-hidden="true"></canvas>
+<div class="top"><img src="img/top.jpg" width="1152" height="292" alt="SerenExoticz. Where Heart Is Home"></div>
+<img class="pl l" src="img/plate-l.webp" alt=""><img class="pl r" src="img/plate-r.webp" alt="">
+<div class="pitch">
+<h1 class="gold">Home-cooked plates in the south suburbs</h1>
+<p>Jerk pasta, rib tips, eggrolls and wings from Chef Jack's kitchen. New menus go up weekly.</p>
+<div class="btns"><a class="btn" href="#order">Order a plate</a><a class="btn b" href="#raffle">Enter the raffle</a></div>
+</div>
+</header>
+
+<main>
+<section class="raffle" id="raffle"><div class="wrap">
+<div>
+<p class="script">End of Year Raffle</p>
+<h2 class="gold big">2 free plates</h2>
+<p>One lucky winner gets two free plates of any choice of the year. Follow the rules, spread the love and get entered.</p>
+<div class="btns"><a class="btn" href="https://www.facebook.com/share/p/1Eov69zsri/">Go to the raffle post</a></div>
+<p class="date">Drawing date: to be confirmed with SerenExoticz</p>
+</div>
+<div class="scroll">
+<h2 class="script">Here's the rules</h2>
+<ol>
+<li><div><b>Follow SerenExoticz</b><small>On both <a href="https://www.instagram.com/serenexoticz/">Instagram</a> and <a href="https://www.facebook.com/jacquelynross25">Facebook</a></small></div></li>
+<li><div><b>Like and share at least 3 posts</b><small>Need to know the love is real</small></div></li>
+<li><div><b>Share to a friend or family member</b><small>This helps you in the end</small></div></li>
+<li><div><b>Comment "Let's Eat" and tag SerenExoticz</b><small>That's how you get added to the raffle</small></div></li>
+</ol>
+</div>
+</div></section>
+
+<section class="plates" id="plates"><div class="wrap">
+<div class="head"><h2 class="gold t">Past plates</h2><p>The menu changes week to week. These are plates and prices from past menus, so check what's cooking before you order.</p></div>
+<div class="menu">
+<article><h3>Jerk steak and chicken pasta</h3><span class="gold">$25</span><p>With jerk eggrolls, garlic bread, sauce and a drink.</p><p>All chicken or all steak if you like. Add shrimp for $5.</p></article>
+<article><h3>Philly steak eggrolls and wings</h3><span class="gold">$20</span><p>With loaded fries and a drink. Sauce for the eggrolls, ranch for the wings.</p><p>Garlic parmesan, hot honey lemon pepper or wet lemon pepper.</p></article>
+<article><h3>Barbecue rib tips</h3><span class="gold">$20</span><p>With mostaccioli, green beans and dinner rolls.</p><p>$25 with delivery.</p></article>
+<article><h3>Soul food plate</h3><span class="gold">$20</span><p>Grilled chicken, mostaccioli, green beans and garlic bread.</p><p>$25 with delivery.</p></article>
+</div>
+<div class="also"><div><h3 class="script">Feeding a crowd?</h3><p>Ask about catering, munchie boxes and exotic specials.</p></div><a class="btn b" href="https://www.instagram.com/serenexoticz/">Message on Instagram</a></div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap">
+<img src="img/chef.jpg" width="540" height="660" alt="Cartoon chef in a white hat giving the chef's kiss sign">
+<div>
+<h2 class="script" style="font-size:clamp(32px,4.4vw,46px)">Let's eat! Call to order</h2>
+<a class="gold phone" href="tel:+17089256337">(708) 925-6337</a>
+<ul><li>Pickup or delivery around Chicago's south suburbs</li><li>Cash or Zelle</li></ul>
+<div class="btns"><a class="btn" href="tel:+17089256337">Call to order</a><a class="btn b" href="https://www.instagram.com/serenexoticz/">See the latest menu</a></div>
+<p class="about">Cooking has been Chef Jack's passion since childhood, growing up in the kitchen with family. SerenExoticz brings that same love to every plate.</p>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span><a href="https://www.instagram.com/serenexoticz/">Instagram: @serenexoticz</a> &nbsp; <a href="https://www.facebook.com/jacquelynross25">Facebook: SerenExotic Eatz</a></span><span><a href="https://breezycareerservices.com">Sample website by Breezy Career Services</a></span></div></footer>
+<script>
+// Sample expires Jan 31, 2027
+if(Date.now()>new Date(2027,0,31,23,59)){document.body.innerHTML='<p style="padding:20vh 24px;text-align:center;font-size:22px">This sample has expired. Contact Breezy Career Services at (708) 394-7489.</p>'}
+else{
+ // Still fireworks behind the hero, placed as fractions of its size: x, y, radius, colour
+ const c=document.querySelector('canvas'),g=c.getContext('2d');
+ const B=[[.06,.5,.13,'gold'],[.94,.44,.14,'blue'],[.2,.38,.12,'blue'],[.8,.62,.12,'gold'],[.5,1.02,.12,'blue'],[.3,.97,.08,'gold'],[.7,.97,.08,'gold'],[.02,.12,.12,'blue'],[.98,.1,.12,'gold']];
+ const draw=()=>{
+  const w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio||1,2);c.width=w*d;c.height=h*d;g.scale(d,d);g.globalCompositeOperation='lighter';
+  let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+  for(const [x,y,q,k] of B){const R=q*Math.max(w,620),X=x*w,Y=y*h,rgb=k=='gold'?'255,196,60':'60,110,255';
+   for(let i=0;i<54;i++){const a=i/54*6.283+r()*.08,l=R*(.55+r()*.45),ex=X+Math.cos(a)*l,ey=Y+Math.sin(a)*l+l*.12;
+    const f=g.createLinearGradient(X,Y,ex,ey);f.addColorStop(0,`rgba(${rgb},0)`);f.addColorStop(.8,`rgba(${rgb},.5)`);f.addColorStop(1,`rgba(255,255,255,.7)`);
+    g.strokeStyle=f;g.lineWidth=1.3;g.beginPath();g.moveTo(X,Y);g.quadraticCurveTo(X+Math.cos(a)*l*.6,Y+Math.sin(a)*l*.6,ex,ey);g.stroke();
+    g.fillStyle='rgba(255,240,200,.8)';g.beginPath();g.arc(ex,ey,1.3,0,7);g.fill()}
+  }};
+ const ro=new ResizeObserver(draw);ro.observe(c);
+}
+</script>
+</body>
+</html>
