@@ -60,6 +60,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .hero .shot{order:-1;margin:0 -20px}
   .hero .shot img{max-height:470px}
   .hero .copy{margin-top:-120px;position:relative;padding-bottom:48px}
+  .hero .roles{display:inline-block;background:rgba(12,11,10,.85);padding:6px 10px;border-radius:4px;text-shadow:none}
 }
 
 /* Now playing strip */
