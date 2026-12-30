@@ -16,3 +16,32 @@
 /flyer-special.html /business#flyer-site 302
 /flyer-agreement /business#flyer-site 302
 /flyer-agreement.html /business#flyer-site 302
+
+# Pages removed 2026-12-30. Cloudflare keeps serving cached copies of deleted pages for up to 7 days;
+# these send visitors home instead. Safe to delete after 2027-01-07.
+/maryanns / 302
+/maryanns.html / 302
+/maryanns-5-signs / 302
+/maryanns-5-signs.html / 302
+/maryanns-about / 302
+/maryanns-about.html / 302
+/maryanns-careers / 302
+/maryanns-careers.html / 302
+/maryanns-companion-care-benefits / 302
+/maryanns-companion-care-benefits.html / 302
+/maryanns-contact / 302
+/maryanns-contact.html / 302
+/maryanns-disclaimer / 302
+/maryanns-disclaimer.html / 302
+/maryanns-events / 302
+/maryanns-events.html / 302
+/maryanns-gallery / 302
+/maryanns-gallery.html / 302
+/maryanns-home-care-vs-home-health / 302
+/maryanns-home-care-vs-home-health.html / 302
+/maryanns-resources / 302
+/maryanns-resources.html / 302
+/maryanns-services / 302
+/maryanns-services.html / 302
+/maryanns-testimonials / 302
+/maryanns-testimonials.html / 302
