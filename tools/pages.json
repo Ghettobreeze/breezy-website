@@ -15,6 +15,15 @@
     "disclaimer": "© 2026 Breezy Career Services LLC. Planning and career help, not legal, tax or financial advice. No one can guarantee a job offer, a spot on Google, a loan or a grant."
   },
   "pages": {
+    "blog.html": {
+      "section": "resources",
+      "temperature": "t-warm"
+    },
+    "minimum-wage-2027.html": {
+      "section": "resources",
+      "temperature": "t-warm",
+      "disclaimer": "© 2026 Breezy Career Services LLC. General information, not legal, tax or financial advice."
+    },
     "index.html": {
       "section": "home"
     },
