@@ -1,0 +1,39 @@
+{
+  "id": "check",
+  "title": "Free Business Check",
+  "tab": "Business Check",
+  "fallback": "mailto:breezycareerservices@gmail.com?subject=Free%20business%20check",
+  "done": {
+    "title": "Got it. Thank you!",
+    "body": "We'll look up your business and email you what we find within 3 business days."
+  },
+  "steps": [
+    {
+      "title": "3 quick questions",
+      "fields": [
+        {
+          "name": "business_name",
+          "label": "What's your business called?",
+          "type": "text",
+          "required": true,
+          "autocomplete": "organization"
+        },
+        {
+          "name": "area",
+          "label": "What town is it in?",
+          "type": "text",
+          "required": true,
+          "autocomplete": "address-level2"
+        },
+        {
+          "name": "email",
+          "label": "Where should we email your results?",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email",
+          "help": "Only used to send your check and follow up about it."
+        }
+      ]
+    }
+  ]
+}

@@ -33,6 +33,7 @@ NAMES = {
     "/government-contracts": "Government contracts help",
     "/open-contracts": "Open Illinois bids and contracts",
     "/start": "Start a career form",
+    "/check": "Free 3-question business check",
     "/visibility-check": "Free visibility check for your business",
     "/community": "Free community workshops",
     "/about": "About Shawn and Breezy",
@@ -61,7 +62,7 @@ NAMES = {
 }
 MERGE = {"/credit-simulator", "/illinois-grants", "/small-business-grants", "/open-contracts"}
 PAID = {"/careers", "/business", "/website-design", "/grant-help", "/government-contracts", "/start"}
-OTHER = {"/", "/about", "/privacy", "/terms", "/resources", "/community", "/visibility-check"}
+OTHER = {"/", "/about", "/privacy", "/terms", "/resources", "/community", "/check", "/visibility-check"}
 
 # hidden keywords: words people type that the page itself may not use
 KEYWORDS = {
@@ -93,6 +94,7 @@ KEYWORDS = {
     "/careers": "resume writing linkedin career coach job search help paid packages",
     "/website-design": "website web design web designer web page site builder prices cost paid help",
     "/business": "website web design google listing marketing prices",
+    "/check": "free check quick google listing business",
     "/visibility-check": "free check audit business review",
     "/community": "workshop class seminar church library bank",
     "/about": "shawn breeze contact who",

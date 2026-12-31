@@ -70,6 +70,10 @@
       "section": "careers",
       "temperature": "t-warm"
     },
+    "check.html": {
+      "section": "business",
+      "temperature": "t-signal"
+    },
     "visibility-check.html": {
       "section": "business",
       "temperature": "t-signal"
