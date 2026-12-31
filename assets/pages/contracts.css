@@ -10,6 +10,8 @@
 .oc-sources{display:grid;gap:.75rem;margin:0;padding:0;list-style:none}
 @media (min-width:860px){.oc-sources{grid-template-columns:1fr 1fr}}
 .oc-sources li{display:grid;gap:.3rem;padding:1rem 1.1rem;border:1.5px solid var(--rule);border-radius:14px;background:var(--card)}
-.oc-sources a{font-size:1.05rem;color:var(--link)}
-.oc-sources span{font-size:.95rem}
+.oc-sources li{align-content:start}
+.oc-sources h3{margin:0;font-size:1.1rem}
+.oc-sources p{margin:0;font-size:.95rem}
+.oc-sources a{color:var(--link)}
 .oc-free{margin-top:1.25rem;font-weight:600}
