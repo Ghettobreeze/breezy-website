@@ -41,7 +41,7 @@ function load() {
   let raw = null; try { raw = localStorage.getItem(KEY); } catch (e) { canSave = false; }
   try { S = clean(JSON.parse(raw)) || blank(); } catch (e) { S = blank(); }
 }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); canSave = true; } catch (e) { canSave = false; } }
+function save() { $('#toast').className = ''; try { localStorage.setItem(KEY, JSON.stringify(S)); canSave = true; } catch (e) { canSave = false; } }
 /* Each Monday the same goals start fresh, and last week's count is kept. */
 function rollWeek() {
   const w = monday(); if (S.week >= w) return;
@@ -50,16 +50,16 @@ function rollWeek() {
 }
 
 /* ---------- resume wording ---------- */
-/* First choice is the default. Only words that mean the same thing: never make the job sound bigger than it was. */
+/* First choice is the default: a stronger word only where it always means the same thing, otherwise the person's own. */
 const WORDS = {
-  'helped with': ['Assisted with', 'Supported', 'Helped with'], helped: ['Assisted', 'Supported', 'Helped'],
-  'worked with': ['Worked with', 'Worked alongside', 'Partnered with'], 'worked the': ['Operated the', 'Ran the', 'Worked the'],
-  'took care of': ['Cared for', 'Handled', 'Took care of'], 'talked to': ['Spoke with', 'Communicated with', 'Talked to'], 'talked with': ['Spoke with', 'Communicated with', 'Talked with'],
-  'was in charge of': ['Led', 'Managed', 'Was in charge of'], 'put away': ['Put away', 'Stocked', 'Organized'], 'set up': ['Set up', 'Arranged', 'Prepared'],
-  did: ['Completed', 'Handled', 'Did'], made: ['Prepared', 'Created', 'Built', 'Made'], fixed: ['Repaired', 'Resolved', 'Fixed'], watched: ['Watched', 'Looked after', 'Supervised'],
-  ran: ['Ran', 'Operated', 'Managed'], showed: ['Showed', 'Trained', 'Taught'], taught: ['Trained', 'Coached', 'Taught'], cleaned: ['Cleaned', 'Sanitized'], checked: ['Checked', 'Verified', 'Inspected'],
+  'helped with': ['Assisted with', 'Supported', 'Helped with'], helped: ['Assisted', 'Supported', 'Helped'], 'made sure': ['Made sure', 'Confirmed'],
+  'worked with': ['Worked with', 'Worked alongside'], 'worked the': ['Worked the', 'Ran the', 'Operated the'],
+  'took care of': ['Took care of', 'Cared for', 'Handled'], 'talked to': ['Spoke with', 'Communicated with', 'Talked to'], 'talked with': ['Spoke with', 'Communicated with', 'Talked with'],
+  'was in charge of': ['Was in charge of', 'Led', 'Managed'], 'put away': ['Put away', 'Stocked', 'Organized'], 'set up': ['Set up', 'Arranged', 'Prepared'],
+  did: ['Completed', 'Handled', 'Did'], made: ['Made', 'Prepared', 'Created', 'Built'], fixed: ['Fixed', 'Repaired', 'Resolved'], watched: ['Watched', 'Looked after'],
+  ran: ['Ran', 'Operated'], showed: ['Showed', 'Taught'], taught: ['Taught', 'Trained', 'Coached'], cleaned: ['Cleaned', 'Sanitized'], checked: ['Checked', 'Verified', 'Inspected'],
   used: ['Used', 'Operated'], gave: ['Provided', 'Delivered', 'Gave'], kept: ['Kept', 'Maintained'], moved: ['Moved', 'Transported'], cooked: ['Cooked', 'Prepared'], packed: ['Packed', 'Assembled'],
-  counted: ['Counted', 'Tracked'], answered: ['Answered', 'Responded to'], started: ['Started', 'Launched'], handled: ['Handled', 'Processed', 'Managed']
+  counted: ['Counted', 'Tracked'], answered: ['Answered', 'Responded to'], handled: ['Handled', 'Processed']
 };
 const PHRASES = Object.keys(WORDS).sort((a, b) => b.length - a.length);
 const STARTERS = [['Restaurant', 'took orders and ran the register'], ['Store', 'helped customers find what they needed'], ['Warehouse', 'picked and packed orders'], ['Caregiving', 'took care of an older adult at home'], ['Office', 'answered phones and set appointments'], ['Driving', 'drove a delivery route'], ['Cleaning', 'cleaned offices and restrooms'], ['Childcare', 'watched kids after school']];
@@ -67,6 +67,8 @@ const tidy = (s) => (s || '').trim().replace(/\s+/g, ' ').replace(/[.,;\s]+$/, '
 function words() {
   const duty = tidy(S.draft.duty).replace(/^i\s+/i, ''), low = duty.toLowerCase();
   const hit = PHRASES.find((p) => low === p || low.startsWith(p + ' '));
+  /* "helped customers find shoes": only "helped" fits before a second verb, so offer no swap. */
+  if (hit === 'helped' && duty.split(' ').length > 3) return { duty, hit, choices: ['Helped'] };
   return { duty, hit, choices: hit ? WORDS[hit] : [] };
 }
 function bullet() {
@@ -157,8 +159,8 @@ const V = {
   settings() {
     const n = S.goals.length + S.lines.length + S.places.length + S.jobs.length + S.scores.length;
     return `<h1>My data</h1><p>What you add stays on this phone or computer. Breezy can't see it, and it isn't sent anywhere.</p>
-    <section class="card"><h2>Save a backup</h2><p>Clearing your browser, or going a while without opening the app, can erase your list. A backup file lets you bring it back or move to a new phone.</p><p class="sm">${S.lastBackup ? 'Last backup: ' + nice(S.lastBackup, { month: 'long', day: 'numeric', year: 'numeric' }) : 'No backup yet.'} The file isn't locked, so keep it somewhere private.</p><button class="btn" data-a="backup"${n ? '' : ' disabled style="opacity:.5"'}>Download my backup</button>
-      <label>Bring back a backup<input type="file" id="restore" accept=".json,application/json" style="padding:10px"></label></section>
+    <section class="card"><h2>Save a backup</h2><p>Clearing your browser, or going a while without opening the app, can erase your list. A backup file lets you bring it back or move to a new phone.</p><p class="sm">${S.lastBackup ? 'Last backup: ' + nice(S.lastBackup, { month: 'long', day: 'numeric', year: 'numeric' }) : 'No backup yet.'} The file isn't locked, so keep it somewhere private.</p><button class="btn" data-a="backup"${n ? '' : ' disabled style="opacity:.5"'}>Save my backup</button>
+      <label>Bring back a backup<input type="file" id="restore" accept=".json,application/json" style="padding:10px"></label><small>This replaces what's in the app now.</small></section>
     <section class="card"><h2>Start over</h2><p>This erases your goals, resume lines, jobs and scores from this device.</p><button class="btn red" data-a="wipe">Erase everything</button></section>
     <p class="sm">Please don't type Social Security, account or card numbers here. The app never needs them. Read our <a href="/privacy">privacy page</a>.</p>`;
   }
@@ -167,7 +169,7 @@ const up = (k, h, p, b) => `<section class="up"><h2>${h}</h2><p>${p}</p><button 
 function say() {
   const line = bullet(), { choices } = words(), pick = choices.includes(S.draft.verb) ? S.draft.verb : choices[0];
   return `<small style="color:#DCE4EE">Your resume line</small><p class="big" aria-live="polite">${esc(line || 'Start with what you did, like "trained new staff".')}</p>
-  ${line && choices.length > 1 ? `<small>Pick the word that fits what you really did:</small><div class="chips">${choices.map((c) => `<button class="chip" data-a="verb" data-v="${c}" aria-pressed="${c === pick}">${c}</button>`).join('')}</div>` : ''}
+  ${line && choices.length > 1 ? `<small>Try another first word, if it's true for you:</small><div class="chips">${choices.map((c) => `<button class="chip" data-a="verb" data-v="${c}" aria-pressed="${c === pick}">${c}</button>`).join('')}</div>` : ''}
   <small>${!line ? 'Short and plain is fine.' : !/\d/.test(S.draft.scale + S.draft.duty) ? 'A number makes it stronger. Only use one that\'s true.' : 'Check that every word is true for you.'}</small><button class="btn gold" data-a="save-line">Save this line</button>`;
 }
 function use() {
@@ -242,12 +244,18 @@ const A = {
   'score-x'({ id }) { drop('Score removed', () => without('scores', id)); },
   offer({ k }) { const o = offers().find((x) => x.k === k), out = o.url.startsWith('http'); ask(`<div class="in"><div class="row"><h1 id="dlg-h" style="font-size:26px">${o.name}</h1><b style="font:800 26px Archivo,Arial,sans-serif;flex:none">${o.price}</b></div><p>${o.long}</p>${o.ask ? `<p>${o.ask}</p>` : ''}<p class="sm">${o.fine}</p><a class="btn gold" href="${o.url}" target="_blank" rel="noopener">${o.cta} (opens in a new tab)</a>${out ? '' : '<p class="sm">You only pay after we confirm it fits.</p>'}<button class="btn pale" data-a="close">Keep using the free tools</button></div>`); },
   async install() { const p = prompt; prompt = null; if (p) { p.prompt(); await p.userChoice; } draw(); },
-  backup() {
-    S.lastBackup = today(); const u = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' }));
-    const a = document.createElement('a'); a.href = u; a.download = `breezy-backup-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 10000); commit();
+  async backup() {
+    const name = `breezy-backup-${today()}.json`, was = S.lastBackup; S.lastBackup = today();
+    const file = new File([JSON.stringify(S)], name, { type: 'application/json' });
+    try {
+      /* Home screen apps on iPhone don't reliably save downloads, so use the phone's own share sheet there. */
+      if (/iPhone|iPad/.test(navigator.userAgent) && navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file] });
+      else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000); }
+      commit(); toast('Backup ready. Check that the file saved.');
+    } catch (e) { S.lastBackup = was; toast('No backup was saved'); }
   },
   wipe() { ask('<div class="in"><h2 id="dlg-h">Erase everything?</h2><p>This can\'t be undone unless you saved a backup.</p><button class="btn red" data-a="wipe-yes">Yes, erase it</button><button class="btn pale" data-a="close">Keep my data</button></div>'); },
-  'wipe-yes'() { dlg.close(); try { localStorage.removeItem(KEY); } catch (e) {} S = blank(); draw(); toast('Everything on this device was erased'); }
+  'wipe-yes'() { dlg.close(); try { localStorage.removeItem(KEY); } catch (e) {} S = blank(); draw(); toast('Your app data was erased'); }
 };
 const F = {
   goal(d) { const text = d.text.trim(); if (text) S.goals.push({ id: uid(), text, done: false }); commit(); },
@@ -257,7 +265,7 @@ const F = {
     const old = S.scores.find((x) => x.date === d.date); if (old) old.score = n; else S.scores.push({ id: uid(), date: d.date, score: n });
     S.scores.sort((a, b) => a.date < b.date ? -1 : 1); document.activeElement.blur(); commit(); toast(old ? 'Updated the score for that day' : 'Score logged');
   },
-  line(d, f) { const l = by(S.lines, f.dataset.id), t = d.text.trim(); if (!t) return; l.text = t; l.place = d.place; dlg.close(); commit(); },
+  line(d, f) { const l = by(S.lines, f.dataset.id), t = d.text.trim(); if (!t || !l) return dlg.close(); l.text = t; l.place = d.place; dlg.close(); commit(); },
   place(d, f) { const t = d.title.trim(); if (!t) return; let p = by(S.places, f.dataset.id); if (!p) { p = { id: uid() }; S.places.push(p); S.draft.place = p.id; } p.title = t; p.dates = d.dates.trim(); dlg.close(); commit(); },
   job(d, f) { const t = d.title.trim(); if (!t) return; let j = by(S.jobs, f.dataset.id); if (!j) { j = { id: uid() }; S.jobs.push(j); } Object.assign(j, { title: t, company: d.company.trim(), status: d.status, applied: d.applied || (d.status === 'sent' ? today() : ''), follow: d.follow, note: d.note.trim() }); dlg.close(); commit(); }
 };
@@ -279,7 +287,7 @@ document.addEventListener('change', async (e) => {
   }
 });
 addEventListener('hashchange', route);
-addEventListener('storage', (e) => { if (e.key === KEY || e.key === null) { load(); if (!dlg.open) draw(); } });
+addEventListener('storage', (e) => { if (e.key === KEY || e.key === null) { load(); if (dlg.open) dlg.close(); draw(); toast('Updated in another tab'); } });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { const w = S.week; rollWeek(); if (S.week !== w && !dlg.open) draw(); } });
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); prompt = e; if (tab === 'home' && !dlg.open) draw(); });
 load(); route();
