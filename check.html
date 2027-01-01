@@ -37,6 +37,17 @@
 .ck .fm-hero .hero__title{font-size:clamp(1.9rem,4.6vw,3rem);max-width:none}
 .ck .hero__lede{max-width:44rem;margin:0}
 .ck .bf-count,.ck .bf-bar{display:none}
+/* Fallback fonts sized to match: no jump when the real ones load */
+@font-face{font-family:"Inter Fit";src:local("Arial"),local("Liberation Sans"),local("Roboto");size-adjust:107.12%;ascent-override:90.44%;descent-override:22.52%;unicode-range:U+20-2026;font-weight:400 500}
+@font-face{font-family:"Inter Fit";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:107.12%;ascent-override:90.44%;descent-override:22.52%;unicode-range:U+20-2026;font-weight:600 800}
+@font-face{font-family:"Archivo Fit";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:103.67%;ascent-override:84.69%;descent-override:20.26%;unicode-range:U+20-2026;font-weight:600 900;font-stretch:100%}
+@font-face{font-family:"Archivo Fit";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:111%;ascent-override:79.1%;descent-override:18.92%;unicode-range:U+20-2026;font-weight:600 900;font-stretch:108%}
+@font-face{font-family:"Archivo Fit";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:128.18%;ascent-override:68.5%;descent-override:16.38%;unicode-range:U+20-2026;font-weight:600 900;font-stretch:125%}
+:root{--font-head:"Archivo","Archivo Fit","Inter",system-ui,sans-serif;--font-body:"Inter","Inter Fit",system-ui,-apple-system,"Segoe UI",sans-serif}
+/* Hold the form's space until it loads, so nothing below jumps */
+.js .ck [data-bform]:has([data-bform-app]:empty){min-height:743px}
+@media(max-width:375px){.js .ck [data-bform]:has([data-bform-app]:empty){min-height:763px}}
+@media(min-width:600px){.js .ck [data-bform]:has([data-bform-app]:empty){min-height:715px}}
 .ck-after{max-width:44rem;margin:2rem auto 0}
 .ck-after h2{font-size:1.5rem;margin-bottom:.75rem}
 .ck-after ol+p{margin-top:1.25rem}
