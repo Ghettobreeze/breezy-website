@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Check: Can Customers Find Your Business? | Breezy Career Services</title>
-<meta name="description" content="Answer 3 quick questions. We check how your business shows up on Google and email you what's costing you calls. Free, no obligation.">
+<meta name="description" content="Type your business name and town to see what's missing from your Google listing and website. Free, no email needed.">
 <link rel="canonical" href="https://breezycareerservices.com/check">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Breezy Career Services">
 <meta property="og:title" content="Free Check: Can Customers Find Your Business? | Breezy Career Services">
-<meta property="og:description" content="Answer 3 quick questions. We check how your business shows up on Google and email you what's costing you calls. Free, no obligation.">
+<meta property="og:description" content="Type your business name and town to see what's missing from your Google listing and website. Free, no email needed.">
 <meta property="og:url" content="https://breezycareerservices.com/check">
 <meta property="og:image" content="https://breezycareerservices.com/og/visibility-check.png">
 <meta property="og:image:width" content="1200">
@@ -44,10 +44,15 @@
 @font-face{font-family:"Archivo Fit";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:111%;ascent-override:79.1%;descent-override:18.92%;unicode-range:U+20-2026;font-weight:600 900;font-stretch:108%}
 @font-face{font-family:"Archivo Fit";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:128.18%;ascent-override:68.5%;descent-override:16.38%;unicode-range:U+20-2026;font-weight:600 900;font-stretch:125%}
 :root{--font-head:"Archivo","Archivo Fit","Inter",system-ui,sans-serif;--font-body:"Inter","Inter Fit",system-ui,-apple-system,"Segoe UI",sans-serif}
-/* Hold the form's space until it loads, so nothing below jumps */
-.js .ck [data-bform]:has([data-bform-app]:empty){min-height:743px}
-@media(max-width:375px){.js .ck [data-bform]:has([data-bform-app]:empty){min-height:763px}}
-@media(min-width:600px){.js .ck [data-bform]:has([data-bform-app]:empty){min-height:715px}}
+.ic-card{display:grid;gap:1.1rem;padding:clamp(1.25rem,1rem + 1.5vw,2rem);border-radius:var(--r-lg);background:var(--white);border:1px solid var(--line);color:var(--ink)}
+.ic-card label{display:grid;gap:.4rem;font-weight:600}.ic-card input{font:inherit;font-weight:400;min-height:52px;padding:.6rem .9rem;border:1.5px solid #6b7785;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.ic-card input:focus-visible{outline:3px solid var(--navy-800);outline-offset:2px}.ic-note{margin:0;color:var(--ink-2);font-size:.92rem}.ic-err{margin:0;color:#a11212;font-weight:600}
+#ic-out{margin-top:1.5rem;color:var(--ink);outline:0;display:grid;gap:1.25rem}#ic-out[hidden]{display:none}#ic-out h2{font-size:1.6rem;color:var(--navy-800);font-stretch:108%}
+.ic-who{margin:.35rem 0 0;color:var(--ink-2)}.ic-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.ic-list li{display:grid;grid-template-columns:auto 1fr;gap:.25rem .75rem;padding:.9rem 1rem;background:var(--white);border:1px solid var(--line);border-radius:12px}
+.ic-list b{font-weight:600}.ic-list p{grid-column:2;margin:0;color:var(--ink-2)}.ic-tag{font-weight:700;font-size:.85rem;min-width:2.6rem;padding:.15rem .5rem;border-radius:6px;text-align:center;align-self:start;background:#e2f3e8;color:#14532d}.ic-bad .ic-tag{background:#fde8d4;color:#7a3300}
+.ic-more{padding:1.25rem;border-radius:12px;background:var(--navy-800);color:#fff}.ic-more h3{color:#fff;margin:0 0 .5rem;font-size:1.2rem}.ic-more .btn{margin-top:1rem}
+.js .ck #full{display:none}.js .ck #full.is-open{display:block;margin-top:1.5rem}#full,#ic-out{scroll-margin-top:5rem}.no-js .ck #ic{display:none}
 .ck-after{max-width:44rem;margin:2rem auto 0}
 .ck-after h2{font-size:1.5rem;margin-bottom:.75rem}
 .ck-after ol+p{margin-top:1.25rem}
@@ -86,12 +91,21 @@
 <div class="hero__copy">
 <p class="eyebrow">Free business check</p>
 <h1 class="hero__title">Can customers find your business?</h1>
-<p class="hero__lede">Answer 3 quick questions. We'll look you up the way a customer would and email you what's costing you calls. It's free.</p>
+<p class="hero__lede">Type your business name and town. You'll see what's missing from your Google listing and website in a few seconds. It's free.</p>
 </div>
 </div>
 </section>
 <section class="section section--paper fm-body" id="form" aria-label="Free business check form">
 <div class="wrap wrap--narrow">
+<form class="ic-card" id="ic" novalidate>
+<label>What's your business called?<input name="name" autocomplete="organization" maxlength="80" required></label>
+<label>What town is it in?<input name="town" autocomplete="address-level2" maxlength="60" required></label>
+<p class="ic-err" role="alert" hidden></p>
+<button class="btn btn--dark btn--lg" type="submit">Check my business</button>
+<p class="ic-note">Free. No email needed. We look you up on <span translate="no">Google Maps</span> and don't save what you type. See our <a href="/privacy">privacy policy</a>.</p>
+</form>
+<div id="ic-out" aria-live="polite" tabindex="-1" hidden></div>
+<div id="full">
 <div class="bf" data-bform="check">
 <div class="bf-fallback">
 <h2>3 quick questions</h2>
@@ -100,11 +114,12 @@
 </div>
 <div data-bform-app></div>
 </div>
+</div>
 <div class="ck-after">
-<h2>What happens next</h2>
+<h2>What we check</h2>
 <ol>
-<li>We check your Google listing, reviews and website, if you have one.</li>
-<li>Within 3 business days, we email you a short list of what to fix.</li>
+<li>Your Google listing: phone, hours, website link and reviews.</li>
+<li>Your website: does it open, is it secure, does it work on a phone.</li>
 <li>Fix it yourself or ask us for a price. There's no obligation.</li>
 </ol>
 <p>Rather talk?</p>
@@ -113,6 +128,26 @@
 </div>
 </section>
 </main>
+<script>
+(function(){var f=document.getElementById('ic'),o=document.getElementById('ic-out'),e=f.querySelector('.ic-err'),b=f.querySelector('button');
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+function openFull(v){v.preventDefault();var d=document.getElementById('full');d.classList.add('is-open');[['business_name','name'],['area','town']].forEach(function(p){var i=d.querySelector('[name='+p[0]+']');if(i&&!i.value){i.value=f.elements[p[1]].value.trim();i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}))}});
+d.scrollIntoView({block:'start'});var m=d.querySelector('[name=email]');if(m)m.focus({preventScroll:true})}
+function more(h,p){var m=el('div','ic-more');m.append(el('h3','',h),el('p','',p));var a=el('a','btn btn--primary','Get the full check by email');a.href='#full';a.addEventListener('click',openFull);m.append(a);return m}
+function show(d){o.textContent='';var h=el('div');
+if(d.status==='found'){var bad=d.checks.filter(function(c){return !c.ok}),good=d.checks.filter(function(c){return c.ok});
+h.append(el('h2','',bad.length?bad.length+(bad.length>1?' things':' thing')+' to fix':'The basics look good'));
+var w=el('p','ic-who',d.place.name+', '+d.place.address.replace(', USA','')+(d.place.rating?'. Rated '+d.place.rating+' from '+d.place.reviews+' reviews':'')+'. ');var g=el('a','','Google Maps');g.href=d.place.maps;g.target='_blank';g.rel='noopener';g.translate=false;g.style.whiteSpace='nowrap';w.append(g);h.append(w);o.append(h);
+var u=el('ul','ic-list');bad.concat(good).forEach(function(c){var l=el('li',c.ok?'':'ic-bad');l.append(el('span','ic-tag',c.ok?'Good':'Fix'),el('b','',c.title));if(c.fix)l.append(el('p','',c.fix));u.append(l)});o.append(u);
+o.append(more('Want us to look closer?','A person checks where you show up in searches, your categories, photos and wrong details. Results in 3 business days. Not your business above? Ask for the full check and we will find it.'))}
+else if(d.status==='not_found'){h.append(el('h2','',"We couldn't find you on Google Maps"));o.append(h,more('Customers may have the same trouble','You may not have a listing yet, or it may be under another name. Check the spelling, or have us look by hand.'))}
+else if(d.status==='slow'){h.append(el('h2','','That was a lot of checks'));o.append(h,more('Give it 10 minutes, then try again','Or leave your email and we will check by hand.'))}
+else{h.append(el('h2','',"Instant results aren't working right now"));o.append(h,more('We can still check by hand','Leave your email and we will send what we find within 3 business days.'))}
+o.hidden=false;o.focus({preventScroll:true});o.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+f.addEventListener('submit',function(v){v.preventDefault();var n=f.elements.name.value.trim(),t=f.elements.town.value.trim();e.hidden=true;
+if(n.length<2||t.length<2){e.textContent='Add your business name and town.';e.hidden=false;(n.length<2?f.elements.name:f.elements.town).focus();return}
+b.disabled=true;b.textContent='Checking...';fetch('/api/instant-check',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name:n,town:t})}).then(function(r){return r.json()}).then(show).catch(function(){show({})}).finally(function(){b.disabled=false;b.textContent='Check my business'})})})();
+</script>
 <!-- @footer -->
 <footer class="site-footer">
 <div class="wrap site-footer__grid">
