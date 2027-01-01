@@ -5,6 +5,11 @@
 @media (max-width:55.99em){.home-hero .hero__art{max-width:420px;order:-1;margin-bottom:-.5rem}}
 @media (max-width:39.99em){.home-hero .hero__art{display:none}}
 .home-hero .pathfinder{margin-top:var(--s-2)}
+.home-path__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem}
+.home-path__skip{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;color:var(--fg);font-size:.92rem;font-weight:600;text-decoration:underline;text-underline-offset:.2em}
+.home-hero .pathfinder__options[hidden],.pathfinder:has([data-pf-options][hidden]) .home-path__head .pathfinder__q{display:none}
+.home-path__skip{margin-left:auto}
+@media (max-width:39.99em){.home-hero .pathfinder{margin-top:0;gap:var(--s-2)}}
 @media (min-width:56em){.home-hero .home-art{align-self:start;margin-top:4.5rem}}
 .home-art{position:relative;padding:2.2rem 1.6rem 2.6rem 1.2rem}
 .home-art__scene svg{display:block;width:100%;height:auto;overflow:visible}
