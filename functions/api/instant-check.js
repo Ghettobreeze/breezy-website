@@ -28,8 +28,8 @@ export async function siteChecks(url, get = fetch) {
     const h = await head(r), safe = new URL(r.url || u).protocol === 'https:';
     return [
       { ok: safe, title: safe ? 'Your website opens securely' : 'Your website shows as "Not secure"', fix: safe ? '' : 'Ask your web host to turn on https.' },
-      ...(/name=["']?viewport/i.test(h) ? [{ ok: true, title: 'Your website is set up for phones' }] : [{ ok: false, title: "Your website may not be set up for phones", fix: 'Open it on your phone. If you have to zoom to read it, it needs work.' }]),
-      ...(/href=["']?tel:/i.test(h) ? [{ ok: true, title: 'People can tap to call from your home page' }] : [{ ok: false, title: "We didn't see a tap-to-call number on your home page", fix: 'Put your phone number at the top as a link people can tap.' }]),
+      ...(/name=["']?viewport/i.test(h) ? [{ ok: true, title: 'Your website is set up for phones' }] : [{ ok: false, maybe: true, title: "Your website may not be set up for phones", fix: 'Open it on your phone. If you have to zoom to read it, it needs work.' }]),
+      ...(/href=["']?tel:/i.test(h) ? [{ ok: true, title: 'People can tap to call from your home page' }] : [{ ok: false, maybe: true, title: "We didn't see a tap-to-call number on your home page", fix: 'Put your phone number at the top as a link people can tap.' }]),
     ];
   } catch { return [{ ok: false, title: "Your website didn't open for us", fix: 'Open it on your phone. If it fails there too, customers are seeing the same thing.' }]; }
 }
@@ -62,11 +62,13 @@ export async function check(req, env) {
   try {
     const r = await fetch(env.PLACES_URL || 'https://places.googleapis.com/v1/places:searchText', {
       method: 'POST', signal: AbortSignal.timeout(6000), headers: { 'content-type': 'application/json', 'x-goog-api-key': env.PLACES_KEY, 'x-goog-fieldmask': FIELDS },
-      body: JSON.stringify({ textQuery: `${name}, ${town}`, regionCode: 'US', pageSize: 3 }) });
+      body: JSON.stringify({ textQuery: `${name}, ${town}`, regionCode: 'US', pageSize: 5, includePureServiceAreaBusinesses: true,
+        // without this nudge toward the south suburbs, Google leaves out businesses that hide their address
+        locationBias: { circle: { center: { latitude: 41.557, longitude: -87.666 }, radius: 50000 } } }) });
     if (!r.ok) return json({ status: 'busy' }, 200, origin); // over the free limit or Google is down: page falls back to the email form
     const p = ((await r.json()).places || []).find((x) => sameBusiness(name, x.displayName?.text));
     if (!p) return json({ status: 'not_found' }, 200, origin);
-    return json({ status: 'found', place: { name: p.displayName.text, address: p.formattedAddress, rating: p.rating, reviews: p.userRatingCount || 0, maps: p.googleMapsUri },
+    return json({ status: 'found', place: { name: p.displayName.text, address: p.formattedAddress || '', rating: p.rating, reviews: p.userRatingCount || 0, maps: p.googleMapsUri },
       checks: [...listingChecks(p), ...(p.websiteUri ? await siteChecks(p.websiteUri, env.GET || fetch) : [])] }, 200, origin);
   } catch { return json({ status: 'busy' }, 200, origin); }
 }
