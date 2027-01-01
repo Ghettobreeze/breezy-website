@@ -1,6 +1,6 @@
 {
  "_note": "Source of truth for /small-business-grants (national list). tools/build_grants.py bakes these rows into small-business-grants.html. Columns match the Illinois sheet. Research notes and source links for each row live in tools/national-grants-sources.json; re-check every row in the monthly grants check.",
- "updated": "2026-12-17",
+ "updated": "2027-01-01",
  "cols": [
   "id",
   "program",
@@ -23,12 +23,12 @@
    "National",
    "All of the U.S.",
    "Women-owned; Startups; Any industry",
-   "Women-owned businesses. Short online application (two questions) with a $15 application fee.",
-   "$15,000 grants each month; one monthly winner gets a $75,000 year-end grant; $15 fee to apply",
+   "Women 18+ whose business is at least 50% women-owned and based in the U.S. or Canada. Short online application with a $15 application fee.",
+   "Three $15,000 grants each month; three monthly winners also get a $75,000 year-end grant; $15 fee to apply",
    "Open",
    "Monthly: closes the last day of each month",
    "https://ambergrantsforwomen.com/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "business-freedom-grant",
@@ -39,10 +39,10 @@
    "Startups; Any industry; Self-employed",
    "Anyone with a for-profit business or business idea in any industry; no LLC needed. Short online application, no fee. Optional paid club membership adds bonus points, and the page carries affiliate links (bank account, LLC filing) that are not required.",
    "$1,000 (one winner per round, two rounds a year)",
-   "Open",
-   "Final deadline Dec 31, 2026, 11:59 PM ET; winner announced Jan 15, 2027",
+   "Closed for now",
+   "Last round closed December 31, 2026. Watch for the next one.",
    "https://businessfreedomgrant.com/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-diamond-challenge",
@@ -56,7 +56,7 @@
    "Open",
    "Submissions due January 14, 2027, 5 p.m. Eastern",
    "https://diamondchallenge.org/competition/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "do-good-x-pre-accelerator",
@@ -70,7 +70,7 @@
    "Open",
    "Jan 29, 2027 (program runs March to May 2027)",
    "https://dogoodx.org/pre-accelerator",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fashion-trust-us-awards",
@@ -84,7 +84,7 @@
    "Open",
    "No deadline posted; finalists named Feb 2027",
    "https://fashiontrustus.com/apply",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fact-fund-a-farmer",
@@ -98,7 +98,7 @@
    "Open",
    "Systems grants close Jan 10, 2027; Welfare grants close when 300 applications arrive",
    "https://foodanimalconcernstrust.org/grants",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-galaxy-grant",
@@ -112,7 +112,7 @@
    "Open",
    "January 31, 2027; winners announced the week after",
    "https://galaxyofstars.org/galaxy-grants/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "hey-helen-grant",
@@ -124,9 +124,9 @@
    "Women (nonbinary founders also welcome) who own at least 50% of a U.S. for-profit business with under $1M in yearly revenue; pre-revenue is OK. Must be a U.S. legal resident 18+ with a U.S. business bank account. $15 application fee; one application covers 12 monthly rounds.",
    "$10,000 a month to one founder; $15 fee to apply",
    "Open",
-   "Monthly; next Dec 31, 2026, 11:59 PM ET (in 2027, the last weekday of each month)",
+   "Monthly; next Jan 29, 2027, 11:59 PM ET (in 2027, the last weekday of each month)",
    "https://visionaries.co/helen-grant",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-ifw-honeycomb-celebration-grant",
@@ -135,12 +135,12 @@
    "National",
    "All of the U.S.",
    "Any industry; Startups; Women-owned",
-   "Small business owners in any industry, location or stage, including storefront, online, product, service and creative businesses.",
-   "$5,000",
+   "U.S.-based business owners 18+ who own at least 50% of the business, any industry or stage (pre-revenue OK). One-time $5 application fee.",
+   "$5,000 (one winner); $5 fee to apply",
    "Open",
    "January 15, 2027, 11:59 pm Eastern",
-   "https://ifundwomen.com/grants",
-   "2026-12-08"
+   "https://www.ifundwomen.com/grants/ifw-honeycomb-celebration-grant",
+   "2027-01-01"
   ],
   [
    "ifw-startup-accelerator-grant",
@@ -154,7 +154,7 @@
    "Open",
    "Jan 31, 2027, 11:59 PM ET; new rounds about every 8 weeks",
    "https://www.ifundwomen.com/grants/startup-accelerator-grant",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "kickstarter-culture-fund",
@@ -165,10 +165,10 @@
    "Arts and creative",
    "Creators 18+ running a Kickstarter campaign in art, photography, dance, theater, film, fashion or music (live or in draft). Apply by form; reviewed on a rolling basis. Money is pledged to your campaign.",
    "At least $1,000 pledged to your campaign ($1M fund total)",
-   "Open",
-   "Your campaign must launch by Dec 31, 2026",
+   "Closed for now",
+   "Last round closed December 31, 2026. Watch for the next one.",
    "https://landing.kickstarter.com/culture-fund",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "microsoft-imagine-cup",
@@ -182,7 +182,7 @@
    "Open",
    "Feb 28, 2027, 11:59 PM CST",
    "https://imaginecup.microsoft.com/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-nasa-sbir",
@@ -196,7 +196,7 @@
    "Open",
    "Proposals due January 20, 2027, 5:00 p.m. Eastern",
    "https://www.nasa.gov/sbir_sttr/nasa-sbir-sttr-program-program-year-2026-information-hub/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-fsa-organic-cost-share",
@@ -208,9 +208,9 @@
    "Certified organic farmers and food handlers or processors who paid certification fees in 2025 or 2026.",
    "Pays back 75% of certification costs, up to $750 for each type of certification (crops, wild crops, livestock, processing/handling, state fees).",
    "Open",
-   "December 31, 2026 (covers both 2025 and 2026). First come, first served.",
-   "https://www.fsa.usda.gov/news-events/news/07-02-2026/usda-helps-organic-producers-certification-costs",
-   "2026-12-08"
+   "March 31, 2027 (deadline extended; covers both 2025 and 2026). First come, first served until money runs out.",
+   "https://www.fsa.usda.gov/resources/income-support/organic-certification-cost-share-program-occsp",
+   "2027-01-01"
   ],
   [
    "rauschenberg-medical-emergency",
@@ -224,7 +224,7 @@
    "Open",
    "Cycle 40 closes Jan 12, 2027 (5pm ET); next cycles Feb 16-Mar 16 and Apr 13-May 11, 2027",
    "https://nyfa.org/awards-grants/rauschenberg-medical-emergency-grants/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-rice-business-plan-competition",
@@ -238,7 +238,7 @@
    "Open",
    "Applications close January 29, 2027 (competition Apr 8-10, 2027)",
    "https://rbpc.rice.edu/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "runnin-down-a-dream-grant",
@@ -248,11 +248,11 @@
    "All of the U.S.",
    "Any industry; Startups; Self-employed",
    "U.S. residents 18+ who have read Bill Gurley's book Runnin' Down a Dream and are actively working toward a goal that $5,000 would help. Take a short online assessment first; strong fits are invited to apply. No fee listed. Not limited to businesses.",
-   "$5,000 unrestricted cash (some recipients can get a second grant)",
+   "$5,000 (some recipients can get a second grant)",
    "Open",
    "Cohort 2 deadline Jan 31, 2027 (grants expected spring 2027); a fall cohort runs Apr 1 to Jul 31",
    "https://rdad.org/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "secretsos-small-business-grant",
@@ -264,9 +264,9 @@
    "Owners 21+ with an active, registered business in a U.S. state or territory. New application each quarter; $15 fee (no waivers).",
    "$2,500, one winner each quarter; $15 fee to apply",
    "Open",
-   "Dec 31, 2026, 11:59 PM CT (then Mar 31, Jun 30, Sep 30)",
+   "Mar 31, 2027, 11:59 PM CT (then Jun 30, Sep 30, Dec 31)",
    "https://secretsos.com/grants/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "adiq-cares-grant",
@@ -275,12 +275,12 @@
    "National",
    "All of the U.S.",
    "Any industry",
-   "Any U.S.-based small business; you don't need to be an AdIQ client. Free application form, reviewed by hand; strong applicants roll into the next quarter.",
+   "Active AdIQ customers in the U.S. (apply with the email on your AdIQ account; others can nominate a customer). Free application form, reviewed by hand; strong applicants roll into the next quarter.",
    "$2,500, one grant each quarter",
    "Rolling",
    "Apply any time; winners picked in March, June, September and December",
-   "https://front.adiq.com/adiq-cares.html",
-   "2026-12-17"
+   "https://www.adiq.com/adiq-cares.html",
+   "2027-01-01"
   ],
   [
    "musicians-foundation-grant",
@@ -294,7 +294,7 @@
    "Rolling",
    "Year-round",
    "https://www.musiciansfoundation.org/apply",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fca-emergency-grants",
@@ -308,7 +308,7 @@
    "Rolling",
    "Year-round; apply 8-10 weeks before your presentation date",
    "https://www.foundationforcontemporaryarts.org/grants/emergency-grants",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "cerf-emergency-relief",
@@ -317,12 +317,12 @@
    "National",
    "U.S., U.S. territories, Tribal Nations",
    "Emergency relief; Arts and creative; Self-employed",
-   "Emergency relief for people, not a business grant: it helps an artist recover from a personal emergency and pay bills. Craft artists 18+ who make handmade 3D work, have lived and worked in the U.S. 2+ years, and had a disruptive emergency in the last 90 days. Free; ID check required.",
-   "$1,000 one-time (page also mentions $3,000; check)",
+   "Emergency relief for people, not a business grant: it helps an artist recover from a personal emergency and pay bills. Craft artists 18+ who make handmade 3D work, have lived and worked in the U.S. 2+ years, had a disruptive emergency in the last 90 days, and have not had a CERF+ emergency relief grant before. Free; ID check required.",
+   "$1,000 one-time",
    "Rolling",
    "Opens each quarter until that quarter's money runs out",
    "https://cerfplus.org/grants/emergency-relief/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-prize-competitions",
@@ -331,12 +331,12 @@
    "National",
    "All of the U.S. (rules differ by challenge)",
    "Any industry; Tech and research; Startups",
-   "Agencies post contests that pay cash for solving a problem; many are open to small businesses and individuals. Open each challenge's own page for its rules. Challenge.gov closed Mar 30, 2026; the list moved to GSA.",
+   "Agencies post contests that pay cash for solving a problem; many are open to small businesses and individuals. Open each challenge's own page for its rules. Challenge.gov now sends visitors to this GSA list.",
    "Varies by challenge (some pay hundreds of thousands to millions)",
    "Rolling",
    "Each challenge has its own deadline",
    "https://tts.gsa.gov/challenges/find-active-challenge",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "musicares-financial-assistance",
@@ -350,7 +350,7 @@
    "Rolling",
    "Year-round",
    "https://musicares.org/get-help/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "st-christopher-truckers-fund",
@@ -364,7 +364,7 @@
    "Rolling",
    "Year-round",
    "https://www.truckersfund.org/get-help/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "freed-fellowship-grant",
@@ -378,7 +378,7 @@
    "Rolling",
    "Monthly; apply by the last day of the month to be considered that month",
    "https://www.freedfellowship.com/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "pollock-krasner-grant",
@@ -392,7 +392,7 @@
    "Rolling",
    "No deadline; review takes 9-12 months",
    "https://pkf.org/how-to-apply/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-herrise-microgrant",
@@ -401,8 +401,8 @@
    "National",
    "All of the U.S.",
    "Women-owned; Minority-owned; Microbusiness",
-   "Businesses at least 51% women-owned, registered in the U.S., under $1 million in sales; aimed at under-resourced women and women of color in any industry. $15 nonrefundable fee.",
-   "One microgrant a month (amount: see official page); $15 fee to apply",
+   "Businesses at least 51% owned by women of color, registered in the U.S., under $1 million in gross revenue, any industry. $15 nonrefundable fee (check the application page).",
+   "$1,000 a month to one business; $15 fee to apply",
    "Rolling",
    "Monthly; due 11:59 pm on the last day of each month",
    "https://www.hersuitespot.com/herrise/",
@@ -415,12 +415,12 @@
    "National",
    "All of the U.S.",
    "Any industry; Microbusiness",
-   "U.S. small business owners and entrepreneurs with a clear plan for the money. Any gender. $15 nonrefundable fee.",
-   "$1,000 a month; $15 fee to apply",
+   "U.S. small business owners and entrepreneurs with a clear plan for the money. Any gender. $10 nonrefundable fee.",
+   "$1,000 a month; $10 fee to apply",
    "Rolling",
    "Monthly; no fixed closing date shown",
    "https://www.hersuitespot.com/hustlersgrant/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "nase-growth-grant",
@@ -429,12 +429,12 @@
    "National",
    "All of the U.S.",
    "Self-employed; Microbusiness; Any industry",
-   "Paid NASE members (monthly members wait 90 days). You explain the business need and how you'll use the money.",
+   "Paid NASE members in good standing (Annual, Veteran and Gold right away; monthly members wait 90 days; other levels not eligible). You explain the business need and how you'll use the money.",
    "Up to $4,000",
    "Rolling",
-   "Reviewed every quarter",
+   "No single deadline; reviewed every quarter (Jan-Mar apps reviewed in April, and so on)",
    "https://www.nase.org/become-a-member/member-benefits/business-resources/growth-grants",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-skip-grants",
@@ -443,12 +443,12 @@
    "National",
    "All of the U.S.",
    "Any industry; Startups; Self-employed",
-   "Any entrepreneur or small business owner with a free Skip account.",
-   "Usually $1,000 (range $500 to $5,000)",
+   "Entrepreneurs and small business owners with a Skip account. Instant Grants are free to enter but you must be at the live YouTube drawing; some bigger grants are only for paid Skip Plus members.",
+   "Instant Grants up to $1,000; bigger merit grants usually $5,000 to $10,000",
    "Rolling",
-   "Monthly; no set deadline",
-   "https://help.helloskip.com/en/articles/6701522-what-are-the-skip-grants",
-   "2026-12-08"
+   "Instant Grants drawn live about twice a week; each grant's deadline is on your Skip dashboard",
+   "https://help.helloskip.com/en/articles/8895627-what-are-the-types-of-grants-on-skip",
+   "2027-01-01"
   ],
   [
    "us-chamber-readiness-for-resiliency",
@@ -462,7 +462,7 @@
    "Rolling",
    "Register any time before a disaster; grants only after a qualifying disaster",
    "https://www.uschamberfoundation.org/solutions/disaster-response-and-resiliency/small-business-readiness-for-resiliency",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "sweet-relief-musicians",
@@ -475,7 +475,7 @@
    "Varies (basic living costs)",
    "Rolling",
    "Year-round, while funds last",
-   "https://sweetrelief.org/request-assistance.html",
+   "https://www.sweetrelief.org/request-assistance",
    "2026-12-17"
   ],
   [
@@ -490,7 +490,7 @@
    "Rolling",
    "Year-round, no deadline",
    "https://www.thielfellowship.org/faq",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-yippitydoo-big-idea-grant",
@@ -500,11 +500,11 @@
    "All of the U.S.",
    "Women-owned; Microbusiness; Nonprofits",
    "Women 18+ in the U.S. who own and run at least 50% of a business (separate grant every other month for women-led 501(c)(3) nonprofits). $15 nonrefundable fee; no hardship waivers.",
-   "One grant a month (amount: see official page); $15 fee to apply",
+   "$1,000 a month (women-led nonprofits: $1,000 every other month); $15 fee to apply",
    "Rolling",
    "Monthly; due 11:59 pm Pacific on the last day of each month",
    "https://www.yippitydoo.com/faq/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "chi-bmo-celebrating-women",
@@ -515,10 +515,10 @@
    "Women-owned; Growth",
    "U.S. small businesses that help women move ahead. Must meet BMO's rules on the program page.",
    "$10,000 (15 grants) plus a BMO business advisor",
-   "Opens in rounds",
-   "2026 round closed Apr 23, 2026. Watch for the next one.",
+   "Closed for now",
+   "Last round closed April 23, 2026. Watch for the next one.",
    "https://usnewsroom.bmo.com/2026-03-30-BMO-Celebrating-Women-Grant-Program-Now-Accepting-2026-Applications",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-breva-thrive-grant",
@@ -532,7 +532,7 @@
    "Opens in rounds",
    "Quarterly; dates posted before each round",
    "https://www.breva.ai/thrive-grant",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "cfda-vogue-fashion-fund",
@@ -543,10 +543,10 @@
    "Fashion; Arts and creative",
    "U.S.-based fashion designers in business 2+ years, 30 or fewer full-time staff, under $10M yearly revenue. Free.",
    "Cash awards plus mentoring (amounts not posted)",
-   "Opens in rounds",
-   "2026 round closed Apr 10, 2026; next round expected spring 2027",
+   "Closed for now",
+   "Last round closed April 10, 2026. Watch for the next one.",
    "https://cfda.com/news/apply-for-the-2026-cfda-vogue-fashion-fund-now/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "sundance-documentary-fund",
@@ -555,12 +555,12 @@
    "National",
    "U.S. and international",
    "Arts and creative",
-   "Independent feature documentaries (52+ min), budget preferably under $1.2M. No fiscal sponsor needed. Free.",
-   "Non-recoupable grants (amounts not posted)",
-   "Opens in rounds",
-   "Last window May 18-Jun 15, 2026; next window likely spring 2027",
-   "https://apply.sundance.org/prog/2027_documentary_fund_grant/",
-   "2026-12-17"
+   "Independent feature documentaries (52+ min), budget preferably under $1.2M. No fiscal sponsor needed. Free if you apply by the deadline (late fees may apply).",
+   "Non-recoupable grants: development $25,000 to $40,000; production or post-production $50,000 to $100,000",
+   "Closed for now",
+   "Last round closed June 15, 2026. Watch for the next one (next call to be announced early 2027).",
+   "https://www.sundance.org/documentary-fund/",
+   "2027-01-01"
   ],
   [
    "us-doordash-disaster-relief",
@@ -574,7 +574,7 @@
    "Opens in rounds",
    "Opens only after specific disasters; each window usually stays open 4-6 weeks",
    "https://merchants.doordash.com/en-us/about/disaster-relief-fund",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-boundless-futures-empowher",
@@ -586,9 +586,9 @@
    "Women 22+ with a revenue-earning U.S. for-profit business, more than 50% woman-owned and 5 years old or less, that works on poverty, hunger, humanitarian aid, or sustainability and the environment. Applicants self-report a credit score and agree to a background check. Apply free on Submittable.",
    "Amount varies (see official page); paid as reimbursements for business costs",
    "Opens in rounds",
-   "Review cycles through the year; see the application page for the current cutoff",
+   "Cycles open during the year (fall 2026 opened November 1; next opens February 1, 2027). See the application page for the current cutoff.",
    "https://theboundlessfuturesfoundation.submittable.com/submit",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "enthuse-foundation-grants",
@@ -599,10 +599,10 @@
    "Women-owned; Retail; Food and drink",
    "Women who run an established consumer packaged goods (CPG) business full time and haven't won Enthuse funding before. Several separate grants (marketing, business tools, professional services, healthcare, retirement); you can apply to each. No fee shown.",
    "$2,500 per grant (2026 round)",
-   "Opens in rounds",
-   "2026 round closed April 27, 2026. Watch for the next one (usually spring).",
+   "Closed for now",
+   "Last round closed April 27, 2026. Watch for the next one.",
    "https://form.jotform.com/260648047698168",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "entreprenista-evolve-grant",
@@ -613,10 +613,10 @@
    "Women-owned",
    "Women-founded or women-led U.S. corporations, LLCs or LPs (not sole proprietors) with a physical U.S. address, at least $100,000 in yearly revenue and 12+ months in business. Free to enter; winner picked at random.",
    "$5,000",
-   "Opens in rounds",
-   "Quarterly rounds; last round closed November 30, 2026. Next dates: see official page.",
+   "Closed for now",
+   "Last round closed November 30, 2026. Watch for the next one.",
    "https://www.entreprenista.com/evolve-grant",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-epic-megagrants",
@@ -627,10 +627,10 @@
    "Tech and research; Startups; Self-employed",
    "Small teams, solo developers and creators working with Epic's tools (Unreal Engine, UEFN, etc.) on games, film, tools and other 3D projects. Apply online during a submission cycle; full rules are in the program FAQ.",
    "Varies (official page does not list amounts)",
-   "Opens in rounds",
-   "2026 cycles closed; 2027 dates not posted yet",
+   "Closed for now",
+   "Last round closed September 4, 2026. Watch for the next one.",
    "https://www.unrealengine.com/megagrants",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-farmer-veteran-fellowship-fund",
@@ -642,9 +642,9 @@
    "Military veterans with an honorable discharge who run a for-profit farm or ag business and have a business plan. Must be a Farmer Veteran Coalition member.",
    "$1,000 to $5,000, paid to the seller of the tools or supplies you need",
    "Opens in rounds",
-   "Opens once a year (usually January) for at least four weeks",
+   "2027 window: January 6 to February 17, 2027",
    "https://farmvetco.org/fvfellowship/",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "fed-usda-fmpp",
@@ -658,7 +658,7 @@
    "Opens in rounds",
    "FY2026 round closed June 5, 2026. FY2027 date not announced yet.",
    "https://www.ams.usda.gov/services/grants/fmpp",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "cerf-get-ready-grants",
@@ -672,7 +672,7 @@
    "Opens in rounds",
    "Opens Jan 12, 2027; closes Feb 16, 2027 (5pm ET)",
    "https://cerfplus.org/grants/get-ready-grants/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-giving-joy-grant",
@@ -681,12 +681,12 @@
    "National",
    "All of the U.S. (also open worldwide)",
    "Women-owned; Microbusiness; Nonprofits",
-   "Women 18+ in any field whose work focuses on women, girls and/or families. No fee mentioned.",
+   "Women 18+ in any field whose work focuses on women, girls and/or families. Free to apply.",
    "Up to $500",
    "Opens in rounds",
-   "2027 cycle opens April 1, 2027 (2026 windows were April and September)",
+   "Spring 2027 round: April 1 to April 30, 2027 (11:59 p.m. ET)",
    "https://givingjoygrants.org/grant-application",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "usa-boxing-grants4gyms",
@@ -695,12 +695,12 @@
    "National",
    "All of the U.S.",
    "Fitness",
-   "Boxing gyms registered with USA Boxing 3 of the last 5 years with 5+ athlete members. Free.",
+   "Boxing gyms registered with USA Boxing (2026 round: registered in 2024 and 2025) with 5+ athlete members, that did not win Grants4Gyms in the past two years. No fee mentioned.",
    "Package worth about $1,000 (memberships, event, gloves)",
-   "Opens in rounds",
-   "Last window Sept 2-8; check site for next",
+   "Closed for now",
+   "Last round closed September 17, 2026. Watch for the next one.",
    "https://www.usaboxing.org/grants4gyms",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-halstead-grant",
@@ -711,10 +711,10 @@
    "Arts and creative; Startups",
    "New jewelry designers who work mainly in silver and are starting a jewelry business.",
    "Winner: $7,500 cash plus $1,000 Halstead gift card and more. Finalists: $1,000 cash plus $250 gift card.",
-   "Opens in rounds",
-   "May 1 each year",
+   "Closed for now",
+   "Last round closed May 1, 2026. Watch for the next one.",
    "https://grant.halsteadbead.com",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "hello-alice",
@@ -739,10 +739,10 @@
    "Construction and trades; Cleaning",
    "Owners (or future owners) of home service businesses: install, repair, maintenance or mobile services (cleaning, landscaping, HVAC, plumbing, etc.). Must join Jobber's free Home Service Community Forum. No purchase needed.",
    "$250,000 total in 2026 (top award $100,000)",
-   "Opens in rounds",
-   "2026 ran Mar 4-Jun 11, 2026; 2027 dates not posted",
+   "Closed for now",
+   "Last round closed June 11, 2026. Watch for the next one.",
    "https://getjobber.com/grants",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-kitty-fund-mom-grant",
@@ -756,7 +756,7 @@
    "Opens in rounds",
    "2027: pre-registration opens January 1, 2027; application March 9 to April 13, 2027",
    "https://foundersfirstcdc.org/kitty-fund",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-usda-lfpp",
@@ -770,7 +770,7 @@
    "Opens in rounds",
    "FY2026 round closed June 5, 2026. FY2027 date not announced yet.",
    "https://www.ams.usda.gov/services/grants/lfpp",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "fed-nih-sbir-sttr",
@@ -784,7 +784,7 @@
    "Opens in rounds",
    "Standard due dates Sept 5, Jan 5 and Apr 5 each year (next: Jan 5, 2027)",
    "https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-nsf-sbir-sttr",
@@ -798,7 +798,7 @@
    "Opens in rounds",
    "Next full-proposal deadlines: Mar 4, 2027 and Jul 7, 2027 (5 p.m. local time). Project Pitch must be approved first.",
    "https://seedfund.nsf.gov/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "matter-paratus-digital-health",
@@ -810,9 +810,9 @@
    "Digital health startups with proof of concept, and university projects. Virtual program. Free.",
    "$50,000 to $200,000 per project",
    "Opens in rounds",
-   "Application portal lists Jan 15, 2027 deadline (last year's was Jan 15, 2026)",
+   "2027 application opened November 9, 2026; due January 15, 2027",
    "https://matter.health/paratus",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-founders-first-pride-grant",
@@ -826,7 +826,7 @@
    "Opens in rounds",
    "2027: pre-registration opens January 1, 2027; application April 27 to June 1, 2027",
    "https://foundersfirstcdc.org/pride-grant",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "sbir-sttr-federal",
@@ -854,7 +854,7 @@
    "Opens in rounds",
    "FY2026 period closed; each state posts its own request for proposals",
    "https://www.ams.usda.gov/services/grants/scbgp",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-sba-step-export",
@@ -868,7 +868,7 @@
    "Opens in rounds",
    "Set by each state; check your state's STEP office",
    "https://www.sba.gov/funding-programs/grants/state-trade-expansion-program-step",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-transform-business-grant",
@@ -879,10 +879,10 @@
    "Minority-owned; Disability-owned; Second chance; LGBTQ-owned; Microbusiness",
    "U.S. founders from a systemically marginalized group (for example BIPOC, disabled, formerly incarcerated, or queer/trans/nonbinary) with a social-impact business and financial need. Apply online only during short windows; no fee mentioned.",
    "$1,000 microgrant plus a year-long free business support program",
-   "Opens in rounds",
-   "2026 windows were March 9-20 and September 8-18, 2026; 2027 dates not yet posted",
+   "Closed for now",
+   "Last round closed September 18, 2026. Watch for the next one.",
    "https://www.transformgrant.org/the-grant/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-usda-vapg",
@@ -896,7 +896,7 @@
    "Opens in rounds",
    "FY2026 round closed April 22, 2026. FY2027 date not announced yet.",
    "https://www.rd.usda.gov/programs-services/business-programs/value-added-producer-grants",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-verizon-digital-ready",
@@ -910,7 +910,7 @@
    "Opens in rounds",
    "No round open now; next dates not posted. Page says grants will be given throughout 2027.",
    "https://digitalready.verizonwireless.com/funding/details",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-warrior-rising-business-showers",
@@ -919,12 +919,12 @@
    "National",
    "All of the U.S.",
    "Veteran-owned; Military spouses; Startups",
-   "Veterans, service members, military spouses and immediate family members. Founders take the free Warrior University online training, then may be invited to pitch at a Business Shower; selection is competitive and funding is not guaranteed.",
-   "Grants of up to $20,000 (per VA News)",
+   "Veterans, military spouses and immediate family members. Founders take the Warrior University live online program, then graduates may apply to pitch at an invite-only Business Shower; selection is competitive and funding is not guaranteed.",
+   "Non-dilutive grants from $2,000 to $150,000 for top finalists (no equity taken)",
    "Opens in rounds",
-   "Warrior University runs in sessions (last listed session June 2026); next dates not posted. Check the site",
+   "Warrior University runs in sessions; next dates not posted. Check the site",
    "https://warriorrising.org/programs/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-women-founders-network-fast-pitch",
@@ -938,7 +938,7 @@
    "Opens in rounds",
    "2027 applications April 1 to May 31, 2027",
    "https://www.womenfoundersnetwork.org/about-fast-pitch",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-allstate-main-street",
@@ -950,9 +950,9 @@
    "For-profit businesses with at least $25,000 in sales last year that need money and coaching. Must join a 12-week online Boost Camp.",
    "Up to 250 join Boost Camp; 100 get $20,000 grants",
    "Closed for now",
-   "2026 round ran May 11 to June 23, 2026; next round not announced",
+   "Last round closed June 23, 2026. Watch for the next one.",
    "https://helloalice.com/grants/allstate-main-street-grants-program/",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "amex-shop-small-grant",
@@ -966,7 +966,7 @@
    "Closed for now",
    "Recipients announced; next round not yet dated",
    "https://mainstreet.org/about/partner-collaborations/amex-shop-small-grant-program",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "arch-grants-startup-competition",
@@ -978,9 +978,9 @@
    "Startups willing to headquarter in the City of St. Louis for a year with most of the team living there. Free.",
    "$75,000 equity-free (+$25,000 if relocating)",
    "Closed for now",
-   "2026 window was Feb 18-Mar 31, 2026; 2027 dates not posted",
+   "Last round closed March 31, 2026. Watch for the next one.",
    "https://archgrants.org/programs/startup-competition/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-first-peoples-fund-abl",
@@ -992,9 +992,9 @@
    "Native artists 18+ living in the U.S. who are enrolled members or lineal descendants of a federally or state-recognized tribe, or Alaska Native or Native Hawaiian, and who run an art business. Not for students in degree programs or collectives. Apply online through Submittable.",
    "$10,000 fellowship plus training",
    "Closed for now",
-   "Window for the 2027 award year was June 3 to July 15, 2026; next window expected around June 2027 (not yet posted)",
+   "Last round closed July 15, 2026. Watch for the next one.",
    "https://www.firstpeoplesfund.org/programs/fellowships",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-att-small-business-contest",
@@ -1006,9 +1006,9 @@
    "Sole or majority owners of a small business with 99 or fewer workers and 1 to 5 locations. Judged on business story and community impact.",
    "$50,000 grand prize; four $5,000 runner-up prizes",
    "Closed for now",
-   "2026 contest ran May 1 to July 31, 2026; next contest not announced",
+   "Last round closed July 31, 2026. Watch for the next one.",
    "https://about.att.com/story/2026/att-small-business-contest.html",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-lee-black-kitchen-initiative",
@@ -1020,9 +1020,9 @@
    "Independently owned food businesses that carry on Black cuisine and foodways, from startups to long-running restaurants. Apply online when a round opens.",
    "Amount varies (the program has given over $4 million to 240+ businesses since 2021)",
    "Closed for now",
-   "Last (Year 5) round closed October 19, 2025; no 2026 round posted yet",
+   "Last round closed October 19, 2025. Watch for the next one.",
    "https://www.leeinitiative.org/blackkitcheninitiative",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-bwp-nikon-grant",
@@ -1036,7 +1036,7 @@
    "Closed for now",
    "2026 quarterly rounds are done (Q4 closed); 2027 program not yet announced",
    "https://www.blackwomenphotographers.com/grant-fund",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-cartier-womens-initiative",
@@ -1048,9 +1048,9 @@
    "Women-led, for-profit impact businesses with $50,000 to $5 million in sales and 5 to 250 team members.",
    "1st place $100,000; 2nd $60,000; 3rd $30,000 (per region)",
    "Closed for now",
-   "2027 round closed (deadline was June 16, 2026); next dates not posted",
+   "Last round closed June 16, 2026. Next call opens April 15, 2027 and closes June 15, 2027.",
    "https://www.cartierwomensinitiative.com/regional-awards",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-cfda-aapi-design-grant",
@@ -1062,9 +1062,9 @@
    "AAPI fashion and accessory designers with a U.S.-based business at least 1 year old. Apply through the CFDA portal.",
    "Up to $60,000 each, plus mentoring and a trip to Seoul",
    "Closed for now",
-   "2026 round closed (June 2026); next round not announced",
+   "Last round closed June 24, 2026. Watch for the next one.",
    "https://cfda.com/news/apply-now-cfda-genesis-house-aapi-design-innovation-grant-2/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-co-100-awards",
@@ -1076,9 +1076,9 @@
    "Small businesses with fewer than 250 workers or under $20 million in sales.",
    "One $25,000 top prize; ten $2,000 prizes",
    "Closed for now",
-   "2026 applications closed July 23, 2026 (some pages say extended to Aug 7); next round not announced",
+   "Last round closed August 7, 2026 (extended from July 23). Watch for the next one.",
    "https://www.uschamber.com/co/co-100/co100-applications-open",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-lisc-coramino-fund",
@@ -1092,7 +1092,7 @@
    "Closed for now",
    "2026 round has been awarded; next round not announced",
    "https://lisc.org/grancoramino",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "creative-capital-award",
@@ -1104,9 +1104,9 @@
    "Individual artists with a new project (visual, performing, film, literature, tech and more). Free online application during the open call.",
    "Project grants (see official site for current amounts)",
    "Closed for now",
-   "Last call closed Apr 2, 2026; next cycle not announced",
+   "Last round closed April 2, 2026. Watch for the next one.",
    "https://creative-capital.org/award/award-application/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-doe-sbir-sttr",
@@ -1120,7 +1120,7 @@
    "Closed for now",
    "Fall 2026 Phase I topics are closed; sign up on the DOE page for the next release",
    "https://www.energy.gov/sbir",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-15pp-dream-makers",
@@ -1132,9 +1132,9 @@
    "U.S. businesses at least 51% women-owned with $100K-$1M in yearly sales, 1-10 workers and 2+ years of sales, selling a physical product (not beauty or wellness). Focus on Black and BIPOC founders. Free Business Equity Community profile required.",
    "Five $25,000 grants a year",
    "Closed for now",
-   "Last posted round: Apr 28 to May 30 (2025 dates on page); next round not posted",
+   "Last round closed May 30, 2025. Watch for the next one.",
    "https://15percentpledge.org/grant-dream-makers",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "progressive-driving-small-business-forward",
@@ -1146,9 +1146,9 @@
    "For-profit U.S. businesses with 10 or fewer employees and under $5M revenue that need a commercial vehicle to grow. Rideshare/delivery gig drivers excluded. Apply free through Hello Alice when open.",
    "20 grants of $50,000 plus a 12-week coaching program (2025 round)",
    "Closed for now",
-   "2025 round closed Jun 20, 2025; no 2026/2027 round posted on the page",
+   "Last round closed June 20, 2025. Watch for the next one.",
    "https://helloalice.com/grants/progressive/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-ebay-up-and-running",
@@ -1160,9 +1160,9 @@
    "U.S. sellers who sell on eBay Live or want to start.",
    "Ten $10,000 grants plus mentoring and live-selling gear (2026)",
    "Closed for now",
-   "2026 round ran May 28 to June 25, 2026; next round not announced",
+   "Last round closed June 25, 2026. Watch for the next one.",
    "https://www.ebayinc.com/stories/news/ebay-invests-in-the-future-of-live-commerce-with-2026-up-and-running-grants/",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "eddie-awards",
@@ -1174,9 +1174,9 @@
    "U.S. residents 18+ who self-identify as disabled and own most of their business (no incorporation needed). Apply online through Synergies Work; no fee listed. Open to any gender.",
    "$10,000 cash for Entrepreneur of the Year; finalists get a paid trip to the Atlanta awards event",
    "Closed for now",
-   "2027 applications closed Nov 30, 2026; the next round has usually opened in the fall (check around Sept 2027)",
+   "Last round closed November 30, 2026. Watch for the next one.",
    "https://www.synergieswork.org/eddie-awards",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "aha-empowered-to-serve",
@@ -1188,9 +1188,9 @@
    "Founders building community health solutions (health-tech and collegiate tracks). Free.",
    "$100,000 (1st) and $50,000 (2nd) per track; stipends for others",
    "Closed for now",
-   "2026 cohort finished Oct 2026; next dates not posted",
+   "Last round closed April 27, 2026. Watch for the next one.",
    "https://newsroom.heart.org/news/national-cohort-of-founders-brings-community-driven-health-solutions-to-scale",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "sare-farmer-rancher-grants",
@@ -1202,9 +1202,9 @@
    "Farmers and ranchers testing new sustainable practices on their own farm. Apply to your regional SARE program. Free.",
    "North Central: up to $15,000 (individual) or $30,000 (team)",
    "Closed for now",
-   "North Central deadline was Dec 3, 2026; new call usually October",
+   "Last round closed December 3, 2026. Watch for the next one (new calls usually post in October).",
    "https://northcentral.sare.org/grants/apply-for-a-grant/farmer-rancher-grant",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-fund-her-future",
@@ -1218,7 +1218,7 @@
    "Closed for now",
    "2026 winners named; next round not announced",
    "https://www.hrblock.com/fund-her-future-small-business-grants/",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-heroes-small-business-grant",
@@ -1244,9 +1244,9 @@
    "New or existing beauty businesses, such as salons, barber shops, stylists, makeup artists and beauty schools.",
    "Six grants of $25,000",
    "Closed for now",
-   "2026 round ran March 23 to April 23, 2026; next round not announced",
+   "Last round closed April 23, 2026. Watch for the next one.",
    "https://naacp.org/find-resources/grants/inclusive-beauty-fund-grant",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-famous-amos-ingredients-for-success",
@@ -1258,9 +1258,9 @@
    "Businesses at least 90% Black-owned, five years old or less, based in the U.S. Owners must be 21 or older. Apply with a short pitch video.",
    "Three $50,000 awards ($150,000 total)",
    "Closed for now",
-   "2026 deadline was June 1, 2026; next round not announced",
+   "Last round closed June 1, 2026. Watch for the next one.",
    "https://my.reviewr.com/s2/site/FAsuccessingredients_2026",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "irc-chase-innovator-awards",
@@ -1272,9 +1272,9 @@
    "Independent restaurants and bars (2+ years in business, 20 or fewer locations, under $13M revenue) with a sustainability, workforce or community project. Free to apply.",
    "$25,000 each (40 awards in 2025)",
    "Closed for now",
-   "2025 round closed Aug 27, 2025; no 2026/2027 round announced yet",
+   "Last round closed August 27, 2025. Watch for the next one.",
    "https://ircinnovatorawards.chase.com/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-ladies-who-launch-launch-program",
@@ -1302,7 +1302,7 @@
    "Closed for now",
    "Ulta says it reopens in 2027 for the 2027 cohort (dates not posted)",
    "https://www.ulta.com/muse-accelerator",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "aft-national-farm-viability-grant",
@@ -1314,9 +1314,9 @@
    "For-profit U.S. farmers and ranchers with $1,000+ in sales last year, for projects that improve the farm's viability. Free.",
    "Up to $10,000",
    "Closed for now",
-   "2026 window was Jun 8-18, 2026",
+   "Last round closed June 18, 2026. Watch for the next one.",
    "https://farmland.org/bff-national",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "ofrf-research-grants",
@@ -1330,7 +1330,7 @@
    "Closed for now",
    "Letter of intent call usually posts around July",
    "https://ofrf.org/?p=46",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-pilot-growth-fund",
@@ -1342,9 +1342,9 @@
    "For-profit businesses led by the person applying, with $5,000 to $5 million in sales in the prior year.",
    "One $50,000, two $25,000 and fifteen $10,000 grants, plus one year of free Pilot bookkeeping",
    "Closed for now",
-   "2026 round ran Feb 24 to Mar 31, 2026; next round not announced",
+   "Last round closed March 31, 2026. Watch for the next one.",
    "https://helloalice.com/grants/pilot-small-business-growth-fund/",
-   "2026-12-08"
+   "2027-01-01"
   ],
   [
    "us-hire-heroes-ripple-grant",
@@ -1356,9 +1356,9 @@
    "Businesses at least 51% owned and run by a veteran or military spouse that commit to hiring veterans or military spouses within 12 to 18 months. No fee mentioned.",
    "25 grants of $10,000 plus hiring support",
    "Closed for now",
-   "2026 deadline was May 1, 2026; next round not announced",
+   "Last round closed May 1, 2026. Watch for the next one.",
    "https://www.hireheroesusa.org/ripple-grant-application/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-usda-rbdg",
@@ -1370,9 +1370,9 @@
    "Businesses cannot apply directly. Towns, tribes and nonprofits apply, then use the money to help small rural businesses (training, loan funds, equipment, etc.). Ask your state USDA Rural Development office who got funds near you.",
    "No set maximum; smaller requests get priority",
    "Closed for now",
-   "2026 round closed June 30, 2026 (June 15 for SECD projects); next round not posted",
+   "Last round closed June 30, 2026 (June 15 for SECD projects). Watch for the next one.",
    "https://www.rd.usda.gov/programs-services/business-programs/rural-business-development-grants",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "fed-usda-reap",
@@ -1384,9 +1384,9 @@
    "Farmers and ranchers, and existing for-profit small businesses in rural areas, putting in renewable energy or energy-saving upgrades. Not for start-ups.",
    "Up to 25% of project cost. Renewable energy: $1,500 to $500,000. Energy efficiency: $1,500 to $250,000.",
    "Closed for now",
-   "No date yet. USDA says a new funding notice will come later.",
-   "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-grants-7",
-   "2026-12-08"
+   "No date yet. USDA says a new funding notice will publish soon.",
+   "https://rd.usda.gov/programs-services/rural-energy-america-program-renewable-energy-systems-energy-efficiency",
+   "2027-01-01"
   ],
   [
    "pollination-project-seed-grant",
@@ -1397,10 +1397,10 @@
    "Nonprofits",
    "Individuals, informal groups and early nonprofits running volunteer-led social change projects (project budget under $10,000). Not for businesses. Free.",
    "Small seed grants (typically about $1,000)",
-   "Closed for now",
-   "Closed for 2026 on Nov 30; reopens Jan 1, 2027, then rolling",
+   "Rolling",
+   "Reopened January 1, 2027 for daily grants; no set deadline.",
    "https://thepollinationproject.org/apply/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-sephora-15-percent-pledge-grant",
@@ -1412,9 +1412,9 @@
    "U.S. beauty product brands (skin, hair, makeup, fragrance, bath and body) at least 51% owned by underrepresented founders, in business 1+ year with about $100,000 in yearly sales. No fee mentioned.",
    "$100,000 plus consulting",
    "Closed for now",
-   "2026 window was October 6 to November 6, 2026; winner announced early February 2027",
+   "Last round closed November 6, 2026. Winner announced early February 2027. Watch for the next one.",
    "https://15percentpledge.org/award/sephora",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "southern-smoke-emergency-relief",
@@ -1428,7 +1428,7 @@
    "Closed for now",
    "Paused Dec 11, 2026; reopens Jan 4, 2027 (10am CT)",
    "https://www.southernsmoke.org/emergency-relief/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-tadlock-veteran-grant",
@@ -1440,9 +1440,9 @@
    "Veterans or military spouses who own an active U.S. business at least 1 year old with 2 to 100 employees and $5 million or less in sales. No fee mentioned.",
    "$1,000 micro-grants to finalists, plus a free business growth program",
    "Closed for now",
-   "2026 round closed October 22, 2026; 2027 dates not posted yet",
+   "Last round closed October 22, 2026. Watch for the next one.",
    "https://foundersfirstcdc.org/stephen-tadlock",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "cfda-next-thread-award",
@@ -1454,9 +1454,9 @@
    "Founder-led U.S. fashion brands (apparel, accessories, jewelry, textiles) with 2+ years in business, $100K+ revenue and under 30 staff. Free.",
    "$100,000 to $300,000 awards ($1M total in 2026)",
    "Closed for now",
-   "2026 deadline was Aug 31, 2026; program runs 3 years",
+   "Last round closed August 31, 2026. Watch for the next one (CFDA plans awards over 3 years).",
    "https://cfda.com/tnti-designer-award/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "threadneedle-alley-grant",
@@ -1482,9 +1482,9 @@
    "Women 21+ who are the largest (or equal-largest) owner and run a for-profit business that is at least 51% women-owned, makes at least $75,000 a year, and operates in the U.S. Apply online during the fall window; no fee mentioned.",
    "Year-long fellowship with training, coaching and networking (official page does not state a cash amount)",
    "Closed for now",
-   "2026 cycle ran September 22 to November 17, 2026; fellows picked in May 2027. Next window expected fall 2027 (not yet announced)",
+   "Last round closed November 17, 2026. Fellows picked in May 2027. Watch for the next one.",
    "https://www.toryburchfoundation.org/fellows/",
-   "2026-12-17"
+   "2027-01-01"
   ],
   [
    "us-women-veterans-giving-award",
@@ -1499,6 +1499,230 @@
    "2026 window ran May 1 to July 31, 2026 (per VA News); 2026 winners announced. 2027 dates not yet posted",
    "https://womenveteransgiving.wildapricot.org/small-business-award",
    "2026-12-17"
+  ],
+  [
+   "us-fruitguys-small-farm-grants",
+   "FruitGuys Community Fund Small Farm Grants",
+   "The FruitGuys Community Fund",
+   "National",
+   "All of the U.S.",
+   "Agriculture; Nonprofits",
+   "Small farms and farm nonprofits across the country. See the official page for full rules.",
+   "Up to $5,000",
+   "Open",
+   "January 31, 2027 (window opens each December)",
+   "https://fruitguys.com/blog/2027-small-farm-grant-applications/",
+   "2027-01-01"
+  ],
+  [
+   "fed-darpa-sbir-sttr",
+   "DARPA SBIR/STTR topics (Defense 2027 BAA)",
+   "DARPA (U.S. Department of Defense)",
+   "National",
+   "All of the U.S.",
+   "Tech and research; Startups",
+   "U.S. small tech businesses that can do research on one of DARPA's posted topics. STTR topics need a research-institution partner. New Defense topics are posted through the year.",
+   "See official page (set by each topic)",
+   "Open",
+   "Current topics close Jan 6, 2027 and Feb 3, 2027 (12 PM ET)",
+   "https://www.darpa.mil/work-with-us/communities/small-business/sbir-sttr-topics",
+   "2027-01-01"
+  ],
+  [
+   "fed-ed-ies-sbir",
+   "ED/IES SBIR (education technology research)",
+   "Institute of Education Sciences, U.S. Department of Education",
+   "National",
+   "All of the U.S.",
+   "Tech and research; Startups",
+   "U.S. small businesses building education technology products. See the official page for topics and rules.",
+   "FY2026 Phase I awards were $250,000 for 9 months; Direct to Phase II was $1 million. FY2027 amounts not posted yet.",
+   "Opens in rounds",
+   "FY2027 call expected late 2026 or early 2027; proposals due about 60 days after it opens",
+   "https://ies.ed.gov/funding/research/programs/small-business-innovation-research-sbir/solicitation-information",
+   "2027-01-01"
+  ],
+  [
+   "fed-noaa-sbir",
+   "NOAA SBIR",
+   "NOAA Technology Partnerships Office",
+   "National",
+   "All of the U.S.",
+   "Tech and research; Startups",
+   "U.S. small businesses doing research on NOAA's posted topics. See the official page for topics and rules.",
+   "See official page",
+   "Opens in rounds",
+   "FY2027 call was expected to open in fall 2026; dates not posted yet",
+   "https://techpartnerships.noaa.gov/sbir/fundingopportunities/",
+   "2027-01-01"
+  ],
+  [
+   "fed-epa-sbir",
+   "EPA SBIR (environmental technology)",
+   "U.S. Environmental Protection Agency",
+   "National",
+   "All of the U.S.",
+   "Tech and research; Startups",
+   "U.S. small businesses with environmental technology ideas that fit EPA's posted topics.",
+   "See official page",
+   "Closed for now",
+   "2026 Phase I call ran Sept 24 to Nov 8, 2026; next call not posted",
+   "https://epa.gov/sbir/sbir-funding-opportunities",
+   "2027-01-01"
+  ],
+  [
+   "fed-dot-sbir",
+   "DOT SBIR (transportation research)",
+   "U.S. Department of Transportation (Volpe Center)",
+   "National",
+   "All of the U.S.",
+   "Tech and research; Startups; Trucking and transport",
+   "U.S. small businesses with transportation research ideas that fit DOT's posted topics.",
+   "See official page",
+   "Closed for now",
+   "FY26 Phase I call closed July 7, 2026; FY27 call not posted yet",
+   "https://www.volpe.dot.gov/work-us/small-business-innovation-research/fy26-solicitation-now-open",
+   "2027-01-01"
+  ],
+  [
+   "fed-usda-nifa-sbir",
+   "USDA SBIR/STTR (farm and food research)",
+   "USDA National Institute of Food and Agriculture",
+   "National",
+   "All of the U.S.",
+   "Agriculture; Tech and research; Startups",
+   "U.S. small businesses doing research that helps farming, food, or rural life. See the official page for topic areas.",
+   "Phase I awards $125,000 to $181,500 (last posted call)",
+   "Closed for now",
+   "No current call posted; see official page for the next Phase I date",
+   "https://www.nifa.usda.gov/grants/funding-opportunities/small-business-innovation-research-small-business-technology-transfer",
+   "2027-01-01"
+  ],
+  [
+   "us-1517-medici-grants",
+   "Medici Project grants",
+   "1517 Fund",
+   "National",
+   "North America (U.S. included)",
+   "Students and young founders; Startups; Tech and research",
+   "High school students, college students, and dropouts working on a project. Team must be based in North America. 1517 takes no equity and no ownership of your work.",
+   "At least $1,000",
+   "Rolling",
+   "No deadline posted; they reply within about two weeks",
+   "https://www.1517fund.com/medici",
+   "2027-01-01"
+  ],
+  [
+   "us-att-untold-stories",
+   "AT&T Untold Stories",
+   "Tribeca Festival and AT&T",
+   "National",
+   "U.S. and Puerto Rico residents",
+   "Arts and creative",
+   "Filmmakers making a first or second scripted feature film, with a director and producer attached and a finished script. The writer or director should be from a group underrepresented in film. Must live in the U.S. or Puerto Rico. Students can't apply. Free to apply.",
+   "One $1.2 million prize to make the film; four finalists get $15,000 grants",
+   "Open",
+   "January 18, 2027, 11:59 PM ET",
+   "https://tribecafilm.com/attuntoldstories/rules",
+   "2027-01-01"
+  ],
+  [
+   "us-walker-youngbird-native-arts",
+   "Emerging Native Arts Grant",
+   "Walker Youngbird Foundation",
+   "National",
+   "North America and Hawaii",
+   "Native-owned; Arts and creative",
+   "Native visual artists 18 and older who are enrolled tribal members, Alaska Native, Native Hawaiian, or First Nations (Canada). Fashion, jewelry, film, writing, music and performing arts projects are not eligible.",
+   "$15,000 over six months, plus mentorship",
+   "Open",
+   "January 12, 2027, noon ET (grant runs March to August 2027)",
+   "https://form.jotform.com/263377334603155",
+   "2027-01-01"
+  ],
+  [
+   "us-etsy-disaster-relief",
+   "Etsy Disaster Relief Fund",
+   "Etsy, run by CERF+",
+   "National",
+   "All of the U.S.",
+   "Emergency relief; Retail; Self-employed",
+   "U.S. Etsy sellers with a shop open at least one year, in good standing, who live and work in an area hit by a declared disaster in the past year. Free to apply.",
+   "$2,000",
+   "Rolling",
+   "Reviewed monthly; apply within one year of the disaster, while funds last",
+   "https://action.etsy.com/program/etsy-disaster-relief-fund/",
+   "2027-01-01"
+  ],
+  [
+   "us-santander-cultivate",
+   "Cultivate Small Business",
+   "Santander US, with ICIC",
+   "National",
+   "All of the U.S.",
+   "Food and drink; Microbusiness; Growth",
+   "Early-stage U.S. food businesses open at least one year (as of July 1, 2026), with 1 to 10 full-time workers and $25,000 to $1 million in yearly sales. Free 12-week program.",
+   "$2,500 grant for everyone who finishes; top graduates can get up to $20,000",
+   "Opens in rounds",
+   "Spring 2027 class (April to June) opens soon; info sessions Jan 7 and Jan 21, 2027",
+   "https://icic.org/cultivate-small-business",
+   "2027-01-01"
+  ],
+  [
+   "us-skys-the-limit-friends-family",
+   "Friends & Family Fund Grant",
+   "Sky's the Limit",
+   "National",
+   "U.S. (and U.K.)",
+   "Startups; Microbusiness; Any industry",
+   "Early-stage entrepreneurs in the U.S. or U.K. Make a Sky's the Limit profile and post a Funding Pitch. You can win this grant only once.",
+   "Up to $2,500; at least one winner each month",
+   "Rolling",
+   "Monthly; winners picked the last weekday of each month",
+   "https://skysthelimit.org/funding-faq",
+   "2027-01-01"
+  ],
+  [
+   "us-naacp-powershift",
+   "Powershift Entrepreneur Grant",
+   "NAACP",
+   "National",
+   "All of the U.S.",
+   "Black-owned; Any industry",
+   "Rising and established Black entrepreneurs.",
+   "$25,000 plus business resources",
+   "Closed for now",
+   "Not open now; no dates posted",
+   "https://naacp.org/find-resources/grants/powershift-entrepreneur-grant",
+   "2027-01-01"
+  ],
+  [
+   "us-15pp-rooted-in-growth",
+   "Rooted in Growth Grant and Mentorship Program",
+   "Fifteen Percent Pledge",
+   "National",
+   "All of the U.S.",
+   "Beauty; Minority-owned; Retail",
+   "U.S. hair care product brands already selling a product, with under $2.5 million in yearly sales, at least 51% owned by underserved founders, that sell or want to sell to salons and stylists. Must be able to travel to New York for the kickoff.",
+   "$50,000 each to four businesses, plus mentorship",
+   "Closed for now",
+   "2026 window was July 21 to August 21, 2026; next round not posted",
+   "https://15percentpledge.org/award/rooted-in-growth",
+   "2027-01-01"
+  ],
+  [
+   "us-virginia-groot-grant",
+   "Virginia A. Groot Foundation Grant",
+   "Virginia A. Groot Foundation",
+   "National",
+   "No country rule stated (see official page)",
+   "Arts and creative",
+   "Artists working in ceramic sculpture or sculpture in other materials. See the official page for full eligibility.",
+   "$60,000 first place, $30,000 second, $20,000 third (each year)",
+   "Open",
+   "January 9, 2027, 11:59 PM CT",
+   "https://www.virginiaagrootfoundation.org/?p=111091",
+   "2027-01-01"
   ]
  ]
 }

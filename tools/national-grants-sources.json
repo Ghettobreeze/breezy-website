@@ -1,6 +1,6 @@
 {
  "_note": "Sidecar for the monthly check of tools/national-grants.json: where each row was verified, plus rows merged into it and rows dropped on Dec 17, 2026.",
- "updated": "2026-12-17",
+ "updated": "2027-01-01",
  "rows": [
   {
    "id": "amber-grant",
@@ -61,7 +61,7 @@
    "id": "us-ifw-honeycomb-celebration-grant",
    "program": "Honeycomb Celebration Grant",
    "slice": "existing",
-   "link": "https://ifundwomen.com/grants",
+   "link": "https://www.ifundwomen.com/grants/ifw-honeycomb-celebration-grant",
    "notes": "Existing row from the Illinois list (illinois-grants).",
    "merged_from": []
   },
@@ -69,7 +69,7 @@
    "id": "us-skip-grants",
    "program": "Skip Small Business Grants",
    "slice": "existing",
-   "link": "https://help.helloskip.com/en/articles/6701522-what-are-the-skip-grants",
+   "link": "https://help.helloskip.com/en/articles/8895627-what-are-the-types-of-grants-on-skip",
    "notes": "Existing row from the Illinois list (illinois-grants).",
    "merged_from": []
   },
@@ -181,7 +181,7 @@
    "id": "fed-usda-reap",
    "program": "Rural Energy for America Program (REAP) Grants",
    "slice": "existing",
-   "link": "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-grants-7",
+   "link": "https://rd.usda.gov/programs-services/rural-energy-america-program-renewable-energy-systems-energy-efficiency",
    "notes": "Existing row from the Illinois list (illinois-grants).",
    "merged_from": []
   },
@@ -213,7 +213,7 @@
    "id": "fed-fsa-organic-cost-share",
    "program": "Organic Certification Cost Share Program (OCCSP)",
    "slice": "existing",
-   "link": "https://www.fsa.usda.gov/news-events/news/07-02-2026/usda-helps-organic-producers-certification-costs",
+   "link": "https://www.fsa.usda.gov/resources/income-support/organic-certification-cost-share-program-occsp",
    "notes": "Existing row from the Illinois list (illinois-grants).",
    "merged_from": []
   },
@@ -375,7 +375,7 @@
    "id": "adiq-cares-grant",
    "program": "AdIQ Cares Small Business Grant",
    "slice": "brands",
-   "link": "https://front.adiq.com/adiq-cares.html",
+   "link": "https://www.adiq.com/adiq-cares.html",
    "notes": "Confirmed on front.adiq.com/adiq-cares.html (form labeled Q3 2026; page date unknown).",
    "merged_from": []
   },
@@ -743,7 +743,7 @@
    "id": "sweet-relief-musicians",
    "program": "Sweet Relief Musicians Fund assistance",
    "slice": "industry",
-   "link": "https://sweetrelief.org/request-assistance.html",
+   "link": "https://www.sweetrelief.org/request-assistance",
    "notes": "Official page.",
    "merged_from": []
   },
@@ -759,7 +759,7 @@
    "id": "sundance-documentary-fund",
    "program": "Documentary Fund",
    "slice": "industry",
-   "link": "https://apply.sundance.org/prog/2027_documentary_fund_grant/",
+   "link": "https://www.sundance.org/documentary-fund/",
    "notes": "Official page.",
    "merged_from": []
   },
@@ -1007,6 +1007,134 @@
    "link": "https://form.jotform.com/260648047698168",
    "notes": "Coordinator re-check Dec 17, 2026: Enthuse Foundation's own 2026 application forms on Jotform (digital marketing, business tools, retirement grants each $2,500, deadline Apr 27, 2026). Different from the excluded Enthuse pitch competition.",
    "merged_from": []
+  },
+  {
+   "id": "us-fruitguys-small-farm-grants",
+   "program": "FruitGuys Community Fund Small Farm Grants",
+   "slice": "new-2027-01",
+   "link": "https://fruitguys.com/blog/2027-small-farm-grant-applications/",
+   "notes": "Added in the Jan 1, 2027 monthly check. FruitGuys blog (Dec 23, 2026): 2027 applications open, microgrants $5,000 or less, close Jan 31, farms 'all across the country'. Apply page fruitguyscommunityfund.org/apply/ (fetch blocked, not read).",
+   "merged_from": []
+  },
+  {
+   "id": "fed-darpa-sbir-sttr",
+   "program": "DARPA SBIR/STTR topics (Defense 2027 BAA)",
+   "slice": "new-2027-01",
+   "link": "https://www.darpa.mil/work-with-us/communities/small-business/sbir-sttr-topics",
+   "notes": "Added in the Jan 1, 2027 monthly check. DARPA topics page: DoW 2027 BAA topics HYPER-CAP, AMCOM-DI, Human Universal Remote close Jan 6, 2027; UC-RAPIDS, GEMSTONE (SBIR) and SCOPE (STTR) open Jan 6 close Feb 3, 2027. Other DoD components (Army, Navy, Air Force) post on DSIP; grantcompass lists Feb 3 deadlines for them (not verified on official pages). Could be broadened to a DoD-wide row later.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-ed-ies-sbir",
+   "program": "ED/IES SBIR (education technology research)",
+   "slice": "new-2027-01",
+   "link": "https://ies.ed.gov/funding/research/programs/small-business-innovation-research-sbir/solicitation-information",
+   "notes": "Added in the Jan 1, 2027 monthly check. IES solicitation page: FY2027 solicitations expected late 2026 or early 2027, due ~60 days after release; FY2026 Phase I $250k/9 months, Direct to Phase II $1M.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-noaa-sbir",
+   "program": "NOAA SBIR",
+   "slice": "new-2027-01",
+   "link": "https://techpartnerships.noaa.gov/sbir/fundingopportunities/",
+   "notes": "Added in the Jan 1, 2027 monthly check. NOAA TPO page: FY27 NOFO 'will be open in Fall 2026', to be updated on page; no dates/amounts posted.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-epa-sbir",
+   "program": "EPA SBIR (environmental technology)",
+   "slice": "new-2027-01",
+   "link": "https://epa.gov/sbir/sbir-funding-opportunities",
+   "notes": "Added in the Jan 1, 2027 monthly check. EPA page (updated Nov 10, 2026): 2026 Phase I open Sept 24, 2026, closed Nov 8, 2026; no next call listed.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-dot-sbir",
+   "program": "DOT SBIR (transportation research)",
+   "slice": "new-2027-01",
+   "link": "https://www.volpe.dot.gov/work-us/small-business-innovation-research/fy26-solicitation-now-open",
+   "notes": "Added in the Jan 1, 2027 monthly check. Volpe page: FY26 Phase I closed July 7, 2026, 3 p.m. ET; no FY27 info.",
+   "merged_from": []
+  },
+  {
+   "id": "fed-usda-nifa-sbir",
+   "program": "USDA SBIR/STTR (farm and food research)",
+   "slice": "new-2027-01",
+   "link": "https://www.nifa.usda.gov/grants/funding-opportunities/small-business-innovation-research-small-business-technology-transfer",
+   "notes": "Added in the Jan 1, 2027 monthly check. NIFA page still shows FY2025 info (awards $125,000-$181,500); simpler.grants.gov 355247 shows FY25 Phase I closed Sept 17, 2024. No FY26/FY27 call found. Re-check monthly.",
+   "merged_from": []
+  },
+  {
+   "id": "us-1517-medici-grants",
+   "program": "Medici Project grants",
+   "slice": "new-2027-01",
+   "link": "https://www.1517fund.com/medici",
+   "notes": "Added in the Jan 1, 2027 monthly check. Official page: high school, college students and dropouts; North America only; minimum $1K; no equity or IP taken; reply within two weeks.",
+   "merged_from": []
+  },
+  {
+   "id": "us-att-untold-stories",
+   "program": "AT&T Untold Stories",
+   "slice": "new-2027-01",
+   "link": "https://tribecafilm.com/attuntoldstories/rules",
+   "notes": "Added in the Jan 1, 2027 monthly check. Official rules and FAQ: deadline Jan 18, 2027 11:59 PM ET; U.S./Puerto Rico residents 18+; first or second scripted feature; no fee; $1.2M winner, $15k to four finalists (meta description says $1M/$10k - rules text used).",
+   "merged_from": []
+  },
+  {
+   "id": "us-walker-youngbird-native-arts",
+   "program": "Emerging Native Arts Grant",
+   "slice": "new-2027-01",
+   "link": "https://form.jotform.com/263377334603155",
+   "notes": "Added in the Jan 1, 2027 monthly check. Foundation's Jotform application page ('Winter 2027 Walker Youngbird Foundation Emerging Native Artist Grant'): closes Jan 12, 2027 noon ET; $15,000 over six months. walkeryoungbird.org not fetched.",
+   "merged_from": []
+  },
+  {
+   "id": "us-etsy-disaster-relief",
+   "program": "Etsy Disaster Relief Fund",
+   "slice": "new-2027-01",
+   "link": "https://action.etsy.com/program/etsy-disaster-relief-fund/",
+   "notes": "Added in the Jan 1, 2027 monthly check. Etsy official page: $2,000, reviewed monthly, U.S. sellers, shop open 1+ year, declared disaster in past year, run by CERF+, free. Page wording mixes federal/state declaration.",
+   "merged_from": []
+  },
+  {
+   "id": "us-santander-cultivate",
+   "program": "Cultivate Small Business",
+   "slice": "new-2027-01",
+   "link": "https://icic.org/cultivate-small-business",
+   "notes": "Added in the Jan 1, 2027 monthly check. ICIC official program page: U.S.-wide (no city list), Spring 2027 cohort April-June, applications 'will open soon', info sessions Jan 7 or 21; $2,500 on completion, up to $20,000 for exemplary grads. Third-party lists say Feb 4, 2027 deadline (not verified).",
+   "merged_from": []
+  },
+  {
+   "id": "us-skys-the-limit-friends-family",
+   "program": "Friends & Family Fund Grant",
+   "slice": "new-2027-01",
+   "link": "https://skysthelimit.org/funding-faq",
+   "notes": "Added in the Jan 1, 2027 monthly check. Official funding FAQ: up to $2,500, monthly winner(s) picked last weekday of month, US or UK, completed profile and Funding Pitch required; partner-sponsored rounds also listed on the site.",
+   "merged_from": []
+  },
+  {
+   "id": "us-naacp-powershift",
+   "program": "Powershift Entrepreneur Grant",
+   "slice": "new-2027-01",
+   "link": "https://naacp.org/find-resources/grants/powershift-entrepreneur-grant",
+   "notes": "Added in the Jan 1, 2027 monthly check. NAACP official page: 'this grant is not currently open'; $25,000 plus resources; Black entrepreneurs.",
+   "merged_from": []
+  },
+  {
+   "id": "us-15pp-rooted-in-growth",
+   "program": "Rooted in Growth Grant and Mentorship Program",
+   "slice": "new-2027-01",
+   "link": "https://15percentpledge.org/award/rooted-in-growth",
+   "notes": "Added in the Jan 1, 2027 monthly check. Official Fifteen Percent Pledge page: window July 21-Aug 21 (2026 cohort), four $50k grants, program through early 2027.",
+   "merged_from": []
+  },
+  {
+   "id": "us-virginia-groot-grant",
+   "program": "Virginia A. Groot Foundation Grant",
+   "slice": "new-2027-01",
+   "link": "https://www.virginiaagrootfoundation.org/?p=111091",
+   "notes": "Added in the Jan 1, 2027 monthly check. Official foundation page: $60k/$30k/$20k yearly; portal closes Jan 9, 11:59 PM CT; page also says applications open June 1 to Feb 1 (conflict). No fee or nationality rule shown on the page read.",
+   "merged_from": []
   }
  ],
  "dropped": [
@@ -1070,5 +1198,139 @@
    "program": "Veterans Business Outreach Center (WWBIC VBOC)",
    "why": "Great Lakes VBOC (IL/WI/MN): regional free help, not a grant; stays on the Illinois page."
   }
- ]
+ ],
+ "jan_2027_check": {
+  "date": "2027-01-01",
+  "added": [
+   "us-fruitguys-small-farm-grants",
+   "fed-darpa-sbir-sttr",
+   "fed-ed-ies-sbir",
+   "fed-noaa-sbir",
+   "fed-epa-sbir",
+   "fed-dot-sbir",
+   "fed-usda-nifa-sbir",
+   "us-1517-medici-grants",
+   "us-att-untold-stories",
+   "us-walker-youngbird-native-arts",
+   "us-etsy-disaster-relief",
+   "us-santander-cultivate",
+   "us-skys-the-limit-friends-family",
+   "us-naacp-powershift",
+   "us-15pp-rooted-in-growth",
+   "us-virginia-groot-grant"
+  ],
+  "not_added_needs_recheck": {
+   "us-her-agenda-breakthrough-grant": "Official page shows Sept 18, 2026 close; lists report a Jan 19, 2027 Volume IV; 5 fee.",
+   "us-kickstarter-next-wave-fund": "Official page footer says 2025; unclear if still taking applications.",
+   "us-airbnb-farm-to-stay": "One list says it closed Dec 4, 2026; official page unclear.",
+   "us-rice-veterans-business-battle": "No prize amounts posted; prizes may be investments.",
+   "us-nblk-build-grant": "In-kind website build (no cash) closing Jan 4, 2027."
+  },
+  "rejected": [
+   {
+    "program": "Nav Small Business Grant",
+    "why": "Official page: closed and paused since 2022."
+   },
+   {
+    "program": "Black Ambition Prize",
+    "why": "Official page says no 2026 applications; links a SAFE term sheet, so top prizes look like equity investment."
+   },
+   {
+    "program": "Wells Fargo Small Business Fellowship (Watson Institute)",
+    "why": "Not national: only Denver, Phoenix, and Oakland/Richmond CA."
+   },
+   {
+    "program": "HomeServe Skilled Trades / Apprenticeship Grants",
+    "why": "Only for contractors already in HomeServe's network; no open round posted."
+   },
+   {
+    "program": "Farm Bureau Ag Innovation Challenge",
+    "why": "2027 round already finished (finals Jan 2027). Semi-finalists must pay to join a county Farm Bureau, so membership dues act as a fee."
+   },
+   {
+    "program": "SBA Patriot Pitch Competition (Freedom 250)",
+    "why": "One-time 2026 event, closed June 10, 2026, and only for businesses that used SBA capital products."
+   },
+   {
+    "program": "America 250 America's Startup",
+    "why": "One-time competition; deadline Oct 8, 2026 passed; page seen was a news story, not the official page."
+   },
+   {
+    "program": "Mastercard Dreams Built Here Microgrants (DreamSpring)",
+    "why": "Official page blocked; third party says opens Jan 2027 with no dates. Lead only."
+   },
+   {
+    "program": "Shophand Small Business Boost Grant",
+    "why": "Official page blocked; only third-party info (last seen deadline April 1, 2026). Lead only."
+   },
+   {
+    "program": "Stacy's Rise Project / Stacy's Entrepreneur Fund",
+    "why": "Rise Project ended (2019-2024); new fund is a sponsorship of a NAWBO program with a set cohort, not an open grant."
+   },
+   {
+    "program": "Women Who Tech Startup Challenge",
+    "why": "Official FAQ is stale (Dec 2022 deadline); no current round."
+   },
+   {
+    "program": "National Young Farmers Coalition Young Farmer Grant",
+    "why": "Official page: 2024 was the final year."
+   },
+   {
+    "program": "Google for Startups Black Founders Fund / Latino Founders Fund (U.S.)",
+    "why": "Listed as past funds on the official page."
+   },
+   {
+    "program": "Visa She's Next (U.S.)",
+    "why": "Official page has no status, dates, or amounts."
+   },
+   {
+    "program": "FedEx Small Business Grant Contest",
+    "why": "Official page returned an access error; a third party says the contest was replaced."
+   },
+   {
+    "program": "Comcast RISE",
+    "why": "Runs only in chosen cities or regions, not national."
+   },
+   {
+    "program": "Emergent Ventures (Mercatus)",
+    "why": "Official page gives no amounts, deadlines, or business rules (only 13+ and one application per project). Could not verify enough."
+   },
+   {
+    "program": "NAACP and Leslie's Certification Boost Grant",
+    "why": "Only AZ, CA, FL, GA and TX."
+   },
+   {
+    "program": "Cecred x BeyGOOD Salon and Barbershop Grant",
+    "why": "Only a 2025 round (deadline June 13, 2025) seen in the news; official page not checked."
+   },
+   {
+    "program": "Greatness Grant, Sengo Sprint Grant, Outta Excuses, Women Founders Grant, Hustle Grant, Seated Together microgrant",
+    "why": "Only third-party listings found; official pages blocked or not found. Sengo's $3,000 award needs a paid membership."
+   },
+   {
+    "program": "Spector Craft Prize; Gottlieb Individual Support and Emergency grants; Blue Ocean Student Entrepreneur Competition",
+    "why": "Official sites blocked, so details not verified. Leads: Spector (third party: Feb 15, 2027), Gottlieb Individual Support (third party: Jan 15, 2027), Blue Ocean (third party: Feb 21, 2027, free, high school)."
+   },
+   {
+    "program": "First Peoples Fund Cultural Capital and Native Performing Arts Fellowships",
+    "why": "Verified but closed (2027 windows were June-July 2026) and the business-focused ABL fellowship is already listed. Could add later."
+   },
+   {
+    "program": "EO Global Student Entrepreneur Awards",
+    "why": "Official page gives no prizes or dates and says costs vary at local level."
+   },
+   {
+    "program": "Walmart Local Community Grants, Visa Foundation program, Five Star Community Agriculture, Old National Bank Community Grants",
+    "why": "For nonprofits or community groups, not small businesses."
+   },
+   {
+    "program": "Pitch Black, VHNYC Founder Fellowship, Pennsylvania CEA, JVS Philadelphia, state STEP and state SBIR match grants",
+    "why": "Regional or state-only."
+   },
+   {
+    "program": "NIA Start-Up Challenge and Accelerator 2027",
+    "why": "Could not load the official nih.gov page; not verified."
+   }
+  ]
+ }
 }
