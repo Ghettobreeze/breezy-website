@@ -31,7 +31,7 @@ export async function handle(req, env, send = fetch) {
   if (!details && !page) return json({ error: 'Add the page file, or the details.' }, 400);
   if (page.length > 56000) return json({ error: 'That page is too big to send here. Please email it instead.' }, 413);
   if (!env.SAMPLE_TASK_KEY) return json({ error: 'not ready' }, 503);
-  const body = JSON.stringify({ text: `SAMPLE REQUEST from Andretta's request page (passcode checked)\nBusiness: ${business}\nSent: ${new Date().toISOString()}\n\nDETAILS:\n${details || '(none)'}\n\nPAGE FILE:\n${page || '(none)'}` });
+  const body = JSON.stringify({ text: `SAMPLE REQUEST from Andretta's request page (passcode checked)\nBusiness: ${business}\nSent: ${new Date().toISOString()}\n\nDETAILS:\n${details || '(none)'}\n\nPAGE FILE (${page.length} characters):\n${page || '(none)'}` });
   try {
     const r = await send(TASK, { method: 'POST', signal: AbortSignal.timeout(20000), body, headers: { authorization: `Bearer ${env.SAMPLE_TASK_KEY}`, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'experimental-cc-routine-2026-04-01', 'content-type': 'application/json' } });
     if (r.ok) return json({ ok: true });
