@@ -34,7 +34,7 @@ export async function handle(req, env, send = fetch) {
   const body = JSON.stringify({ text: `SAMPLE REQUEST from Andretta's request page (passcode checked)\nBusiness: ${business}\nSent: ${new Date().toISOString()}\n\nDETAILS:\n${details || '(none)'}\n\nPAGE FILE (${page.length} characters):\n${page || '(none)'}` });
   try {
     const r = await send(TASK, { method: 'POST', signal: AbortSignal.timeout(20000), body, headers: { authorization: `Bearer ${env.SAMPLE_TASK_KEY}`, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'experimental-cc-routine-2026-04-01', 'content-type': 'application/json' } });
-    if (r.ok) return json({ ok: true });
+    if (r.ok) { const d = await r.json().catch(() => ({})); return json({ ok: true, run: text(d.claude_code_session_id, 80) }); }
     console.log('task start failed', r.status);
   } catch (e) { console.log('task start failed', e?.name); }
   return json({ error: 'not ready' }, 502);
