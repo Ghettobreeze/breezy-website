@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Start a sample page | Breezy Career Services</title>
+<title>Send Breezy a job | Breezy Career Services</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#0B1726;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
@@ -12,7 +12,7 @@ main{max-width:36rem;margin:0 auto;padding:1.5rem 1.1rem 3rem}img{height:40px;wi
 h1{font-size:1.75rem;line-height:1.2;margin:1.25rem 0 .5rem}p{margin:0 0 1rem}
 form,.box{background:#fff;border:1px solid #d5dbe4;border-radius:14px;padding:1.1rem;display:grid;gap:1.1rem}
 label{display:grid;gap:.35rem;font-weight:650}small{font-weight:400;color:#465468;font-size:.95rem}
-input,textarea{font:inherit;width:100%;padding:.7rem;border:1px solid #76849a;border-radius:9px;background:#fff;color:inherit}textarea{min-height:8rem;resize:vertical}
+input,textarea,select{font:inherit;width:100%;padding:.7rem;border:1px solid #76849a;border-radius:9px;background:#fff;color:inherit}textarea{min-height:8rem;resize:vertical}
 button{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:10px;background:#0B1726;color:#fff;cursor:pointer}button:disabled{opacity:.6}
 :focus-visible{outline:3px solid #2f6fed;outline-offset:2px}a{color:#1d4fb8}
 .show{display:flex;align-items:center;gap:.6rem;font-weight:400;margin-top:-.5rem}.show input{width:1.3rem;height:1.3rem}
@@ -22,31 +22,42 @@ button{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:10px;
 <body>
 <main>
 <a href="/"><img src="/breezy-logo.png" alt="Breezy Career Services"></a>
-<h1>Start a sample page</h1>
-<p>Send the page your Claude made, or just the details. Breezy checks it, puts it online and emails you the address. To change a sample or take it down, send this again with the same business name and say what to do.</p>
+<h1>Send Breezy a job</h1>
+<p>Work starts right away, and we email you when it's ready. To change something we made, send this again with the same name and say what to do.</p>
 <form id="f">
-<label>Business name<input name="business" required maxlength="100" autocomplete="off"></label>
-<label>Page file <small>The .html file your Claude gave you. Skip this if you don't have one.</small><input name="page" type="file" accept=".html,.htm,text/html"></label>
-<label>Details and special requests <small>What they do, town, phone, hours and services. Add anything special you want, like colors, style, sections or wording, and anything still marked "confirm with you".</small><textarea name="details" maxlength="8000"></textarea></label>
+<label>What do you need?<select name="kind"><option value="sample">Sample website</option><option value="ad">Ad</option><option value="obituary">Obituary or life story video</option><option value="other">Something else</option></select></label>
+<label><span id="who">Business name</span><input name="business" required maxlength="100" autocomplete="off"></label>
+<label id="file">Page file <small>The .html file your Claude gave you. Skip this if you don't have one.</small><input name="page" type="file" accept=".html,.htm,text/html"></label>
+<label>Details and special requests <small id="hint"></small><textarea name="details" maxlength="8000"></textarea></label>
 <label>Passcode <small>It's in the email from Breezy.</small><input name="code" type="password" required autocomplete="current-password" autocapitalize="none"></label>
 <label class="show"><input type="checkbox" id="see">Show passcode</label>
 <button>Send to Breezy</button>
 <p id="msg" role="status" aria-live="polite"></p>
 </form>
-<div class="box" id="done" hidden><p id="ok" tabindex="-1"><b>Breezy has it.</b> Watch your email for the address. You don't need to send it again.</p><p style="margin:0">Have photos? Reply to the email you get and attach them.</p><button type="button" id="again">Start another one</button></div>
+<div class="box" id="done" hidden><p id="ok" tabindex="-1"><b>Breezy has it.</b> Watch your email. You don't need to send it again.</p><p style="margin:0" id="next"></p><button type="button" id="again">Start another one</button></div>
 </main>
 <script>
 const $=i=>document.getElementById(i),f=$('f'),m=$('msg'),b=f.querySelector('button');
+const K={
+sample:['Business name','What they do, town, phone, hours and services. Add anything special you want, like colors, style, sections or wording, and anything still marked "confirm with you".','sample for','Have photos? Reply to the email you get and attach them.'],
+ad:['Business name','What the ad is for, who should see it, where it will go (Facebook, a flyer, a video), the words or offer that must be in it, and the date you need it.','ad for','Have photos or a logo? Email them to breezycareerservices@gmail.com with the business name.'],
+obituary:['Funeral home name','Written obituary, video or both. The person\'s full name and dates, the service date, the obituary or notes, who will narrate, and the date you need it. Say if the family has signed the permission form.','obituary for','Email the photos and the signed permission form to breezycareerservices@gmail.com with the funeral home name.'],
+other:['Business or person','What you need, who it is for, and the date you need it.','help for','Have files? Email them to breezycareerservices@gmail.com with the same name.']};
+const kind=()=>K[f.elements.kind.value]||K.sample,show=()=>{const k=kind();$('who').textContent=k[0];$('hint').textContent=k[1];$('next').textContent=k[3];$('file').hidden=!/sample|other/.test(f.elements.kind.value)};
+f.elements.kind.onchange=show;
+// A link from Andretta's Claude can fill the form in: #kind=ad&business=Name&details=Words. The part after # never leaves the browser, and nothing sends until the passcode and the button.
+const fill=()=>{const h=new URLSearchParams(location.hash.slice(1));if(K[h.get('kind')])f.elements.kind.value=h.get('kind');for(const n of['business','details'])if(h.get(n))f.elements[n].value=h.get(n).slice(0,f.elements[n].maxLength);if(location.hash)history.replaceState(null,'',location.pathname);show()};
+fill();addEventListener('hashchange',fill);
 const say=(t,bad)=>{m.className=bad?'bad':'';m.textContent=t};
-const mail=()=>{m.className='bad';m.innerHTML='This page isn\'t working right now. Please email it to <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a> with the subject "Breezy request: sample for" and the business name. Attach the page file if you have one.'};
-f.addEventListener('submit',async e=>{e.preventDefault();const d=new FormData(f),file=d.get('page');
-if(!file.size&&!d.get('details').trim())return say('Add the page file, or the details.',1);
+const mail=()=>{m.className='bad';m.innerHTML='This page isn\'t working right now. Please email it to <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a> with the subject "Breezy request: '+kind()[2]+'" and the business name. Attach the page file if you have one.'};
+f.addEventListener('submit',async e=>{e.preventDefault();const d=new FormData(f),file=$('file').hidden?{size:0}:d.get('page');
+if(!file.size&&!d.get('details').trim())return say($('file').hidden?'Add the details.':'Add the page file, or the details.',1);
 if(file.size>56000)return say('That page is too big to send here. Please email it to breezycareerservices@gmail.com instead.',1);
 b.disabled=true;say('Sending...');
-try{const r=await fetch('/api/sample-request',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({business:d.get('business'),details:d.get('details'),code:d.get('code'),page:file.size?await file.text():''})});
+try{const r=await fetch('/api/sample-request',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({kind:d.get('kind'),business:d.get('business'),details:d.get('details'),code:d.get('code'),page:file.size?await file.text():''})});
 const j=await r.json();if(j.ok){say('');f.hidden=true;$('done').hidden=false;$('ok').focus()}else if(r.status>=500||!j.error)mail();else say(j.error,1)}catch{navigator.onLine?mail():say('No internet. Check your connection and try again.',1)}b.disabled=false});
 $('see').onchange=e=>{f.elements.code.type=e.target.checked?'text':'password'};
-$('again').onclick=()=>{for(const n of['business','page','details'])f.elements[n].value='';$('done').hidden=true;f.hidden=false;f.elements.business.focus()};
+$('again').onclick=()=>{for(const n of['business','page','details'])f.elements[n].value='';show();$('done').hidden=true;f.hidden=false;f.elements.business.focus()};
 </script>
 </body>
 </html>
