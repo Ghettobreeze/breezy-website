@@ -1,6 +1,6 @@
 // Andretta's sample page requests: /api/sample-request, used by sample-request.html. Runs as a Cloudflare Pages Function.
 // It starts one Claude scheduled task, which can only make sample pages. Needs one secret in Cloudflare
-// (Workers & Pages > breezy-website > Settings > Variables and Secrets > Production): SAMPLE_TASK_KEY. Nothing is saved here.
+// (Workers & Pages > breezy-website > Settings > Variables and Secrets > Production): SAMPLE_TASK_KEY. Nothing is saved here. A new or changed secret works after the next deploy.
 const TASK = 'https://api.anthropic.com/v1/claude_code/routines/trig_01YCpXbpnFu5gkcG8oenDHW4/fire';
 const SALT = '3c8d9a45711de7d2a73bdc45be101e96', HASH = 'ff1eab0ae21d39ee98307dc21e8d70fa436a33584fcd6830157a467447fa26ab';
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
