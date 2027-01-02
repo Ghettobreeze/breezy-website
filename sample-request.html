@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Start a sample page | Breezy Career Services</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#0B1726;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:36rem;margin:0 auto;padding:1.5rem 1.1rem 3rem}img{height:40px;width:auto;display:block}
+h1{font-size:1.75rem;line-height:1.2;margin:1.25rem 0 .5rem}p{margin:0 0 1rem}
+form,.box{background:#fff;border:1px solid #d5dbe4;border-radius:14px;padding:1.1rem;display:grid;gap:1.1rem}
+label{display:grid;gap:.35rem;font-weight:650}small{font-weight:400;color:#465468;font-size:.95rem}
+input,textarea{font:inherit;width:100%;padding:.7rem;border:1px solid #76849a;border-radius:9px;background:#fff;color:inherit}textarea{min-height:8rem;resize:vertical}
+button{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:10px;background:#0B1726;color:#fff;cursor:pointer}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid #2f6fed;outline-offset:2px}a{color:#1d4fb8}
+#msg{margin:0;font-weight:650}#msg.bad{color:#a11a1a}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<a href="/"><img src="/breezy-logo.png" alt="Breezy Career Services"></a>
+<h1>Start a sample page</h1>
+<p>Send the page your Claude made, or just the details. Breezy checks it, puts it online and emails you the address.</p>
+<form id="f">
+<label>Business name<input name="business" required maxlength="100" autocomplete="off"></label>
+<label>Page file <small>The .html file your Claude gave you. Skip this if you don't have one.</small><input name="page" type="file" accept=".html,.htm,text/html"></label>
+<label>Details <small>What they do, town, phone, hours, services, and anything still marked "confirm with you".</small><textarea name="details" maxlength="8000"></textarea></label>
+<label>Passcode <small>It's in the email from Breezy.</small><input name="code" type="password" required autocomplete="current-password" autocapitalize="none"></label>
+<button>Send to Breezy</button>
+<p id="msg" role="status" aria-live="polite"></p>
+</form>
+<div class="box" id="done" hidden><p id="ok" tabindex="-1"><b>Breezy has it.</b> Watch your email for the address. You don't need to send it again.</p><p style="margin:0">Have photos? Reply to the email you get and attach them.</p><button type="button" id="again">Start another one</button></div>
+</main>
+<script>
+const $=i=>document.getElementById(i),f=$('f'),m=$('msg'),b=f.querySelector('button');
+const say=(t,bad)=>{m.className=bad?'bad':'';m.textContent=t};
+const mail=()=>{m.className='bad';m.innerHTML='This page isn\'t working right now. Please email it to <a href="mailto:breezycareerservices@gmail.com">breezycareerservices@gmail.com</a> with the subject "Breezy request: sample for [Business]".'};
+f.addEventListener('submit',async e=>{e.preventDefault();const d=new FormData(f),file=d.get('page');
+if(!file.size&&!d.get('details').trim())return say('Add the page file, or the details.',1);
+if(file.size>52000)return say('That page is too big to send here. Please email it to breezycareerservices@gmail.com instead.',1);
+b.disabled=true;say('Sending...');
+try{const r=await fetch('/api/sample-request',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({business:d.get('business'),details:d.get('details'),code:d.get('code'),page:file.size?await file.text():''})});
+const j=await r.json();if(j.ok){say('');f.hidden=true;$('done').hidden=false;$('ok').focus()}else if(r.status>=500||!j.error)mail();else say(j.error,1)}catch{mail()}b.disabled=false});
+$('again').onclick=()=>{for(const n of['business','page','details'])f.elements[n].value='';$('done').hidden=true;f.hidden=false;f.elements.business.focus()};
+</script>
+</body>
+</html>
